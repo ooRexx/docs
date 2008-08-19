@@ -5,7 +5,7 @@
 <!ENTITY notices    SYSTEM "../shared/notices.sgml">
 <!ENTITY cpl        SYSTEM "../shared/CPLv1.0.sgml">
 <!ENTITY gethelp    SYSTEM "../shared/gethelp.sgml">
-<!ENTITY genindex   SYSTEM "genindex.sgml">
+<!ENTITY genindex   SYSTEM "ootest_index.sgml">
 <!ENTITY svnrev     SYSTEM "svnrev.tmp">
 ]>
 <!--#########################################################################
