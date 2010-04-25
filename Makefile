@@ -1,8 +1,8 @@
 #----------------------------------------------------------------------------
 #
-# Description: Makefile for all the Object Rexx Documentation PDFs
+# Description: Makefile for all the Object Rexx Documentation PDFs & HTML
 #
-# Copyright (c) 2005-2007, Rexx Language Association. All rights reserved.
+# Copyright (c) 2005-2010, Rexx Language Association. All rights reserved.
 #
 # This program and the accompanying materials are made available under
 # the terms of the Common Public License v1.0 which accompanies this
@@ -41,7 +41,7 @@
 #----------------------------------------------------------------------------
 
 
-SUBDIRS=oodialog readme rexxpg rexxref rxftp rxmath rxsock winextensions
+SUBDIRS=oodialog readme rexxpg rexxref rxftp rxmath rxsock reccextensions winextensions
 SUBDIRS_EX=$(SUBDIRS) ootest
 
 all:
