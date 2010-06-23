@@ -360,6 +360,79 @@ Generic form:
 </programlisting>
 </section>
 
+<section id="wbdoSetWindowPos"><title>setWindowPos</title>
+<programlisting>
+WindowBase::<link linkend="mthSetWindowPos">setWindowPos</link>
+
+<![CDATA[
+Form 1:
+
+>>--setWindowPos(--hwndBehind--,--rectangle--+------------+--)-----------------><
+                                             +-,-showOpts-+
+
+Form 2:
+
+>>--setWindowPos(--hwndBehind--,--point--,--size--+------------+--)------------><
+                                                  +-,-showOpts-+
+
+Form 3:
+
+>>--setWindowPos(--hwndBehind--,--x-,--y-,--cx-,--cy--+------------+--)--------><
+                                                      +-,-showOpts-+
+
+Generic form:
+
+>>--setWindowPos(--hwndBehind--,--ptSizeRectangle--+------------+--)-----------><
+                                                   +-,-showOpts-+
+
+]]>
+</programlisting>
+</section>
+
+<section id="wbdoSizeWindow"><title>sizeWindow</title>
+<programlisting>
+WindowBase::<link linkend="mthSizeWindow">sizeWindow</link>
+
+<![CDATA[
+Form 1:
+
+>>--sizeWindow(--hwndBehind--,--size--+--------------+--)----------------------><
+                                      +--,-showOpts--+
+
+Form 2:
+
+>>--sizeWindow(--hwndBehind--,--cx,--cy--+--------------+--)-------------------><
+                                         +--,-showOpts--+
+
+Generic form:
+
+>>--sizeWindow(--hwndBehind--,--newSize--+--------------+--)-------------------><
+                                         +--,-showOpts--+
+]]>
+</programlisting>
+</section>
+
+<section id="wbdoMoveWindow"><title>moveWindow</title>
+<programlisting>
+WindowBase::<link linkend="mthMoveWindow">moveWindow</link>
+
+<![CDATA[
+Form 1:
+
+>>--moveWindow(--hwndBehind--,--point--+--------------+--)---------------------><
+                                       +--,-showOpts--+
+Form 2:
+
+>>--moveWindow(--hwndBehind--,--x,--y--+--------------+--)---------------------><
+                                       +--,-showOpts--+
+Generic form:
+
+>>--moveWindow(--hwndBehind--,--newPos--+--------------+--)--------------------><
+                                        +--,-showOpts--+
+]]>
+</programlisting>
+</section>
+
 <section id="wbdoGetRealSize"><title>getRealSize</title>
 <programlisting>
 WindowBase::<link linkend="mthGetRealSize">getRealSize</link>
