@@ -11,6 +11,7 @@
 <!ENTITY ooSQLiteMutex           SYSTEM "oosqliteMutex.xml">
 <!ENTITY ooSQL                   SYSTEM "oosqlClass.xml">
 <!ENTITY classicInterface        SYSTEM "classicinterface.xml">
+<!ENTITY oosqlFunctions          SYSTEM "oosqlFunctions.xml">
 <!ENTITY notices                 SYSTEM "../shared/notices.xml">
 <!ENTITY cpl                     SYSTEM "../shared/CPLv1.0.xml">
 <!ENTITY gethelp                 SYSTEM "../shared/gethelp.xml">
@@ -71,32 +72,14 @@
 &preface;                <!-- About This Book -->
 <!-- start of body -->
 &overview;               <!-- Brief overview -->
-&chpDialogObject;        <!-- Dialog object -->
-&chpBaseObjects;         <!-- Base Classes and Mixin Classes -->
-&propertysheetdialog;    <!-- PropertySheetDialog and related -->
-&resdialog;              <!-- ResDialog Class -->
-&userdialog;             <!-- UserDialog Class -->
-&chpDialogControlObject; <!-- Dialog control object -->
-&chapButtonControls;     <!-- Button Controls -->
-&clsComboBox;            <!-- ComboBox Class -->
-&clsDateTimePicker;      <!-- DateTimePicker Class -->
-&clsEdit;                <!-- Edit Class -->
-&clsListBox;             <!-- ListBox Class -->
-&clsListView;            <!-- ListView Class -->
-&clsMonthCalendar;       <!-- MonthCalendar Class -->
-&clsProgressBar;         <!-- ProgressBar Class -->
-&clsScrollBar;           <!-- ScrollBar Class -->
-&clsStatic;              <!-- Static Class -->
-&clsTab;                 <!-- Tab Class -->
-&clsTrackBar;            <!-- TrackBar Class -->
-&clsTreeView;            <!-- TreeView Class -->
-&clsUpDown;              <!-- UpDown Class -->
-&menuclasses;            <!-- Menus -->
-&resources;              <!-- Resources -->
-&userInput;              <!-- User Input Chapter -->
-&utilityclasses;         <!-- Utility Classess, DlgUtil, Point, DlgArea, etc.. -->
+&OOInterface;            <!-- Object Orientated interface start -->
+&ooSQLite;               <!-- ooSQLite Class -->
+&ooSQLiteDB;             <!-- ooSQLite Db Connection class -->
+&ooSQLiteStmt;           <!-- ooSQLite prepared statement Class -->
+&ooSQL;                  <!-- ooSQLite Constant Class -->
+&classicInterface;       <!-- Classic Rexx interface start -->
+&oosqlFunctions;         <!-- The classic Rexx functions -->
 <!-- start of appendix -->
-&deprecated;             <!-- List of deprecated classes and methods -->
 &notices;                <!-- Notices -->
 &cpl;                    <!-- CPL -->
 

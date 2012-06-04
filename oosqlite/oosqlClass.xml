@@ -1,0 +1,106 @@
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: ooDialog Reference SGML file.
+    #
+    # Copyright (c) 2012-2012 Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #
+    #########################################################################
+-->
+<section id="clsOOSQLiteConstants"><title>The ooSQLiteConstants Class</title>
+<indexterm><primary>ooSQLiteConstants class</primary></indexterm>
+<para>
+  text
+</para>
+
+<para>
+  text
+</para>
+
+<section id="sctMethodsOOSQLiteConstants"><title>Constant Table</title>
+<para>
+  The following table lists the constant values provided by the ooSQLiteConstants class:
+</para>
+<table id="tblOOSQLiteConstants" frame="all">
+<title>The ooSQLite Constants</title>
+<tgroup cols="2">
+<colspec colwidth="1.75in">
+<thead>
+<row>
+<entry>Constant</entry>
+<entry>Meaning</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry align="center"><emphasis role="bold">Result Code Constants</emphasis></entry>
+<entry align="center"><emphasis role="bold"></emphasis></entry>
+</row>
+<row>
+<entry>OK</entry>
+<entry>Successful result.</entry>
+</row>
+<row>
+<entry>ERROR</entry>
+<entry>SQL error or missing database.</entry>
+</row>
+<row>
+<entry>LOCKED</entry>
+<entry>A table in the database is locked.</entry>
+</row>
+<row>
+<entry align="center"><emphasis role="bold">Run-Time Limit Constants</emphasis></entry>
+<entry align="center"><emphasis role="bold"></emphasis></entry>
+</row>
+<row>
+<entry>LENGTH</entry>
+<entry>The maximum size of any string or BLOB or table row, in bytes.</entry>
+</row>
+<row>
+<entry align="center"><emphasis role="bold">Configuration Option Constants</emphasis></entry>
+<entry>First argument to config() needs link</entry>
+</row>
+<row>
+<entry>CONFIG_SINGLETHREAD</entry>
+<entry>There are no arguments to this option. This option sets the threading mode to Single-thread. In other words, it disables all mutexing and puts SQLite into a mode where it can
+  only be used by a single thread. If SQLite is compiled with the SQLITE_THREADSAFE=0 compile-time option then it is not possible to change the threading mode from its default value of
+  Single-thread and so sqlite3_config() will return SQLITE_ERROR if called with the SQLITE_CONFIG_SINGLETHREAD configuration option.</entry>
+</row>
+</tbody></tgroup>
+</table>
+</section>
+
+
+
+</section>
