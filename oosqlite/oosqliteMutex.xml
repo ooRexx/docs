@@ -85,12 +85,12 @@
 </section>
 
 <section id="mthNewClsOOSQLiteMutex"><title>new (Class method)</title>
-<indexterm><primary>new</primary></indexterm>
+<indexterm><primary>new</primary><secondary>ooSQLiteMutex class</secondary></indexterm>
 <indexterm><primary>ooSQLiteMutex class</primary><secondary>new</secondary></indexterm>
 <programlisting>
 <![CDATA[
->>--new(--+--------+--)---------------------------------------------><
-                  +--type--+
+>>--new(--+--------+--)--------------------------><
+          +--type--+
 ]]>
 </programlisting>
 
@@ -101,12 +101,13 @@
   <varlistentry><term><emphasis role="bold">Arguments:</emphasis></term>
   <listitem>
   <para>
-    The arguments are:
+    The single argument is:
     <variablelist>
-      <varlistentry><term>TERM</term>
+      <varlistentry><term>type [optional]</term>
       <listitem>
       <para>
-        xx
+        One of the SQLite <link linkend="rowMutexType">>muxtex</link> type constants. However this can only be:
+        MUTEX_RECURSIVE or MUTEX_FAST. This argument defaults to MUTEX_FAST
       </para>
       </listitem></varlistentry>
     </variablelist>
