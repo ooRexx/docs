@@ -1,6 +1,7 @@
 <!--#########################################################################
     #
-    # Description: Common SGML file for all Open Object Rexx Documentation.
+    # Description: Common SGML file for all Open Object Rexx Documentation,
+    #              modified slightly for ooDialog.
     #
     # Copyright (c) 2005-2012 Rexx Language Association. All rights reserved.
     # Portions Copyright (c) 2004, IBM Corporation. All rights reserved.
@@ -55,6 +56,7 @@
    <year>2009</year>
    <year>2010</year>
    <year>2011</year>
+   <year>2012</year>
    <holder>Rexx Language Association. All rights reserved.</holder>
 </copyright>
 <authorgroup>
@@ -64,6 +66,7 @@
    <collab><collabname>Rick McGuire</collabname></collab>
    <collab><collabname>Mark Miesfeld</collabname></collab>
    <collab><collabname>Lee Peedin</collabname></collab>
+   <collab><collabname>Oliver Simms</collabname></collab>
    <collab><collabname>Jon Wolfers</collabname></collab>
 </authorgroup>
 
@@ -99,17 +102,19 @@
 </imageobject>
 </mediaobject>
 <legalnotice>
-<para>This program and the accompanying materials are made available under the
-terms of the <link linkend="cplv10" endterm="cplv10.title"></link>.
+<para>
+  This program and the accompanying materials are made available under the terms of the <link linkend="cplv10"
+  endterm="cplv10.title"></link>.
 </para>
-<para>Before using this information and the product it supports, be sure to read
-the general information under <link linkend="notices" endterm="notices.title"></link>.
+<para>
+  Before using this information and the product it supports, be sure to read the general information under <link
+  linkend="notices" endterm="notices.title"></link>.
 </para>
-<para>This document was originally owned and
-copyrighted by IBM Corporation 1995, 2004. It was donated
-as open source under the <link linkend="cplv10" endterm="cplv10.title"></link>
-to the Rexx Language Association in 2004.
+<para>
+  This document was originally owned and copyrighted by IBM Corporation 1995, 2004. It was donated as open source under
+  the <link linkend="cplv10" endterm="cplv10.title"></link> to the Rexx Language Association in 2004.
 </para>
-<para>Thanks to Julian Choy for the ooRexx logo design.
+<para>
+  Thanks to Julian Choy for the ooRexx logo design.
 </para>
 </legalnotice>
