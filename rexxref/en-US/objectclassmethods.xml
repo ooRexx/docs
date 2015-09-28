@@ -48,7 +48,7 @@
    <member><xref linkend="mthObjectNew" xrefstyle="select:title"/></member>
   </simplelist>
   <simplelist columns="3">
-   <member><xref linkend="mthObjectOperators" xrefstyle="select:title"/><!-- looks bad when 3 columns (= \= == \== &lt;&gt; &gt;&lt;) --></member>
+   <member><xref linkend="mthObjectComparisonMethods" xrefstyle="select:title"/><!-- looks bad when 3 columns (= \= == \== &lt;&gt; &gt;&lt;) --></member>
    <member><xref linkend="mthObjectConcatenationMethods" xrefstyle="select:title"/><!-- looks bad when 3 columns (|| "" (abuttal) " " (blank)) --></member>
    <member><xref linkend="mthObjectClass" xrefstyle="select:title"/></member>
    <member><xref linkend="mthObjectCopy" xrefstyle="select:title"/></member>
