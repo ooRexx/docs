@@ -43,10 +43,11 @@
     #
     #########################################################################
 -->
+
 <bookinfo id="book-oorexx-rexxpg">
-	<title>Open Object Rexx</title>
-	<subtitle>Programmer Guide</subtitle>
-	<productname>ooRexx Documentation</productname>
+	<title>Open Object Rexx Primer</title>
+	<subtitle>Introduction to Rexx and ooRexx</subtitle>
+	<productname>ooRexx Primer</productname>
 	<productnumber>&VERSION;</productnumber>
 	<edition>&EDITION;</edition>
 	<pubsnumber>0</pubsnumber>
