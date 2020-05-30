@@ -38,18 +38,25 @@
 /* Type: Object REXX Script                                                   */
 /*                                                                            */
 -- check that the (new) HTML files have been created
-    parse arg dir_name
-    theFiles = .File~new(dir_name)~listFiles
+    parse arg base_dir
+    theFiles = .File~new(base_dir)~listFiles
     fileCount = 0
-    now = .dateTime~new -- current date and time
+    docpath = value('docpath', , 'ENVIRONMENT')
+    -- the datepub.tmp file is written just before the files are produced
+    d_pub = .file~new(docpath'\..\datepub.tmp')
+    start_time = d_pub~lastmodified -- a DateTime object
     do aFile over theFiles
         if aFile~isDirectory then
             iterate
         created_time = aFile~lastmodified -- a DateTime object
-        if (now - created_time)~totalSeconds < 9 then
+        if start_time~compareTo(created_time) = -1 then -- aFile is newer
             fileCount += 1
     end
-    if fileCount > 0 then
-        'echo %time:~0,-3% -' fileCount 'HTML files were created'
-    else
-        'echo %time:~0,-3% - No HTML files were created'
+    if fileCount = 0 then
+        fileCount = 'No'
+    else do
+        zip? = value('zip_HTML', , 'ENVIRONMENT')
+        if zip? <> '' then  -- need to create a compressed folder/zip file
+            call HTML2zip base_dir, value('whichdoc', , 'ENVIRONMENT')
+    end
+    'echo %time:~0,-3% -' fileCount 'HTML files were created'
