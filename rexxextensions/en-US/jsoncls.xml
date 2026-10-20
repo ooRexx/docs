@@ -88,7 +88,9 @@ at the top level, as permitted by RFC 8259.</para>
 <classname>MapCollection</classname> objects are encoded as JSON objects (keys
 sorted alphabetically), <classname>OrderedCollection</classname> objects as
 JSON arrays, <literal>.nil</literal> as <literal>null</literal>,
-<classname>JsonBoolean</classname> singletons as <literal>true</literal> or
+any <link linkend="clsLogicalWrapper"><classname>LogicalWrapper</classname></link>
+(<classname>JsonBoolean</classname>, <classname>YamlBoolean</classname>, or
+<classname>LogicalWrapper</classname> itself) as <literal>true</literal> or
 <literal>false</literal>, <classname>JsonString</classname> values as quoted
 strings (even when numeric), and plain strings as numbers when numeric or as
 quoted strings otherwise.  Objects that provide a
@@ -472,8 +474,9 @@ based on object type: <classname>String</classname> objects are encoded via the
 <classname>OrderedCollection</classname> objects as JSON arrays,
 <classname>MapCollection</classname> objects as JSON objects (keys sorted
 alphabetically for reproducible output), <literal>.nil</literal> as
-<literal>null</literal>, and objects with a <methodname>makeJSON</methodname>
-method (including <classname>JsonBoolean</classname>) via that method.  Objects
+<literal>null</literal>, any <classname>LogicalWrapper</classname> as
+<literal>true</literal> or <literal>false</literal>, and objects with a
+<methodname>makeJSON</methodname> method via that method.  Objects
 with <methodname>makeArray</methodname> or <methodname>makeString</methodname>
 methods are handled as fallbacks.</para>
 

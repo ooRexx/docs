@@ -73,30 +73,6 @@ YamlBoolean_true
 YamlBoolean_false
          ::= 'false'
 
-YamlBoolean_activate
-         ::= 'activate'
-
-YamlBoolean_init
-         ::= 'init(' value ')'
-
-YamlBoolean_unknown
-         ::= 'unknown(' messageName ',' arguments ')'
-
-YamlBoolean_equal
-         ::= '=(' other ')'
-
-YamlBoolean_notEqual
-         ::= ( '\=(' | '<>(' | '><(' ) other ')'
-
-YamlBoolean_compareTo
-         ::= 'compareTo(' other ')'
-
-YamlBoolean_value
-         ::= 'value'
-
-YamlBoolean_makeString
-         ::= 'makeString'
-
 YamlBoolean_makeYAML
          ::= 'makeYAML'
 

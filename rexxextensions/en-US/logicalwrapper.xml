@@ -68,7 +68,7 @@ and the results of comparisons and logical operators are still the strings
 <classname>YamlBoolean</classname> class of
 <link linkend="yamlcls"><literal>yaml.cls</literal></link> are subclasses of
 <classname>LogicalWrapper</classname>; both packages require
-<literal>logicalwrapper.cls</literal>.  The JSON writer writes any
+<literal>logicalwrapper.cls</literal>.  The JSON and YAML writers write any
 <classname>LogicalWrapper</classname> as <literal>true</literal> or
 <literal>false</literal>.</para>
 
@@ -78,8 +78,9 @@ They behave as <literal>"1"</literal> and <literal>"0"</literal> in
 <literal>IF</literal> and <literal>WHEN</literal>, with logical, arithmetic and
 comparison operators, with string methods and built-in functions, in
 <literal>SAY</literal>, as stem tails and as collection indexes.  Only
-<methodname>isA</methodname>, <methodname>class</methodname> and
-<methodname>identityHash</methodname> tell them apart from the strings
+methods that look at the object itself, such as <methodname>isA</methodname>,
+<methodname>class</methodname> or <methodname>identityHash</methodname>, tell
+them apart from the strings
 <literal>"1"</literal> and <literal>"0"</literal>.</para>
 
 <para><emphasis role="bold">Example:</emphasis></para>

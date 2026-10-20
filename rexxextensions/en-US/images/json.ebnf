@@ -69,30 +69,6 @@ JsonBoolean_true
 JsonBoolean_false
          ::= 'false'
 
-JsonBoolean_activate
-         ::= 'activate'
-
-JsonBoolean_init
-         ::= 'init(' value ')'
-
-JsonBoolean_unknown
-         ::= 'unknown(' messageName ',' arguments ')'
-
-JsonBoolean_equal
-         ::= '=(' other ')'
-
-JsonBoolean_notEqual
-         ::= ( '\=(' | '<>(' | '><(' ) other ')'
-
-JsonBoolean_compareTo
-         ::= 'compareTo(' other ')'
-
-JsonBoolean_value
-         ::= 'value'
-
-JsonBoolean_makeString
-         ::= 'makeString'
-
 JsonBoolean_makeJSON
          ::= 'makeJSON'
 
