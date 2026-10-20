@@ -248,9 +248,10 @@ program.</para>
  <literal>0</literal>.  Test it as a logical value
  (<literal>if value then</literal>), compare it with <literal>1</literal>
  or <literal>0</literal>, or check <literal>value~isA(.YamlBoolean)</literal>.
- Use <literal>=</literal>, not <literal>==</literal>:
- <literal>.YamlBoolean~true == 1</literal> is <literal>0</literal>, because
- <literal>==</literal> compares the objects themselves.</para>
+ Both <literal>=</literal> and <literal>==</literal> compare the logical
+ value (<literal>==</literal> as strings: <literal>.YamlBoolean~true == 1</literal>
+ is <literal>1</literal>, <literal>.YamlBoolean~true == 1.0</literal> is
+ <literal>0</literal>).</para>
  </listitem></varlistentry>
 
  <varlistentry><term>Integers are normalized</term>
@@ -1159,37 +1160,28 @@ for Markdown, Jekyll, or Hugo documents.</para>
 <section id="clsYamlBoolean"><title>&added52; YamlBoolean Class</title>
 <indexterm><primary>YamlBoolean class</primary></indexterm>
 <indexterm><primary>YamlBoolean class</primary>
-<secondary>= method</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>\= method</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>compareTo method</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
 <secondary>false attribute</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>init method</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>makeString method</secondary></indexterm>
 <indexterm><primary>YamlBoolean class</primary>
 <secondary>makeYAML method</secondary></indexterm>
 <indexterm><primary>YamlBoolean class</primary>
 <secondary>true attribute</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>unknown method</secondary></indexterm>
-<indexterm><primary>YamlBoolean class</primary>
-<secondary>value method</secondary></indexterm>
 
-<para>Sentinel class for YAML boolean values, following the same pattern as
-<classname>JsonBoolean</classname> in <literal>json.cls</literal>.  Two
-singleton instances (<literal>.YamlBoolean~true</literal> and
-<literal>.YamlBoolean~false</literal>) are created at class activation time.
-They behave transparently as <literal>1</literal> and <literal>0</literal>
-via <methodname>makeString</methodname> and the
-<methodname>unknown</methodname> method, but can be detected with
-<literal>isA(.YamlBoolean)</literal> for type-aware serialisation.</para>
+<para>Sentinel class for YAML boolean values, a subclass of
+<link linkend="clsLogicalWrapper"><classname>LogicalWrapper</classname></link>
+(<literal>logicalwrapper.cls</literal>, required by
+<literal>yaml.cls</literal>).  Its two instances,
+<literal>.YamlBoolean~true</literal> and <literal>.YamlBoolean~false</literal>,
+behave as <literal>1</literal> and <literal>0</literal> in every Rexx context,
+and can be detected with <literal>isA(.YamlBoolean)</literal>, or with
+<literal>isA(.LogicalWrapper)</literal> like any logical value that knows it is
+one.  All of that is inherited from <classname>LogicalWrapper</classname>; the
+class adds <methodname>makeYAML</methodname>.</para>
 
-<para>The <classname>YamlBoolean</classname> class inherits from the
-<classname>Comparable</classname> mixin class.</para>
+<para>&changed52; As a subclass of <classname>LogicalWrapper</classname>,
+<literal>==</literal> compares the logical values as strings
+(<literal>.YamlBoolean~true == 1</literal> is <literal>1</literal>); it used to
+compare the objects themselves.  To tell an instance from the string
+<literal>"1"</literal>, use <methodname>isA</methodname>.</para>
 
 <table id="ooRexxYamlBooleanClass" frame="all" pgwide="1">
 <title>YamlBoolean Class</title>
@@ -1203,77 +1195,22 @@ via <methodname>makeString</methodname> and the
  </row>
  <row><entry>Methods inherited from the Comparable class</entry>
  </row>
+ <row><entry align="center"><emphasis role="bold">LogicalWrapper</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <link linkend="clsLogicalWrapper">LogicalWrapper class</link></entry>
+ </row>
  <row><entry align="center"><emphasis role="bold">YamlBoolean</emphasis></entry>
  </row>
  <row><entry>
   <simplelist columns="3">
-   <member><xref linkend="mthYamlBooleanCompareTo" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanEqual" xrefstyle="select:title"/></member>
    <member><xref linkend="mthYamlBooleanFalseClsMth" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanInit" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanMakeString" xrefstyle="select:title"/></member>
    <member><xref linkend="mthYamlBooleanMakeYAML" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanNotEqual" xrefstyle="select:title"/></member>
    <member><xref linkend="mthYamlBooleanTrueClsMth" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanUnknown" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthYamlBooleanValue" xrefstyle="select:title"/></member>
   </simplelist>
  </entry></row>
 </tbody>
 </tgroup>
 </table>
-
-<!-- compareTo -->
-<section id="mthYamlBooleanCompareTo"><title>&added52; compareTo</title>
-<indexterm><primary>compareTo method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_compareTo.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Implements the abstract method inherited from the mixinclass
-<classname>Comparable</classname>.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>-1</literal> if this value is less than <emphasis role="italic">other</emphasis>,
-<literal>0</literal> if equal,
-<literal>1</literal> if greater.</para>
-</section>
-
-<!-- = -->
-<section id="mthYamlBooleanEqual"><title>&added52; = (Equal)</title>
-<indexterm><primary>= method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_equal.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Equal comparison operator.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>.true</literal> if this object and <emphasis role="italic">other</emphasis>
-are equal, <literal>.false</literal> otherwise.</para>
-</section>
 
 <!-- false (class attribute) -->
 <section id="mthYamlBooleanFalseClsMth"><title>&added52; false (Class Attribute)</title>
@@ -1293,47 +1230,6 @@ are equal, <literal>.false</literal> otherwise.</para>
 <classname>YamlBoolean</classname> proxy for <literal>.false</literal>.</para>
 </section>
 
-<!-- init -->
-<section id="mthYamlBooleanInit"><title>&added52; init</title>
-<indexterm><primary>init method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_init.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Constructor that stores the logical value.  Note that the
-<methodname>new</methodname> class method is private; only the class itself
-can create instances via the <methodname>activate</methodname> method.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">value</emphasis></term>
- <listitem><para>A Rexx logical value (<literal>0</literal> or
-  <literal>1</literal>).</para></listitem>
- </varlistentry>
-</variablelist>
-</section>
-
-<!-- makeString -->
-<section id="mthYamlBooleanMakeString"><title>&added52; makeString</title>
-<indexterm><primary>makeString method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_makeString.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Renders this object as a Rexx string representing its logical value.</para>
-
-<para><emphasis role="bold">Returns:</emphasis> <literal>"1"</literal> or
-<literal>"0"</literal>.</para>
-</section>
-
 <!-- makeYAML -->
 <section id="mthYamlBooleanMakeYAML"><title>&added52; makeYAML</title>
 <indexterm><primary>makeYAML method</primary>
@@ -1349,32 +1245,6 @@ can create instances via the <methodname>activate</methodname> method.</para>
 
 <para><emphasis role="bold">Returns:</emphasis> <literal>"true"</literal> or
 <literal>"false"</literal>.</para>
-</section>
-
-<!-- \= / <> / >< -->
-<section id="mthYamlBooleanNotEqual"><title>&added52; \= (Not Equal)</title>
-<indexterm><primary>\= method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_notEqual.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Unequal comparison operator.  The synonyms <literal>&lt;&gt;</literal>
-and <literal>&gt;&lt;</literal> forward to this method.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>.true</literal> if this object and <emphasis role="italic">other</emphasis>
-are not equal, <literal>.false</literal> otherwise.</para>
 </section>
 
 <!-- true (class attribute) -->
@@ -1393,47 +1263,6 @@ are not equal, <literal>.false</literal> otherwise.</para>
 
 <para><emphasis role="bold">Returns:</emphasis> the
 <classname>YamlBoolean</classname> proxy for <literal>.true</literal>.</para>
-</section>
-
-<!-- unknown -->
-<section id="mthYamlBooleanUnknown"><title>&added52; unknown</title>
-<indexterm><primary>unknown method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_unknown.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Forwards any unrecognised message to the underlying string value,
-so that <classname>YamlBoolean</classname> can be used transparently
-wherever a Rexx logical value is expected.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">messageName</emphasis></term>
- <listitem><para>The name of the unrecognised message.</para></listitem></varlistentry>
- <varlistentry><term><emphasis role="italic">arguments</emphasis></term>
- <listitem><para>The arguments array.</para></listitem></varlistentry>
-</variablelist>
-</section>
-
-<!-- value -->
-<section id="mthYamlBooleanValue"><title>&added52; value</title>
-<indexterm><primary>value method</primary>
-<secondary>of YamlBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/yaml/yamlBoolean_value.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Returns the underlying Rexx logical value.</para>
-
-<para><emphasis role="bold">Returns:</emphasis> <literal>1</literal> for true,
-<literal>0</literal> for false.</para>
 </section>
 
 </section>

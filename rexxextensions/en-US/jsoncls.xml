@@ -551,42 +551,32 @@ file.</para>
 <section id="clsJsonBoolean"><title>JsonBoolean Class</title>
 <indexterm><primary>JsonBoolean class</primary></indexterm>
 <indexterm><primary>JsonBoolean class</primary>
-<secondary>= method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>\= method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>activate method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>compareTo method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
 <secondary>false attribute</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>init method</secondary></indexterm>
 <indexterm><primary>JsonBoolean class</primary>
 <secondary>makeJSON method</secondary></indexterm>
 <indexterm><primary>JsonBoolean class</primary>
-<secondary>makeString method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
 <secondary>true attribute</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>unknown method</secondary></indexterm>
-<indexterm><primary>JsonBoolean class</primary>
-<secondary>value method</secondary></indexterm>
 
-<para>Sentinel class for JSON boolean values.  Two singleton instances
-(<literal>.JsonBoolean~true</literal> and
-<literal>.JsonBoolean~false</literal>) are created at class activation time.
-They behave transparently as <literal>1</literal> and <literal>0</literal>
-via <methodname>makeString</methodname> and the
-<methodname>unknown</methodname> method, but can be detected with
-<literal>isA(.JsonBoolean)</literal> for type-aware serialisation.</para>
+<para>Sentinel class for JSON boolean values, a subclass of
+<link linkend="clsLogicalWrapper"><classname>LogicalWrapper</classname></link>
+(<literal>logicalwrapper.cls</literal>, required by
+<literal>json.cls</literal>).  Its two instances,
+<literal>.JsonBoolean~true</literal> and <literal>.JsonBoolean~false</literal>,
+behave as <literal>1</literal> and <literal>0</literal> in every Rexx context,
+and can be detected with <literal>isA(.JsonBoolean)</literal>, or with
+<literal>isA(.LogicalWrapper)</literal> like any logical value that knows it is
+one.  All of that is inherited from <classname>LogicalWrapper</classname>; the
+class adds <methodname>makeJSON</methodname>.</para>
 
 <para>It is advised to use the <classname>Json</classname> class attributes
 <literal>.Json~true</literal> and <literal>.Json~false</literal> as convenient
 accessors to the singleton instances.</para>
 
-<para>The <classname>JsonBoolean</classname> class inherits from the
-<classname>Comparable</classname> mixin class.</para>
+<para>&changed52; As a subclass of <classname>LogicalWrapper</classname>,
+<literal>==</literal> compares the logical values as strings
+(<literal>.JsonBoolean~true == 1</literal> is <literal>1</literal>); it used to
+compare the objects themselves.  To tell an instance from the string
+<literal>"1"</literal>, use <methodname>isA</methodname>.</para>
 
 <table id="ooRexxJsonBooleanClass" frame="all" pgwide="1">
 <title>JsonBoolean Class</title>
@@ -600,99 +590,22 @@ accessors to the singleton instances.</para>
  </row>
  <row><entry>Methods inherited from the Comparable class</entry>
  </row>
+ <row><entry align="center"><emphasis role="bold">LogicalWrapper</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <link linkend="clsLogicalWrapper">LogicalWrapper class</link></entry>
+ </row>
  <row><entry align="center"><emphasis role="bold">JsonBoolean</emphasis></entry>
  </row>
  <row><entry>
   <simplelist columns="3">
-   <member><xref linkend="mthJsonBooleanActivate" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanCompareTo" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanEqual" xrefstyle="select:title"/></member>
    <member><xref linkend="mthJsonBooleanFalseClsMth" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanInit" xrefstyle="select:title"/></member>
    <member><xref linkend="mthJsonBooleanMakeJSON" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanMakeString" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanNotEqual" xrefstyle="select:title"/></member>
    <member><xref linkend="mthJsonBooleanTrueClsMth" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanUnknown" xrefstyle="select:title"/></member>
-   <member><xref linkend="mthJsonBooleanValue" xrefstyle="select:title"/></member>
   </simplelist>
  </entry></row>
 </tbody>
 </tgroup>
 </table>
-
-<!-- activate (class method) -->
-<section id="mthJsonBooleanActivate"><title>&added52; activate (Class Method)</title>
-<indexterm><primary>activate method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_activate.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Finalises the class initialisation by creating the two singleton class
-attribute values <literal>true</literal> and <literal>false</literal>.  This
-method is called automatically when the class is loaded and does not normally
-need to be invoked directly.</para>
-</section>
-
-<!-- compareTo -->
-<section id="mthJsonBooleanCompareTo"><title>&added52; compareTo</title>
-<indexterm><primary>compareTo method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_compareTo.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Implements the abstract method inherited from the mixinclass
-<classname>Comparable</classname>.  If <emphasis role="italic">other</emphasis>
-is a <classname>JsonBoolean</classname>, its logical value is obtained via the
-<methodname>value</methodname> method; otherwise, the string representation is
-requested.  If the other object has no <methodname>makeString</methodname>
-method, a <classname>Syntax</classname> condition is raised.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>-1</literal> if this value is less than <emphasis role="italic">other</emphasis>,
-<literal>0</literal> if equal,
-<literal>1</literal> if greater.</para>
-</section>
-
-<!-- = -->
-<section id="mthJsonBooleanEqual"><title>&added52; = (Equal)</title>
-<indexterm><primary>= method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_equal.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Equal comparison operator.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>.true</literal> if this object and <emphasis role="italic">other</emphasis>
-are equal, <literal>.false</literal> otherwise.</para>
-</section>
 
 <!-- false (class attribute) -->
 <section id="mthJsonBooleanFalseClsMth"><title>false (Class Attribute)</title>
@@ -712,30 +625,6 @@ are equal, <literal>.false</literal> otherwise.</para>
 <classname>JsonBoolean</classname> proxy for <literal>.false</literal>.</para>
 </section>
 
-<!-- init -->
-<section id="mthJsonBooleanInit"><title>&added52; init</title>
-<indexterm><primary>init method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_init.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Constructor that stores the logical value.  Note that the
-<methodname>new</methodname> class method is private; only the class itself
-can create instances via the <methodname>activate</methodname> method.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">value</emphasis></term>
- <listitem><para>A Rexx logical value (<literal>0</literal> or
-  <literal>1</literal>).</para></listitem>
- </varlistentry>
-</variablelist>
-</section>
-
 <!-- makeJSON -->
 <section id="mthJsonBooleanMakeJSON"><title>&added52; makeJSON</title>
 <indexterm><primary>makeJSON method</primary>
@@ -751,51 +640,6 @@ can create instances via the <methodname>activate</methodname> method.</para>
 
 <para><emphasis role="bold">Returns:</emphasis> <literal>"true"</literal> or
 <literal>"false"</literal>.</para>
-</section>
-
-<!-- makeString -->
-<section id="mthJsonBooleanMakeString"><title>&added52; makeString</title>
-<indexterm><primary>makeString method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_makeString.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Renders this object as a Rexx string representing its logical value,
-allowing instances of this class to be used as plug-in replacements for Rexx
-logical values.</para>
-
-<para><emphasis role="bold">Returns:</emphasis> <literal>"1"</literal> or
-<literal>"0"</literal>.</para>
-</section>
-
-<!-- \= / <> / >< -->
-<section id="mthJsonBooleanNotEqual"><title>&added52; \= (Not Equal)</title>
-<indexterm><primary>\= method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_notEqual.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Unequal comparison operator.  The synonyms <literal>&lt;&gt;</literal>
-and <literal>&gt;&lt;</literal> forward to this method.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">other</emphasis></term>
- <listitem><para>The other object representing a boolean/logical value.</para></listitem>
- </varlistentry>
-</variablelist>
-
-<para><emphasis role="bold">Returns:</emphasis>
-<literal>.true</literal> if this object and <emphasis role="italic">other</emphasis>
-are not equal, <literal>.false</literal> otherwise.</para>
 </section>
 
 <!-- true (class attribute) -->
@@ -814,47 +658,6 @@ are not equal, <literal>.false</literal> otherwise.</para>
 
 <para><emphasis role="bold">Returns:</emphasis> the
 <classname>JsonBoolean</classname> proxy for <literal>.true</literal>.</para>
-</section>
-
-<!-- unknown -->
-<section id="mthJsonBooleanUnknown"><title>&added52; unknown</title>
-<indexterm><primary>unknown method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_unknown.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Forwards any unrecognised message to the underlying string value,
-so that <classname>JsonBoolean</classname> can be used transparently
-wherever a Rexx logical value is expected.</para>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
- <varlistentry><term><emphasis role="italic">messageName</emphasis></term>
- <listitem><para>The name of the unrecognised message.</para></listitem></varlistentry>
- <varlistentry><term><emphasis role="italic">arguments</emphasis></term>
- <listitem><para>The arguments array.</para></listitem></varlistentry>
-</variablelist>
-</section>
-
-<!-- value -->
-<section id="mthJsonBooleanValue"><title>&added52; value</title>
-<indexterm><primary>value method</primary>
-<secondary>of JsonBoolean class</secondary></indexterm>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/json/jsonBoolean_value.svg" scale="55" />
-</imageobject>
-</mediaobject>
-
-<para>Returns the underlying Rexx logical value.</para>
-
-<para><emphasis role="bold">Returns:</emphasis> <literal>1</literal> for true,
-<literal>0</literal> for false.</para>
 </section>
 
 </section>
