@@ -1111,6 +1111,11 @@ otherwise, or if it is &nil;, an error (Error 93.900) is raised.
 in Rexx or native, the new one covers it until it is deregistered.
 <methodname>register</methodname> returns the handler it covers, or &nil;.
 </para>
+<para>An application that hosts the interpreter can add a native environment
+that covers the one in use in the same way, with the
+<code>StackCommandEnvironment</code> API (see the
+<citetitle pubwork="book">Open Object Rexx: Application Programming Interfaces</citetitle>).
+</para>
 </section>
 
 <!-- Class CommandHandler - method command ========================= -->

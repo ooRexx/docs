@@ -7,6 +7,7 @@
 
 <!ENTITY context_api          'This API is available in context'>
 <!ENTITY context_since_50     'since ooRexx 5.0'>
+<!ENTITY context_since_53     'since ooRexx 5.3'>
 
 <!ENTITY context_instance     '<xref linkend="instanceapi"       xrefstyle="template:Instance"/>'>
 <!ENTITY context_thread       '<xref linkend="threadcontext"     xrefstyle="template:Thread"/>'>

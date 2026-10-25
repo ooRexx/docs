@@ -715,6 +715,8 @@ typedef struct
     size_t      (RexxEntry *LanguageLevel)(RexxInstance *);
     void        (RexxEntry *Halt)(RexxInstance *);
     void        (RexxEntry *SetTrace)(RexxInstance *, logical_t);
+    void        (RexxEntry *AddCommandEnvironment)(RexxInstance *, const char *, REXXPFN, int);
+    logical_t   (RexxEntry *StackCommandEnvironment)(RexxInstance *, const char *, REXXPFN, int);
 } RexxInstanceInterface;
 </programlisting>
 </example>
@@ -3204,6 +3206,12 @@ return context->WholeNumber(rc);
 <member><xref linkend="mthWriteErrorBuffer" xrefstyle="select:title" /></member>
 <member><xref linkend="mthWriteOutput" xrefstyle="select:title" /></member>
 <member><xref linkend="mthWriteOutputBuffer" xrefstyle="select:title" /></member>
+</simplelist>
+</para>
+<para>ooRexx 5.3.0 has introduced the following new APIs (instance interface
+version <code>INSTANCE_INTERFACE_VERSION_5_3_0</code>).
+<simplelist columns="2">
+<member><xref linkend="mthStackCommandEnvironment" xrefstyle="select:title" /></member>
 </simplelist>
 </para>
 
@@ -9677,6 +9685,74 @@ obj = context->StringSizeToObject(sz);
 </tbody></tgroup></informaltable>
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>an Object that represents the C stringsize_t value.</para>
+</section>
+
+
+<section id="mthStackCommandEnvironment" revisionflag="added"><title>&added53;StackCommandEnvironment</title>
+<indexterm><primary>StackCommandEnvironment</primary></indexterm>
+<indexterm><primary>Rexx instance context methods</primary>
+<secondary>StackCommandEnvironment</secondary></indexterm>
+<indexterm><primary>Thread context methods</primary>
+<secondary>StackCommandEnvironment</secondary></indexterm>
+<indexterm><primary>Call context methods</primary>
+<secondary>StackCommandEnvironment</secondary></indexterm>
+<indexterm><primary>Method context methods</primary>
+<secondary>StackCommandEnvironment</secondary></indexterm>
+<indexterm><primary>Exit context methods</primary>
+<secondary>StackCommandEnvironment</secondary></indexterm>
+<!-- StackCommandEnvironment --><para>&contexts_instance_thread_method_call_exit; &context_since_53;.</para>
+<programlisting language="C++">
+<![CDATA[
+CSTRING name;
+REXXPFN handler;
+size_t type;
+logical_t added;
+
+// Method Syntax Form(s)
+
+added = context->StackCommandEnvironment(name, handler, type);
+]]>
+</programlisting>
+
+<para>Adds a <xref linkend="commandapi" xrefstyle="template:command handler "/>
+to the Rexx interpreter instance, on top of the one in use under
+<emphasis role="italic">name</emphasis>, if any. The new handler covers the
+one in use, native or written in Rexx, in the same way as the
+<code>register</code> method of the CommandHandler class does (see the
+<citetitle pubwork="book">Open Object Rexx: Reference</citetitle>): commands go
+to the new handler, the <code>handlers</code> method of the CommandHandler class
+lists both, and its <code>deregister</code> method removes the new one and
+uncovers the previous one again.
+</para>
+<para>The instance interface version of an interpreter that has this API is
+<code>INSTANCE_INTERFACE_VERSION_5_3_0</code> or higher: check the
+<emphasis role="italic">interfaceVersion</emphasis> field of the
+RexxInstanceInterface before calling it.
+</para>
+<para><emphasis role="bold">Arguments</emphasis></para>
+<informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
+    <row><entry><emphasis role="italic">name</emphasis></entry>
+    <entry><para>The ASCII-Z name of the command handler's environment name.</para></entry>
+    </row>
+    <row><entry><emphasis role="italic">handler</emphasis></entry>
+    <entry><para>The address of the subcommand handler entry point within the application
+    executable code.
+    For a description of the required handler function signature see
+    <xref linkend="commandapi" xrefstyle="select:title"/>.
+    </para></entry>
+    </row>
+    <row><entry><emphasis role="italic">type</emphasis></entry>
+    <entry><para>The type of command handler to add.
+      DIRECT_COMMAND_ENVIRONMENT for a command handler with no support for redirection.
+      REDIRECTING_COMMAND_ENVIRONMENT for a command handler that supports redirection.
+      </para></entry>
+    </row>
+</tbody></tgroup></informaltable>
+<para><emphasis role="bold">Returns</emphasis></para>
+<para>1 (true) if the handler was added; 0 (false), and nothing is done, if
+<emphasis role="italic">name</emphasis> or <emphasis role="italic">handler</emphasis>
+is NULL or <emphasis role="italic">type</emphasis> is not one of the two types.
+</para>
 </section>
 
 
