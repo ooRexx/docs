@@ -77,6 +77,20 @@ over all elements in an array.
 use reply to run two methods at the same time.</para>
 </listitem></varlistentry>
 
+<varlistentry id="cmdhandlers" xreflabel="cmdhandlers.cls"><term><filename>cmdhandlers.cls</filename></term>
+<listitem><para>A collection of command environments written in Rexx.</para>
+<para>Each class in this package inherits the CommandHandler class and,
+once registered with <code>.CommandHandler~register</code>, receives the
+commands sent to its ADDRESS environment: Echo displays every command,
+WordCount and Sorter are filters that use the WITH INPUT and WITH OUTPUT
+redirection of the ADDRESS instruction, Show displays commands and the
+variables of the caller, NoCommands raises FAILURE for any command, Safe
+wraps an existing environment and refuses some commands, and Store is a
+key-value store that sets return codes, raises ERROR and SYNTAX conditions,
+and reads and sets the variables of the caller.
+See <xref linkend="rexxenv" />.</para>
+</listitem></varlistentry>
+
 <varlistentry id="complex" xreflabel="complex.cls"><term><filename>complex.cls</filename></term>
 <listitem><para>A complex number class.</para>
 <para>This program demonstrates how to create a
@@ -292,6 +306,13 @@ example of the use of a stack.</para>
 <listitem>
 <para>Build a binary tree structure and demonstrate different traversal  methods  (preorder, inorder, postorder and levelorder traversals).
 </para>
+</listitem></varlistentry>
+
+<varlistentry><term><filename>usecmdhandlers.rex</filename></term>
+<listitem><para>Sample uses of the command environments in package <xref linkend="cmdhandlers" />.</para>
+<para>This program registers each of the command environments implemented
+in the package cmdhandlers.cls and sends commands to them with the ADDRESS
+instruction, as it would to any other environment.</para>
 </listitem></varlistentry>
 
 <varlistentry><term><filename>usecomp.rex</filename></term>

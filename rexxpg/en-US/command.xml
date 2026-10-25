@@ -764,6 +764,10 @@ Reference</citetitle> (<code>CommandHandler</code>,
 <code>CommandInput</code>, and <code>CommandOutput</code>). This section shows
 them at work.
 </para>
+<para>The sample package <xref linkend="cmdhandlers" /> has the environments of
+this section, and a few more, ready to use; the sample program
+<filename>usecmdhandlers.rex</filename> shows them all at work.
+</para>
 
 <section id="rexxenvfirst"><title>A First Environment</title>
 <para>An environment is registered under a name with
