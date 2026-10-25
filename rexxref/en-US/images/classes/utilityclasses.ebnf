@@ -515,3 +515,35 @@ traceobject_option_get      ::= 'option'
 traceobject_option_set      ::= 'option=' ( '"Normal"' | '"Thread"'| '"Standard"' | '"Full"' | '"Profile" | "Probing"' )
 traceobject_setmakestring   ::= 'setMakeString(' makeStringMethod ')'
 traceobject_unsetmakestring ::= 'unsetMakeString'
+
+
+commandcontext_atget        ::= '[' name ']'
+commandcontext_putset       ::= '[' name ']' '=' value
+commandcontext_dropvar      ::= 'dropVar(' name ')'
+commandcontext_environment  ::= 'environment'
+commandcontext_error        ::= 'error'
+commandcontext_getvar       ::= 'getVar(' name ')'
+commandcontext_hasvar       ::= 'hasVar(' name ')'
+commandcontext_input        ::= 'input'
+commandcontext_isredirected ::= 'isRedirected(' which ')'
+commandcontext_isvalid      ::= 'isValid'
+commandcontext_output       ::= 'output'
+commandcontext_raise        ::= 'raise(' condition ',' rc ( ',' description? ( ',' additional )? )? ')'
+commandcontext_raisesyntax  ::= 'raise("SYNTAX",' code ( ',' additional )? ')'
+commandcontext_raiseerror   ::= 'raiseError(' rc ')'
+commandcontext_raisefailure ::= 'raiseFailure(' rc ')'
+commandcontext_setvar       ::= 'setVar(' name ',' value ')'
+commandcontext_variables    ::= 'variables'
+
+
+commandhandler_deregister   ::= 'deregister(' name ')'
+commandhandler_environments ::= 'environments'
+commandhandler_handler      ::= 'handler(' name ')'
+commandhandler_handlers     ::= 'handlers(' name ')'
+commandhandler_register     ::= 'register(' name ',' handler ')'
+commandhandler_command      ::= 'command(' command ',' caller ')'
+
+
+nativecommandhandler_command ::= 'command(' command ',' caller ')'
+nativecommandhandler_kind    ::= 'kind'
+nativecommandhandler_name    ::= 'name'

@@ -233,6 +233,15 @@ processed in this way are trapped or traced.
   </varlistentry>
 </variablelist>
 </para>
+<para>&added53;Applications that use ooRexx can add environments of their own,
+and a Rexx program can add an environment written in Rexx with
+<code>.CommandHandler~register(name, handler)</code>: the commands sent to it,
+and their I/O redirection, are processed by the <methodname>command</methodname>
+method of <emphasis role="italic">handler</emphasis>. Registering a handler
+under the name of an existing environment covers it until the handler is
+deregistered. See the
+<xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler class"/>.
+</para>
 <para>The <option>WITH</option> subkeyword sets a command's I/O redirection.
 STDIN input can be redirected from a Rexx object to the command, and
 STDOUT and STDERR output from the command can be redirected to a Rexx object.

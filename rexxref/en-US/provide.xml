@@ -863,6 +863,9 @@ Classes inheriting from multiple mixin classes are only listed below one of thes
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsQueue" xrefstyle="template:Queue class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsCircularQueue" xrefstyle="template:CircularQueue class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsSetCollection" xrefstyle="template:SetCollection class"/></member>
+  <member><xref linkend="clsCommandContext" xrefstyle="template:CommandContext class"/></member>
+  <member><xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler class"/></member>
+  <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsNativeCommandHandler" xrefstyle="template:NativeCommandHandler class"/></member>
   <member><xref linkend="clsComparable" xrefstyle="template:Comparable class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsDateTime" xrefstyle="template:DateTime class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsFile" xrefstyle="template:File class"/></member>
@@ -877,6 +880,7 @@ Classes inheriting from multiple mixin classes are only listed below one of thes
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsInvertingComparator" xrefstyle="template:InvertingComparator class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsNumericComparator" xrefstyle="template:NumericComparator class"/></member>
   <member><xref linkend="clsInputStream" xrefstyle="template:InputStream class"/></member>
+  <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsCommandInput" xrefstyle="template:CommandInput class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsInputOutputStream" xrefstyle="template:InputOutputStream class"/></member>
   <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsStream" xrefstyle="template:Stream class"/></member>
   <member><xref linkend="clsMessageNotification" xrefstyle="template:MessageNotification class"/></member>
@@ -887,6 +891,7 @@ Classes inheriting from multiple mixin classes are only listed below one of thes
   <member><xref linkend="clsObject" xrefstyle="template:Object class"/></member>
   <member><xref linkend="clsOrderable" xrefstyle="template:Orderable class"/></member>
   <member><xref linkend="clsOutputStream" xrefstyle="template:OutputStream class"/></member>
+  <member>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput class"/></member>
   <member><xref linkend="clsPackage" xrefstyle="template:Package class"/></member>
   <member><xref linkend="clsPointer" xrefstyle="template:Pointer class"/></member>
   <member><xref linkend="clsRexxContext" xrefstyle="template:RexxContext class"/></member>

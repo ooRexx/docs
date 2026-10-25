@@ -734,4 +734,329 @@ exit</programlisting>
 
 </section>
 </section>
+<section id="rexxenv" revisionflag="added"><title>Command Environments Written in Rexx</title>
+<indexterm><primary>command environment</primary><secondary>written in Rexx</secondary></indexterm>
+<indexterm><primary>CommandHandler class</primary></indexterm>
+<indexterm><primary>ADDRESS instruction</primary><secondary>environments written in Rexx</secondary></indexterm>
+<para>So far, the commands have gone to environments that come with ooRexx or
+with an application: the shell, <code>CMD</code>, an editor. A Rexx program can
+also add an environment of its own, written in Rexx. Any object can be one, as
+long as its class inherits the
+<code>CommandHandler</code> class and implements a
+<methodname>command</methodname> method. The commands sent to the environment
+are then processed by that method, in Rexx, on the same thread.
+</para>
+<para>That opens a few possibilities:
+</para>
+<itemizedlist>
+<listitem><para>a little language of your own, written as commands
+(<code>"PUT colour blue"</code>), with no need for an external program;</para></listitem>
+<listitem><para>a program that should issue no commands can make sure it
+does not, by accident;</para></listitem>
+<listitem><para>an existing environment can be wrapped: its commands logged,
+checked, or replaced by something else while testing;</para></listitem>
+<listitem><para>a test can stand in for an application that is not there,
+answering its commands the way the application would.</para></listitem>
+</itemizedlist>
+<para>The classes are described in the <citetitle pubwork="book">Open Object Rexx:
+Reference</citetitle> (<code>CommandHandler</code>,
+<code>NativeCommandHandler</code>, <code>CommandContext</code>,
+<code>CommandInput</code>, and <code>CommandOutput</code>). This section shows
+them at work.
+</para>
+
+<section id="rexxenvfirst"><title>A First Environment</title>
+<para>An environment is registered under a name with
+<code>.CommandHandler~register</code>. From then on, <code>ADDRESS</code>
+reaches it by that name, as any other:
+</para>
+<example>
+<title>echo.rex</title>
+<programlisting language="rexx">.CommandHandler~register("ECHO", .Echo~new)
+address echo "Hello, world"            -- the command goes to Echo~command
+say "rc =" rc
+
+::class Echo inherit CommandHandler
+::method command
+  use arg command, caller
+  say "ECHO received:" command
+  return 0                             -- becomes RC</programlisting>
+</example>
+<para>The output is:</para>
+<screen>ECHO received: Hello, world
+rc = 0</screen>
+<para>The <methodname>command</methodname> method gets two arguments: the
+command, a string, and a <code>CommandContext</code> object that represents the
+code that issued the command (the <emphasis role="italic">caller</emphasis>).
+What the method returns becomes the special variable <code>RC</code>.
+</para>
+</section>
+
+<section id="rexxenvdebug"><title>A Debugging Aid</title>
+<para>An environment does not need to do much to be useful. One that only
+displays its commands helps when you trace a program interactively: at the
+interactive trace prompt, type <code>address echo</code>, and from then on a
+line that is only a variable name, or any other expression, is a command, so
+the environment displays its value. If you have many variables to look at,
+you no longer type <code>say</code> for each one.
+</para>
+<example>
+<title>debug.rex</title>
+<programlisting language="rexx">.CommandHandler~register("ECHO", .Echo~new)
+name = "Widget"; items = 3; price = 4.5
+trace ?r
+total = items * price
+say name":" total
+
+::class Echo inherit CommandHandler
+::method command
+  use arg command
+  say command</programlisting>
+</example>
+<para>A session (what you type is shown in bold):</para>
+<screen>     4 *-* total = items * price
+       &gt;&gt;&gt;   "13.5"
++++ Interactive trace. "Trace Off" to end debug, ENTER to continue. +++
+<userinput>address echo</userinput>
+<userinput>name</userinput>
+Widget
+<userinput>items</userinput>
+3
+<userinput>items * price</userinput>
+13.5
+<userinput>address</userinput>
+<userinput></userinput>
+     5 *-* say name":" total
+       &gt;&gt;&gt;   "Widget: 13.5"
+Widget: 13.5</screen>
+<para>What you type at the interactive trace prompt runs as part of the
+program, so <code>address echo</code> changes the default environment of the
+program itself, not only of the prompt. Type <code>address</code> again (with
+no arguments, it switches back to the previous environment) before you let
+the program go on: otherwise the program's own commands also go to ECHO,
+which displays them instead of running them.
+</para>
+<para>The ECHO environment can stay registered in a program for good: it
+costs nothing while it is not used.
+</para>
+</section>
+
+<section id="rexxenvnocmd"><title>A Program That Should Issue No Commands</title>
+<para>In Rexx, a clause that is only an expression is a command. A typing
+mistake (<code>sya</code> for <code>say</code>), or a command left over from an
+older version of a program, goes quietly to the shell. A program that is not
+supposed to issue commands can make an environment that refuses them its
+default one:
+</para>
+<example>
+<title>nocommands.rex</title>
+<programlisting language="rexx">-- nocommands.rex: a program that is not supposed to issue any commands
+.CommandHandler~register("NOCOMMANDS", .NoCommands~new)
+address nocommands             -- from here on, every command goes to NoCommands
+
+say "Hello"
+sya "Hello"                    -- a typo: Rexx takes the clause for a command
+name = "*.tmp"
+"rm" name                      -- a command left over from an older version
+say "Done"
+exit
+
+::class NoCommands inherit CommandHandler
+::method command
+  use arg command, caller
+  .error~lineout("NOCOMMANDS: this program should not issue commands:" command)
+  return caller~raiseFailure(-1)</programlisting>
+</example>
+<para>Nothing is run, and the program goes on:</para>
+<screen>Hello
+NOCOMMANDS: this program should not issue commands: SYA Hello
+     6 *-* sya "Hello"                    -- a typo: Rexx takes the clause for a command
+       &gt;&gt;&gt;   "SYA Hello"
+       +++   "RC(-1)"
+NOCOMMANDS: this program should not issue commands: rm *.tmp
+     8 *-* "rm" name                      -- a command left over from an older version
+       &gt;&gt;&gt;   "rm *.tmp"
+       +++   "RC(-1)"
+Done</screen>
+<para>The line of each command comes from Rexx itself: the handler raises a
+FAILURE (<methodname>raiseFailure</methodname>), and <code>TRACE NORMAL</code>,
+the default, traces commands that fail. To stop at the first command instead,
+the method can raise a SYNTAX error at the clause that issued it:
+</para>
+<programlisting language="rexx">
+::method command
+  use arg command, caller
+  return caller~raise("SYNTAX", 98.900, "this program should not issue commands:" command)
+</programlisting>
+<para>An explicit <code>ADDRESS SYSTEM</code> (or <code>CMD</code>, or any other
+environment) still works as usual: only the default environment is replaced.
+</para>
+</section>
+
+<section id="rexxenvvars"><title>Return Codes, Conditions and Variables</title>
+<para>A command can give back more than a return code. Through the
+<code>CommandContext</code>, a handler can read and set the variables of the
+code that issued the command, and it can make the command raise a condition,
+as commands of other environments do. This environment keeps a small table of
+keys and values:
+</para>
+<example>
+<title>store.rex</title>
+<programlisting language="rexx">-- a small key-value store, used through commands
+.CommandHandler~register("STORE", .Store~new)
+address store
+"PUT colour blue"
+"PUT size 42"
+"GET colour"                   -- sets the variable VALUE in this program
+say "colour is" value
+"GET weight"                   -- no such key: ERROR, RC 1
+say "rc =" rc
+"COUNT"
+say "keys:" rc
+
+::class Store inherit CommandHandler
+::method init
+  expose table
+  table = .stringTable~new
+::method command
+  expose table
+  use arg command, caller
+  parse var command verb key data
+  select case verb~upper
+    when "PUT" then table[key] = data
+    when "GET" then do
+      if \table~hasIndex(key) then return caller~raiseError(1)
+      caller["value"] = table[key]     -- a variable of the program
+    end
+    when "COUNT" then return table~items
+    otherwise
+      return caller~raise("SYNTAX", 98.900, "STORE: unknown command" verb)
+  end
+  return 0</programlisting>
+</example>
+<para>The output is:</para>
+<screen>colour is blue
+rc = 1
+keys: 2</screen>
+<para>Some points to note:
+</para>
+<itemizedlist>
+<listitem><para><code>caller["value"] = ...</code> sets the variable
+<code>VALUE</code> of the program that sent <code>GET</code>, as if it had
+assigned it. <code>caller["name"]</code> reads one, and <methodname>hasVar</methodname>
+tells whether it has a value. Compound variables work too, with their tails
+resolved in the caller.</para></listitem>
+<listitem><para><code>caller~raiseError(1)</code> makes the command raise ERROR
+with <code>RC</code> 1, which <code>SIGNAL ON ERROR</code> or
+<code>CALL ON ERROR</code> can trap, as for any command. The method
+<methodname>raise</methodname> raises any other condition
+(<code>NOTREADY</code>, <code>USER</code> <emphasis role="italic">name</emphasis>...).</para></listitem>
+<listitem><para><code>caller~raise("SYNTAX", ...)</code> is for commands that
+are wrong: the SYNTAX error is raised at the clause that issued the command, as
+if a built-in function had been given a wrong argument.</para></listitem>
+<listitem><para>A handler is an ordinary object: it can keep data between
+commands (here, the table), and be shared by several names.</para></listitem>
+</itemizedlist>
+</section>
+
+<section id="rexxenvio"><title>Input and Output</title>
+<para>When a command is sent with <code>ADDRESS ... WITH INPUT</code>,
+<code>WITH OUTPUT</code>, or <code>WITH ERROR</code>, the handler reads and
+writes them as streams, whatever the program used for them (a stem, an array,
+a stream, ...): <code>caller~input</code>, <code>caller~output</code> and
+<code>caller~error</code>. This one counts the lines and words of its input:
+</para>
+<example>
+<title>wc.rex</title>
+<programlisting language="rexx">-- a filter that counts lines and words of its WITH INPUT
+.CommandHandler~register("WC", .WordCount~new)
+text = .array~of("the quick brown fox", "jumps over", "the lazy dog")
+address wc "" with input using (text) output stem out.
+say out.1                      -- 3 lines, 9 words
+
+::class WordCount inherit CommandHandler
+::method command
+  use arg command, caller
+  if \caller~isRedirected("Input") | \caller~isRedirected("Output") then
+    return caller~raise("SYNTAX", 98.900, "WC needs WITH INPUT and WITH OUTPUT")
+  in = caller~input
+  lines = 0; words = 0
+  do while in~lines &gt; 0
+    lines += 1
+    words += in~linein~words
+  end
+  caller~output~lineout(lines "lines," words "words")
+  return 0</programlisting>
+</example>
+<para>The output is:</para>
+<screen>3 lines, 9 words</screen>
+<para>The streams exist only when the command was given the redirection; the
+handler can check with <methodname>isRedirected</methodname> first.
+</para>
+</section>
+
+<section id="rexxenvwrap"><title>Wrapping an Existing Environment</title>
+<para>Registering a handler under the name of an environment that already
+exists covers it, and deregistering the handler uncovers it again. The
+environment covered, even a native one such as the shell, is available as an
+object: <code>.CommandHandler~handler(name)</code> returns it, and its
+<methodname>command</methodname> method runs a command as if the program had
+sent it, with the program's redirection. A handler can therefore check,
+log, or change commands, and pass them on:
+</para>
+<example>
+<title>safe.rex</title>
+<programlisting language="rexx">-- run commands as usual, but refuse the dangerous ones
+env = address()                         -- the default environment
+.CommandHandler~register(env, .Safe~new(env))
+
+"echo this one runs"
+"rm -rf /tmp/nothing-to-see"            -- refused: FAILURE, traced
+say "rc =" rc
+
+.CommandHandler~deregister(env)         -- back to normal
+
+::class Safe inherit CommandHandler
+::method init
+  expose below
+  use arg name
+  below = .CommandHandler~handler(name) -- the environment it covers
+::method command
+  expose below
+  use arg command, caller
+  if wordpos(command~word(1), "rm del format") &gt; 0 then do
+    .error~lineout("SAFE: refused:" command)
+    return caller~raiseFailure(-1)
+  end
+  return below~command(command, caller) -- everything else runs as usual</programlisting>
+</example>
+<para>The output is:</para>
+<screen>this one runs
+SAFE: refused: rm -rf /tmp/nothing-to-see
+     6 *-* "rm -rf /tmp/nothing-to-see"            -- refused: FAILURE, traced
+       &gt;&gt;&gt;   "rm -rf /tmp/nothing-to-see"
+       +++   "RC(-1)"
+rc = -1</screen>
+</section>
+
+<section id="rexxenvnotes"><title>Things to Know</title>
+<itemizedlist>
+<listitem><para>The <code>CommandContext</code> of a command is valid only
+while that command runs, and only on its thread. A handler should not keep it
+for later.</para></listitem>
+<listitem><para>A command can raise one condition. A SYNTAX error inside the
+handler (a bug in it) reaches the code that issued the command, with the
+handler in the traceback.</para></listitem>
+<listitem><para>A HALT (<keycap>Ctrl+C</keycap>) while the handler runs is a
+HALT for the program that issued the command, as in plain Rexx.</para></listitem>
+<listitem><para>A handler can send commands itself, to any environment,
+including its own; each command has its own <code>CommandContext</code>.</para></listitem>
+<listitem><para>Environments belong to the interpreter instance: a handler
+registered by one program is seen by the other programs of the same instance,
+until it is deregistered.</para></listitem>
+<listitem><para><code>.CommandHandler~environments</code> lists the
+environments of the instance, the native ones included.</para></listitem>
+</itemizedlist>
+</section>
+</section>
 </chapter>

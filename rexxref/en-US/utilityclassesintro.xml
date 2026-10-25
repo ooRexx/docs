@@ -70,6 +70,13 @@
     <xref linkend="clsInvertingComparator" xrefstyle="template:InvertingComparator"/>, and
     <xref linkend="clsNumericComparator" xrefstyle="template:NumericComparator"/>, and
    </para></listitem>
+   <listitem><para>the classes for command environments written in Rexx
+    <xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler"/>,
+    <xref linkend="clsNativeCommandHandler" xrefstyle="template:NativeCommandHandler"/>,
+    <xref linkend="clsCommandContext" xrefstyle="template:CommandContext"/>,
+    <xref linkend="clsCommandInput" xrefstyle="template:CommandInput"/>, and
+    <xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput"/>,
+   </para></listitem>
    <listitem><para>other miscellaneous classes
     <xref linkend="clsBuffer" xrefstyle="template:Buffer"/>,
     <xref linkend="clsMonitor" xrefstyle="template:Monitor"/>,

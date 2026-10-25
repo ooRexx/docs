@@ -477,6 +477,796 @@ Method <methodname>new</methodname> will raise an error if invoked.
 </section>
 
 <!-- =============================================================== -->
+<!-- Class CommandContext ========================================== -->
+<!-- =============================================================== -->
+<section id="clsCommandContext" revisionflag="added"><title>&added53;CommandContext Class
+<indexterm><primary>CommandContext class</primary></indexterm>
+<indexterm><primary>class</primary><secondary>CommandContext class</secondary></indexterm>
+</title>
+
+<para>A <classname>CommandContext</classname> object describes one command sent
+to a command environment written in Rexx (see the
+<xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler class"/>).
+It is the second argument of the handler's
+<xref linkend="mthCommandHandlerCommand" xrefstyle="select:title"/> method,
+and it gives the handler access to the code that issued the command:
+its variables, the <code>ADDRESS ... WITH</code> redirection of the command,
+and the condition the command will raise.
+</para>
+<para>A <classname>CommandContext</classname> is valid only while its command
+runs, and only on the thread that issued the command. Afterwards, or from
+another thread, its methods and its streams raise an error (Error 98.900);
+<xref linkend="mthCommandContextIsValid" xrefstyle="select:title"/> tells
+whether it can still be used.
+<classname>CommandContext</classname> objects are created by the interpreter;
+they cannot be created from Rexx code.
+</para>
+
+<table id="ooRexxCommandContextClass" frame="all" pgwide="1">
+<title>CommandContext Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsObject" xrefstyle="template:Object class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">CommandContext</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthCommandContextBrackets" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextBracketsEquals" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextDropVar" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextEnvironment" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextError" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextGetVar" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextHasVar" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextInput" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextIsValid" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextOutput" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextRaise" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextRaiseError" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextRaiseFailure" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextSetVar" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandContextVariables" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- Class CommandContext - method [] ============================== -->
+<section id="mthCommandContextBrackets" revisionflag="added"><title>&added53;[ ]
+<indexterm><primary>[ ] method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>[ ] method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_atget.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+
+<para>Returns the value of the variable <emphasis role="italic">name</emphasis>
+of the code that issued the command.
+<emphasis role="italic">name</emphasis> can be the name of a simple, stem, or
+compound variable, and is not case-sensitive; the tail of a compound variable
+is resolved in the code that issued the command, as Rexx does
+(<code>caller["a.i"]</code> is <code>a.3</code> when that code has
+<code>i = 3</code>).
+If the variable has no value, its name is returned, as Rexx would give it
+(<code>A.3</code>, say); <xref linkend="mthCommandContextHasVar" xrefstyle="select:title"/>
+tells the two cases apart.
+If <emphasis role="italic">name</emphasis> is not a variable name, an error
+(Error 93.900) is raised.
+</para>
+<para><xref linkend="mthCommandContextGetVar" xrefstyle="select:title"/> is a synonym.
+</para>
+</section>
+
+<!-- Class CommandContext - method []= ============================= -->
+<section id="mthCommandContextBracketsEquals" revisionflag="added"><title>&added53;[ ]=
+<indexterm><primary>[ ]= method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>[ ]= method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_putset.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+
+<para>Assigns <emphasis role="italic">value</emphasis> to the variable
+<emphasis role="italic">name</emphasis> of the code that issued the command,
+as an assignment in that code would. Assigning to a stem sets its default
+value. <xref linkend="mthCommandContextSetVar" xrefstyle="select:title"/> is a
+synonym.
+</para>
+<para><example id="ex.commandcontext-brackets">
+<title>CommandContext class &mdash; [ ] and [ ]= methods
+<indexterm><primary>examples</primary><secondary>[ ] method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+.CommandHandler~register("COUNTER", .Counter~new)
+address counter
+"NEXT"; "NEXT"; "NEXT"
+say count                    -- 3: the handler set it
+
+::class Counter inherit CommandHandler
+::method command
+  use arg command, caller
+  if caller~hasVar("count") then caller["count"] = caller["count"] + 1
+  else caller["count"] = 1
+</programlisting></example></para>
+</section>
+
+<!-- Class CommandContext - method dropVar ========================= -->
+<section id="mthCommandContextDropVar" revisionflag="added"><title>&added53;dropVar
+<indexterm><primary>dropVar method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>dropVar method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_dropvar.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Drops the variable <emphasis role="italic">name</emphasis> of the code
+that issued the command, as a <code>DROP</code> instruction in that code
+would.
+</para>
+</section>
+
+<!-- Class CommandContext - method environment ===================== -->
+<section id="mthCommandContextEnvironment" revisionflag="added"><title>&added53;environment
+<indexterm><primary>environment method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>environment method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_environment.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the name of the environment the command was sent to, in
+uppercase. A handler registered under several names can use it to tell them
+apart.
+</para>
+</section>
+
+<!-- Class CommandContext - method error =========================== -->
+<section id="mthCommandContextError" revisionflag="added"><title>&added53;error
+<indexterm><primary>error method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>error method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_error.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the target of <code>WITH ERROR</code> as a
+<xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput"/>
+object. If the command was issued without <code>WITH ERROR</code>, an error
+(Error 98.900) is raised: check
+<xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
+</para>
+</section>
+
+<!-- Class CommandContext - method getVar ========================== -->
+<section id="mthCommandContextGetVar" revisionflag="added"><title>&added53;getVar
+<indexterm><primary>getVar method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>getVar method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_getvar.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>A synonym of <xref linkend="mthCommandContextBrackets" xrefstyle="select:title"/>.
+</para>
+</section>
+
+<!-- Class CommandContext - method hasVar ========================== -->
+<section id="mthCommandContextHasVar" revisionflag="added"><title>&added53;hasVar
+<indexterm><primary>hasVar method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>hasVar method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_hasvar.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns &true; if the variable <emphasis role="italic">name</emphasis> of
+the code that issued the command has a value, and &false; otherwise.
+</para>
+</section>
+
+<!-- Class CommandContext - method input =========================== -->
+<section id="mthCommandContextInput" revisionflag="added"><title>&added53;input
+<indexterm><primary>input method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>input method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_input.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the source of <code>WITH INPUT</code> as a
+<xref linkend="clsCommandInput" xrefstyle="template:CommandInput"/>
+object. If the command was issued without <code>WITH INPUT</code>, an error
+(Error 98.900) is raised: check
+<xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
+</para>
+<para>The streams exist only with redirection: without it, a handler reads and
+writes where it likes. A handler that wants to read either way can do it in
+plain Rexx:
+</para>
+<programlisting language="rexx">
+if caller~isRedirected("Input") then in = caller~input
+else in = .input
+</programlisting>
+</section>
+
+<!-- Class CommandContext - method isRedirected ==================== -->
+<section id="mthCommandContextIsRedirected" revisionflag="added"><title>&added53;isRedirected
+<indexterm><primary>isRedirected method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>isRedirected method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_isredirected.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns &true; if the command was issued with the redirection
+<emphasis role="italic">which</emphasis>, and &false; otherwise.
+Only the first letter of <emphasis role="italic">which</emphasis> is used:
+</para>
+<variablelist>
+<varlistentry><term><emphasis role="bold">I</emphasis>nput</term>
+<listitem><para><code>WITH INPUT</code>.</para></listitem></varlistentry>
+<varlistentry><term><emphasis role="bold">O</emphasis>utput</term>
+<listitem><para><code>WITH OUTPUT</code>.</para></listitem></varlistentry>
+<varlistentry><term><emphasis role="bold">E</emphasis>rror</term>
+<listitem><para><code>WITH ERROR</code>.</para></listitem></varlistentry>
+<varlistentry><term><emphasis role="bold">S</emphasis>ame</term>
+<listitem><para><code>WITH OUTPUT</code> and <code>WITH ERROR</code> to the same target.</para></listitem></varlistentry>
+</variablelist>
+</section>
+
+<!-- Class CommandContext - method isValid ========================= -->
+<section id="mthCommandContextIsValid" revisionflag="added"><title>&added53;isValid
+<indexterm><primary>isValid method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>isValid method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_isvalid.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns &true; while the command runs, and &false; once it has ended.
+</para>
+</section>
+
+<!-- Class CommandContext - method output ========================== -->
+<section id="mthCommandContextOutput" revisionflag="added"><title>&added53;output
+<indexterm><primary>output method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>output method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_output.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the target of <code>WITH OUTPUT</code> as a
+<xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput"/>
+object. If the command was issued without <code>WITH OUTPUT</code>, an error
+(Error 98.900) is raised: check
+<xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
+</para>
+<para><example id="ex.commandcontext-output">
+<title>CommandContext class &mdash; input and output methods
+<indexterm><primary>examples</primary><secondary>output method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+.CommandHandler~register("UPPER", .Upper~new)
+lines = .array~of("hello", "world")
+address upper "" with input using (lines) output stem out.
+say out.0 out.1 out.2        -- 2 HELLO WORLD
+
+::class Upper inherit CommandHandler
+::method command
+  use arg command, caller
+  in = caller~input; out = caller~output
+  do while in~lines > 0
+    out~lineout(in~linein~upper)
+  end
+</programlisting></example></para>
+</section>
+
+<!-- Class CommandContext - method raise =========================== -->
+<section id="mthCommandContextRaise" revisionflag="added"><title>&added53;raise
+<indexterm><primary>raise method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>raise method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_raise.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_raisesyntax.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+
+<para>Asks for the command to raise <emphasis role="italic">condition</emphasis>
+in the code that issued it, when the handler's
+<xref linkend="mthCommandHandlerCommand" xrefstyle="select:title"/> method
+returns, and returns <emphasis role="italic">rc</emphasis>, so that the handler
+can end with <code>return caller~raise(...)</code>.
+</para>
+<para>In the first form, <emphasis role="italic">condition</emphasis> is any
+condition that <code>RAISE</code> accepts other than SYNTAX:
+<code>ERROR</code>, <code>FAILURE</code>, <code>HALT</code>,
+<code>LOSTDIGITS</code>, <code>NOMETHOD</code>, <code>NOSTRING</code>,
+<code>NOTREADY</code>, <code>NOVALUE</code>, or <code>USER</code> followed by a
+name. <emphasis role="italic">rc</emphasis> is the command's return code
+(the value of <code>RC</code>).
+<emphasis role="italic">description</emphasis> (by default, the command) and
+<emphasis role="italic">additional</emphasis> are the condition's description
+and additional information. The condition is raised exactly as if the code that
+issued the command had been interrupted there: <code>SIGNAL ON</code> and
+<code>CALL ON</code> trap it as usual, and an untrapped HALT ends the program
+with Error 4.1.
+</para>
+<para>In the second form, the command raises the SYNTAX error
+<emphasis role="italic">code</emphasis> (given as
+<emphasis role="italic">major.minor</emphasis>) at the
+<code>ADDRESS</code> clause that issued it, with no frames of the handler in
+the traceback, as a built-in function does when its argument is wrong.
+<emphasis role="italic">additional</emphasis> is the array of substitutions for
+the error message. The result of <methodname>command</methodname> is then
+ignored.
+</para>
+<para>Only one condition can be raised per command: a second call raises an
+error (Error 93.900). An unknown condition name, a SYNTAX code that is not
+<emphasis role="italic">major.minor</emphasis>, or <code>USER</code> without a
+name also raise Error 93.900.
+</para>
+<para>A SYNTAX error that occurs inside the handler (a bug in it, or a
+<code>RAISE SYNTAX</code>) also reaches the code that issued the command, with
+the handler's frames in the traceback.
+</para>
+<para><example id="ex.commandcontext-raise">
+<title>CommandContext class &mdash; raise method
+<indexterm><primary>examples</primary><secondary>raise method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+.CommandHandler~register("CHECK", .Check~new)
+signal on error
+address check "ODD 7"
+address check "ODD 8"
+say "not reached"
+exit
+error:
+  say "ERROR, rc" rc":" condition("D")   -- ERROR, rc 1: 8 is even
+
+::class Check inherit CommandHandler
+::method command
+  use arg command, caller
+  parse var command verb n
+  if verb \== "ODD" then
+    return caller~raise("SYNTAX", 98.900, "CHECK: unknown command" verb)
+  if n // 2 == 0 then return caller~raise("ERROR", 1, n "is even")
+  return 0
+</programlisting></example></para>
+</section>
+
+<!-- Class CommandContext - method raiseError ====================== -->
+<section id="mthCommandContextRaiseError" revisionflag="added"><title>&added53;raiseError
+<indexterm><primary>raiseError method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>raiseError method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_raiseerror.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>The same as <code>raise("ERROR", rc)</code>.
+</para>
+</section>
+
+<!-- Class CommandContext - method raiseFailure ==================== -->
+<section id="mthCommandContextRaiseFailure" revisionflag="added"><title>&added53;raiseFailure
+<indexterm><primary>raiseFailure method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>raiseFailure method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_raisefailure.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>The same as <code>raise("FAILURE", rc)</code>. A command that fails is
+traced under <code>TRACE NORMAL</code>, the default, with the line that issued
+it.
+</para>
+</section>
+
+<!-- Class CommandContext - method setVar ========================== -->
+<section id="mthCommandContextSetVar" revisionflag="added"><title>&added53;setVar
+<indexterm><primary>setVar method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>setVar method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_setvar.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>A synonym of <xref linkend="mthCommandContextBracketsEquals" xrefstyle="select:title"/>.
+</para>
+</section>
+
+<!-- Class CommandContext - method variables ======================= -->
+<section id="mthCommandContextVariables" revisionflag="added"><title>&added53;variables
+<indexterm><primary>variables method</primary><secondary>of CommandContext class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>variables method</secondary><tertiary>of CommandContext class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandcontext_variables.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns a <xref linkend="clsDirectory" xrefstyle="template:Directory"/>
+with a copy of all the variables of the code that issued the command, indexed
+by name.
+</para>
+</section>
+</section>
+
+
+<!-- =============================================================== -->
+<!-- Class CommandHandler ========================================== -->
+<!-- =============================================================== -->
+<section id="clsCommandHandler" revisionflag="added"><title>&added53;CommandHandler Class
+<indexterm><primary>CommandHandler class</primary></indexterm>
+<indexterm><primary>class</primary><secondary>CommandHandler class</secondary></indexterm>
+<indexterm><primary>command environment</primary><secondary>written in Rexx</secondary></indexterm>
+</title>
+
+<para>The <classname>CommandHandler</classname> class is a mixin class: a
+command environment written in Rexx is an object of a class that inherits it.
+<code>.CommandHandler~register(name, handler)</code> makes such an object the
+command environment <emphasis role="italic">name</emphasis> of the current
+interpreter instance. From then on, every command sent to it, with
+<code>ADDRESS name</code> or as a command clause while it is the current
+environment, becomes the message
+</para>
+<programlisting>
+handler~command(command, caller)
+</programlisting>
+<para>on the thread that issued the command, where
+<emphasis role="italic">caller</emphasis> is a
+<xref linkend="clsCommandContext" xrefstyle="template:CommandContext"/>
+object. What <methodname>command</methodname> returns becomes the value of
+<code>RC</code>. No native code is involved.
+</para>
+<para>The environments of an interpreter instance, including the native ones
+(<code>SYSTEM</code>, <code>CMD</code>, <code>bash</code>, those of the
+application that hosts the interpreter...), can be listed with
+<xref linkend="mthCommandHandlerEnvironments" xrefstyle="select:title"/>.
+Native environments are represented by
+<xref linkend="clsNativeCommandHandler" xrefstyle="template:NativeCommandHandler"/>
+objects.
+</para>
+<para>Registrations stack: a handler registered under a name that already has
+one covers it, and deregistering it uncovers the previous one. A handler can
+forward commands to the one it covers by sending it the
+<methodname>command</methodname> message.
+</para>
+<para>Registrations belong to the interpreter instance, as the environments
+themselves do.
+</para>
+
+<table id="ooRexxCommandHandlerClass" frame="all" pgwide="1">
+<title>CommandHandler Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsObject" xrefstyle="template:Object class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">Class (Metaclass)</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsClass" xrefstyle="template:Class class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">CommandHandler</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthCommandHandlerDeregister" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandHandlerEnvironments" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandHandlerHandler" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandHandlerHandlers" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandHandlerRegister" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthCommandHandlerCommand" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- Class CommandHandler - method deregister ====================== -->
+<section id="mthCommandHandlerDeregister" revisionflag="added"><title>&added53;deregister (Class Method)
+<indexterm><primary>deregister method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>deregister method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_deregister.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Removes the handler in use for the environment
+<emphasis role="italic">name</emphasis> (not case-sensitive), whether written in
+Rexx or native, and returns it. The handler it covered, if any, is in use
+again; if there is none, <emphasis role="italic">name</emphasis> is from then on
+an unknown environment (a command sent to it raises FAILURE, with
+<code>RC</code> 30).
+If there is no environment <emphasis role="italic">name</emphasis>, an error
+(Error 93.900) is raised.
+</para>
+<para>Deregistering a native environment removes it from the current
+interpreter instance only. A
+<xref linkend="clsNativeCommandHandler" xrefstyle="template:NativeCommandHandler"/>
+returned by <methodname>deregister</methodname> can be registered again with
+<xref linkend="mthCommandHandlerRegister" xrefstyle="select:title"/>.
+</para>
+</section>
+
+<!-- Class CommandHandler - method environments ==================== -->
+<section id="mthCommandHandlerEnvironments" revisionflag="added"><title>&added53;environments (Class Method)
+<indexterm><primary>environments method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>environments method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_environments.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns a <xref linkend="clsStringTable" xrefstyle="template:StringTable"/>
+with the command environments known to the current interpreter instance,
+indexed by name (in uppercase). Each item is the handler in use for that
+environment: an object of a class that inherits
+<classname>CommandHandler</classname>, or, for a native environment, a
+<xref linkend="clsNativeCommandHandler" xrefstyle="template:NativeCommandHandler"/>.
+</para>
+<para>A classic subcommand handler (registered with
+<code>RexxRegisterSubcomExe</code> or <code>RexxRegisterSubcomDll</code>) is
+listed once a command has been sent to it.
+</para>
+<para><example id="ex.commandhandler-environments">
+<title>CommandHandler class &mdash; environments method
+<indexterm><primary>examples</primary><secondary>environments method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+envs = .CommandHandler~environments
+do name over envs~allIndexes~sort
+  handler = envs[name]
+  if handler~isA(.NativeCommandHandler) then
+    say name~left(10) "native," handler~kind
+  else
+    say name~left(10) "written in Rexx," handler~class~id
+end
+</programlisting></example></para>
+</section>
+
+<!-- Class CommandHandler - method handler ========================= -->
+<section id="mthCommandHandlerHandler" revisionflag="added"><title>&added53;handler (Class Method)
+<indexterm><primary>handler method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>handler method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_handler.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the handler in use for the environment
+<emphasis role="italic">name</emphasis> (not case-sensitive), as
+<xref linkend="mthCommandHandlerEnvironments" xrefstyle="select:title"/> does,
+or &nil; if there is no such environment. The same native environment is always
+the same <classname>NativeCommandHandler</classname> object.
+</para>
+</section>
+
+<!-- Class CommandHandler - method handlers ======================== -->
+<section id="mthCommandHandlerHandlers" revisionflag="added"><title>&added53;handlers (Class Method)
+<indexterm><primary>handlers method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>handlers method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_handlers.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns an <xref linkend="clsArray" xrefstyle="template:Array"/> with the
+handlers registered for the environment <emphasis role="italic">name</emphasis>:
+the one in use first, then the ones it covers. The array is empty if there is
+no such environment.
+</para>
+</section>
+
+<!-- Class CommandHandler - method register ======================== -->
+<section id="mthCommandHandlerRegister" revisionflag="added"><title>&added53;register (Class Method)
+<indexterm><primary>register method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>register method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_register.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Makes <emphasis role="italic">handler</emphasis> the command environment
+<emphasis role="italic">name</emphasis> (not case-sensitive) of the current
+interpreter instance. <emphasis role="italic">handler</emphasis> must be an
+object of a class that inherits <classname>CommandHandler</classname>;
+otherwise, or if it is &nil;, an error (Error 93.900) is raised.
+</para>
+<para>If <emphasis role="italic">name</emphasis> already has a handler, written
+in Rexx or native, the new one covers it until it is deregistered.
+<methodname>register</methodname> returns the handler it covers, or &nil;.
+</para>
+</section>
+
+<!-- Class CommandHandler - method command ========================= -->
+<section id="mthCommandHandlerCommand" revisionflag="added"><title>&added53;command
+<indexterm><primary>command method</primary><secondary>of CommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>command method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/commandhandler_command.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>This is an abstract method: the class of a handler implements it. It is
+called once for every command sent to the environment, on the thread that
+issued the command, with:
+</para>
+<variablelist>
+<varlistentry><term><emphasis role="italic">command</emphasis></term>
+<listitem><para>the command, a string: the value of the expression after
+<code>ADDRESS name</code>, or of the command clause.</para></listitem></varlistentry>
+<varlistentry><term><emphasis role="italic">caller</emphasis></term>
+<listitem><para>a <xref linkend="clsCommandContext" xrefstyle="template:CommandContext"/>
+for this command, valid while it runs.</para></listitem></varlistentry>
+</variablelist>
+<para>What <methodname>command</methodname> returns is the command's return
+code, the value of <code>RC</code> (0 if it returns nothing). Any value is
+allowed, and its sign raises no condition: to raise one, return the result of
+<xref linkend="mthCommandContextRaise" xrefstyle="select:title"/>.
+</para>
+<para>A HALT that leaves <methodname>command</methodname> (raised in it, or in
+code it calls, and not trapped there) is a HALT for the code that issued the
+command, as if it had been interrupted there.
+</para>
+<para>A handler can send commands to any environment, its own included. Each
+command has its own <classname>CommandContext</classname>; the "caller" of a
+command sent by a handler is the handler's <methodname>command</methodname>
+method. Unbounded recursion ends with Error 11.1, as any other.
+</para>
+<para><example id="ex.commandhandler-command">
+<title>CommandHandler class &mdash; a command environment
+<indexterm><primary>examples</primary><secondary>command method</secondary><tertiary>of CommandHandler class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+.CommandHandler~register("ECHO", .Echo~new)
+address echo "Hello, world"  -- displays "ECHO: Hello, world"
+say rc                       -- 0
+
+::class Echo inherit CommandHandler
+::method command
+  use arg command, caller
+  say caller~environment":" command
+  return 0
+</programlisting></example></para>
+</section>
+</section>
+
+
+<!-- =============================================================== -->
+<!-- Class CommandInput ============================================ -->
+<!-- =============================================================== -->
+<section id="clsCommandInput" revisionflag="added"><title>&added53;CommandInput Class
+<indexterm><primary>CommandInput class</primary></indexterm>
+<indexterm><primary>class</primary><secondary>CommandInput class</secondary></indexterm>
+</title>
+
+<para>A <classname>CommandInput</classname> object is the source of
+<code>WITH INPUT</code> of a command sent to an environment written in Rexx, as
+returned by <xref linkend="mthCommandContextInput" xrefstyle="select:title"/>.
+It inherits from the
+<xref linkend="clsInputStream" xrefstyle="template:InputStream class"/>, so
+<methodname>arrayIn</methodname> and the other methods of that class can be
+used. It reads line by line and cannot be positioned (a start argument raises
+Error 93.963). At the end of the input, <methodname>linein</methodname> returns a
+null string and raises NOTREADY, as a stream does.
+<classname>CommandInput</classname> objects are created by the interpreter.
+</para>
+
+<table id="ooRexxCommandInputClass" frame="all" pgwide="1">
+<title>CommandInput Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsObject" xrefstyle="template:Object class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">InputStream</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsInputStream" xrefstyle="template:InputStream class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">CommandInput</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><methodname>charIn</methodname></member>
+   <member><methodname>chars</methodname></member>
+   <member><methodname>lineIn</methodname></member>
+   <member><methodname>lines</methodname></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+</section>
+
+
+<!-- =============================================================== -->
+<!-- Class CommandOutput =========================================== -->
+<!-- =============================================================== -->
+<section id="clsCommandOutput" revisionflag="added"><title>&added53;CommandOutput Class
+<indexterm><primary>CommandOutput class</primary></indexterm>
+<indexterm><primary>class</primary><secondary>CommandOutput class</secondary></indexterm>
+</title>
+
+<para>A <classname>CommandOutput</classname> object is the target of
+<code>WITH OUTPUT</code> or <code>WITH ERROR</code> of a command sent to an
+environment written in Rexx, as returned by
+<xref linkend="mthCommandContextOutput" xrefstyle="select:title"/> and
+<xref linkend="mthCommandContextError" xrefstyle="select:title"/>.
+It inherits from the
+<xref linkend="clsOutputStream" xrefstyle="template:OutputStream class"/>, so
+<methodname>arrayOut</methodname> and the other methods of that class can be
+used. It writes line by line and cannot be positioned. What
+<methodname>charOut</methodname> writes without a line end is written when the
+handler's <methodname>command</methodname> method returns, or on the next
+<methodname>lineOut</methodname>, or on <methodname>close</methodname>.
+<classname>CommandOutput</classname> objects are created by the interpreter.
+</para>
+
+<table id="ooRexxCommandOutputClass" frame="all" pgwide="1">
+<title>CommandOutput Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsObject" xrefstyle="template:Object class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">OutputStream</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsOutputStream" xrefstyle="template:OutputStream class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">CommandOutput</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><methodname>charOut</methodname></member>
+   <member><methodname>close</methodname></member>
+   <member><methodname>lineOut</methodname></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+</section>
+
+
+<!-- =============================================================== -->
 <!-- Class MessageNotification ===================================== -->
 <section id="clsComparable"><title>Comparable Class</title>
 <indexterm><primary>Comparable class</primary></indexterm>
@@ -6644,6 +7434,145 @@ Any such subclassed uninit method must forward to the superclass uninit method.
 
 </section>
 
+<!-- =============================================================== -->
+<!-- Class NativeCommandHandler ==================================== -->
+<!-- =============================================================== -->
+<section id="clsNativeCommandHandler" revisionflag="added"><title>&added53;NativeCommandHandler Class
+<indexterm><primary>NativeCommandHandler class</primary></indexterm>
+<indexterm><primary>class</primary><secondary>NativeCommandHandler class</secondary></indexterm>
+</title>
+
+<para>A <classname>NativeCommandHandler</classname> object represents a native
+command environment (one written in another language, such as
+<code>SYSTEM</code>, <code>CMD</code>, <code>bash</code>, or one added by
+the application that hosts the interpreter), so that it can be listed, removed,
+registered again and called like an environment written in Rexx (see the
+<xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler class"/>).
+<classname>NativeCommandHandler</classname> inherits from
+<classname>CommandHandler</classname>. Its objects are made by the interpreter
+and returned by <xref linkend="mthCommandHandlerHandler" xrefstyle="select:title"/>,
+<xref linkend="mthCommandHandlerHandlers" xrefstyle="select:title"/>,
+<xref linkend="mthCommandHandlerEnvironments" xrefstyle="select:title"/>,
+<xref linkend="mthCommandHandlerRegister" xrefstyle="select:title"/> and
+<xref linkend="mthCommandHandlerDeregister" xrefstyle="select:title"/>;
+they cannot be created from Rexx code.
+</para>
+
+<table id="ooRexxNativeCommandHandlerClass" frame="all" pgwide="1">
+<title>NativeCommandHandler Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsObject" xrefstyle="template:Object class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">CommandHandler</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the <xref linkend="clsCommandHandler" xrefstyle="template:CommandHandler class"/></entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">NativeCommandHandler</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthNativeCommandHandlerCommand" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNativeCommandHandlerKind" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNativeCommandHandlerName" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- Class NativeCommandHandler - method command =================== -->
+<section id="mthNativeCommandHandlerCommand" revisionflag="added"><title>&added53;command
+<indexterm><primary>command method</primary><secondary>of NativeCommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>command method</secondary><tertiary>of NativeCommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/nativecommandhandler_command.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Sends <emphasis role="italic">command</emphasis> to the native
+environment, as if the code that issued the command described by
+<emphasis role="italic">caller</emphasis> (a
+<xref linkend="clsCommandContext" xrefstyle="template:CommandContext"/>) had sent
+it: the native handler sees that code's variables and its
+<code>ADDRESS ... WITH</code> redirection, and gets the environment name it was
+registered under. Returns the command's return code; a condition the native
+handler raises (an ERROR or a FAILURE, say) becomes the condition of the
+command described by <emphasis role="italic">caller</emphasis>.
+</para>
+<para>This is how a handler written in Rexx forwards a command to a native
+environment it covers.
+</para>
+<para><example id="ex.nativecommandhandler-command">
+<title>NativeCommandHandler class &mdash; command method
+<indexterm><primary>examples</primary><secondary>command method</secondary><tertiary>of NativeCommandHandler class</tertiary></indexterm>
+</title>
+<programlisting language="rexx">
+-- log every command sent to the default environment, then run it there
+env = address()
+.CommandHandler~register(env, .Logger~new(env))
+"echo hello"                 -- displays "> echo hello", then "hello"
+.CommandHandler~deregister(env)
+
+::class Logger inherit CommandHandler
+::method init
+  expose below
+  use arg name
+  below = .CommandHandler~handler(name)  -- the native handler it covers
+::method command
+  expose below
+  use arg command, caller
+  .error~lineout(">" command)
+  return below~command(command, caller)
+</programlisting></example></para>
+</section>
+
+<!-- Class NativeCommandHandler - method kind ====================== -->
+<section id="mthNativeCommandHandlerKind" revisionflag="added"><title>&added53;kind
+<indexterm><primary>kind method</primary><secondary>of NativeCommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>kind method</secondary><tertiary>of NativeCommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/nativecommandhandler_kind.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns how the native environment was added:
+</para>
+<variablelist>
+<varlistentry><term><code>DIRECT</code></term>
+<listitem><para>with <code>AddCommandEnvironment</code>, as a handler that does
+not support <code>ADDRESS ... WITH</code> redirection;</para></listitem></varlistentry>
+<varlistentry><term><code>REDIRECTING</code></term>
+<listitem><para>with <code>AddCommandEnvironment</code>, as a handler that supports
+<code>ADDRESS ... WITH</code> redirection. The interpreter's own environments
+(<code>SYSTEM</code>, <code>CMD</code>, <code>bash</code>...) are of this kind;</para></listitem></varlistentry>
+<varlistentry><term><code>SUBCOM</code></term>
+<listitem><para>as a classic subcommand handler, with
+<code>RexxRegisterSubcomExe</code> or <code>RexxRegisterSubcomDll</code>.</para></listitem></varlistentry>
+</variablelist>
+</section>
+
+<!-- Class NativeCommandHandler - method name ====================== -->
+<section id="mthNativeCommandHandlerName" revisionflag="added"><title>&added53;name
+<indexterm><primary>name method</primary><secondary>of NativeCommandHandler class</secondary></indexterm>
+<indexterm><primary>method</primary><secondary>name method</secondary><tertiary>of NativeCommandHandler class</tertiary></indexterm>
+</title>
+<para>
+<mediaobject><imageobject>
+<imagedata fileref="images/classes/nativecommandhandler_name.svg" scale="55"/>
+</imageobject></mediaobject>
+</para>
+<para>Returns the name, in uppercase, under which the native environment was
+added. A native handler may depend on it (on Unix-like systems, the environment
+named after a shell runs that shell), so forwarded commands always reach it
+under this name.
+</para>
+</section>
+</section>
 
 
 <section id="clsOrderable"><title>Orderable Class</title>
