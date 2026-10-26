@@ -1057,7 +1057,10 @@ HALT for the program that issued the command, as in plain Rexx.</para></listitem
 including its own; each command has its own <code>CommandContext</code>.</para></listitem>
 <listitem><para>Environments belong to the interpreter instance: a handler
 registered by one program is seen by the other programs of the same instance,
-until it is deregistered.</para></listitem>
+until it is deregistered. A package can register an environment in its
+prolog, so that every program that requires the package can use it, as the
+sample package <xref linkend="ledit" /> does. A program started on its own runs
+in an instance of its own, with environments of its own.</para></listitem>
 <listitem><para><code>.CommandHandler~environments</code> lists the
 environments of the instance, the native ones included.</para></listitem>
 </itemizedlist>

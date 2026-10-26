@@ -177,6 +177,24 @@ programs. In this sample, the programs are controlled by one &quot;guarded&quot;
 variable.</para>
 </listitem></varlistentry>
 
+<varlistentry id="ledit" xreflabel="ledit.cls"><term><filename>ledit.cls</filename></term>
+<listitem><para>A command environment in a package: a small line editor.</para>
+<para>The prolog of this package registers the command environment LEDIT, so
+every program that requires the package can send commands to it with the
+ADDRESS instruction. The environment keeps a buffer of lines with a current
+line, and its commands (EDIT, INPUT, LOCATE, CHANGE, TYPE, EXTRACT, FILE and a
+few more) are in the spirit of a CMS editor. The package can also be
+distributed compiled with rexxc, without its source.
+See <xref linkend="rexxenv" />.</para>
+</listitem></varlistentry>
+
+<varlistentry><term><filename>ledwords.rex</filename></term>
+<listitem><para>An edit macro for <xref linkend="ledit" />.</para>
+<para>This program counts the lines and words of the LEDIT buffer, and leaves
+the current line where it was. Called by another program of the same
+interpreter instance, it works on that program's buffer.</para>
+</listitem></varlistentry>
+
 <varlistentry><term><filename>makestring.rex</filename></term>
 <listitem>
 <para>A sample to demonstrate a combination of makearray method of the stream
@@ -320,6 +338,13 @@ instruction, as it would to any other environment.</para>
 <para>This program
 demonstrates the use of the ::REQUIRES directive, using the complex number
 class implemented in the package <xref linkend="complex" />.</para>
+</listitem></varlistentry>
+
+<varlistentry><term><filename>useledit.rex</filename></term>
+<listitem><para>Sample uses of the command environment in package <xref linkend="ledit" />.</para>
+<para>This program edits a buffer with ADDRESS LEDIT and calls the edit
+macro ledwords.rex, which works on the same buffer, because the environment
+belongs to the interpreter instance.</para>
 </listitem></varlistentry>
 
 <varlistentry><term><filename>usepipe.rex</filename></term>
