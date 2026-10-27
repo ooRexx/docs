@@ -1529,6 +1529,105 @@ available to the current process. If not, the RexxQueryFunction searches the
 external RexxRegisterFunctionDll function list.</para>
 </section>
 </section>
+
+<section id="xfcallback" revisionflag="added"><title>&added53;RexxCallBack</title>
+<indexterm><primary>application programming interfaces</primary>
+<secondary>external function interface</secondary>
+<tertiary>RexxCallBack</tertiary></indexterm>
+<indexterm><primary>external function interface</primary>
+<secondary>RexxCallBack</secondary></indexterm>
+<indexterm><primary>RexxCallBack</primary></indexterm>
+<para>RexxCallBack calls a label of the running Rexx program as an internal
+function, from an external function the program called (or from any native
+code running on the program's thread). It is compatible with the
+RexxCallBack API of Regina, so that function packages that call back into
+Rexx (for example, from the event loop of a library) can be used with
+ooRexx.</para>
+<programlisting language="C++">
+retc = RexxCallBack(LabelName, ArgCount, ArgList, &amp;ReturnCode, &amp;Result);
+</programlisting>
+
+<section id="callbackparm"><title>Parameters</title>
+<para></para>
+<variablelist>
+<varlistentry><term>LabelName (const char *) - input</term>
+<listitem><para>is the name of the label. Case is not significant.
+The label is looked up in the code of the Rexx program, method or routine that
+called the external function.
+</para></listitem></varlistentry>
+<varlistentry><term>ArgCount (size_t) - input</term>
+<listitem><para>is the number of elements in the ArgList array.
+</para></listitem></varlistentry>
+<varlistentry><term>ArgList (PCONSTRXSTRING) - input</term>
+<listitem><para>is an array of CONSTRXSTRING structures with the arguments. An
+element whose strptr is NULL is an omitted argument.
+</para></listitem></varlistentry>
+<varlistentry><term>ReturnCode (short *) - output</term>
+<listitem><para>is the result of the call converted to a number, as the C
+function <computeroutput>atoi()</computeroutput> does, or 0 when there is no
+result. It can be NULL.
+</para></listitem></varlistentry>
+<varlistentry><term>Result (PRXSTRING) - input/output</term>
+<listitem><para>is the result of the call. If the strptr and strlength of
+Result give a buffer large enough for the result and a terminating null, the
+result is copied there; otherwise a new buffer is allocated with
+RexxAllocateMemory, and the caller must release it with RexxFreeMemory. When
+the call returns no result, strptr is set to NULL. It can be NULL.
+</para></listitem></varlistentry>
+</variablelist>
+</section>
+
+<section id="callbackrc"><title>Return Codes</title>
+<informaltable frame="all" pgwide="1">
+<tgroup cols="3">
+<colspec colnum="1" colwidth="4*" />
+<colspec colnum="2" colwidth="1*" />
+<colspec colnum="3" colwidth="5*" />
+<tbody>
+<row>
+<entry>RX_CB_OK</entry>
+<entry> 0</entry>
+<entry>The label was called and returned.</entry>
+</row>
+<row>
+<entry>RX_CB_BADP</entry>
+<entry> 1</entry>
+<entry>LabelName is NULL, or ArgCount is not zero and ArgList is NULL.</entry>
+</row>
+<row>
+<entry>RX_CB_NOTSTARTED</entry>
+<entry> 2</entry>
+<entry>No Rexx program is running on this thread.</entry>
+</row>
+<row>
+<entry>RX_CB_BADN</entry>
+<entry> 8</entry>
+<entry>There is no such label.</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+</section>
+
+<section id="callbackremark"><title>Remarks</title>
+<para>The call is the same as an internal function call made from the clause
+that called the external function: the label shares the variables of that
+code unless it uses PROCEDURE, SIGL is set, the NUMERIC settings and
+condition traps are inherited and restored, and the label returns with
+RETURN.</para>
+<para>An error in the call, an EXIT, or a SIGNAL instruction taken on a
+condition trap of the program, does what it does in an internal function:
+RexxCallBack does not return, the external function does not get control
+back, and the error is raised at the clause that called the external
+function (EXIT ends the program, or the method or routine). This is what
+Regina does, and it lets an event loop that dispatches callbacks end on an
+error. Native code that must clean up before it returns should not call
+labels that can end this way; the native code must also be built with unwind
+information, which is the default for C and C++ on most platforms.</para>
+<para>RexxCallBack never starts an interpreter instance: called from a thread
+that is not running Rexx code, it returns RX_CB_NOTSTARTED.</para>
+</section>
+</section>
 </section>
 </section>
 
