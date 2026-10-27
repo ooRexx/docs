@@ -1113,6 +1113,13 @@ statements in other programs will resolve to the previously loaded program.  The
 initialization code for the ::REQUIRES file will only be executed on the first
 reference.
 </para>
+<para>A program cannot require itself, either directly or through the
+::REQUIRES directives of the programs it requires (for example, if ProgramX
+requires ProgramY and ProgramY requires ProgramX). Such circular references
+raise a SYNTAX condition, error 98.952. A program that is required by several
+other programs, as ProgramC in the example below, is not a circular
+reference.
+</para>
 <para>The following example illustrates that two programs, ProgramA and ProgramB,
 can both access classes and routines that another program, ProgramC, contains.
 (The code at the beginning of ProgramC runs prior to the start of the main
