@@ -8367,6 +8367,13 @@ state until the method, routine, or exit returns to the Rexx runtime.
 This is similar to using the RAISE instruction to raise a condition from
 Rexx code.
 </para>
+<para>As with the RAISE instruction, a HALT or NOMETHOD condition that the
+caller does not trap raises a syntax error (Error 4.1 and Error 97,
+respectively). A SYNTAX condition cannot be raised with RaiseCondition, as
+it needs an error number: use
+<xref linkend="mthRaiseException" xrefstyle="select:title"/> instead
+(RaiseCondition raises Error 93.900 for <code>"SYNTAX"</code>).
+</para>
 <para><emphasis role="bold">Arguments</emphasis></para>
 <informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
     <row><entry><emphasis role="italic">str</emphasis></entry>
