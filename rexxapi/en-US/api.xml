@@ -3208,9 +3208,12 @@ return context->WholeNumber(rc);
 <member><xref linkend="mthWriteOutputBuffer" xrefstyle="select:title" /></member>
 </simplelist>
 </para>
-<para>ooRexx 5.3.0 has introduced the following new APIs (instance interface
-version <code>INSTANCE_INTERFACE_VERSION_5_3_0</code>).
+<para>ooRexx 5.3.0 has introduced the following new APIs
+(<code>StackCommandEnvironment</code> in instance interface version
+<code>INSTANCE_INTERFACE_VERSION_5_3_0</code>, <code>RaiseConditionObject</code>
+in thread interface version <code>THREAD_INTERFACE_VERSION_5_3_0</code>).
 <simplelist columns="2">
+<member><xref linkend="mthRaiseConditionObject" xrefstyle="select:title" /></member>
 <member><xref linkend="mthStackCommandEnvironment" xrefstyle="select:title" /></member>
 </simplelist>
 </para>
@@ -8381,7 +8384,8 @@ Rexx code.
 caller does not trap raises a syntax error (Error 4.1 and Error 97,
 respectively). A SYNTAX condition cannot be raised with RaiseCondition, as
 it needs an error number: use
-<xref linkend="mthRaiseException" xrefstyle="select:title"/> instead
+<xref linkend="mthRaiseException" xrefstyle="select:title"/> or
+<xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/> instead
 (RaiseCondition raises Error 93.900 for <code>"SYNTAX"</code>).
 </para>
 <para><emphasis role="bold">Arguments</emphasis></para>
@@ -8402,9 +8406,82 @@ it needs an error number: use
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>Void.</para>
 <para>See also methods
-<xref linkend="mthThrowCondition" xrefstyle="select:title"/> and
+<xref linkend="mthThrowCondition" xrefstyle="select:title"/>,
+<xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/>, and
 <xref linkend="mthRaiseException" xrefstyle="select:title"/>.
 </para>
+</section>
+
+
+<section id="mthRaiseConditionObject" revisionflag="added"><title>&added53;RaiseConditionObject</title>
+<indexterm><primary>RaiseConditionObject</primary></indexterm>
+<indexterm><primary>Thread context methods</primary>
+<secondary>RaiseConditionObject</secondary></indexterm>
+<indexterm><primary>Call context methods</primary>
+<secondary>RaiseConditionObject</secondary></indexterm>
+<indexterm><primary>Method context methods</primary>
+<secondary>RaiseConditionObject</secondary></indexterm>
+<indexterm><primary>Exit context methods</primary>
+<secondary>RaiseConditionObject</secondary></indexterm>
+<!-- RaiseConditionObject --><para>&contexts_thread_method_call_exit; &context_since_53;.</para>
+<programlisting language="C++">
+<![CDATA[
+RexxDirectoryObject condition;
+
+// Method Syntax Form(s)
+
+context->RaiseConditionObject(condition);
+]]>
+</programlisting>
+<para>Raise the condition described by a condition object, with all the
+information it holds: its RC, DESCRIPTION, ADDITIONAL, RESULT, and any other
+entries. A condition object is the Directory that
+<xref linkend="mthGetConditionInfo" xrefstyle="select:title"/> returns, or the
+one that <code>Condition('O')</code> returns in Rexx code. Typically, native
+code that calls Rexx code (with
+<xref linkend="mthCallRoutine" xrefstyle="select:title"/> or
+<xref linkend="mthSendMessage" xrefstyle="select:title"/>, for example) and
+finds a pending condition afterwards uses RaiseConditionObject to raise that
+same condition in its own caller, after
+<xref linkend="mthClearCondition" xrefstyle="select:title"/>.
+</para>
+<para>A copy of the condition object is raised; the object passed is not
+changed. As with <xref linkend="mthRaiseException" xrefstyle="select:title"/>
+and <xref linkend="mthRaiseCondition" xrefstyle="select:title"/>, the raised
+condition is held in a pending state until the method, routine, or exit
+returns to the Rexx runtime.
+</para>
+<itemizedlist>
+<listitem><para>A SYNTAX condition is raised as a syntax error. Its CODE must
+be a valid error number (<code>nn.nnn</code>), and its ADDITIONAL, if present,
+must be an Array; its RC, ERRORTEXT, and MESSAGE are set again from CODE and
+ADDITIONAL, and its DESCRIPTION is kept.
+</para></listitem>
+<listitem><para>Any other condition is raised as
+<xref linkend="mthRaiseCondition" xrefstyle="select:title"/> raises it:
+<code>::OPTIONS</code> settings that turn the condition into a syntax error
+apply, an untrapped HALT or NOMETHOD condition raises a syntax error, and the
+condition's RESULT is the routine or method result if the condition is not
+trapped by the caller.
+</para></listitem>
+</itemizedlist>
+<para>A condition object that lacks the location information (TRACEBACK and
+STACKFRAMES) gets that of the current context. The thread interface version
+of an interpreter that has this API is
+<code>THREAD_INTERFACE_VERSION_5_3_0</code> or higher: check the
+<emphasis role="italic">interfaceVersion</emphasis> field of the
+RexxThreadInterface before calling it.
+</para>
+<para><emphasis role="bold">Arguments</emphasis></para>
+<informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
+    <row><entry><emphasis role="italic">condition</emphasis></entry>
+    <entry><para>The condition object, a Directory with at least a CONDITION
+    entry (and a CODE entry for a SYNTAX condition). Error 93.900 is raised if
+    it is not a valid condition object.</para></entry>
+    </row>
+</tbody></tgroup></informaltable>
+<para><emphasis role="bold">Returns</emphasis></para>
+<para>Void.</para>
 </section>
 
 <section id="mthRaiseException"><title>RaiseException/0/1/2</title>
