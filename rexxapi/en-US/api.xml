@@ -4045,6 +4045,16 @@ will return a NULLOBJECT result.  The
 <xref linkend="mthCheckCondition" xrefstyle="select:title"/>
 can be used to check if any errors occurred during the call.
 </para>
+<para>A routine called with CallRoutine has no caller's context, as a method
+has none. For a native routine called this way, the caller's variables do not
+exist: <xref linkend="mthGetContextVariable" xrefstyle="select:title"/> and
+<xref linkend="mthGetContextVariableReference" xrefstyle="select:title"/>
+return NULLOBJECT, <xref linkend="mthResolveStemVariable" xrefstyle="select:title"/>
+returns NULLOBJECT for a stem name, <xref linkend="mthSetContextVariable" xrefstyle="select:title"/> and
+<xref linkend="mthDropContextVariable" xrefstyle="select:title"/> do nothing,
+<xref linkend="mthGetAllContextVariables" xrefstyle="select:title"/> returns an
+empty Directory, and RexxVariablePool returns RXSHV_NOAVL.
+</para>
 </section>
 
 <section id="mthCheckCondition"><title>CheckCondition</title>
