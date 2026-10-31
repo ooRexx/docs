@@ -8399,8 +8399,10 @@ it needs an error number: use
     <row><entry><emphasis role="italic">add</emphasis></entry>
     <entry><para>An optional object containing additional condition information.</para></entry> </row>
     <row><entry><emphasis role="italic">obj</emphasis></entry>
-    <entry><para>An Object that will be returned as a routine or
-    method result if the raised condition is not trapped by the caller.</para></entry>
+    <entry><para>An optional Object that will be returned as a routine or
+    method result if the raised condition is not trapped by the caller, in
+    place of the value the routine or method returns. If it is omitted, the
+    routine or method result is the value it returns.</para></entry>
     </row>
 </tbody></tgroup></informaltable>
 <para><emphasis role="bold">Returns</emphasis></para>
