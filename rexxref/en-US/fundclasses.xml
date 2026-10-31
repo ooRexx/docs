@@ -3126,13 +3126,7 @@ say points[3]                 /* Says: "E"  Points is still an array */
 
 <para>Returns an object of the <emphasis role="italic">classid</emphasis>
 class, or &nil; if the request cannot be satisfied.</para>
-<para>This method first compares the identity of the object's class (see
-the <xref linkend="mthClassId" xrefstyle="select:title"/>
-method of the Class class) to
-<emphasis role="italic">classid</emphasis>. If they are the same, the
-receiver object is returned as the result.
-Otherwise, <methodname>request</methodname>
-tries to obtain and return an object satisfying
+<para>This method tries to obtain and return an object satisfying
 <emphasis role="italic">classid</emphasis> by sending the receiver object the
 conversion message <computeroutput>make</computeroutput> with
 the string <emphasis role="italic">classid</emphasis> appended (converted to
@@ -3140,8 +3134,18 @@ uppercase). For example,
 a <computeroutput>request("string")</computeroutput> message causes a
 <methodname>makeString</methodname> message to be sent.
 If the object does not have the required conversion method,
-<methodname>request</methodname> returns
-&nil;.</para>
+<methodname>request</methodname> compares the identity of the object's class (see
+the <xref linkend="mthClassId" xrefstyle="select:title"/>
+method of the Class class) to
+<emphasis role="italic">classid</emphasis>. If they are the same, the
+receiver object is returned as the result; otherwise,
+<methodname>request</methodname> returns &nil;.</para>
+<para>The conversion method is used even when the identity of the
+object's class is the same as <emphasis role="italic">classid</emphasis>,
+because it may do more than return the receiver object. For example,
+<computeroutput>request("array")</computeroutput> sent to an array returns
+the result of its <xref linkend="mthArrayMakeArray" xrefstyle="select:title"/>
+method, a new non-sparse array.</para>
 <para>The conversion methods cause objects to produce different representations
 of themselves. The presence or absence of a conversion method defines an object's
 capability to produce the corresponding representations. For example, lists
