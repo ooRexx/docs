@@ -1932,6 +1932,10 @@ the Array.</para>
 position <emphasis role="italic">index</emphasis> to have their indexes
 shifted by the Array object.
 The index values for any items in the Array are incremented by the insertion.
+</para>
+<para>
+The <methodname>insert</methodname> method is only valid with &singledimarray;s.
+The <emphasis role="italic">index</emphasis> argument may also be specified as an array of a single index.
 <indexterm><primary>examples</primary>
 <secondary>insert method</secondary>
 <tertiary>of Array class</tertiary></indexterm>
