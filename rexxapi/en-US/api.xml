@@ -1017,6 +1017,27 @@ Note that on Windows, it is necessary to explicitly export the
 RexxPackageEntry() function when the library is linked.  This is the
 only name you are required to export.  Calls are made to the library
 routines and methods using addresses stored in the RexxPackageEntry table.</para>
+<para>A library can also be linked into a program instead of being loaded as
+a shared library, for instance into an application that creates its own
+interpreter instance.  The program then registers the library's package entry
+table itself, with the REGISTER_LIBRARY option
+(<xref linkend="instanceoptions" />) or the RegisterLibrary() method
+(<xref linkend="mthRegisterLibrary" />), and the library's RexxGetPackage()
+function is not used; if several libraries are linked into the same program,
+their RexxGetPackage() functions clash.  Compiling the library with the macro
+OOREXX_EMBEDDED_PACKAGE defined makes OOREXX_GET_PACKAGE() generate nothing.</para>
+<programlisting language="C++">
+// the library, compiled with -DOOREXX_EMBEDDED_PACKAGE
+OOREXX_GET_PACKAGE(rxmath);      // defines nothing
+
+// the program that links it in
+extern RexxPackageEntry rxmath_package_entry;
+RexxLibraryPackage math = { "rxmath", &amp;rxmath_package_entry };
+RexxOption options[2];
+options[0].optionName = REGISTER_LIBRARY;
+options[0].option = (void *)&amp;math;
+options[1].optionName = NULL;
+</programlisting>
 <para>The RexxPackageEntry structure contains information about the
 package and descriptors of any methods and/or routines defined within
 the package.  The structure looks like this:</para>
