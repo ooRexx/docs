@@ -68,8 +68,12 @@ decimal extension to the error number, for example,
 <computeroutput>911</computeroutput> in <computeroutput>19.911</computeroutput>.
 When an error subcode is available, additional information that
 further defines the source of the error is given. The ERRORTEXT built-in function
-cannot retrieve the secondary message, but it is available from the condition
-object created when SIGNAL ON SYNTAX traps an error.
+retrieves the secondary message for an error code such as
+<computeroutput>19.911</computeroutput>, with the places for that information
+shown as <computeroutput>&amp;1</computeroutput>,
+<computeroutput>&amp;2</computeroutput>, and so on; the message with the
+information filled in is available from the condition object created when
+SIGNAL ON SYNTAX traps an error.
 </para>
 <para>Note that some of below listed error messages may not actually be used by the
 interpreter, but are being retained for compatibility with existing Rexx code or libraries.

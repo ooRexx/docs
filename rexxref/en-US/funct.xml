@@ -2583,12 +2583,26 @@ n = ENDLOCAL()                   /* restores the initial environment */
 </para>
 <para>Returns the Rexx error message associated with error number
 <emphasis role="italic">n</emphasis>.
-<emphasis role="italic">n</emphasis> must be in the range
-<computeroutput>0</computeroutput>-<computeroutput>99</computeroutput>.
+<emphasis role="italic">n</emphasis> must be a whole number in the range
+<computeroutput>0</computeroutput>-<computeroutput>99</computeroutput>, or an
+error code <computeroutput>nn.nnn</computeroutput>, an error number and a
+subcode in the range <computeroutput>0</computeroutput>-<computeroutput>999</computeroutput>
+separated by a period, as RAISE SYNTAX and the CODE entry of a condition object
+use them. For an error code, ERRORTEXT returns the secondary message: the places
+where the interpreter inserts information when it raises the error are shown as
+<computeroutput>&amp;1</computeroutput>, <computeroutput>&amp;2</computeroutput>,
+and so on, as they appear in the message, not necessarily in order.
 It returns the null string if <emphasis role="italic">n</emphasis>
 is in the allowed range but is not a defined Rexx error
-number. See <xref linkend="errnum" /> for a
+number or subcode. See <xref linkend="errnum" /> for a
 complete description of error numbers and messages.
+</para>
+<para>The subcode is read as written, not as a number:
+<computeroutput>"40.1"</computeroutput> is subcode 1, and
+<computeroutput>"40.10"</computeroutput> is subcode 10. Pass the error code as
+a string, as it is written or as CODE gives it: a computed value is a number,
+and may lose its trailing zeros. A whole number, such as
+<computeroutput>40.0</computeroutput>, is an error number.
 <indexterm><primary>ERRORTEXT function</primary>
 <secondary>example</secondary></indexterm>
 <indexterm><primary>examples</primary>
@@ -2597,8 +2611,10 @@ complete description of error numbers and messages.
 <para>
 <example id="ex.bif-errortext">
 <title>Builtin function ERRORTEXT</title>
-<programlisting language="rexx">ERRORTEXT(16)    -->    "Label not found."
-ERRORTEXT(60)    -->    ""
+<programlisting language="rexx">ERRORTEXT(16)          -->    "Label not found."
+ERRORTEXT(60)          -->    ""
+ERRORTEXT("3.1")       -->    'Failure during initialization: File "&amp;1" is unreadable.'
+ERRORTEXT("98.914")    -->    'Unable to convert object "&amp;1" to a string value.'
 </programlisting>
 </example>
 </para>
