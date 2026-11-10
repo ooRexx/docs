@@ -1781,7 +1781,8 @@ than the current setting of NUMERIC DIGITS.</para>
 <para>If you omit <emphasis role="italic">n</emphasis>,
 <emphasis role="italic">wholenumber</emphasis> must be a positive whole number
 or zero, and the result length is as needed. Therefore, the returned result
-has no leading "00"x characters.
+has no leading "00"x characters, except for a <emphasis role="italic">wholenumber</emphasis>
+of zero, which returns a single "00"x.
 <indexterm><primary>D2C function</primary>
 <secondary>example</secondary></indexterm>
 <indexterm><primary>examples</primary>

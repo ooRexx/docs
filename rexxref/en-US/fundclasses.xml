@@ -7442,27 +7442,30 @@ Say "J0KKK0"~CountStr("KK")       -->    1
 <para>Returns a string, in character format, that is the ASCII representation
 of the receiving string, a decimal number. If you specify
 <emphasis role="italic">n</emphasis>, it is
-the length of the final result in characters; leading blanks are added to
-the returned string. The <emphasis role="italic">n</emphasis> must be a
+the length of the final result in characters;
+leading "00"x (for a positive receiving string) or "FF"x (for a negative
+receiving string) characters are added to the result string as necessary.
+The <emphasis role="italic">n</emphasis> must be a
 positive whole number or zero.</para>
 <para>The receiving string must not have more digits than the current setting
 of NUMERIC DIGITS.</para>
 <para>If you omit <emphasis role="italic">n</emphasis>, the receiving string
 must be a positive whole number
 or zero, and the result length is as needed. Therefore, the returned result
-has no leading "00"x characters.</para>
+has no leading "00"x characters, except for a receiving string of zero,
+which returns a single "00"x.</para>
 <indexterm><primary>examples</primary>
 <secondary>d2c method</secondary></indexterm>
 <example id="ex.string-d2c">
 <title>String class &mdash; d2c method</title>
 <programlisting language="rexx">"65"~d2c       -->   "A"      /* "41"x is an ASCII "A"    */
 "65"~d2c(1)    -->   "A"
-"65"~d2c(2)    -->   " A"
-"65"~d2c(5)    -->   "    A"
+"65"~d2c(2)    -->   " A"     /* the leading character is a "00"x  */
+"65"~d2c(5)    -->   "    A"  /* the leading characters are "00"x  */
 "109"~d2c      -->   "m"      /* "6D"x  is an ASCII "m"   */
 "-109"~d2c(1)  -->   "&ocirc;"      /* "93"x  is an ASCII "&ocirc;"   */
-"76"~d2c(2)    -->   " L"     /* "4C"x  is an ASCII " L"  */
-"-180"~d2c(2)  -->   " L"
+"76"~d2c(2)    -->   " L"     /* "4C"x  is an ASCII "L"   */
+"-180"~d2c(2)  -->   " L"     /* the leading character is a "FF"x  */
 </programlisting>
 </example>
 </section>
