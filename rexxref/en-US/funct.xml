@@ -2217,8 +2217,12 @@ the date corresponding to <emphasis role="italic">string</emphasis>
 in the format <emphasis role="italic">option</emphasis>. The
 <emphasis role="italic">string</emphasis> must be supplied
 in the format <emphasis role="italic">option2</emphasis>. The
-<emphasis role="italic">option2</emphasis> format must specify day,
-month, and year (that is, not "D", "L", "M", or "W").
+<emphasis role="italic">option2</emphasis> format must be one that
+identifies a date (that is, not "L", "M", or "W").
+If <emphasis role="italic">option2</emphasis> is "D",
+<emphasis role="italic">string</emphasis> is the number of a day of the
+current year: a whole number from 1 to 365, or to 366 if the current year
+is a leap year.
 The default for <emphasis role="italic">option2</emphasis> is "N", so you need
 to specify <emphasis role="italic">option2</emphasis> if
 <emphasis role="italic">string</emphasis> is not in the Normal
@@ -2228,6 +2232,7 @@ format. Here are some examples: </para>
 <programlisting language="rexx">DATE("O", "13 Feb 1923")            -->    "23/02/13"
 DATE("O", "06/01/50", "U")          -->    "50/06/01"
 DATE("N", "63630372300000000", "f") -->    "14 May 2017"
+DATE("N", "100", "D")               -->    "10 Apr 2026"  (if the current year is 2026)
 </programlisting>
 </example>
 <para>If you specify an output separator character
