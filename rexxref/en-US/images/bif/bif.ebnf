@@ -61,7 +61,7 @@ directory ::= 'DIRECTORY(' ( newdirectory )? ')'
 
 endlocal ::= 'ENDLOCAL()'
 
-errortext ::= 'ERRORTEXT(' n ')'
+errortext ::= 'ERRORTEXT(' n ( ',' values )? ')'
 
 filespec ::= 'FILESPEC(' option ',' filespec ')'
 

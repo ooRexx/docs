@@ -2568,7 +2568,7 @@ n = ENDLOCAL()                   /* restores the initial environment */
 </section>
 
 
-<section id="bifErrortext"><title>ERRORTEXT</title>
+<section id="bifErrortext" revisionflag="changed"><title>&changed53;ERRORTEXT</title>
 <para>
 <indexterm><primary>ERRORTEXT function</primary>
 <secondary>description</secondary></indexterm>
@@ -2593,6 +2593,21 @@ use them. For an error code, ERRORTEXT returns the secondary message: the places
 where the interpreter inserts information when it raises the error are shown as
 <computeroutput>&amp;1</computeroutput>, <computeroutput>&amp;2</computeroutput>,
 and so on, as they appear in the message, not necessarily in order.
+If <emphasis role="italic">values</emphasis> is given, it must be a
+single-dimensional array, or a single string, which is taken as an array with
+one item; its items fill these places as the interpreter
+fills them when it raises the error: <computeroutput>&amp;n</computeroutput>
+is replaced by the item at index <emphasis role="italic">n</emphasis>, or by
+a null string if there is no such item. An item that is not a string is
+replaced as in the interpreter's own messages: a number or a MutableBuffer
+gives its value, and any other object its default name, such as
+<computeroutput>an Array</computeroutput> (no STRING method is run). Only as
+many places as the size of the array are replaced, counting from the start of
+the message; any others are left as they are. So,
+for the condition object <computeroutput>c</computeroutput> of a SYNTAX
+condition, <computeroutput>ERRORTEXT(c~code, c~additional)</computeroutput>
+is its MESSAGE entry. A message without such places, such as
+the one for an error number, is returned unchanged.
 It returns the null string if <emphasis role="italic">n</emphasis>
 is in the allowed range but is not a defined Rexx error
 number or subcode. See <xref linkend="errnum" /> for a
@@ -2616,6 +2631,9 @@ and may lose its trailing zeros. A whole number, such as
 ERRORTEXT(60)          -->    ""
 ERRORTEXT("3.1")       -->    'Failure during initialization: File "&amp;1" is unreadable.'
 ERRORTEXT("98.914")    -->    'Unable to convert object "&amp;1" to a string value.'
+ERRORTEXT("98.914", "x")    -->    'Unable to convert object "x" to a string value.'
+ERRORTEXT("97.4", .array~of("o", "C"))
+  -->  'Constant "C" of object "o" has not been initialized.'
 </programlisting>
 </example>
 </para>

@@ -71,8 +71,9 @@ further defines the source of the error is given. The ERRORTEXT built-in functio
 retrieves the secondary message for an error code such as
 <computeroutput>19.911</computeroutput>, with the places for that information
 shown as <computeroutput>&amp;1</computeroutput>,
-<computeroutput>&amp;2</computeroutput>, and so on; the message with the
-information filled in is available from the condition object created when
+<computeroutput>&amp;2</computeroutput>, and so on, or filled in with the
+values given in its second argument; the message with the
+information filled in is also available from the condition object created when
 SIGNAL ON SYNTAX traps an error.
 </para>
 <para>Note that some of below listed error messages may not actually be used by the
