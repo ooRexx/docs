@@ -1554,13 +1554,14 @@ say "processing continues"
 <imagedata fileref="images/classes/message_reply.svg" scale="55"/>
 </imageobject></mediaobject>
 </para>
-<para>Returns and sends a copy of the message to start processing, while
-the sender also continues processing.
+<para>Sends a copy of the message to start processing, while
+the sender also continues processing, and returns that copy, a new Message
+object.
 </para>
-<para>As this method, other than the similar method
+<para>Unlike the similar method
 <xref linkend="mthMessageStart" xrefstyle="select:title"/>,
-starts a copy of the message, it can be called multiple times with the
-same receiving message.
+this method starts a copy of the message, so it can be called multiple
+times with the same receiving message. Each call returns a new copy.
 </para>
 <para>If <emphasis role="italic">target</emphasis> is specified,
 the message is sent to <emphasis role="italic">target</emphasis>
@@ -1577,12 +1578,53 @@ Otherwise the message is sent with any arguments the message object provides.
 <para>This method returns as soon as possible and does not wait until
 message processing is complete.
 </para>
+<para>It is the returned copy that runs, not the receiving message object.
+When message processing is complete, the copy retains any result and holds it
+until requested via its
+<xref linkend="mthMessageResult" xrefstyle="select:title"/> method.
+Use the copy as well to wait for completion
+(<xref linkend="mthMessageWait" xrefstyle="select:title"/>),
+to query its state
+(<xref linkend="mthMessageCompleted" xrefstyle="select:title"/>,
+<xref linkend="mthMessageHasResult" xrefstyle="select:title"/>,
+<xref linkend="mthMessageHasError" xrefstyle="select:title"/>,
+<xref linkend="mthMessageErrorCondition" xrefstyle="select:title"/>),
+or to stop it
+(<xref linkend="mthMessageHalt" xrefstyle="select:title"/>).
+The receiving message object does not get the result:
+its <methodname>completed</methodname> method keeps returning
+&false;, and its
+<methodname>result</methodname> and <methodname>wait</methodname> methods
+do not return until the receiving message object itself is run.
+</para>
 <para>The <xref linkend="mthMessageNotify" xrefstyle="select:title"/>
 method can be used to request notification that message processing is complete.
-When message processing is complete, the message object retains any
-result and holds it until requested via the
-<xref linkend="mthMessageResult" xrefstyle="select:title"/> method.
+The copy inherits the notifications requested for the receiving message
+object before this method is called; the notification target is sent the
+<methodname>messageComplete</methodname> message with the copy as its argument.
 </para>
+<para><example id="ex.message-reply">
+<title>Message class &mdash; reply method
+<indexterm><primary>examples</primary><secondary>reply method</secondary></indexterm>
+</title>
+<programlisting language="rexx">msg = .Message~new(.Calc~new, "square")
+
+/* each reply starts a new copy of msg and returns that copy                  */
+copy3 = msg~reply(, 3)
+copy4 = msg~reply(, 4)
+
+/* the results are in the copies ...                                          */
+say copy3~result copy4~result          -- 9 16
+
+/* ... and the receiving message object itself has not been run               */
+say msg~completed                      -- 0
+
+::class Calc
+::method square
+  use arg n
+  return n * n
+</programlisting>
+</example></para>
 <para>See also
 <itemizedlist spacing="compact">
   <listitem><para>method <xref linkend="mthMessageReplyWith" xrefstyle="select:title"/>,</para></listitem>
@@ -1603,13 +1645,14 @@ result and holds it until requested via the
 <imagedata fileref="images/classes/message_replywith.svg" scale="55"/>
 </imageobject></mediaobject>
 </para>
-<para>Returns and sends a copy of the message with the specified <emphasis role="italic">arguments</emphasis>
-to start processing, while the sender also continues processing.
+<para>Sends a copy of the message with the specified <emphasis role="italic">arguments</emphasis>
+to start processing, while the sender also continues processing, and returns
+that copy, a new Message object.
 </para>
-<para>As this method, other than the similar method
+<para>Unlike the similar method
 <xref linkend="mthMessageStartWith" xrefstyle="select:title"/>,
-starts a copy of the message, it can be called multiple times with the
-same receiving message.
+this method starts a copy of the message, so it can be called multiple
+times with the same receiving message. Each call returns a new copy.
 </para>
 <para>If <emphasis role="italic">target</emphasis> is specified,
 the message is sent to <emphasis role="italic">target</emphasis>
@@ -1624,11 +1667,33 @@ are changed to use these new <emphasis role="italic">arguments</emphasis>.
 <para>This method returns as soon as possible and does not wait until
 message processing is complete.
 </para>
+<para>It is the returned copy that runs, not the receiving message object.
+When message processing is complete, the copy retains any result and holds it
+until requested via its
+<xref linkend="mthMessageResult" xrefstyle="select:title"/> method.
+Use the copy as well to wait for completion
+(<xref linkend="mthMessageWait" xrefstyle="select:title"/>),
+to query its state
+(<xref linkend="mthMessageCompleted" xrefstyle="select:title"/>,
+<xref linkend="mthMessageHasResult" xrefstyle="select:title"/>,
+<xref linkend="mthMessageHasError" xrefstyle="select:title"/>,
+<xref linkend="mthMessageErrorCondition" xrefstyle="select:title"/>),
+or to stop it
+(<xref linkend="mthMessageHalt" xrefstyle="select:title"/>).
+The receiving message object does not get the result:
+its <methodname>completed</methodname> method keeps returning
+&false;, and its
+<methodname>result</methodname> and <methodname>wait</methodname> methods
+do not return until the receiving message object itself is run.
+</para>
 <para>The <xref linkend="mthMessageNotify" xrefstyle="select:title"/>
 method can be used to request notification that message processing is complete.
-When message processing is complete, the message object retains any
-result and holds it until requested via the
-<xref linkend="mthMessageResult" xrefstyle="select:title"/> method.
+The copy inherits the notifications requested for the receiving message
+object before this method is called; the notification target is sent the
+<methodname>messageComplete</methodname> message with the copy as its argument.
+</para>
+<para>For an example see
+<xref linkend="ex.message-reply" xrefstyle="template:reply method example"/>.
 </para>
 <para>See also
 <itemizedlist spacing="compact">
@@ -1659,6 +1724,11 @@ If message processing is not yet complete, this method waits until it completes.
 If the message <methodname>send</methodname> or
 <methodname>start</methodname> raises an error condition, this method
 also raises an error condition.</para>
+<para>If the message was run with
+<xref linkend="mthMessageReply" xrefstyle="select:title"/> or
+<xref linkend="mthMessageReplyWith" xrefstyle="select:title"/>,
+the result is in the copy of the message that those methods return,
+not in the message object they were sent to.</para>
 <para>For an example see
 <xref linkend="ex.message-halt" xrefstyle="template:halt method example"/>.
 </para>
