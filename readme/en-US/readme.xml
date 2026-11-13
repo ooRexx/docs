@@ -115,7 +115,7 @@ dpkg -P ooRexx
 </para>
 <para>
   Starting with ooRexx 5.0.0, <computeroutput>rxapi</computeroutput> no longer is a system-wide
-  daemon process, but a process specific for each user user and addressing mode.
+  daemon process, but a process specific for each user and addressing mode.
   Both 32-bit and 64-bit versions of <computeroutput>rxapi</computeroutput> can run concurrently.
   The interpreter and <computeroutput>rxapi</computeroutput> communicate through the Unix socket
   interface or Windows named pipes.
