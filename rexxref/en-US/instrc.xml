@@ -4002,6 +4002,13 @@ The number of arguments must match the number of
 <emphasis role="italic">name</emphasis>s, otherwise an error is raised.  An argument
 is considered optional if <emphasis role="italic">expr</emphasis> has been
 specified for the argument.</para>
+<para>A position can be left empty, as in <literal>use arg , b</literal>, to skip the
+corresponding argument.
+With <option>STRICT</option>, a skipped position counts as a required argument when the
+number of arguments is checked: <literal>use strict arg a, , c=1</literal> needs at least
+two arguments.
+The argument in a skipped position can still be omitted when a later one is specified,
+as in <literal>fred(1, , 3)</literal>.</para>
 <para>An ellipsis (<literal>...</literal>) can be specified after the last
 variable in a USE STRICT ARG statement to indicate that more arguments may follow.
 This allows defining a minimum number of arguments that must be supplied or for which
