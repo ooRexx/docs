@@ -1699,6 +1699,28 @@ represents i.e. the name of the file.
 object for the stream containing
 the remaining stream lines and linenumber positions for the stream.
 </para>
+<para>The supplier starts at the current read position of the stream (line 1
+if the stream is not open yet; the supplier then opens it, and closes it again
+when there are no more lines). It reads that line when it is created, and each
+<methodname>next</methodname> reads the following one, so the read position of
+the stream moves as the supplier advances. A second supplier created for the
+same stream therefore starts where the first one has left the read position:
+right after the first supplier is created, that is line 2. For a persistent
+stream, each supplier then reads by line number and is not affected by the
+others; to start a supplier at the first line again, set the read position
+first, for example with <computeroutput>mystream~linein(1, 0)</computeroutput>.
+For a transient stream, all suppliers read from the same sequence of lines.
+</para>
+<indexterm><primary>examples</primary>
+<secondary>supplier method</secondary></indexterm>
+<example>
+<title>Stream supplier &mdash; two suppliers for the same stream</title>
+<programlisting language="rexx">s1 = mystream~supplier     -- starts at line 1, and reads it
+s2 = mystream~supplier     -- starts at line 2
+mystream~linein(1, 0)      -- read position back to line 1, nothing read
+s3 = mystream~supplier     -- starts at line 1
+</programlisting>
+</example>
 </section>
 
 <section id="mthStreamUninit"><title>uninit</title>
