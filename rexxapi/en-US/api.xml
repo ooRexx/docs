@@ -1013,10 +1013,13 @@ OOREXX_GET_PACKAGE(package);
 <para>Where <emphasis role="italic">package</emphasis> is the name
 of the RexxPackageEntry table for this library.  The package
 entry table is a descriptor contained within the library.
-Note that on Windows, it is necessary to explicitly export the
-RexxPackageEntry() function when the library is linked.  This is the
-only name you are required to export.  Calls are made to the library
-routines and methods using addresses stored in the RexxPackageEntry table.</para>
+Note that on Windows, the library must export the RexxGetPackage()
+function, which is the entry point the interpreter looks for when it
+loads the library.  The OOREXX_GET_PACKAGE() macro defines this function
+already exported, so nothing else is needed when the library is linked.
+This is the only name you are required to export.  Calls are made to
+the library routines and methods using addresses stored in the
+RexxPackageEntry table.</para>
 <para>A library can also be linked into a program instead of being loaded as
 a shared library, for instance into an application that creates its own
 interpreter instance.  The program then registers the library's package entry
