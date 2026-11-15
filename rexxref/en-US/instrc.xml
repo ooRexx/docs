@@ -83,7 +83,7 @@ its keyword is the first token in a clause,
 the second token does not start with
 an equal (=) character (implying an assignment) or a colon (implying a label),
 and the whole instruction does not have the form of a message instruction.
-The keywords ELSE, END, OTHERWISE, THEN, and WHEN are treated in
+The keywords CATCH, ELSE, END, OTHERWISE, THEN, and WHEN are treated in
 the same way. Note that any clause that starts with a keyword defined by Rexx
 cannot be a command. Therefore, </para>
 <programlisting language="rexx">
@@ -92,7 +92,7 @@ arg(fred) rest
 <para>is an ARG keyword
 instruction, not a command that starts with a call to the ARG built-in function.
 A syntax error results if the keywords are not in their correct positions
-in a DO, IF, or SELECT instruction. The keyword THEN is also recognized in
+in a DO, IF, LOOP, or SELECT instruction. The keyword THEN is also recognized in
 the body of an IF or WHEN clause.  In other contexts, keywords are not reserved
 and can be used as labels or as the names of variables (though this is generally
 not recommended).</para>
@@ -658,6 +658,11 @@ The <emphasis role="italic">trapname</emphasis> is a symbol or string
 taken as a constant.
 All information on condition traps is contained in
 <xref linkend="condtra" />.</para>
+<para revisionflag="added">&added53;While a DO, LOOP, or SELECT instruction
+with a CATCH clause for a condition runs, the CATCH clause takes precedence over
+a CALL ON trap for that condition, whether the trap was set before the
+instruction or inside it (unless an internal routine called from the
+instruction sets a trap of its own). See <xref linkend="catchcond.traps" />.</para>
 <para>To call a routine, specify <emphasis role="italic">routinename</emphasis>,
 which must be a literal string or a symbol that is taken as a constant.
 When it is a symbol, it can be optionally preceeded by a
@@ -904,7 +909,8 @@ available to the caller.</para></listitem>
 </itemizedlist>
 </section>
 
-<section id="keyDo" revisionflag="changed"><title>&changed50;DO</title>
+<section id="keyDo" revisionflag="changed"><title>&changed53;DO</title>
+<indexterm><primary>CATCH subkeyword</primary><secondary>in a DO instruction</secondary></indexterm>
 <indexterm><primary>DO instruction</primary>
 <secondary>description</secondary></indexterm>
 <indexterm><primary>flow of control</primary>
@@ -931,6 +937,9 @@ available to the caller.</para></listitem>
 </imageobject></mediaobject>
 <mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_instruction.svg" scale="55" />
+</imageobject></mediaobject>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
 </imageobject></mediaobject>
 <mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_end.svg" scale="55" />
@@ -969,6 +978,14 @@ range of values.</para>
 <para>LOOP groups instructions and processes them repetitively.
 LOOP behaves identically to DO, except for the simple LOOP ... END
 case, which is equivalent to DO FOREVER ... END.</para>
+<para revisionflag="added">&added53;A DO or LOOP instruction can end with
+one or more CATCH clauses, placed after its instructions and before END. If a
+condition that one of them names is raised while the instruction runs, the
+instruction ends at once, the instructions that follow that CATCH clause are
+processed, and execution continues after the END. A loop ends with its CATCH
+clause: it is not iterated again. CATCH clauses and
+<emphasis role="italic">catch_condition</emphasis> are described in
+<xref linkend="catchcond" />.</para>
 
 <para><emphasis role="bold">Notes:</emphasis></para>
 <orderedlist>
@@ -1849,6 +1866,11 @@ to continue with an inactive loop.</para></listitem>
 <secondary>active</secondary></indexterm>
 If more than one active loop uses the same name, ITERATE selects
 the innermost loop.</para></listitem>
+<listitem revisionflag="added"><para>&added53;When the instructions of a CATCH
+clause run, its loop has already ended. An ITERATE in a CATCH clause that
+refers to the loop that owns the clause, by name or because it is the innermost
+loop, is an error (28.7). An ITERATE that refers to an enclosing loop works on
+that loop. See <xref linkend="catchcond" />.</para></listitem>
 </orderedlist>
 </section>
 
@@ -1927,10 +1949,18 @@ returned or the INTERPRET instruction has completed. LEAVE cannot be used to
 end an inactive block.</para></listitem>
 <listitem><para>If more than one active block uses the same control variable,
 LEAVE selects the innermost block.</para></listitem>
+<listitem revisionflag="added"><para>&added53;When the instructions of a CATCH
+clause run, its block has already ended. A LEAVE in a CATCH clause that refers
+to the block that owns the clause, by name or because it is the innermost loop,
+is an error (28.6). A LEAVE that refers to an enclosing loop or block works on
+it. In a CATCH clause of a simple DO group, an unnamed LEAVE refers to the
+enclosing loop, as it does in the body of the group. See
+<xref linkend="catchcond" />.</para></listitem>
 </orderedlist>
 </section>
 
-<section id="keyLoop"><title>LOOP</title>
+<section id="keyLoop" revisionflag="changed"><title>&changed53;LOOP</title>
+<indexterm><primary>CATCH subkeyword</primary><secondary>in a LOOP instruction</secondary></indexterm>
 <indexterm><primary>LOOP instruction</primary>
 <secondary>description</secondary></indexterm>
 <indexterm><primary>flow of control</primary>
@@ -1957,6 +1987,9 @@ LEAVE selects the innermost block.</para></listitem>
 </imageobject></mediaobject>
 <mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_instruction.svg" scale="55" />
+</imageobject></mediaobject>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
 </imageobject></mediaobject>
 <mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_end.svg" scale="55" />
@@ -1989,6 +2022,8 @@ LEAVE selects the innermost block.</para></listitem>
 <para>LOOP behaves identically to DO, except for the simple LOOP ... END
 case, which is equivalent to DO FOREVER ... END.</para>
 <para>For details refer to <xref linkend="keyDo" />.</para>
+<para revisionflag="added">&added53;A LOOP instruction can end with CATCH
+clauses, as a DO instruction can (see <xref linkend="catchcond" />).</para>
 </section>
 
 <section id="keyNop"><title>NOP</title>
@@ -2939,6 +2974,12 @@ syntax:
 </programlisting>
 </example>
 </para>
+<para revisionflag="added">&added53;Because RAISE returns or exits before it
+raises the condition in the caller, a CATCH clause of a block does not catch a
+condition that RAISE raises in the code of the block itself; a CATCH clause of
+a block around the call, in the caller, does. RAISE SYNTAX is the exception:
+the error is raised where RAISE runs, and the block around it catches it. See
+<xref linkend="catchcond.scope" />.</para>
 </section>
 
 <section id="keyReply"><title>REPLY</title>
@@ -3146,7 +3187,8 @@ the output data remains a single logical line.</para></listitem>
 </orderedlist>
 </section>
 
-<section id="keySelect" revisionflag="changed"><title>&changed50;SELECT</title>
+<section id="keySelect" revisionflag="changed"><title>&changed53;SELECT</title>
+<indexterm><primary>CATCH subkeyword</primary><secondary>in a SELECT instruction</secondary></indexterm>
 <para>
 <indexterm><primary>SELECT instruction</primary>
 <secondary>description</secondary></indexterm>
@@ -3182,6 +3224,9 @@ the output data remains a single logical line.</para></listitem>
 <imagedata fileref="images/keywords/select3.svg" scale="55" />
 </imageobject>
 </mediaobject>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
+</imageobject></mediaobject>
 <mediaobject>
 <imageobject>
 <imagedata fileref="images/keywords/select4.svg" scale="55" />
@@ -3241,6 +3286,16 @@ control is passed to the instructions, if any, after OTHERWISE.
 In this situation, the absence of an OTHERWISE produces an error, however,
 you can omit the instruction list that follows OTHERWISE.
 </para>
+<para revisionflag="added">&added53;A SELECT instruction can end with one or
+more CATCH clauses, placed after the last WHEN clause, or after OTHERWISE and
+its instructions, and before END. If a condition that one of them names is
+raised while the instruction runs (in the
+<emphasis role="italic">case_expression</emphasis>, in a WHEN expression,
+in the instruction that follows a THEN, or in the instructions that follow
+OTHERWISE), the instruction ends at once, the instructions that follow that
+CATCH clause are processed, and execution continues after the END. The error
+raised when no WHEN is true and there is no OTHERWISE can be caught as well.
+See <xref linkend="catchcond" />.</para>
 
 <para>
 <example>
@@ -3394,6 +3449,11 @@ certain conditions (if you specify ON or OFF).</para>
 trap. OFF turns off the specified condition trap. ON turns on the specified
 condition trap. All information on condition traps is contained in
 <xref linkend="condtra" />.</para>
+<para revisionflag="added">&added53;While a DO, LOOP, or SELECT instruction
+with a CATCH clause for a condition runs, the CATCH clause takes precedence over
+a SIGNAL ON trap for that condition, whether the trap was set before the
+instruction or inside it (unless an internal routine called from the
+instruction sets a trap of its own). See <xref linkend="catchcond.traps" />.</para>
 <para>To change the flow of control, a label
 name is derived from <emphasis role="italic">labelname</emphasis> or taken
 from the character string result of evaluating the
@@ -3411,7 +3471,7 @@ You can omit the subkeyword VALUE if
 a symbol or literal string, that is, if it starts with a special character,
 such as an operator character or parenthesis. All active pending DO, IF, SELECT,
 and INTERPRET instructions in the current routine are then ended and cannot
-be resumed. Control is then passed to the first label in the program that
+be resumed; the CATCH clauses of the blocks that end are no longer active. Control is then passed to the first label in the program that
 matches the given name, as though the search had started at the beginning
 of the program.</para>
 <para>The <emphasis role="italic">labelname</emphasis>

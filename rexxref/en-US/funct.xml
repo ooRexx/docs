@@ -1614,10 +1614,13 @@ If no SYNTAX condition has been trapped, it returns a null string.
 </para></listitem>
 </varlistentry>
 
-<varlistentry><term><option>Instruction</option></term>
-<listitem><para>returns either <computeroutput>CALL</computeroutput> or
-<computeroutput>SIGNAL</computeroutput>, the keyword for
-the instruction processed when the current condition was trapped. This is
+<varlistentry revisionflag="changed"><term><option>&changed53;Instruction</option></term>
+<listitem><para>returns <computeroutput>CALL</computeroutput>,
+<computeroutput>SIGNAL</computeroutput>, or
+<computeroutput>CATCH</computeroutput>, the keyword for
+the instruction processed when the current condition was trapped
+(<computeroutput>CATCH</computeroutput> when a CATCH clause caught it; see
+<xref linkend="catchcond" />). This is
 the default if you omit <emphasis role="italic">option</emphasis>. If no
 condition has been trapped, it returns a null string.
 </para></listitem></varlistentry>

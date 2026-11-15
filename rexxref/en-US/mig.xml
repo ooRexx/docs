@@ -67,6 +67,22 @@ platforms will need to be amended.
 </para>
 </section>
 
+<section id="changed.catch" revisionflag="added"><title>&added53;CATCH Keyword</title>
+<para>CATCH is a new keyword, treated like ELSE, END, OTHERWISE, THEN, and
+WHEN: a clause that starts with the symbol CATCH, not followed by an equal sign
+or a colon, is a CATCH clause of a DO, LOOP, or SELECT instruction (see
+<xref linkend="catchcond" />). A CATCH clause anywhere else, or one that
+is not followed by a condition name, is an error, detected when the program is
+translated.</para>
+<para>In earlier versions, such a clause was a command: for example,
+<computeroutput>catch "x"</computeroutput> sent the string
+<computeroutput>CATCHx</computeroutput> to the current environment, and
+<computeroutput>catch(x)</computeroutput> called a routine named CATCH and
+sent its result. Programs that issue commands this way need to be changed, for
+example by writing the command as a single expression
+(<computeroutput>"catch x"</computeroutput>) or with ADDRESS.</para>
+</section>
+
 </section>
 
 

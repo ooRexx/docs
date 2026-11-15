@@ -116,3 +116,10 @@ use_arg ::= 'USE' 'STRICT'? 'ARG' ( ( name ('=' expr)? )? ( ',' ( name ('=' expr
 
 use_local ::= 'USE' 'LOCAL' name*
 
+
+catch_clauses ::= ( 'CATCH' ( variable '=' )? catch_condition ( ',' catch_condition )* ';' ( instruction )* )*
+
+catch ::= 'CATCH' ( variable '=' )? catch_condition ( ',' catch_condition )* ';' ( instruction )*
+
+catch_condition ::= ( 'ANY' | ( 'ERROR' | 'FAILURE' ) code? | 'HALT' | 'LOSTDIGITS' | 'NOMETHOD' |
+                      'NOSTRING' | 'NOTREADY' | 'NOVALUE' | 'SYNTAX' code? | 'USER' usercondition )

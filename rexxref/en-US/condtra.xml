@@ -57,7 +57,10 @@
 <indexterm><primary>GOTO, unusual</primary></indexterm>
 <indexterm><primary>unusual change in flow of control</primary></indexterm>
 <para>A condition is an event or state that CALL ON or SIGNAL ON can trap. A
-condition trap can modify the flow of execution in a Rexx program. Condition
+condition trap can modify the flow of execution in a Rexx program.
+&added53;A condition can also be caught by a CATCH clause of a DO, LOOP, or
+SELECT instruction, while the instruction runs (see
+<xref linkend="catchcond" />). Condition
 traps are turned on or off using the ON or OFF subkeywords of the
 <xref linkend="keySignal" xrefstyle="select:title"/> and
 <xref linkend="keyCall" xrefstyle="select:title"/> instructions.
@@ -167,7 +170,7 @@ been raised but the trap has not yet been reset to the enabled (ON) or disabled
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> ERROR SYNTAX directive and
-ERROR is not trapped with CALL/SIGNAL ON/OFF ERROR/ANY, a SYNTAX condition is
+ERROR is neither trapped with CALL/SIGNAL ON/OFF ERROR/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 </listitem></varlistentry>
@@ -189,7 +192,7 @@ condition.
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> FAILURE SYNTAX directive and
-FAILURE is not trapped with CALL/SIGNAL ON/OFF FAILURE/ANY, a SYNTAX condition is
+FAILURE is neither trapped with CALL/SIGNAL ON/OFF FAILURE/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 </listitem></varlistentry>
@@ -230,11 +233,11 @@ in <xref linkend="errnum" />.</para></listitem>
 </term>
 <listitem><para>raised if a number used in an arithmetic operation has more digits than
 the current setting of NUMERIC DIGITS. Leading zeros are not counted in this
-comparison. You can specify the LOSTDIGITS condition only for SIGNAL ON.
+comparison. You can specify the LOSTDIGITS condition only for SIGNAL ON and in a CATCH clause.
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> LOSTDIGITS SYNTAX directive and
-LOSTDIGITS is not trapped with SIGNAL ON/OFF LOSTDIGITS/ANY, a SYNTAX condition is
+LOSTDIGITS is neither trapped with SIGNAL ON/OFF LOSTDIGITS/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 </listitem></varlistentry>
@@ -247,7 +250,7 @@ raised instead.
 </term>
 <listitem><para>raised if an object receives a message for which it has no method defined,
 and the object does not have an UNKNOWN method. You can specify the NOMETHOD
-condition only for SIGNAL ON.
+condition only for SIGNAL ON and in a CATCH clause.
 </para></listitem></varlistentry>
 
 <varlistentry><term>NOSTRING
@@ -259,11 +262,11 @@ condition only for SIGNAL ON.
 <listitem><para>raised when the language processor requires a string value from an object
 and the object does not directly provide a string value. See
 <xref linkend="reqstr" /> for
-more information. You can specify the NOSTRING condition only for SIGNAL ON.
+more information. You can specify the NOSTRING condition only for SIGNAL ON and in a CATCH clause.
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> NOSTRING SYNTAX directive and
-NOSTRING is not trapped with SIGNAL ON/OFF NOSTRING/ANY, a SYNTAX condition is
+NOSTRING is neither trapped with SIGNAL ON/OFF NOSTRING/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 </listitem></varlistentry>
@@ -281,7 +284,7 @@ delayed state.
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> NOTREADY SYNTAX directive and
-NOTREADY is not trapped with CALL/SIGNAL ON/OFF NOTREADY/ANY, a SYNTAX condition is
+NOTREADY is neither trapped with CALL/SIGNAL ON/OFF NOTREADY/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 </listitem></varlistentry>
@@ -307,7 +310,7 @@ for any uninitialized variables in tails in compound variables.
 </para>
 <para>If the package contains an
 <xref linkend="optionsd" xrefstyle="select:title"/> NOVALUE SYNTAX directive and
-NOVALUE is not trapped with SIGNAL ON/OFF NOVALUE/ANY, a SYNTAX condition is
+NOVALUE is neither trapped with SIGNAL ON/OFF NOVALUE/ANY nor caught by a CATCH clause, a SYNTAX condition is
 raised instead.
 </para>
 <para>
@@ -325,7 +328,7 @@ say "NOVALUE is raised."
 </programlisting>
 </example>
 You can specify this condition
-only for SIGNAL ON.</para>
+only for SIGNAL ON and in a CATCH clause.</para>
 </listitem></varlistentry>
 <varlistentry><term>SYNTAX
 <indexterm><primary>SYNTAX subkeyword</primary>
@@ -343,13 +346,15 @@ on nonnumeric terms)</para></listitem>
 levels</para></listitem>
 <listitem><para>Untrapped HALT conditions</para></listitem>
 <listitem><para>Untrapped NOMETHOD conditions</para></listitem></itemizedlist>
-You can specify this condition only for SIGNAL ON.</para>
+You can specify this condition only for SIGNAL ON and in a CATCH clause.</para>
 
 <para><emphasis role="bold">Notes:</emphasis></para>
 <orderedlist>
 <listitem><para>SIGNAL ON SYNTAX cannot trap the errors 3 and 5.</para></listitem>
 <listitem><para>SIGNAL ON SYNTAX can trap the errors 6 and 30 only if they occur during
 the execution of an INTERPRET instruction.</para></listitem>
+<listitem revisionflag="added"><para>&added53;The same holds for a CATCH clause
+that names SYNTAX.</para></listitem>
 </orderedlist>
 <para>For information on these errors, refer to
 <xref linkend="errnum" />.</para>
@@ -363,7 +368,7 @@ the execution of an INTERPRET instruction.</para></listitem>
 <secondary>USER</secondary></indexterm>
 </term>
 <listitem><para>raised if a condition specified on the USER option of CALL ON or SIGNAL
-ON occurs. USER conditions are raised by a RAISE instruction that specifies
+ON, or in a CATCH clause, occurs. USER conditions are raised by a RAISE instruction that specifies
 a USER option with the same <emphasis role="italic">usercondition</emphasis>
 name. The specified <emphasis role="italic">usercondition</emphasis> can be
 any symbol, including those specified as possible
@@ -479,10 +484,13 @@ boundary.</para></listitem>
 The state (ON, OFF, or DELAY, and any
 <emphasis role="italic">trapname</emphasis>)
 of each condition trap is saved on entry to a subroutine and is then restored
-on RETURN.  This means that CALL ON, CALL OFF, SIGNAL ON, and SIGNAL OFF can
-be used in a subroutine without affecting the conditions set up by the caller.
+on RETURN.  This means that CALL ON, CALL OFF, SIGNAL ON, and SIGNAL OFF can be used in a subroutine without affecting the conditions set up by the caller.
 See <xref linkend="keyCall" /> for details of other information that is saved during
-a subroutine call.</para></listitem>
+a subroutine call.
+&added53;CATCH clauses are not part of this state: while an internal routine
+called from a block runs, the CATCH clauses of the block still catch the
+conditions raised in it, unless the routine sets a trap of its own for them
+(see <xref linkend="catchcond.traps" />).</para></listitem>
 <listitem><para>The state of condition traps is not affected when an external routine
 is called by a CALL, even if the external routine is a Rexx program.  On entry
 to any Rexx program, all condition traps have an initial setting of OFF.</para></listitem>
@@ -491,7 +499,9 @@ traps are temporarily set OFF. This prevents any unexpected transfer of control&
 example, should the user accidentally use an uninitialized variable while
 SIGNAL ON NOVALUE is active. For the same reason, a syntax error during interactive
 tracing does not cause the exit from the program but is trapped specially
-and then ignored after a message is given.</para></listitem>
+and then ignored after a message is given.
+&added53;Likewise, the CATCH clauses of the blocks of the paused program are
+not active for the line entered (see <xref linkend="catchcond.scope" />).</para></listitem>
 <listitem><para>The system interface detects certain execution errors either before the
 execution of the program starts or after the program has ended. SIGNAL ON
 SYNTAX cannot trap these errors.</para></listitem>
@@ -500,15 +510,335 @@ SYNTAX cannot trap these errors.</para></listitem>
 of a single symbol followed by a colon. Any number of successive clauses can
 be labels; therefore, several labels are allowed before another type of clause.
 </para></listitem>
+<listitem revisionflag="added"><para>&added53;If the condition is raised while
+a DO, LOOP, or SELECT instruction with a CATCH clause for it runs, the CATCH
+clause takes precedence over the trap: the instruction ends, and the
+instructions of the CATCH clause are processed. See
+<xref linkend="catchcond" />.</para></listitem>
 </itemizedlist>
+</section>
+
+<section id="catchcond" revisionflag="added"><title>&added53;Catching Conditions</title>
+<indexterm><primary>CATCH subkeyword</primary>
+<secondary>in a DO, LOOP, or SELECT instruction</secondary></indexterm>
+<indexterm><primary>condition</primary>
+<secondary>catching in a block</secondary></indexterm>
+<indexterm><primary>catching conditions</primary></indexterm>
+<para>A DO, LOOP, or SELECT instruction can end with one or more CATCH
+clauses, placed before its END. If one of the conditions that a CATCH clause
+names is raised while the instruction runs, the instruction ends at once, the
+instructions that follow the CATCH clause are processed, and execution
+continues after the END. A condition trap set with SIGNAL ON or CALL ON is in
+effect in the whole code body (the program, routine, or method) where it is set;
+a CATCH clause belongs to its block, and is active only while the block
+runs.</para>
+
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch.svg" scale="55" />
+</imageobject></mediaobject>
+<para><emphasis role="bold">CATCH_CONDITION:</emphasis>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch_condition.svg" scale="55" />
+</imageobject></mediaobject>
+</para>
+
+<example>
+<title>CATCH &mdash; reading until the end of a file</title>
+<programlisting language="rexx">
+do forever
+  line = linein(file)
+  call process line
+catch notready
+  call stream file, "C", "CLOSE"
+end
+</programlisting>
+</example>
+
+<para>In a DO or LOOP instruction, the CATCH clauses follow the instructions
+of the group. In a SELECT instruction, they follow the last WHEN, or the
+OTHERWISE and its instructions. A block can have several CATCH clauses, and
+each one can name several conditions, separated by commas. A CATCH that does
+not belong to a DO, LOOP, or SELECT instruction is an error, as is a CATCH that
+immediately follows THEN or ELSE.</para>
+
+<para><emphasis role="italic">condition</emphasis> is any of the conditions
+that SIGNAL ON accepts (see <xref linkend="condtra" />), and
+<emphasis role="italic">usercondition</emphasis> is a single symbol, taken as
+a constant, as it is for SIGNAL ON. ANY catches every condition.</para>
+
+<para>SYNTAX, ERROR, and FAILURE can be followed by a
+<emphasis role="italic">code</emphasis>. The clause then catches the condition
+only when it has that code. The code is a number, a literal string, or a simple
+variable:</para>
+<variablelist>
+<varlistentry><term>SYNTAX <emphasis role="italic">code</emphasis></term>
+<listitem><para>The code is an error number, with or without a minor part.
+<computeroutput>catch syntax 42</computeroutput> catches every error 42, and
+<computeroutput>catch syntax 42.3</computeroutput> only error 42.3. A number or
+a literal string that is not an error number is an error when the program is
+translated. A variable lets the number have a name:</para>
+<programlisting language="rexx">
+divideByZero = 42.3
+do
+  ratio = a / b
+catch syntax divideByZero
+  ratio = 0
+end
+</programlisting>
+<para>If the value of the variable is not an error number, the clause does not
+match.</para></listitem></varlistentry>
+<varlistentry><term>ERROR <emphasis role="italic">code</emphasis>,
+FAILURE <emphasis role="italic">code</emphasis></term>
+<listitem><para>A number can be preceded by a sign, as in
+<computeroutput>catch failure -1</computeroutput>. The code is compared with the return code of the command, the value that
+the special variable RC gets, as the <computeroutput>==</computeroutput>
+operator compares: <computeroutput>catch error 4</computeroutput> catches a
+return code of <computeroutput>4</computeroutput>, but not
+<computeroutput>4.0</computeroutput>.</para>
+<para>A command handler can return any object as its return code. If the code
+and the return code are both strings, they are compared as strings. If one of
+them is a string and the other is not, they do not match, and no method of
+either is run. If neither is a string, the <computeroutput>==</computeroutput>
+message is sent to the code, with the return code as its argument.</para></listitem></varlistentry>
+</variablelist>
+<para>A variable is read when the condition is raised, in the code body that
+contains the block, also when the condition is raised in an internal routine
+called from the block. If it has no value, its value is its own name in
+uppercase, as for any symbol, but NOVALUE is not raised:
+<computeroutput>catch error notFound</computeroutput> catches a return code of
+<computeroutput>NOTFOUND</computeroutput> while the variable NOTFOUND has no
+value.</para>
+<para>A code is not an expression: a CATCH clause is tested when the condition
+is raised, which can be inside a routine called from the block. A clause can
+mix conditions with and without a code, as in
+<computeroutput>catch syntax 42, syntax 40.1, error 8, user x</computeroutput>.
+Because a code can be a variable, a missing comma after SYNTAX, ERROR, or
+FAILURE is not an error: <computeroutput>catch error notready</computeroutput>
+catches ERROR when RC is the value of the variable NOTREADY, and does not
+catch NOTREADY.</para>
+
+<para>If <emphasis role="italic">variable</emphasis> is given, it is a
+variable (simple, stem, or compound, as on the left of an assignment) that is
+assigned a copy of the condition object (see <xref linkend="conobj" />) when
+the clause starts to run, the same copy that
+<xref linkend="bifCondition" xrefstyle="select:title"/> returns with the
+Object option: <computeroutput>catch c = syntax</computeroutput> is the same as
+<computeroutput>catch syntax</computeroutput> followed by
+<computeroutput>c = condition("O")</computeroutput>. Only the clause that runs
+assigns its variable.</para>
+
+<section id="catchcond.what"><title>What a Block Covers</title>
+<para>A block catches the conditions raised while it runs:</para>
+<itemizedlist>
+<listitem><para>in the instructions of the group, or in the WHEN, THEN, and
+OTHERWISE parts of a SELECT;</para></listitem>
+<listitem><para>in the control expressions of a loop
+(<computeroutput>do i = 1 to 1/0</computeroutput> raises a SYNTAX condition
+that the CATCH clauses of that DO can catch), and in the
+<emphasis role="italic">case_expression</emphasis> of a SELECT CASE;</para></listitem>
+<listitem><para>in a SELECT where no WHEN is true and there is no OTHERWISE,
+the error 7.3 that this raises;</para></listitem>
+<listitem><para>in internal routines called from the block, and in code run
+by INTERPRET (see <xref linkend="catchcond.scope" />).</para></listitem>
+</itemizedlist>
+<para>External routines (including those defined with ::ROUTINE) and methods
+are not covered, as they are not by SIGNAL ON: a condition raised in them is
+handled there. Only a SYNTAX condition, which propagates to the caller, and a
+condition that RAISE raises in the caller, reach the block (see
+<xref linkend="catchcond.scope" />).</para>
+<para>The CATCH clauses themselves are not covered: a condition raised in the
+instructions of a CATCH clause is not caught by any clause of the same
+block.</para>
+</section>
+
+<section id="catchcond.match"><title>Which Clause Catches a Condition</title>
+<para>The CATCH clauses of a block are tried in order, and the first one that
+names the condition catches it. A condition with a code matches only that
+code, so the specific clauses go first:
+<computeroutput>catch syntax 42.3</computeroutput>, and then
+<computeroutput>catch syntax</computeroutput> for the other errors.</para>
+<para>A condition that no clause of the block matches is handled as if the
+block had no CATCH clauses: by a CATCH clause of an enclosing block, by a
+condition trap, or with the action taken when a condition is not trapped (see
+<xref linkend="atwcnt" />).</para>
+</section>
+
+<section id="catchcond.unwind"><title>What Happens when a Condition Is Caught</title>
+<para>When a CATCH clause catches a condition, the processing of the current
+instruction stops, and the whole block ends: any blocks active inside it are
+ended, and a loop does no more iterations. The control variable of a loop keeps
+the value it had when the condition was raised. Then the instructions of the
+CATCH clause run, and execution continues with the clause after the END of the
+block. If the block is inside a loop, that loop goes on as usual.</para>
+<example>
+<title>CATCH &mdash; the inner block ends, the outer loop goes on</title>
+<programlisting language="rexx">
+out = ""
+do i = 1 to 3
+  do
+    do j = 1 to 2
+      if i = 2 then x = 1/0
+    end
+  catch syntax
+    out = out "c"i
+  end
+  out = out i
+end
+say out    -- " 1 c2 2 3"
+</programlisting>
+</example>
+<para>If no condition is caught, the block runs as usual, and its CATCH
+clauses are skipped.</para>
+<para>A catch ends a loop. To go on with the next iteration, put the CATCH
+clauses on a block inside the loop:</para>
+<programlisting language="rexx">
+do i = 1 to items~items
+  do
+    call process items[i]
+  catch syntax
+    say "Item" i "skipped:" condition("O")~message
+  end
+end
+</programlisting>
+</section>
+
+<section id="catchcond.inside"><title>Inside a CATCH Clause</title>
+<para>When the instructions of a CATCH clause start, their block has already
+ended. Therefore:</para>
+<itemizedlist>
+<listitem><para>All the CATCH clauses of the block are inactive, not only the
+one that runs. If a block has clauses for SYNTAX and for NOTREADY, a syntax
+error in the instructions of the NOTREADY clause is not caught by the SYNTAX
+clause. It is handled as it would be right after the block. The same holds for
+the condition that was caught, if it is raised again.</para></listitem>
+<listitem><para>Nothing is disabled. A trap set with SIGNAL ON is set to OFF
+when it is taken, so that its handler cannot trap itself for ever; a CATCH
+clause cannot catch what is raised in its own instructions, and needs no such
+state.</para></listitem>
+<listitem><para>The condition traps are left as they were. A trap set with
+SIGNAL ON or CALL ON before the block, or inside it, is in effect in the
+instructions of the clause.</para></listitem>
+<listitem><para>A LEAVE or ITERATE in the clause cannot refer to the block,
+which has already ended: an unnamed LEAVE or ITERATE in a CATCH clause of a
+loop, or one that names the block, is an error. A LEAVE or ITERATE that refers
+to an enclosing loop works on that loop. In a CATCH clause of a simple DO
+group, an unnamed LEAVE refers to the enclosing loop, as it would in the body
+of the group.</para></listitem>
+</itemizedlist>
+</section>
+
+<section id="catchcond.traps"><title>CATCH and Condition Traps</title>
+<para>Inside its block, a CATCH clause takes precedence over SIGNAL ON and
+CALL ON. While the block runs, a condition that one of its CATCH clauses names
+is caught by the clause, whether the trap for that condition was set before the
+block or inside it. SIGNAL ON, SIGNAL OFF, CALL ON, and CALL OFF can be used
+inside the block and work as usual: the settings they make are in effect when
+the block ends.</para>
+<informaltable frame="all">
+<tgroup cols="2">
+<thead>
+<row><entry>Situation</entry><entry>Handled by</entry></row>
+</thead>
+<tbody>
+<row><entry><computeroutput>signal on syntax</computeroutput>, and then the
+block is entered</entry><entry>The CATCH clause</entry></row>
+<row><entry><computeroutput>signal on syntax</computeroutput> inside the
+block</entry><entry>The CATCH clause</entry></row>
+<row><entry>The same, and the error happens after the block</entry>
+<entry>The SIGNAL ON trap</entry></row>
+<row><entry>Inside the block, <computeroutput>call on user x</computeroutput>,
+and then a call to an external routine that runs
+<computeroutput>raise user x</computeroutput></entry>
+<entry>The CATCH clause; after the block, the CALL ON trap</entry></row>
+<row><entry>The block calls an internal routine, which runs
+<computeroutput>signal on syntax</computeroutput></entry>
+<entry>The trap of the routine, while it runs</entry></row>
+<row><entry>The block calls an internal routine, which inherits a trap from
+its caller</entry><entry>The CATCH clause</entry></row>
+</tbody>
+</tgroup>
+</informaltable>
+<para>The one exception is a trap that an internal routine called from the
+block sets for itself (or that INTERPRET code, or a routine called by that
+routine, sets). That trap is nearer to the condition than the block, and takes
+precedence while the routine runs. The traps that the routine inherits from its
+caller do not.</para>
+</section>
+
+<section id="catchcond.scope"><title>Scope</title>
+<para>A CATCH clause reaches as far as a SIGNAL ON trap does:</para>
+<itemizedlist>
+<listitem><para><emphasis role="bold">Internal routines.</emphasis> A
+condition raised in an internal routine called from the block, with or without
+PROCEDURE, is caught by the block, unless the routine has set its own trap for
+it (see <xref linkend="catchcond.traps" />). Note that this differs from LEAVE
+and ITERATE, for which a loop is inactive while a routine called from it
+runs.</para></listitem>
+<listitem><para><emphasis role="bold">INTERPRET.</emphasis> A condition
+raised in interpreted code is caught by the block around the INTERPRET. A block
+inside the interpreted string can have CATCH clauses too.</para></listitem>
+<listitem><para><emphasis role="bold">Interactive tracing.</emphasis> A line
+entered at a pause of interactive tracing is not inside the blocks of the
+paused program, so an error in it is shown at the pause, as it is when there
+are no CATCH clauses. A block in the line itself, or in an INTERPRET that it
+runs, can catch conditions, as interpreted code can.</para></listitem>
+<listitem><para><emphasis role="bold">External routines and methods.</emphasis>
+Conditions raised while they run are not covered, as they are not covered by
+SIGNAL ON. The exception is SYNTAX, which is propagated to the caller, and is
+caught there. For example, a
+NOTREADY raised in a method is not caught by a
+<computeroutput>catch notready</computeroutput> around the message that runs
+it.</para></listitem>
+<listitem><para><emphasis role="bold">RAISE.</emphasis>
+<xref linkend="keyRaise" xrefstyle="select:title"/> returns or exits from the
+routine or method that runs it, and then raises the condition in its caller.
+A block in the code that runs a RAISE therefore does not catch the condition,
+but a block around the call, in the caller, does. For example, a
+<computeroutput>raise user x</computeroutput> in an external routine is caught
+by a <computeroutput>catch user x</computeroutput> around the call to the
+routine. A RAISE in an internal routine exits from the whole program, as EXIT
+does, unless it has the RETURN option. RAISE SYNTAX is different: the error is
+raised where RAISE runs, and a block around it catches it.</para></listitem>
+</itemizedlist>
+</section>
+
+<section id="catchcond.novalue"><title>NOVALUE, NOSTRING, LOSTDIGITS, and ::OPTIONS</title>
+<para>These conditions are raised only when they are trapped. An active CATCH
+clause that names one of them, or ANY, counts as a trap, as SIGNAL ON does:
+inside the block, using an uninitialized variable raises NOVALUE, and the clause
+catches it.</para>
+<para>When a package has an <xref linkend="optionsd" xrefstyle="select:title"/>
+directive that turns one of these conditions, or ERROR, FAILURE, or
+NOTREADY, into a SYNTAX condition, a CATCH clause that names it catches it as itself
+while the block runs. After the block, the directive applies again. This
+differs from SIGNAL ON, which takes precedence over the directive for the rest
+of the code body.</para>
+</section>
+
+<section id="catchcond.info"><title>Condition Information</title>
+<para>Condition information is described in <xref linkend="coninfo" />. When
+the instructions of a CATCH clause start, it is set as it would be after a
+SIGNAL ON trap: SIGL is the line where the condition was raised (or, if it was
+raised in an internal routine, the line of the CALL in the code of the block),
+RC is set for SYNTAX, ERROR and FAILURE, and
+<computeroutput>condition("I")</computeroutput> returns
+<computeroutput>CATCH</computeroutput>.</para>
+<para>When the program is traced, the CATCH clause that catches a condition is
+traced, followed by its instructions; the search for the clause is not traced.
+With interactive tracing (see <xref linkend="keyTrace" />), the program pauses
+at the CATCH clause before any of its instructions run, as it pauses at the
+label of a SIGNAL ON trap, so that RC, SIGL, the condition information, and the
+variable of the clause can be inspected. When a block with CATCH clauses ends,
+its END is traced, as it is without them.</para>
+</section>
 </section>
 
 <section id="coninfo"><title>Condition Information</title>
 <indexterm><primary>condition</primary>
 <secondary>information</secondary>
 <tertiary>described</tertiary></indexterm>
-<para>When a condition is trapped and causes a SIGNAL or CALL, this becomes the
-current trapped condition, and certain condition information associated with
+<para>When a condition is trapped and causes a SIGNAL or CALL, or is caught by a
+CATCH clause, this becomes the current trapped condition, and certain condition information associated with
 it is recorded. You can inspect this information by using the
 <xref linkend="bifCondition" xrefstyle="select:title"/> built-in function.
 </para>
@@ -517,7 +847,7 @@ it is recorded. You can inspect this information by using the
 <itemizedlist>
 <listitem><para>The name of the current trapped condition</para></listitem>
 <listitem><para>The name of the instruction processed as a result of the condition trap
-(CALL or SIGNAL)</para></listitem>
+(CALL or SIGNAL), or CATCH if a CATCH clause caught the condition</para></listitem>
 <listitem><para>The status of the trapped condition</para></listitem>
 <listitem><para>A descriptive string (see
 <xref linkend="dstring" />) associated with that
@@ -526,7 +856,8 @@ condition</para></listitem>
 <xref linkend="addinf" />)</para></listitem>
 </itemizedlist>
 <para>The current condition information is replaced when control is passed to
-a label as the result of a condition trap (CALL ON or SIGNAL ON). Condition
+a label as the result of a condition trap (CALL ON or SIGNAL ON), and when a
+CATCH clause catches a condition. Condition
 information is saved and restored across subroutine or function calls, including
 one because of a CALL ON trap and across method invocations. Therefore, a
 routine called by CALL ON can access the appropriate condition information.
@@ -654,10 +985,12 @@ RAISE instruction that raised the condition.
 <para> When an ERROR or
 FAILURE condition is trapped, the Rexx special variable RC is set to the command
 return code before control is transferred to the target label (whether by
-CALL or by SIGNAL).</para>
+CALL or by SIGNAL), or before the instructions of a CATCH clause that catches
+the condition are processed.</para>
 <para>Similarly, when SIGNAL ON SYNTAX traps a SYNTAX condition, the special
 variable RC is set to the syntax error number before control is transferred
-to the target label.</para>
+to the target label. A CATCH clause that catches a SYNTAX condition sets RC in
+the same way.</para>
 </section>
 
 <section id="consigl"><title>The Special Variable SIGL</title>
@@ -682,6 +1015,9 @@ Typically, code following the SYNTAX label can PARSE SOURCE to find the source
 of the data and then call an editor to edit the source file, positioned at
 the line in error. Note that in this case you might have to run the program
 again before any changes made in the editor can take effect.</para>
+<para revisionflag="added">&added53;When a CATCH clause catches a condition,
+SIGL is set as it is for a SIGNAL ON trap (see
+<xref linkend="catchcond.info" />).</para>
 <para>Alternatively, SIGL can help determine the cause of an error (such as the
 occasional failure of a function call) as in the following example:   </para>
 <indexterm><primary>examples</primary>
@@ -728,7 +1064,9 @@ the CONDITION built-in function also returns this value.
 <varlistentry><term>INSTRUCTION</term>
 <listitem><para>The keyword for the instruction executed when the condition was
 trapped, either <computeroutput>CALL</computeroutput> or
-<computeroutput>SIGNAL</computeroutput>. The Instruction option of the
+<computeroutput>SIGNAL</computeroutput>, or
+<computeroutput>CATCH</computeroutput> &changed53;if a CATCH clause caught
+it. The Instruction option of the
 CONDITION built-in function also returns this value.
 </para></listitem></varlistentry>
 <varlistentry><term>CONDITION</term>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="753" height="145">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+
+         <polygon points="9 77 1 73 1 81"></polygon>
+         <polygon points="17 77 9 73 9 81"></polygon>
+         <rect x="71" y="63" width="66" height="32" rx="10"></rect>
+         <rect x="69" y="61" width="66" height="32" class="terminal" rx="10"></rect>
+         <text class="terminal" x="79" y="81">CATCH</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#variable" xlink:title="variable">
+            <rect x="177" y="95" width="70" height="32"></rect>
+            <rect x="175" y="93" width="70" height="32" class="nonterminal"></rect>
+            <text class="nonterminal" x="185" y="113">variable</text></a><rect x="267" y="95" width="30" height="32" rx="10"></rect>
+         <rect x="265" y="93" width="30" height="32" class="terminal" rx="10"></rect>
+         <text class="terminal" x="275" y="113">=</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#catch_condition" xlink:title="catch_condition">
+            <rect x="357" y="63" width="118" height="32"></rect>
+            <rect x="355" y="61" width="118" height="32" class="nonterminal"></rect>
+            <text class="nonterminal" x="365" y="81">catch_condition</text></a><rect x="357" y="19" width="24" height="32" rx="10"></rect>
+         <rect x="355" y="17" width="24" height="32" class="terminal" rx="10"></rect>
+         <text class="terminal" x="365" y="37">,</text>
+         <rect x="515" y="63" width="24" height="32" rx="10"></rect>
+         <rect x="513" y="61" width="24" height="32" class="terminal" rx="10"></rect>
+         <text class="terminal" x="523" y="81">;</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instruction" xlink:title="instruction">
+            <rect x="579" y="29" width="86" height="32"></rect>
+            <rect x="577" y="27" width="86" height="32" class="nonterminal"></rect>
+            <text class="nonterminal" x="587" y="47">instruction</text></a><path class="line" d="m17 77 h2 m40 0 h10 m66 0 h10 m20 0 h10 m0 0 h130 m-160 0 h20 m140 0 h20 m-180 0 q10 0 10 10 m160 0 q0 -10 10 -10 m-170 10 v12 m160 0 v-12 m-160 12 q0 10 10 10 m140 0 q10 0 10 -10 m-150 10 h10 m70 0 h10 m0 0 h10 m30 0 h10 m40 -32 h10 m118 0 h10 m-158 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -24 q0 -10 10 -10 m138 44 l20 0 m-20 0 q10 0 10 -10 l0 -24 q0 -10 -10 -10 m-138 0 h10 m24 0 h10 m0 0 h94 m20 44 h10 m24 0 h10 m20 0 h10 m0 0 h96 m-126 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m106 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-106 0 h10 m86 0 h10 m-634 34 l20 0 m-1 0 q-9 0 -9 -10 l0 -56 q0 -10 10 -10 m634 76 l20 0 m-20 0 q10 0 10 -10 l0 -56 q0 -10 -10 -10 m-634 0 h10 m0 0 h624 m-674 76 h20 m674 0 h20 m-714 0 q10 0 10 10 m694 0 q0 -10 10 -10 m-704 10 v46 m694 0 v-46 m-694 46 q0 10 10 10 m674 0 q10 0 10 -10 m-684 10 h10 m0 0 h664 m23 -66 h-3"></path>
+         <polygon points="743 77 751 73 751 81"></polygon>
+         <polygon points="743 77 735 73 735 81"></polygon>
+</svg>
