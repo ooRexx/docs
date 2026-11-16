@@ -119,6 +119,8 @@ use_local ::= 'USE' 'LOCAL' name*
 
 catch_clauses ::= ( 'CATCH' ( variable '=' )? catch_condition ( ',' catch_condition )* ';' ( instruction )* )*
 
+finally_clause ::= ( 'FINALLY' ';'? ( instruction )* )?
+
 catch ::= 'CATCH' ( variable '=' )? catch_condition ( ',' catch_condition )* ';' ( instruction )*
 
 catch_condition ::= ( 'ANY' | ( 'ERROR' | 'FAILURE' ) code? | 'HALT' | 'LOSTDIGITS' | 'NOMETHOD' |

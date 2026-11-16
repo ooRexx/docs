@@ -83,6 +83,15 @@ example by writing the command as a single expression
 (<computeroutput>"catch x"</computeroutput>) or with ADDRESS.</para>
 </section>
 
+<section id="changed.finally" revisionflag="added"><title>&added53;FINALLY Keyword</title>
+<para>FINALLY is a new keyword, treated like CATCH: a clause that starts with
+the symbol FINALLY, not followed by an equal sign or a colon, is the FINALLY
+clause of a DO, LOOP, or SELECT instruction (see <xref linkend="catchfin" />).
+A FINALLY clause anywhere else is an error, detected when the program is
+translated. In earlier versions, such a clause was a command; programs that
+issue commands this way need to be changed as for CATCH.</para>
+</section>
+
 </section>
 
 

@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE appendix PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxref.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: Reference XML File
+    #
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+
+<appendix id="catchfin" revisionflag="added"><title>&added53;CATCH and FINALLY Blocks</title>
+<indexterm><primary>CATCH subkeyword</primary></indexterm>
+<indexterm><primary>FINALLY subkeyword</primary></indexterm>
+<indexterm><primary>block instructions</primary><secondary>CATCH and FINALLY clauses</secondary></indexterm>
+<para>A DO, LOOP, or SELECT instruction can end with clauses that handle what
+happens when it ends: any number of CATCH clauses, and then at most one FINALLY
+clause, after its instructions and before END. A CATCH clause runs when a
+condition that it names is raised while the instruction runs; the FINALLY
+clause runs whenever control leaves the instruction, whatever the
+reason.</para>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
+</imageobject></mediaobject>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/finally_clause.svg" scale="55" />
+</imageobject></mediaobject>
+<para>In this appendix, a <emphasis role="italic">block</emphasis> is a DO,
+LOOP, or SELECT instruction, from its first clause to its END. CATCH and
+FINALLY, like THEN, ELSE, WHEN, OTHERWISE, and END, are not instructions: they
+cannot be used on their own.</para>
+
+<section id="catchfin.catch"><title>CATCH Clauses</title>
+<indexterm><primary>CATCH subkeyword</primary><secondary>in a DO, LOOP, or SELECT instruction</secondary></indexterm>
+<indexterm><primary>loops</primary><secondary>ending with a CATCH clause</secondary></indexterm>
+<para>A DO, LOOP, or SELECT instruction can end with one or more CATCH clauses,
+placed after its instructions (for SELECT, after the last WHEN clause or after
+OTHERWISE and its instructions) and before a FINALLY clause or END. If a condition that one of them names
+is raised while the instruction runs (in its instructions, in the expressions
+of its repetitor or conditional phrases, or in an internal routine called from
+it), the instruction ends at once: a loop is not iterated again, and its
+control variable keeps the value it had. Then the instructions of the CATCH
+clause are processed, and execution continues after the END. CATCH clauses are
+described in <xref linkend="catchcond" />.</para>
+<para>A simple DO group with CATCH clauses runs its instructions once and
+catches the conditions raised while they run. In a loop, the CATCH clauses end
+the whole loop, not only the current iteration:</para>
+<example id="ex.catchfin-catch-1">
+<title>LOOP with CATCH clauses</title>
+<programlisting language="rexx">
+total = 0
+loop forever
+  total += linein(file)
+catch notready               /* the end of the file */
+  say "Total:" total
+catch syntax 41              /* a line that is not a number */
+  say "Not a number; total so far:" total
+end
+</programlisting>
+</example>
+<para>When the instructions of a CATCH clause run, its block has already ended,
+so a LEAVE or ITERATE in the clause cannot refer to it (an unnamed LEAVE or
+ITERATE in a CATCH clause of a loop is an error). A LEAVE or ITERATE that names
+an enclosing loop works on that loop, which makes it possible to catch a
+condition in one iteration of an outer loop and go on with the next:</para>
+<example id="ex.catchfin-catch-2">
+<title>CATCH and ITERATE</title>
+<programlisting language="rexx">
+loop label files file over fileList
+  loop while lines(file) &gt; 0
+    call process linein(file)
+  catch syntax
+    say "Error" rc "in" file"; skipping the rest of it"
+    iterate files
+  end
+end
+</programlisting>
+</example>
+</section>
+
+
+<section id="catchfin.finally"><title>FINALLY Clauses</title>
+<indexterm><primary>FINALLY subkeyword</primary><secondary>in a DO, LOOP, or SELECT instruction</secondary></indexterm>
+<para>A FINALLY clause is the keyword FINALLY followed by instructions. It is
+the last clause of its block: a CATCH clause or a second FINALLY clause after
+it is an error (10.15). FINALLY implies a semicolon after it, as THEN, ELSE,
+and OTHERWISE do, so an instruction can follow it on the same line.</para>
+<para>The instructions of the FINALLY clause are processed once, whenever
+control leaves the block: when the instructions of the block (or of one of its
+CATCH clauses) run into the FINALLY clause, when a loop ends, and when the
+block is left early by LEAVE, ITERATE, RETURN, EXIT, SIGNAL, a condition, or
+any other way. What was going to happen when the block was left waits until
+the instructions of the FINALLY clause reach the END of the block, and then
+goes on: the LEAVE is done, the routine returns its result, the condition is
+raised again, and so on. This makes FINALLY the place for the work that has
+to be done in every case, such as closing a file or releasing a lock:</para>
+<example id="ex.catchfin-finally-1">
+<title>A FINALLY clause</title>
+<programlisting language="rexx">
+lock~acquire
+do
+  call update data
+finally
+  lock~release
+end
+</programlisting>
+</example>
+<para>The lock is released when <computeroutput>update</computeroutput>
+returns, and also when it raises an error, when a SIGNAL ON trap takes control,
+or when a RETURN in the block ends the routine. A block can have both CATCH
+clauses and a FINALLY clause. When a CATCH clause catches a condition, its
+instructions run first, and then those of the FINALLY clause:</para>
+<example id="ex.catchfin-finally-2">
+<title>CATCH and FINALLY</title>
+<programlisting language="rexx">
+file = .stream~new(name)
+do
+  file~open("write replace")
+  loop item over items
+    file~lineout(item * 2)
+  end
+catch syntax
+  say "Could not write" file~qualify":" condition("O")~message
+finally
+  file~close
+end
+</programlisting>
+</example>
+<para>A FINALLY clause that does not belong to a DO, LOOP, or SELECT instruction
+is an error (10.12), as is a FINALLY clause right after THEN or ELSE (10.13,
+10.14).</para>
+</section>
+
+<section id="catchfin.when"><title>When the FINALLY Clause Runs</title>
+<para>The instructions of a FINALLY clause run once, when the block is left.
+When several blocks are left at the same time (by a RETURN, for example), their
+FINALLY clauses run in order, innermost first.</para>
+<variablelist>
+<varlistentry><term>The instructions of the block end</term>
+<listitem><para>The FINALLY clause runs, and execution continues after the END.
+The same happens when the instructions of a CATCH clause end.</para></listitem>
+</varlistentry>
+<varlistentry><term>A loop ends</term>
+<listitem><para>The FINALLY clause runs once, when the loop ends, not after
+each iteration: when its repetitor or conditional phrase ends it, when a
+LEAVE of the loop ends it, and also when its instructions never run
+(<computeroutput>do i = 1 to 0</computeroutput>). An ITERATE of the loop itself
+does not leave the loop.</para></listitem>
+</varlistentry>
+<varlistentry><term>A SELECT ends</term>
+<listitem><para>The FINALLY clause runs when the instruction after the THEN of
+the chosen WHEN, or the instructions after OTHERWISE, end. If no WHEN is true
+and there is no OTHERWISE, the FINALLY clause runs and then error 7.3 is
+raised.</para></listitem>
+</varlistentry>
+<varlistentry><term>LEAVE or ITERATE of an enclosing loop or block</term>
+<listitem><para>The FINALLY clauses of the blocks that are left run, and then
+the LEAVE or ITERATE is done.</para></listitem>
+</varlistentry>
+<varlistentry><term>RETURN and EXIT</term>
+<listitem><para>The expression, if any, is evaluated first. Then the FINALLY
+clauses of all the active blocks run, and then the routine returns, or the
+program ends, with that result. An EXIT in an internal routine also runs the
+FINALLY clauses of the blocks of every caller that it ends, up to the main
+program.</para></listitem>
+</varlistentry>
+<varlistentry><term>SIGNAL</term>
+<listitem><para>The FINALLY clauses of all the active blocks run, and then
+control goes to the label. The same is true for SIGNAL VALUE and for a SIGNAL
+ON trap.</para></listitem>
+</varlistentry>
+<varlistentry><term>A condition caught by a CATCH clause</term>
+<listitem><para>If the CATCH clause belongs to the same block, it runs first,
+and then the FINALLY clause. If it belongs to an enclosing block, the FINALLY
+clauses of the blocks in between run first, and then the CATCH
+clause.</para></listitem>
+</varlistentry>
+<varlistentry><term>A condition that leaves the routine</term>
+<listitem><para>A SYNTAX error that is not trapped, or a condition raised by
+RAISE, ends the routine or method. The FINALLY clauses of its active blocks run
+first, and then the condition goes on to the caller, or the error is reported,
+with the line where it was raised.</para></listitem>
+</varlistentry>
+<varlistentry><term>FORWARD</term>
+<listitem><para>FORWARD (without CONTINUE) sends the message first; then the
+FINALLY clauses run, and then the result of the message is
+returned.</para></listitem>
+</varlistentry>
+<varlistentry><term>REPLY and CALL ON</term>
+<listitem><para>Neither leaves the block. After REPLY, the method goes on in
+the block, on another thread, and the FINALLY clause runs when it leaves the
+block there. A CALL ON trap returns to where the condition was raised, and the
+block goes on.</para></listitem>
+</varlistentry>
+</variablelist>
+<example id="ex.catchfin-finally-3">
+<title>FINALLY clauses and LEAVE</title>
+<programlisting language="rexx">
+loop i = 1 to 3
+  do
+    if i = 2 then leave i
+  finally
+    say "inner" i
+  end
+finally
+  say "loop" i
+end
+say "after" i
+/* Displays: inner 1, inner 2, loop 2, after 2 */
+</programlisting>
+</example>
+</section>
+
+<section id="catchfin.rule"><title>A FINALLY Clause Does Not Transfer Control</title>
+<para>A FINALLY clause ends only by reaching the END of its block, or by raising
+a condition. It cannot leave by an instruction of its own, because that would
+throw away what was waiting for it (a result being returned, a condition being
+raised). An instruction in a FINALLY clause that would take control out of it
+is a translation error (99.951): RETURN, EXIT, SIGNAL to a label or SIGNAL
+VALUE, FORWARD without CONTINUE, and a LEAVE or ITERATE that refers to a loop or
+block outside the clause. LEAVE and ITERATE of blocks inside the clause, SIGNAL
+ON and SIGNAL OFF, CALL, RAISE, REPLY, INTERPRET, and blocks with their own CATCH
+and FINALLY clauses are allowed.</para>
+<para>What cannot be seen when the program is translated is checked when it
+runs, and is error 98.953: a RETURN, EXIT, or SIGNAL in code that INTERPRET
+runs in the clause, and an EXIT in an internal routine called from the clause
+(also when the routine reaches the end of the program, which is an EXIT). A
+RETURN from an internal routine, and an EXIT in an external routine or a method
+called from the clause, do not leave the clause and are allowed.</para>
+</section>
+
+<section id="catchfin.conditions"><title>Conditions Raised in a FINALLY Clause</title>
+<para>A condition raised in a FINALLY clause replaces whatever was waiting: the
+pending RETURN, LEAVE, SIGNAL, or condition is forgotten, and the new condition
+is handled as any other, by a CATCH clause of an enclosing block, by a SIGNAL ON
+trap, or by the caller. The pending condition is not attached to the new
+one. A SIGNAL ON trap that fires in a FINALLY clause takes control in the same
+way. A CALL ON trap that fires there returns to the clause, which goes
+on.</para>
+<example id="ex.catchfin-finally-4">
+<title>An error in a FINALLY clause</title>
+<programlisting language="rexx">
+say f()                       /* Displays: error 42 instead of the result */
+exit
+f: procedure
+  signal on syntax
+  do
+    return "result"
+  finally
+    x = 1 / 0
+  end
+syntax:
+  return "error" rc "instead of the result"
+</programlisting>
+</example>
+<para>A FINALLY clause is not a condition handler: it does not set RC, SIGL, or
+the information that CONDITION returns, and while it runs they are what they
+were before the condition that is leaving the block was raised. They are set
+when the condition reaches its CATCH clause or its SIGNAL ON trap. At the label
+of a SIGNAL ON trap, CONDITION and RC describe the trapped condition even if a
+FINALLY clause on the way caught a condition of its own.</para>
+</section>
+
+<section id="catchfin.trace"><title>Tracing</title>
+<para>The FINALLY clause is traced when its instructions start, and the END of
+the block when they reach it. A loop traces its END after each iteration, as it
+does without clauses, and the FINALLY clause and the END once more when the
+loop ends. A CATCH clause that does not catch anything is never traced.</para>
+<para>In interactive tracing there is no pause after the FINALLY keyword
+itself, as there is none after THEN, ELSE, or OTHERWISE; there is one after each
+of its instructions. What the block was doing when it was left (a RETURN, a
+condition) waits through the pauses. A RETURN, EXIT, or SIGNAL entered at a
+pause inside a FINALLY clause is error 98.953, shown at the pause, and the
+program goes on; entered at a pause in the instructions of the block, it runs
+the FINALLY clauses first.</para>
+</section>
+</appendix>

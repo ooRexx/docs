@@ -627,6 +627,11 @@ Object option: <computeroutput>catch c = syntax</computeroutput> is the same as
 <computeroutput>c = condition("O")</computeroutput>. Only the clause that runs
 assigns its variable.</para>
 
+<para>A block can also end with a FINALLY clause, after its CATCH clauses,
+whose instructions are processed whenever control leaves the block, also when
+a condition is caught or leaves the block. FINALLY clauses are described in
+<xref linkend="catchfin" />.</para>
+
 <section id="catchcond.what"><title>What a Block Covers</title>
 <para>A block catches the conditions raised while it runs:</para>
 <itemizedlist>

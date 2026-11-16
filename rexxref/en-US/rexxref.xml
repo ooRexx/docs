@@ -65,6 +65,7 @@
 	<xi:include href="spvard.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="usepcom.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="dokey.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+	<xi:include href="catchfin.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="mig.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="errnum.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="Common_Content/Notices.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />

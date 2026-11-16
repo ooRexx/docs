@@ -83,7 +83,7 @@ its keyword is the first token in a clause,
 the second token does not start with
 an equal (=) character (implying an assignment) or a colon (implying a label),
 and the whole instruction does not have the form of a message instruction.
-The keywords CATCH, ELSE, END, OTHERWISE, THEN, and WHEN are treated in
+The keywords CATCH, ELSE, END, FINALLY, OTHERWISE, THEN, and WHEN are treated in
 the same way. Note that any clause that starts with a keyword defined by Rexx
 cannot be a command. Therefore, </para>
 <programlisting language="rexx">
@@ -942,6 +942,9 @@ available to the caller.</para></listitem>
 <imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
 </imageobject></mediaobject>
 <mediaobject><imageobject>
+<imagedata fileref="images/keywords/finally_clause.svg" scale="55" />
+</imageobject></mediaobject>
+<mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_end.svg" scale="55" />
 </imageobject></mediaobject>
 
@@ -986,6 +989,12 @@ processed, and execution continues after the END. A loop ends with its CATCH
 clause: it is not iterated again. CATCH clauses and
 <emphasis role="italic">catch_condition</emphasis> are described in
 <xref linkend="catchcond" />.</para>
+<para revisionflag="added">&added53;After its CATCH clauses, if any, a DO or
+LOOP instruction can have a FINALLY clause, whose instructions are processed
+whenever control leaves the instruction, however it is left: when its
+instructions end, when the loop ends (once, not after each iteration), and
+when it is left by LEAVE, ITERATE, RETURN, EXIT, SIGNAL, or a condition. See
+<xref linkend="catchfin" />.</para>
 
 <para><emphasis role="bold">Notes:</emphasis></para>
 <orderedlist>
@@ -1211,6 +1220,11 @@ value is returned.
 <listitem><para>On Unix-like systems the returned value is limited to a
 numerical value between 0 and 255.
 </para></listitem>
+<listitem revisionflag="added"><para>&added53;After the expression is
+evaluated, the FINALLY clauses of the active DO, LOOP, and SELECT instructions
+are processed, innermost first, and from an internal routine also those of
+each caller that EXIT ends. EXIT is not allowed in a FINALLY clause (99.951 or
+98.953). See <xref linkend="catchfin" />.</para></listitem>
 </orderedlist>
 </section>
 
@@ -1425,6 +1439,11 @@ methods.
 <para>In the preceding example, the <option>CONTINUE</option> option causes the FORWARD message
 to continue with the next instruction, rather than exiting the Savings class
 INIT method.</para>
+<para revisionflag="added">&added53;A FORWARD without CONTINUE in a DO, LOOP,
+or SELECT instruction with a FINALLY clause sends the message first; then the
+FINALLY clauses of the active blocks are processed, and then the result is
+returned. FORWARD without CONTINUE is not allowed in a FINALLY clause
+(99.951). See <xref linkend="catchfin" />.</para>
 </section>
 
 <section id="keyGuard" revisionflag="changed"><title>&changed50;GUARD</title>
@@ -1871,6 +1890,10 @@ clause run, its loop has already ended. An ITERATE in a CATCH clause that
 refers to the loop that owns the clause, by name or because it is the innermost
 loop, is an error (28.7). An ITERATE that refers to an enclosing loop works on
 that loop. See <xref linkend="catchcond" />.</para></listitem>
+<listitem revisionflag="added"><para>&added53;The FINALLY clauses of the blocks
+that ITERATE leaves are processed before the next iteration starts. In a
+FINALLY clause, an ITERATE that refers to a loop outside the clause is an error
+(99.951). See <xref linkend="catchfin" />.</para></listitem>
 </orderedlist>
 </section>
 
@@ -1956,6 +1979,11 @@ is an error (28.6). A LEAVE that refers to an enclosing loop or block works on
 it. In a CATCH clause of a simple DO group, an unnamed LEAVE refers to the
 enclosing loop, as it does in the body of the group. See
 <xref linkend="catchcond" />.</para></listitem>
+<listitem revisionflag="added"><para>&added53;The FINALLY clauses of the blocks
+that LEAVE leaves, including the one it names, are processed before execution
+continues after its END. In a FINALLY clause, a LEAVE that refers to a loop or
+block outside the clause is an error (99.951). See
+<xref linkend="catchfin" />.</para></listitem>
 </orderedlist>
 </section>
 
@@ -1992,6 +2020,9 @@ enclosing loop, as it does in the body of the group. See
 <imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
 </imageobject></mediaobject>
 <mediaobject><imageobject>
+<imagedata fileref="images/keywords/finally_clause.svg" scale="55" />
+</imageobject></mediaobject>
+<mediaobject><imageobject>
 <imagedata fileref="images/keywords/do_end.svg" scale="55" />
 </imageobject></mediaobject>
 
@@ -2023,7 +2054,8 @@ enclosing loop, as it does in the body of the group. See
 case, which is equivalent to DO FOREVER ... END.</para>
 <para>For details refer to <xref linkend="keyDo" />.</para>
 <para revisionflag="added">&added53;A LOOP instruction can end with CATCH
-clauses, as a DO instruction can (see <xref linkend="catchcond" />).</para>
+clauses and a FINALLY clause, as a DO instruction can (see
+<xref linkend="catchcond" /> and <xref linkend="catchfin" />).</para>
 </section>
 
 <section id="keyNop"><title>NOP</title>
@@ -3112,6 +3144,10 @@ value between 0 and 255 (an unsigned byte). If no
 <emphasis role="italic">expression</emphasis> is supplied then the default value
 returned to the operating system is zero.
 </para></note>
+<para revisionflag="added">&added53;After the expression is evaluated, the
+FINALLY clauses of the active DO, LOOP, and SELECT instructions are processed,
+innermost first, and then the result is returned. RETURN is not allowed in a
+FINALLY clause (99.951 or 98.953). See <xref linkend="catchfin" />.</para>
 </section>
 
 <section id="keySay"><title>SAY</title>
@@ -3227,6 +3263,9 @@ the output data remains a single logical line.</para></listitem>
 <mediaobject><imageobject>
 <imagedata fileref="images/keywords/catch_clauses.svg" scale="55" />
 </imageobject></mediaobject>
+<mediaobject><imageobject>
+<imagedata fileref="images/keywords/finally_clause.svg" scale="55" />
+</imageobject></mediaobject>
 <mediaobject>
 <imageobject>
 <imagedata fileref="images/keywords/select4.svg" scale="55" />
@@ -3296,6 +3335,10 @@ OTHERWISE), the instruction ends at once, the instructions that follow that
 CATCH clause are processed, and execution continues after the END. The error
 raised when no WHEN is true and there is no OTHERWISE can be caught as well.
 See <xref linkend="catchcond" />.</para>
+<para revisionflag="added">&added53;After its CATCH clauses, if any, a SELECT
+instruction can have a FINALLY clause, whose instructions are processed
+whenever control leaves the instruction, however it is left. See
+<xref linkend="catchfin" />.</para>
 
 <para>
 <example>
@@ -3471,7 +3514,8 @@ You can omit the subkeyword VALUE if
 a symbol or literal string, that is, if it starts with a special character,
 such as an operator character or parenthesis. All active pending DO, IF, SELECT,
 and INTERPRET instructions in the current routine are then ended and cannot
-be resumed; the CATCH clauses of the blocks that end are no longer active. Control is then passed to the first label in the program that
+be resumed; the CATCH clauses of the blocks that end are no longer active, and
+their FINALLY clauses are processed first (<xref linkend="catchfin" />). Control is then passed to the first label in the program that
 matches the given name, as though the search had started at the beginning
 of the program.</para>
 <para>The <emphasis role="italic">labelname</emphasis>
