@@ -1439,11 +1439,10 @@ methods.
 <para>In the preceding example, the <option>CONTINUE</option> option causes the FORWARD message
 to continue with the next instruction, rather than exiting the Savings class
 INIT method.</para>
-<para revisionflag="added">&added53;A FORWARD without CONTINUE in a DO, LOOP,
-or SELECT instruction with a FINALLY clause sends the message first; then the
-FINALLY clauses of the active blocks are processed, and then the result is
-returned. FORWARD without CONTINUE is not allowed in a FINALLY clause
-(99.951). See <xref linkend="catchfin" />.</para>
+<para revisionflag="added">&added53;A FORWARD without CONTINUE is not allowed
+in a DO, LOOP, or SELECT instruction that has a FINALLY clause (99.952), nor in
+the FINALLY clause itself (99.951): use FORWARD CONTINUE, and RETURN to pass
+the result on. See <xref linkend="catchfin.forward" />.</para>
 </section>
 
 <section id="keyGuard" revisionflag="changed"><title>&changed50;GUARD</title>
@@ -3012,6 +3011,9 @@ condition that RAISE raises in the code of the block itself; a CATCH clause of
 a block around the call, in the caller, does. RAISE SYNTAX is the exception:
 the error is raised where RAISE runs, and the block around it catches it. See
 <xref linkend="catchcond.scope" />.</para>
+<para revisionflag="added">&added53;RAISE with the RETURN or EXIT option is
+not allowed in a FINALLY clause (99.951 or 98.953). See
+<xref linkend="catchfin.rule" />.</para>
 </section>
 
 <section id="keyReply"><title>REPLY</title>
@@ -3057,6 +3059,9 @@ return
 <listitem><para>You can use REPLY only in a method.</para></listitem>
 <listitem><para>A method can execute only one REPLY instruction.</para>
 </listitem>
+<listitem revisionflag="added"><para>&added53;REPLY is not allowed in a
+FINALLY clause (99.951): it would give the caller a result in place of the
+one that is waiting. See <xref linkend="catchfin.rule" />.</para></listitem>
 <listitem><para>When the method issuing the REPLY instruction is the only
 active method on the
 current thread with exclusive access to the object's variable pool,

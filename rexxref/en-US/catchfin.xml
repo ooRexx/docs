@@ -123,7 +123,10 @@ and OTHERWISE do, so an instruction can follow it on the same line.</para>
 control leaves the block: when the instructions of the block (or of one of its
 CATCH clauses) run into the FINALLY clause, when a loop ends, and when the
 block is left early by LEAVE, ITERATE, RETURN, EXIT, SIGNAL, a condition, or
-any other way. What was going to happen when the block was left waits until
+any other way. The expressions of the instruction itself are part of the
+block: a condition raised in the repetitor or conditional phrases of a DO or
+LOOP, or in the expression of SELECT CASE, also runs the FINALLY clause. What
+was going to happen when the block was left waits until
 the instructions of the FINALLY clause reach the END of the block, and then
 goes on: the LEAVE is done, the routine returns its result, the condition is
 raised again, and so on. This makes FINALLY the place for the work that has
@@ -216,9 +219,11 @@ first, and then the condition goes on to the caller, or the error is reported,
 with the line where it was raised.</para></listitem>
 </varlistentry>
 <varlistentry><term>FORWARD</term>
-<listitem><para>FORWARD (without CONTINUE) sends the message first; then the
-FINALLY clauses run, and then the result of the message is
-returned.</para></listitem>
+<listitem><para>FORWARD without CONTINUE ends the method at once, and the
+target of the message answers for it; a FINALLY clause needs the method to go
+on. FORWARD without CONTINUE is therefore not allowed in a block that has a
+FINALLY clause (see <xref linkend="catchfin.forward" />). FORWARD CONTINUE does
+not leave the block.</para></listitem>
 </varlistentry>
 <varlistentry><term>REPLY and CALL ON</term>
 <listitem><para>Neither leaves the block. After REPLY, the method goes on in
@@ -252,15 +257,46 @@ throw away what was waiting for it (a result being returned, a condition being
 raised). An instruction in a FINALLY clause that would take control out of it
 is a translation error (99.951): RETURN, EXIT, SIGNAL to a label or SIGNAL
 VALUE, FORWARD without CONTINUE, and a LEAVE or ITERATE that refers to a loop or
-block outside the clause. LEAVE and ITERATE of blocks inside the clause, SIGNAL
-ON and SIGNAL OFF, CALL, RAISE, REPLY, INTERPRET, and blocks with their own CATCH
-and FINALLY clauses are allowed.</para>
+block outside the clause. So is an instruction that would give the caller a
+result of its own in place of the one that is waiting: RAISE with the RETURN
+or EXIT option, and REPLY. LEAVE and ITERATE of blocks inside the clause,
+SIGNAL ON and SIGNAL OFF, CALL, RAISE without RETURN or EXIT (which ends the
+clause by raising a condition), FORWARD CONTINUE, INTERPRET, and blocks with
+their own CATCH and FINALLY clauses are allowed.</para>
 <para>What cannot be seen when the program is translated is checked when it
-runs, and is error 98.953: a RETURN, EXIT, or SIGNAL in code that INTERPRET
-runs in the clause, and an EXIT in an internal routine called from the clause
-(also when the routine reaches the end of the program, which is an EXIT). A
-RETURN from an internal routine, and an EXIT in an external routine or a method
-called from the clause, do not leave the clause and are allowed.</para>
+runs, and is error 98.953: a RETURN, EXIT, SIGNAL, or RAISE with RETURN or EXIT
+in code that INTERPRET runs in the clause, and an EXIT or a RAISE with EXIT in
+an internal routine called from the clause (also when the routine reaches the
+end of the program, which is an EXIT). A RETURN from an internal routine, and
+an EXIT in an external routine or a method called from the clause, do not
+leave the clause and are allowed.</para>
+</section>
+
+<section id="catchfin.forward"><title>FORWARD in a Block with a FINALLY Clause</title>
+<para>A FORWARD without CONTINUE must not be in a DO, LOOP, or SELECT
+instruction that has a FINALLY clause: in its instructions, in its CATCH
+clauses, or in a block nested in them. It is a translation error (99.952).
+FORWARD makes the method disappear while the message is processed, so that
+the conditions raised by the target go to the caller of the method; a method
+that still has a FINALLY clause to run cannot disappear. Use FORWARD CONTINUE,
+and RETURN to pass the result on:</para>
+<example id="ex.catchfin-forward-1">
+<title>FORWARD CONTINUE in a block with a FINALLY clause</title>
+<programlisting language="rexx">
+::method update
+  expose lock target
+  lock~acquire
+  do
+    forward continue to (target)
+    return result
+  finally
+    lock~release
+  end
+</programlisting>
+</example>
+<para>Here the method is still running while the message is processed: its
+CATCH clauses and condition traps see the conditions that the target raises,
+as they do for any other message.</para>
 </section>
 
 <section id="catchfin.conditions"><title>Conditions Raised in a FINALLY Clause</title>
@@ -271,6 +307,10 @@ trap, or by the caller. The pending condition is not attached to the new
 one. A SIGNAL ON trap that fires in a FINALLY clause takes control in the same
 way. A CALL ON trap that fires there returns to the clause, which goes
 on.</para>
+<para>A SIGNAL ON trap is turned off when it fires. While the FINALLY clauses
+run on the way to its label, the trap that fired is therefore already off: a
+second condition of the same kind raised in one of those clauses is not
+trapped by it, and replaces the first one.</para>
 <example id="ex.catchfin-finally-4">
 <title>An error in a FINALLY clause</title>
 <programlisting language="rexx">
