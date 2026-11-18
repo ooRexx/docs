@@ -935,6 +935,11 @@ condition is available with <computeroutput>CheckCondition</computeroutput> and
 <computeroutput>GetConditionInfo</computeroutput>. If the native code returns
 to Rexx without <computeroutput>ClearCondition</computeroutput>, the condition
 is thrown again in its Rexx caller.</para>
+<para>Native code can throw a condition itself with the
+<computeroutput>Throw</computeroutput> API, as THROW does. The
+<computeroutput>ThrowCondition</computeroutput> API, despite its name, raises
+the condition in the caller, as RAISE does (see the <citetitle pubwork="book">Open
+Object Rexx: Application Programming Interfaces</citetitle>).</para>
 </section>
 
 <section id="throwcond.info"><title>Condition Information</title>
