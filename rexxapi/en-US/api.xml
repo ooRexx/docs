@@ -3235,10 +3235,15 @@ return context->WholeNumber(rc);
 <para>ooRexx 5.3.0 has introduced the following new APIs
 (<code>StackCommandEnvironment</code> in instance interface version
 <code>INSTANCE_INTERFACE_VERSION_5_3_0</code>, <code>RaiseConditionObject</code>
-in thread interface version <code>THREAD_INTERFACE_VERSION_5_3_0</code>).
+in thread interface version <code>THREAD_INTERFACE_VERSION_5_3_0</code>,
+<code>Throw</code> in method, call, and exit interface versions
+<code>METHOD_INTERFACE_VERSION_5_3_0</code>,
+<code>CALL_INTERFACE_VERSION_5_3_0</code>, and
+<code>EXIT_INTERFACE_VERSION_5_3_0</code>).
 <simplelist columns="2">
 <member><xref linkend="mthRaiseConditionObject" xrefstyle="select:title" /></member>
 <member><xref linkend="mthStackCommandEnvironment" xrefstyle="select:title" /></member>
+<member><xref linkend="mthThrow" xrefstyle="select:title" /></member>
 </simplelist>
 </para>
 
@@ -8433,6 +8438,7 @@ it needs an error number: use
 <para>Void.</para>
 <para>See also methods
 <xref linkend="mthThrowCondition" xrefstyle="select:title"/>,
+<xref linkend="mthThrow" xrefstyle="select:title"/>,
 <xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/>, and
 <xref linkend="mthRaiseException" xrefstyle="select:title"/>.
 </para>
@@ -10198,6 +10204,100 @@ returning.
 </section>
 
 
+<section id="mthThrow" revisionflag="added"><title>&added53;Throw</title>
+<indexterm><primary>Throw</primary></indexterm>
+<indexterm><primary>Call context methods</primary>
+<secondary>Throw</secondary></indexterm>
+<indexterm><primary>Method context methods</primary>
+<secondary>Throw</secondary></indexterm>
+<indexterm><primary>Exit context methods</primary>
+<secondary>Throw</secondary></indexterm>
+<indexterm><primary>thrown conditions</primary>
+<secondary>from native code</secondary></indexterm>
+<!-- Throw --><para>&contexts_method_call_exit; &context_since_53;.</para>
+<programlisting language="C++">
+<![CDATA[
+CSTRING name;
+RexxObjectPtr rc;
+RexxStringObject description;
+RexxObjectPtr additional;
+
+// Method Syntax Form(s)
+
+context->Throw(name, rc, description, additional);
+]]>
+</programlisting>
+<para>Throw a condition, as the THROW instruction does (see "Thrown
+Conditions" in the <citetitle pubwork="book">Open Object Rexx:
+Reference</citetitle>). The API call does not return, and the current
+method, routine, or exit ends immediately. The condition is thrown where the
+native code was called: if that level does not catch it, it goes on from
+caller to caller until something catches it, with a CATCH clause or SIGNAL
+ON (CALL ON does not catch a thrown condition). If nothing catches it, it is
+Error 4.1, <quote>Program interrupted with <emphasis role="italic">condition</emphasis>
+condition</quote>. The <code>THROWN</code> entry of its condition object is
+<code>.true</code>.
+</para>
+<para><code>Throw(name, rc, description, additional)</code> is
+<code>THROW <emphasis role="italic">name</emphasis> <emphasis role="italic">rc</emphasis>
+DESCRIPTION <emphasis role="italic">description</emphasis> ADDITIONAL
+<emphasis role="italic">additional</emphasis></code>, and its arguments are
+checked as THROW checks them. Any condition THROW accepts can be thrown,
+SYNTAX included.
+</para>
+<note><title>Note</title><para>
+<xref linkend="mthThrowCondition" xrefstyle="select:title"/>, despite its
+name, does not throw a condition in this sense: it does what RAISE ...
+RETURN does. Its condition goes to the caller only, its <code>THROWN</code>
+entry is <code>.false</code>, and if the caller does not trap it, the caller
+gets its result. Use <code>Throw</code> for a condition that must go on until
+something catches it.
+</para><para>
+<code>Throw("SYNTAX", ...)</code> and
+<xref linkend="mthThrowException" xrefstyle="select:title"/> both raise an
+error, but <code>ThrowException</code> takes the numbers in
+<computeroutput>oorexxerrors.h</computeroutput> and raises the error as the
+interpreter does (<code>THROWN</code> is <code>.false</code>), while
+<code>Throw</code> takes the error code as it is written in Rexx
+(<code>"40.1"</code>) and throws it as THROW SYNTAX does (<code>THROWN</code>
+is <code>.true</code>).
+</para></note>
+<para><emphasis role="bold">Arguments</emphasis></para>
+<informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
+    <row><entry><emphasis role="italic">name</emphasis></entry>
+    <entry><para>The condition name, in uppercase or lowercase: ERROR,
+    FAILURE, HALT, LOSTDIGITS, NOMETHOD, NOSTRING, NOTREADY, NOVALUE,
+    SYNTAX, or <code>USER</code> followed by the name of a user condition
+    (<code>"USER BADCONFIG"</code>).</para></entry>
+    </row>
+    <row><entry><emphasis role="italic">rc</emphasis></entry>
+    <entry><para>The RC of an ERROR or FAILURE condition, or, for SYNTAX,
+    the error code (<code>"40.1"</code>, or <code>"40"</code> for error
+    40.0). It is required for these three conditions, and it must be
+    <code>NULLOBJECT</code> for any other.</para></entry>
+    </row>
+    <row><entry><emphasis role="italic">description</emphasis></entry>
+    <entry><para>The optional condition description, as a String object, or
+    <code>NULLOBJECT</code>.</para></entry>
+    </row>
+    <row><entry><emphasis role="italic">additional</emphasis></entry>
+    <entry><para>An optional object with additional condition information,
+    or <code>NULLOBJECT</code>. For SYNTAX, it is the Array of substitution
+    values for the error message, as with ADDITIONAL in THROW SYNTAX.</para></entry>
+    </row>
+</tbody></tgroup></informaltable>
+<para><emphasis role="bold">Returns</emphasis></para>
+<para>Does not return. If an argument is not valid, an error is raised in
+the native code (93.900, or the error THROW SYNTAX gives for an error code
+that is not valid) instead of throwing the condition.</para>
+<para>See also methods
+<xref linkend="mthThrowCondition" xrefstyle="select:title"/>,
+<xref linkend="mthThrowException" xrefstyle="select:title"/>, and
+<xref linkend="mthRaiseCondition" xrefstyle="select:title"/>.
+</para>
+</section>
+
+
 <section id="mthThrowCondition" revisionflag="added"><title>&added50;ThrowCondition</title>
 <indexterm><primary>ThrowCondition</primary></indexterm>
 <indexterm><primary>Thread context methods</primary>
@@ -10221,10 +10321,19 @@ RexxObjectPtr obj;
 context->ThrowCondition(str, sobj, add, obj);
 ]]>
 </programlisting>
-<para>Throw a condition.
+<para>Raise a condition in the caller and end the native code.
 The API call doesn't return and the current method, routine, or exit is
 exited immediately.
 </para>
+<important><title>Important</title><para>
+Despite its name, <code>ThrowCondition</code> does not throw a condition as
+the THROW instruction does: it does what RAISE ... RETURN does. The condition
+is raised in the caller only, one level, and its <code>THROWN</code> entry is
+<code>.false</code>. If the caller does not trap it, the caller gets
+<emphasis role="italic">obj</emphasis> as the result, and most conditions are
+then ignored. To throw a condition that goes on from caller to caller until
+something catches it, use <xref linkend="mthThrow" xrefstyle="select:title"/>.
+</para></important>
 <para><emphasis role="bold">Arguments</emphasis></para>
 <informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
     <row><entry><emphasis role="italic">str</emphasis></entry>
@@ -10243,7 +10352,8 @@ exited immediately.
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>Void.</para>
 <para>See also methods
-<xref linkend="mthRaiseCondition" xrefstyle="select:title"/> and
+<xref linkend="mthThrow" xrefstyle="select:title"/>,
+<xref linkend="mthRaiseCondition" xrefstyle="select:title"/>, and
 <xref linkend="mthThrowException" xrefstyle="select:title"/>.
 </para>
 </section>
@@ -10330,7 +10440,9 @@ exited immediately.
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>Void.</para>
 <para>See also methods
-<xref linkend="mthRaiseException" xrefstyle="select:title"/>.
+<xref linkend="mthRaiseException" xrefstyle="select:title"/> and
+<xref linkend="mthThrow" xrefstyle="select:title"/>, which also throws a
+SYNTAX error, but as THROW SYNTAX does.
 </para>
 </section>
 
