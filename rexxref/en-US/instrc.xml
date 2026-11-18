@@ -663,6 +663,9 @@ with a CATCH clause for a condition runs, the CATCH clause takes precedence over
 a CALL ON trap for that condition, whether the trap was set before the
 instruction or inside it (unless an internal routine called from the
 instruction sets a trap of its own). See <xref linkend="catchcond.traps" />.</para>
+<para revisionflag="added">&added53;CALL ON does not trap a condition thrown by
+<xref linkend="keyThrow" xrefstyle="select:title"/>, as it does not trap a SYNTAX
+error. See <xref linkend="throwcond" />.</para>
 <para>To call a routine, specify <emphasis role="italic">routinename</emphasis>,
 which must be a literal string or a symbol that is taken as a constant.
 When it is a symbol, it can be optionally preceeded by a
@@ -3014,6 +3017,10 @@ the error is raised where RAISE runs, and the block around it catches it. See
 <para revisionflag="added">&added53;RAISE with the RETURN or EXIT option is
 not allowed in a FINALLY clause (99.951 or 98.953). See
 <xref linkend="catchfin.rule" />.</para>
+<para revisionflag="added">&added53;RAISE raises a condition one level. To
+raise a condition where it occurs and have it go from caller to caller until
+something catches it, as a SYNTAX error does, use
+<xref linkend="keyThrow" xrefstyle="select:title"/>.</para>
 </section>
 
 <section id="keyReply"><title>REPLY</title>
@@ -3502,6 +3509,9 @@ with a CATCH clause for a condition runs, the CATCH clause takes precedence over
 a SIGNAL ON trap for that condition, whether the trap was set before the
 instruction or inside it (unless an internal routine called from the
 instruction sets a trap of its own). See <xref linkend="catchcond.traps" />.</para>
+<para revisionflag="added">&added53;SIGNAL ON traps a condition thrown by
+<xref linkend="keyThrow" xrefstyle="select:title"/> on every level the condition
+passes through, as it traps a SYNTAX error. See <xref linkend="throwcond" />.</para>
 <para>To change the flow of control, a label
 name is derived from <emphasis role="italic">labelname</emphasis> or taken
 from the character string result of evaluating the
@@ -3553,6 +3563,117 @@ assigned to the special variable
 <secondary>in SIGNAL instruction</secondary></indexterm>
 SIGL. This can aid debugging because you
 can use SIGL to determine the source of a transfer of control to a label.</para>
+</section>
+
+<section id="keyThrow" revisionflag="added"><title>&added53;THROW</title>
+<indexterm><primary>THROW instruction</primary>
+<secondary>description</secondary></indexterm>
+<indexterm><primary>conditions</primary>
+<secondary>throwing of</secondary></indexterm>
+<indexterm><primary>instructions</primary>
+<secondary>THROW</secondary></indexterm>
+<indexterm><primary>PROPAGATE subkeyword</primary>
+<secondary>in a THROW instruction</secondary></indexterm>
+<indexterm><primary>ADDITIONAL subkeyword</primary>
+<secondary>in a THROW instruction</secondary></indexterm>
+<indexterm><primary>DESCRIPTION subkeyword</primary>
+<secondary>in a THROW instruction</secondary></indexterm>
+<indexterm><primary>ARRAY subkeyword</primary>
+<secondary>in a THROW instruction</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/keywords/throw.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para><emphasis role="bold">OPTIONS:</emphasis></para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/keywords/throw_options.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<note><title>Note</title>
+<para>You can specify the options <option>ADDITIONAL</option>, <option>ARRAY</option>,
+and <option>DESCRIPTION</option> in any order.</para></note>
+<para>THROW throws a condition: it raises the condition where THROW runs, and if
+nothing catches it there, the condition goes from caller to caller until
+something catches it, as a SYNTAX error does, whatever the name of the
+condition. A condition can be raised (<xref linkend="keyRaise" xrefstyle="select:title"/>,
+which raises it one level) or thrown (THROW). See <xref linkend="throwcond" />
+for the details.</para>
+<para>The conditions, and the <emphasis role="italic">errorcode</emphasis>,
+<emphasis role="italic">failurecode</emphasis>,
+<emphasis role="italic">number</emphasis>, and
+<emphasis role="italic">usercondition</emphasis> operands, are those of the
+RAISE instruction. The <option>ADDITIONAL</option>, <option>ARRAY</option>, and
+<option>DESCRIPTION</option> options work as they do in RAISE.</para>
+<para>THROW has no <option>RETURN</option> and no <option>EXIT</option> option:
+a thrown condition ends every level that it leaves, and none of them returns a
+result. Instructions after THROW are not run.</para>
+<para>On each level that a thrown condition passes through, a CATCH clause of an
+active block or a SIGNAL ON trap can catch it (see <xref linkend="catchcond" />).
+CALL ON does not trap a thrown condition, as it does not trap a SYNTAX error.
+The FINALLY clauses of the blocks that the condition leaves run (see
+<xref linkend="catchfin" />).</para>
+<para>A thrown condition that nothing catches is error 4.1, &quot;Program
+interrupted with <emphasis role="italic">condition</emphasis> condition&quot;,
+raised where THROW ran.</para>
+<para>THROW SYNTAX raises the error as RAISE SYNTAX does.</para>
+<indexterm><primary>THROW instruction</primary>
+<secondary>example</secondary></indexterm>
+<indexterm><primary>examples</primary>
+<secondary>THROW instruction</secondary></indexterm>
+<example>
+<title>Instructions &mdash; THROW</title>
+<programlisting language="rexx">
+do
+  call loadConfig name
+catch c = user badConfig
+  say "Bad configuration:" c~description
+end
+exit
+
+::routine loadConfig
+  use arg name
+  do while lines(name) > 0
+    call parseLine linein(name)
+  end
+
+::routine parseLine
+  use arg line
+  if pos("=", line) = 0 then
+    throw user badConfig description ("no '=' in" line)
+</programlisting>
+</example>
+<para>The condition thrown in <computeroutput>parseLine</computeroutput> leaves
+<computeroutput>parseLine</computeroutput> and
+<computeroutput>loadConfig</computeroutput>, and the CATCH clause around
+<computeroutput>call loadConfig</computeroutput> catches it. With RAISE, the
+condition would be raised in <computeroutput>loadConfig</computeroutput>, which
+does not trap it, and it would be lost there.</para>
+<para>If you specify PROPAGATE, the condition being handled (in a CATCH clause,
+or after a SIGNAL ON trap) is thrown again from where THROW runs. Any
+ADDITIONAL, DESCRIPTION, or ARRAY information specified on the THROW instruction
+replaces the corresponding values of the condition. The condition can be one
+that was raised and not thrown: THROW PROPAGATE throws it on. A SYNTAX error
+occurs if no condition is being handled.
+<example>
+<title>Instructions &mdash; THROW PROPAGATE</title>
+<programlisting language="rexx">
+do
+  line = stream~linein
+catch notready
+  /* Throws the NOTREADY condition to the caller, and further */
+  throw propagate description ("cannot read" stream~qualify)
+end
+</programlisting>
+</example>
+</para>
+<para>THROW is allowed in a FINALLY clause. It ends the clause and replaces
+whatever was pending: a result, an error, or another condition.</para>
 </section>
 
 <section id="keyTrace"><title>TRACE</title>

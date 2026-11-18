@@ -213,8 +213,9 @@ clauses of the blocks in between run first, and then the CATCH
 clause.</para></listitem>
 </varlistentry>
 <varlistentry><term>A condition that leaves the routine</term>
-<listitem><para>A SYNTAX error that is not trapped, or a condition raised by
-RAISE, ends the routine or method. The FINALLY clauses of its active blocks run
+<listitem><para>A SYNTAX error that is not trapped, a condition raised by
+RAISE, or &added53;a condition thrown by THROW that is not caught, ends the
+routine or method. The FINALLY clauses of its active blocks run
 first, and then the condition goes on to the caller, or the error is reported,
 with the line where it was raised.</para></listitem>
 </varlistentry>
@@ -261,7 +262,8 @@ block outside the clause. So is an instruction that would give the caller a
 result of its own in place of the one that is waiting: RAISE with the RETURN
 or EXIT option, and REPLY. LEAVE and ITERATE of blocks inside the clause,
 SIGNAL ON and SIGNAL OFF, CALL, RAISE without RETURN or EXIT (which ends the
-clause by raising a condition), FORWARD CONTINUE, INTERPRET, and blocks with
+clause by raising a condition), &added53;THROW (which ends the clause by
+throwing a condition, see <xref linkend="keyThrow" />), FORWARD CONTINUE, INTERPRET, and blocks with
 their own CATCH and FINALLY clauses are allowed.</para>
 <para>What cannot be seen when the program is translated is checked when it
 runs, and is error 98.953: a RETURN, EXIT, SIGNAL, or RAISE with RETURN or EXIT

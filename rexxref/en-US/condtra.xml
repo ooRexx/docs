@@ -60,7 +60,9 @@
 condition trap can modify the flow of execution in a Rexx program.
 &added53;A condition can also be caught by a CATCH clause of a DO, LOOP, or
 SELECT instruction, while the instruction runs (see
-<xref linkend="catchcond" />). Condition
+<xref linkend="catchcond" />). &added53;A condition raised with
+<xref linkend="keyThrow" xrefstyle="select:title"/> goes from caller to caller
+until something catches it (see <xref linkend="throwcond" />). Condition
 traps are turned on or off using the ON or OFF subkeywords of the
 <xref linkend="keySignal" xrefstyle="select:title"/> and
 <xref linkend="keyCall" xrefstyle="select:title"/> instructions.
@@ -405,7 +407,11 @@ the higher levels, processing stops, and a message (see
 describing the nature of the event that occurred usually indicates the
 condition.</para></listitem>
 <listitem><para>For all other conditions, the condition is ignored and its state remains
-OFF.</para></listitem></itemizedlist>
+OFF.</para></listitem>
+<listitem><para>&added53;A condition thrown by
+<xref linkend="keyThrow" xrefstyle="select:title"/>, whatever its name, is
+propagated as a SYNTAX condition is. If nothing catches it, processing stops
+with error 4.1 (see <xref linkend="throwcond.uncaught" />).</para></listitem></itemizedlist>
 </section>
 
 <section id="acttaken"><title>Action Taken when a Condition Is Trapped</title>
@@ -790,7 +796,8 @@ runs, can catch conditions, as interpreted code can.</para></listitem>
 <listitem><para><emphasis role="bold">External routines and methods.</emphasis>
 Conditions raised while they run are not covered, as they are not covered by
 SIGNAL ON. The exception is SYNTAX, which is propagated to the caller, and is
-caught there. For example, a
+caught there, and &added53;any condition thrown by THROW (see
+<xref linkend="throwcond" />). For example, a
 NOTREADY raised in a method is not caught by a
 <computeroutput>catch notready</computeroutput> around the message that runs
 it.</para></listitem>
@@ -835,6 +842,114 @@ at the CATCH clause before any of its instructions run, as it pauses at the
 label of a SIGNAL ON trap, so that RC, SIGL, the condition information, and the
 variable of the clause can be inspected. When a block with CATCH clauses ends,
 its END is traced, as it is without them.</para>
+</section>
+</section>
+
+<section id="throwcond" revisionflag="added"><title>&added53;Thrown Conditions</title>
+<indexterm><primary>condition</primary>
+<secondary>thrown</secondary></indexterm>
+<indexterm><primary>THROW instruction</primary>
+<secondary>thrown conditions</secondary></indexterm>
+<para>A condition can be raised or thrown. The interpreter and
+<xref linkend="keyRaise" xrefstyle="select:title"/> raise conditions:
+RAISE returns or exits from the routine or method that runs it and raises the
+condition in its caller, one level, and if the caller does not trap it, most
+conditions are ignored there. <xref linkend="keyThrow" xrefstyle="select:title"/>
+throws a condition: it goes on until something catches it, as a SYNTAX error
+does, whatever its name.</para>
+<informaltable frame="all">
+<tgroup cols="3">
+<thead>
+<row><entry></entry><entry>RAISE</entry><entry>THROW</entry></row>
+</thead>
+<tbody>
+<row><entry>Where the condition is raised</entry>
+<entry>In the caller (SYNTAX: where RAISE runs)</entry>
+<entry>Where THROW runs</entry></row>
+<row><entry>How far it goes</entry>
+<entry>One level</entry>
+<entry>From caller to caller, until something catches it</entry></row>
+<row><entry>Caught by a block around it, in the same code</entry>
+<entry>No (SYNTAX: yes)</entry><entry>Yes</entry></row>
+<row><entry>Trapped by CALL ON</entry><entry>Yes</entry><entry>No</entry></row>
+<row><entry>RETURN and EXIT options</entry><entry>Yes</entry><entry>No</entry></row>
+<row><entry>If nothing catches it</entry>
+<entry>Ignored (HALT, NOMETHOD, SYNTAX: an error)</entry>
+<entry>Error 4.1</entry></row>
+</tbody>
+</tgroup>
+</informaltable>
+
+<section id="throwcond.levels"><title>How a Thrown Condition Propagates</title>
+<para>A thrown condition is raised where THROW runs. If that level does not
+catch it, the level ends (the FINALLY clauses of its active blocks run, see
+<xref linkend="catchfin" />) and the condition is raised in its caller, at the
+clause that made the call, and so on. Instructions after THROW are not run, nor
+the rest of an expression that the condition interrupted.</para>
+<para>On each level, a CATCH clause of an active block or a SIGNAL ON trap for the
+condition (or for ANY) catches it, with the precedence described in
+<xref linkend="catchcond.traps" />. CALL ON does not trap a thrown condition, as it
+does not trap a SYNTAX error: a CALL ON handler returns to the clause after the
+one that raised the condition, and a thrown condition leaves nothing to return
+to. A SIGNAL ON SYNTAX trap does not catch a thrown condition of another name;
+<computeroutput>catch any</computeroutput> and SIGNAL ON ANY catch every
+condition.</para>
+<para>Internal routines and INTERPRET are levels like the others, as for SYNTAX.
+A condition thrown in an internal routine is caught by the traps of the routine,
+by the traps it inherits, and by the CATCH clauses of the blocks around the CALL.
+If nothing catches it, the condition goes on to the caller of the code that
+called the internal routine.</para>
+<para>Methods and external routines are levels too: a CATCH clause around a
+message or a call catches a condition thrown in the method or routine, at any
+depth.</para>
+</section>
+
+<section id="throwcond.uncaught"><title>Uncaught Thrown Conditions</title>
+<para>When a thrown condition reaches the base of the program without being
+caught, processing stops with error 4.1, &quot;Program interrupted with
+<emphasis role="italic">condition</emphasis> condition.&quot; (for example,
+&quot;Program interrupted with USER BADCONFIG condition.&quot;). It is reported
+with the traceback of the THROW, and the return code is that of an error.</para>
+<para>The same holds at the base of a thread:</para>
+<itemizedlist>
+<listitem><para><emphasis role="bold">A message started with START.</emphasis>
+As for a SYNTAX error, the error is reported in the thread, and the Message
+object keeps the condition (<computeroutput>hasError</computeroutput>,
+<computeroutput>errorCondition</computeroutput>).
+<computeroutput>result</computeroutput> throws it again, with its own name, in
+whoever waits for the result. A Message object that runs the message with
+<computeroutput>send</computeroutput> keeps it in the same way.</para></listitem>
+<listitem><para><emphasis role="bold">After REPLY.</emphasis> A condition
+thrown in a method after REPLY can be caught in the method. If it is not, there
+is nobody to offer it to: it is reported as an error, and that thread
+ends.</para></listitem>
+</itemizedlist>
+</section>
+
+<section id="throwcond.native"><title>Native Code</title>
+<para>A thrown condition crosses native code as a SYNTAX error does. When it
+reaches native code that called Rexx code through the API (for example,
+<computeroutput>CallRoutine</computeroutput> or
+<computeroutput>SendMessage</computeroutput>), the API call returns, and the
+condition is available with <computeroutput>CheckCondition</computeroutput> and
+<computeroutput>GetConditionInfo</computeroutput>. If the native code returns
+to Rexx without <computeroutput>ClearCondition</computeroutput>, the condition
+is thrown again in its Rexx caller.</para>
+</section>
+
+<section id="throwcond.info"><title>Condition Information</title>
+<para>A thrown condition is caught as any condition is, and the condition
+information is set as it is for a SYNTAX error caught in the same way (see
+<xref linkend="coninfo" /> and <xref linkend="catchcond.info" />): SIGL is the
+line of the THROW on its own level, and the line of the clause that made the
+call on an outer one, and <computeroutput>condition("I")</computeroutput> returns
+<computeroutput>CATCH</computeroutput> or
+<computeroutput>SIGNAL</computeroutput>. The THROWN entry of the condition object
+is &true; (see <xref linkend="conobj" />), and PROPAGATED is &true; once the
+condition has left the level of the THROW.</para>
+<para>THROW PROPAGATE throws the condition being handled from where it runs,
+whether that condition was raised or thrown. RAISE PROPAGATE raises it one
+level, as always, and THROWN becomes &false;.</para>
 </section>
 </section>
 
@@ -1125,7 +1240,14 @@ was raised.
 <varlistentry><term>PROPAGATED</term>
 <listitem><para>&false; if the
 condition was raised at the same level as the condition trap or the value
-&true; if the condition was reraised with RAISE PROPAGATE.
+&true; if the condition was reraised with RAISE PROPAGATE. &added53;A SYNTAX
+error or a thrown condition that has left the level where it was raised is
+also &true;.
+</para></listitem></varlistentry>
+<varlistentry revisionflag="added"><term>&added53;THROWN</term>
+<listitem><para>&true; if the condition was thrown by
+<xref linkend="keyThrow" xrefstyle="select:title"/> or THROW PROPAGATE, &false;
+otherwise. A condition raised again with RAISE PROPAGATE is &false;.
 </para></listitem></varlistentry>
 </variablelist>
 <para></para>

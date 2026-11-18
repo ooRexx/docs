@@ -92,6 +92,19 @@ translated. In earlier versions, such a clause was a command; programs that
 issue commands this way need to be changed as for CATCH.</para>
 </section>
 
+<section id="changed.throw" revisionflag="added"><title>&added53;THROW Instruction</title>
+<para>THROW is a new keyword instruction (see <xref linkend="keyThrow" />): a
+clause that starts with the symbol THROW, not followed by an equal sign or a
+colon, is a THROW instruction. In earlier versions, such a clause was a command
+(<computeroutput>throw "x"</computeroutput> sent the string
+<computeroutput>THROWx</computeroutput> to the current environment) or, with a
+parenthesis right after the name, a call to a routine named THROW. Programs that
+issue commands this way need to be changed as for CATCH.</para>
+<para>Every condition object has a new entry, THROWN (see
+<xref linkend="conobj" />). Code that lists the entries of a condition object
+sees one more.</para>
+</section>
+
 </section>
 
 
