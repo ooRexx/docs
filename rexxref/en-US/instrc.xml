@@ -3620,7 +3620,8 @@ The FINALLY clauses of the blocks that the condition leaves run (see
 <xref linkend="catchfin" />).</para>
 <para>A thrown condition that nothing catches is error 4.1, &quot;Program
 interrupted with <emphasis role="italic">condition</emphasis> condition&quot;,
-raised where THROW ran.</para>
+raised where THROW ran; with a description, it is error 4.901, whose message
+ends with the description (see <xref linkend="throwcond.uncaught" />).</para>
 <para>THROW SYNTAX raises the error as RAISE SYNTAX does.</para>
 <indexterm><primary>THROW instruction</primary>
 <secondary>example</secondary></indexterm>

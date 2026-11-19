@@ -411,7 +411,8 @@ OFF.</para></listitem>
 <listitem><para>&added53;A condition thrown by
 <xref linkend="keyThrow" xrefstyle="select:title"/>, whatever its name, is
 propagated as a SYNTAX condition is. If nothing catches it, processing stops
-with error 4.1 (see <xref linkend="throwcond.uncaught" />).</para></listitem></itemizedlist>
+with error 4.1, or 4.901 if it has a description (see
+<xref linkend="throwcond.uncaught" />).</para></listitem></itemizedlist>
 </section>
 
 <section id="acttaken"><title>Action Taken when a Condition Is Trapped</title>
@@ -875,7 +876,7 @@ does, whatever its name.</para>
 <row><entry>RETURN and EXIT options</entry><entry>Yes</entry><entry>No</entry></row>
 <row><entry>If nothing catches it</entry>
 <entry>Ignored (HALT, NOMETHOD, SYNTAX: an error)</entry>
-<entry>Error 4.1</entry></row>
+<entry>Error 4.1 (4.901 with a description)</entry></row>
 </tbody>
 </tgroup>
 </informaltable>
@@ -910,6 +911,18 @@ caught, processing stops with error 4.1, &quot;Program interrupted with
 <emphasis role="italic">condition</emphasis> condition.&quot; (for example,
 &quot;Program interrupted with USER BADCONFIG condition.&quot;). It is reported
 with the traceback of the THROW, and the return code is that of an error.</para>
+<para>If the condition has a description that is not a null string, the error
+is 4.901 instead, and its message ends with the description, whole, however
+many lines it has: &quot;Program interrupted with
+<emphasis role="italic">condition</emphasis> condition:
+<emphasis role="italic">description</emphasis>.&quot; For example,</para>
+<programlisting language="rexx">
+throw user badConfig description "missing key 'port' in app.yaml"
+</programlisting>
+<para>uncaught, ends with</para>
+<programlisting>
+Error 4.901:  Program interrupted with USER BADCONFIG condition: missing key 'port' in app.yaml.
+</programlisting>
 <para>The same holds at the base of a thread:</para>
 <itemizedlist>
 <listitem><para><emphasis role="bold">A message started with START.</emphasis>
