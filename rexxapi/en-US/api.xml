@@ -3235,7 +3235,8 @@ return context->WholeNumber(rc);
 <para>ooRexx 5.3.0 has introduced the following new APIs
 (<code>StackCommandEnvironment</code> in instance interface version
 <code>INSTANCE_INTERFACE_VERSION_5_3_0</code>, <code>RaiseConditionObject</code>
-in thread interface version <code>THREAD_INTERFACE_VERSION_5_3_0</code>,
+and <code>ThrowObject</code> in thread interface version
+<code>THREAD_INTERFACE_VERSION_5_3_0</code>,
 <code>Throw</code> in method, call, and exit interface versions
 <code>METHOD_INTERFACE_VERSION_5_3_0</code>,
 <code>CALL_INTERFACE_VERSION_5_3_0</code>, and
@@ -3244,6 +3245,7 @@ in thread interface version <code>THREAD_INTERFACE_VERSION_5_3_0</code>,
 <member><xref linkend="mthRaiseConditionObject" xrefstyle="select:title" /></member>
 <member><xref linkend="mthStackCommandEnvironment" xrefstyle="select:title" /></member>
 <member><xref linkend="mthThrow" xrefstyle="select:title" /></member>
+<member><xref linkend="mthThrowObject" xrefstyle="select:title" /></member>
 </simplelist>
 </para>
 
@@ -8475,7 +8477,10 @@ code that calls Rexx code (with
 <xref linkend="mthSendMessage" xrefstyle="select:title"/>, for example) and
 finds a pending condition afterwards uses RaiseConditionObject to raise that
 same condition in its own caller, after
-<xref linkend="mthClearCondition" xrefstyle="select:title"/>.
+<xref linkend="mthClearCondition" xrefstyle="select:title"/>. If the
+condition was thrown (its <code>THROWN</code> entry is <code>.true</code>),
+<xref linkend="mthThrowObject" xrefstyle="select:title"/> throws it again
+instead.
 </para>
 <para>A copy of the condition object is raised; the object passed is not
 changed. As with <xref linkend="mthRaiseException" xrefstyle="select:title"/>
@@ -8496,6 +8501,12 @@ apply, an untrapped HALT or NOMETHOD condition raises a syntax error, and the
 condition's RESULT is the routine or method result if the condition is not
 trapped by the caller.
 </para></listitem>
+<listitem><para>The condition is raised, never thrown: the
+<code>THROWN</code> entry of the copy is <code>.false</code>, whatever the
+object says, and the condition goes to the caller only, as with RAISE (and
+as with RAISE PROPAGATE of a thrown condition). To throw it, use
+<xref linkend="mthThrowObject" xrefstyle="select:title"/>.
+</para></listitem>
 </itemizedlist>
 <para>A condition object that lacks the location information (TRACEBACK and
 STACKFRAMES) gets that of the current context. The thread interface version
@@ -8514,6 +8525,11 @@ RexxThreadInterface before calling it.
 </tbody></tgroup></informaltable>
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>Void.</para>
+<para>See also methods
+<xref linkend="mthThrowObject" xrefstyle="select:title"/>,
+<xref linkend="mthRaiseCondition" xrefstyle="select:title"/>, and
+<xref linkend="mthGetConditionInfo" xrefstyle="select:title"/>.
+</para>
 </section>
 
 <section id="mthRaiseException"><title>RaiseException/0/1/2</title>
@@ -10289,8 +10305,11 @@ is <code>.true</code>).
 <para><emphasis role="bold">Returns</emphasis></para>
 <para>Does not return. If an argument is not valid, an error is raised in
 the native code (93.900, or the error THROW SYNTAX gives for an error code
-that is not valid) instead of throwing the condition.</para>
+that is not valid) instead of throwing the condition. To throw a condition
+and return, so that the native code can release what it holds first, use
+<xref linkend="mthThrowObject" xrefstyle="select:title"/>.</para>
 <para>See also methods
+<xref linkend="mthThrowObject" xrefstyle="select:title"/>,
 <xref linkend="mthThrowCondition" xrefstyle="select:title"/>,
 <xref linkend="mthThrowException" xrefstyle="select:title"/>, and
 <xref linkend="mthRaiseCondition" xrefstyle="select:title"/>.
@@ -10446,6 +10465,75 @@ SYNTAX error, but as THROW SYNTAX does.
 </para>
 </section>
 
+
+
+<section id="mthThrowObject" revisionflag="added"><title>&added53;ThrowObject</title>
+<indexterm><primary>ThrowObject</primary></indexterm>
+<indexterm><primary>Thread context methods</primary>
+<secondary>ThrowObject</secondary></indexterm>
+<indexterm><primary>Call context methods</primary>
+<secondary>ThrowObject</secondary></indexterm>
+<indexterm><primary>Method context methods</primary>
+<secondary>ThrowObject</secondary></indexterm>
+<indexterm><primary>Exit context methods</primary>
+<secondary>ThrowObject</secondary></indexterm>
+<indexterm><primary>thrown conditions</primary>
+<secondary>from native code</secondary></indexterm>
+<!-- ThrowObject --><para>&contexts_thread_method_call_exit; &context_since_53;.</para>
+<programlisting language="C++">
+<![CDATA[
+RexxDirectoryObject condition;
+
+// Method Syntax Form(s)
+
+context->ThrowObject(condition);
+]]>
+</programlisting>
+<para>Throw the condition described by a condition object, as the THROW
+instruction does (see "Thrown Conditions" in the
+<citetitle pubwork="book">Open Object Rexx: Reference</citetitle>), with all
+the information the object holds. Typically, native code that calls Rexx code
+and finds a pending condition that was thrown (its <code>THROWN</code> entry
+is <code>.true</code>) uses ThrowObject to throw that same condition again in
+its own caller, after
+<xref linkend="mthClearCondition" xrefstyle="select:title"/>; a condition
+that was raised is raised again with
+<xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/>.
+</para>
+<para>Unlike <xref linkend="mthThrow" xrefstyle="select:title"/>, the API
+call returns: the condition is held in a pending state until the method,
+routine, or exit returns to the Rexx runtime, as with
+<xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/>, and then
+it is thrown where the native code was called. If that level does not catch
+it, it goes on from caller to caller until something catches it, with a
+CATCH clause or SIGNAL ON (CALL ON does not catch a thrown condition). If
+nothing catches it, it is Error 4.1, or Error 4.901 when it has a
+description.
+</para>
+<para>A copy of the condition object is thrown; the object passed is not
+changed. The <code>THROWN</code> entry of the copy is <code>.true</code>,
+whatever the object says. The object is checked and completed as
+RaiseConditionObject checks and completes it: a SYNTAX condition is thrown
+as THROW SYNTAX throws it, an error; for any other condition,
+<code>::OPTIONS</code> settings that turn a condition into a syntax error do
+not apply, as for THROW.
+</para>
+<para><emphasis role="bold">Arguments</emphasis></para>
+<informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
+    <row><entry><emphasis role="italic">condition</emphasis></entry>
+    <entry><para>The condition object, a Directory with at least a CONDITION
+    entry (and a CODE entry for a SYNTAX condition). Error 93.900 is raised,
+    not thrown, if it is not a valid condition object.</para></entry>
+    </row>
+</tbody></tgroup></informaltable>
+<para><emphasis role="bold">Returns</emphasis></para>
+<para>Void.</para>
+<para>See also methods
+<xref linkend="mthThrow" xrefstyle="select:title"/>,
+<xref linkend="mthRaiseConditionObject" xrefstyle="select:title"/>, and
+<xref linkend="mthGetConditionInfo" xrefstyle="select:title"/>.
+</para>
+</section>
 
 
 <section id="mthTrue"><title>True</title>
