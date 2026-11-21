@@ -54,8 +54,17 @@
 /*   [rexx] hldoc2pdf      -- for the PDF                                     */
 /*   [rexx] hldoc2HTML     -- for the chunked HTML                            */
 /*                                                                            */
-/* Requires the Rexx Parser to be installed (bin/ directory on REXX_PATH      */
-/* or system PATH so that Parser.DocBook.cls can be found).                   */
+/* Requires the Rexx Parser, which comes with ooRexx 5.3.0 (r13572 or later). */
+/* A Parser of one's own (the bin/ directory of the Rexx-Parser-latest.zip    */
+/* release) can be put on REXX_PATH: it is found before the one installed     */
+/* with ooRexx.                                                               */
+/*                                                                            */
+/* The DocBook side of the highlighting lives here, in bldoc_orx:             */
+/* Parser.DocBook.cls (it scans the XML files), css2xsl.rex (it makes the     */
+/* XSL for the PDF) and style-chooser.js (used by hldoc2HTML).  A Parser      */
+/* release that still carries its own copies of the first two (in             */
+/* bin/rexxpub/ or bin/parser/, and in bin/) is used with them, so that       */
+/* the pair matches.                                                          */
 /*                                                                            */
 /*----------------------------------------------------------------------------*/
 
@@ -72,32 +81,44 @@
 /* Check that the Rexx Parser is available                                    */
 /******************************************************************************/
 
-  If .Context~package~findProgram( "parser.cls" ) == .Nil Then Do
+  parserPath = .Context~package~findProgram( "parser.cls" )
+
+  If parserPath == .Nil Then Do
     Say "Error: The Rexx Parser is not installed or not in the search path."
     Say ""
     Say "The Rexx Parser provides the syntax highlighting engine used by"
-    Say "hldocprep.  Please ensure that the Rexx Parser's bin/ directory"
-    Say "is on your PATH or REXX_PATH."
-    Say ""
-    Say "You can download the Rexx Parser from:"
+    Say "hldocprep.  It comes with ooRexx 5.3.0 (r13572 or later); with an"
+    Say "earlier ooRexx, download the Rexx Parser from"
     Say "  https://rexx.epbcn.com/rexx-parser/"
+    Say "and put its bin/ directory on your PATH or REXX_PATH."
     Exit 1
   End
 
-  -- Since the parser refactor, parser.cls in bin/ is an aggregator that
-  -- ::Requires the whole parser body from the "parser" subdirectory (and is
-  -- what defines the public .Rexx.Parser class). The parser body, including
-  -- Parser.DocBook.cls, lives in that subdirectory. So we must:
-  --   1. load parser.cls, so that .Rexx.Parser exists (the highlighter
-  --      calls .Rexx.Parser~new); merely finding it on the path is not enough.
-  --   2. load Parser.DocBook.cls from bin/parser/, relative to parser.cls,
-  --      rather than assuming it sits next to it as it did before the refactor.
-  parserPath = .Context~package~findProgram( "parser.cls" )
-  binDir     = .File~new( parserPath )~parent
+  -- parser.cls is an aggregator that ::Requires the parser body from its
+  -- "parser" subdirectory, and is what defines the public .Rexx.Parser
+  -- class.  It has to be loaded, not merely found: the highlighter calls
+  -- .Rexx.Parser~new.
  .Context~package~loadPackage( parserPath )
-  docBookCls = binDir || .File~separator || "parser" || -
-               .File~separator || "Parser.DocBook.cls"
+
+  parserBin = FileSpec( "Location", parserPath )
+
+  Say time() "- Using the Rexx Parser" ParserVersion() "from" -
+    Strip(parserBin, "T", .File~separator)"."
+
+  -- Parser.DocBook.cls scans the XML files.  It is one of ours (see the
+  -- header), but a Parser release that still has its own copy is used
+  -- with that copy, which matches it.
+  docBookCls = LocateCompanion( "Parser.DocBook.cls", parserBin, -
+                                "rexxpub parser" )
+  If docBookCls == .Nil Then Exit 1
+  Say time() "- Using" docBookCls"."
  .Context~package~loadPackage( docBookCls )
+
+  -- css2xsl.rex makes the XSL of a style for the PDF; the same rule.
+  css2xslRex = LocateCompanion( "css2xsl.rex", parserBin, "" )
+  If css2xslRex == .Nil Then Exit 1
+  Say time() "- Using" css2xslRex"."
+  css2xslRoutine = .Routine~newFile( css2xslRex )
 
 /******************************************************************************/
 /* Parse command-line options                                                 */
@@ -252,6 +273,35 @@
     sorted~makeString("L", ", ")"."
 
 /******************************************************************************/
+/* Check that every style used has its sheet                                  */
+/******************************************************************************/
+
+  -- A style with no rexx-<style>.css would make css2xsl stop with a bare
+  -- HALT.  The styles that come with ooRexx are not all the styles of a
+  -- Parser release, so say plainly which one is missing, and where we
+  -- looked.
+
+  available = AvailableStyles()
+  missing   = .Array~new
+  Loop aStyle Over sorted
+    If \HasStyle( available, aStyle ) Then missing~append( aStyle )
+  End
+
+  If missing~items > 0 Then Do
+    cssDir = StylesDir()
+    If cssDir == .Nil Then
+      Say "Error: the Rexx Parser in" Strip(parserBin, "T", .File~separator) -
+        "has no css/ directory" -
+        "of highlighting styles."
+    Else Do
+      Say "Error: no style sheet for" missing~makeString("L", ", ") -
+        "(there is no rexx-<style>.css in" cssDir")."
+      Say "  The styles available are:" available~makeString("L", ", ")"."
+    End
+    Exit 1
+  End
+
+/******************************************************************************/
 /* Generate XSL templates for each style                                      */
 /******************************************************************************/
 
@@ -263,7 +313,7 @@
 
     If \.File~new(xslFile)~exists | regen Then Do
       Say time() "- Generating" xslFile "..."
-      Call css2xsl "--style" aStyle xslFile  -- Single string for InitCLI
+      css2xslRoutine~call("--style" aStyle xslFile)  -- One string, for InitCLI
     End
     Else
       Say time() xslFile "already exists; skipping."
@@ -597,6 +647,8 @@
 
   Say time() whichdoc "source files are ready (with highlighting)."
 
+  Exit 0  -- hldoc2fo and hldoc2HTML check it
+
 /******************************************************************************/
 /* ShadeDefault - Read one attribute out of pdf.xsl's shade.verbatim.style    */
 /* ======================================================================     */
@@ -670,25 +722,17 @@
 /* =================================================================          */
 /*                                                                            */
 /* Returns a sorted array of style names, taken from the rexx-<style>.css     */
-/* sheets that actually sit in the Parser's css/ directory, so that adding    */
-/* a style is a matter of dropping in a file.  rexx-test<N>.css sheets are    */
-/* development-only and excluded.                                             */
-/*                                                                            */
-/* The directory is found relative to parser.cls, wherever the Parser         */
-/* happens to be installed, not relative to the current directory.            */
+/* sheets that actually sit in the Parser's style directory (see StylesDir),  */
+/* so that adding a style is a matter of dropping in a file.                  */
+/* rexx-test<N>.css sheets are development-only and excluded.                 */
 /******************************************************************************/
 
 ::Routine AvailableStyles
 
   sep = .File~separator
 
-  loc = .Context~package~findProgram( "parser.cls" )
-  If loc == .Nil Then Return .Array~new
-
-  binDir = FileSpec("Location", loc)
-  cssDir = .File~new(binDir || ".." || sep || "css")~absolutePath
-
-  If \.File~new(cssDir)~exists Then Return .Array~new
+  cssDir = StylesDir()
+  If cssDir == .Nil Then Return .Array~new
 
   Call SysFileTree cssDir || sep || "rexx-*.css", "sheets.", "FO"
 
@@ -704,6 +748,117 @@
   names~sort
 
   Return names
+
+/******************************************************************************/
+/* StylesDir - Where the Parser keeps its rexx-<style>.css sheets             */
+/* ==============================================================             */
+/*                                                                            */
+/* Returns the absolute path of the directory, or .Nil if there is none.      */
+/* It is found relative to parser.cls, wherever the Parser happens to be      */
+/* installed, by the rule the Parser's own StyleSheet.cls follows:            */
+/*                                                                            */
+/*   bin/parser/css/   the Parser installed with ooRexx;                      */
+/*   bin/../css/       a Parser release (the css/ directory of its tree).     */
+/******************************************************************************/
+
+::Routine StylesDir
+
+  sep = .File~separator
+
+  loc = .Context~package~findProgram( "parser.cls" )
+  If loc == .Nil Then Return .Nil
+
+  binDir = FileSpec("Location", loc)
+
+  Loop candidate Over ( "parser" || sep || "css", ".." || sep || "css" )
+    cssDir = .File~new(binDir || candidate)
+    If cssDir~isDirectory Then Return cssDir~absolutePath
+  End
+
+  Return .Nil
+
+/******************************************************************************/
+/* HasStyle - Is a style among the available ones?                            */
+/* ===============================================                            */
+/*                                                                            */
+/* Style names are compared without regard to case, as the Highlighter        */
+/* compares them.                                                             */
+/******************************************************************************/
+
+::Routine HasStyle
+  Use Strict Arg available, style
+
+  Loop name Over available
+    If name~caselessEquals(style) Then Return .True
+  End
+
+  Return .False
+
+/******************************************************************************/
+/* LocateCompanion - Find one of our files that a Parser release may carry    */
+/* =======================================================================    */
+/*                                                                            */
+/* Parser.DocBook.cls and css2xsl.rex belong to bldoc_orx, and sit in this    */
+/* directory.  Parser releases up to November 2026 carried their own copies,  */
+/* though (Parser.DocBook.cls in bin/parser/, later in bin/rexxpub/;          */
+/* css2xsl.rex in bin/).  When the Parser in use has a copy, that copy is     */
+/* used, because it matches that Parser; otherwise ours is.                   */
+/*                                                                            */
+/* Ours needs a Parser that has .Rexx.Parser~version (21 November 2026 or     */
+/* later, as the one that comes with ooRexx): an older one is reported.       */
+/*                                                                            */
+/* Arguments: the file name, the Parser's bin/ directory (with its trailing   */
+/* separator), and the blank-separated subdirectories of bin/ where a         */
+/* release may keep the file ("" for bin/ itself).  Returns the path found,   */
+/* or .Nil after saying why there is none.                                    */
+/******************************************************************************/
+
+::Routine LocateCompanion
+  Use Strict Arg name, parserBin, subDirs
+
+  sep = .File~separator
+
+  -- A copy in the Parser release
+  If subDirs == "" Then subDirs = "."
+  Loop subDir Over subDirs~space~makeArray(" ")
+    If subDir == "." Then candidate = parserBin || name
+    Else                  candidate = parserBin || subDir || sep || name
+    If .File~new(candidate)~isFile Then Return candidate
+  End
+
+  -- Ours
+  ownDir = FileSpec( "Location", .Context~package~name )
+  candidate = ownDir || name
+
+  If \.File~new(candidate)~isFile Then Do
+    Say "Error:" name "was not found in" ownDir "nor with the Rexx Parser in" -
+      Strip(parserBin, "T", sep)"."
+    Return .Nil
+  End
+
+  If \.Rexx.Parser~hasMethod("VERSION") Then Do
+    Say "Error: the Rexx Parser in" Strip(parserBin, "T", sep) "is too old for this" -
+      name"."
+    Say "  Use the Parser that comes with ooRexx 5.3.0 (r13572 or later),"
+    Say "  or a Parser release of 21 November 2026 or later."
+    Return .Nil
+  End
+
+  Return candidate
+
+/******************************************************************************/
+/* ParserVersion - The version of the Rexx Parser in use                      */
+/* =====================================================                      */
+/*                                                                            */
+/* .Rexx.Parser~version (e.g. "0.7 20261121"), or "(no version)" for a        */
+/* Parser older than the constant.                                            */
+/******************************************************************************/
+
+::Routine ParserVersion
+
+  If .Rexx.Parser~hasMethod("VERSION") Then Return .Rexx.Parser~version
+
+  Return "(no version)"
 
 /******************************************************************************/
 /* CollectXmlFiles - Recursively collect .xml files under a work folder       */

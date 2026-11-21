@@ -61,8 +61,11 @@
     -- If setup.rex unpacked the Parser into .\rexx-parser, make its bin/
     -- directory discoverable for this process before anything looks for it.
     call AddLocalParser
-    if arg(1) \= '' then    -- need to run hldocprep first
+    if arg(1) \= '' then do    -- need to run hldocprep first
         call hldocprep arg(1)
+        if result \== 0 then  -- hldocprep failed, and has said why
+            exit 1
+    end
     -- get the properties file and verify docpath is set
     props = .doc.props
     docpath = props~getProperty('docpath', '')
@@ -214,8 +217,15 @@
 /*                                                                            */
 /* Copy the Rexx highlighting stylesheets and the client-side style chooser   */
 /* into the book's Common_Content, next to the sheets doc2HTML already puts   */
-/* there.  The sources are found relative to parser.cls, wherever the         */
-/* Parser is installed, so nothing here depends on the current directory.     */
+/* there.  Nothing here depends on the current directory:                     */
+/*                                                                            */
+/* - the sheets are found relative to parser.cls, wherever the Parser is      */
+/*   installed, by the rule of the Parser's StyleSheet.cls: bin/parser/css/   */
+/*   (the Parser that comes with ooRexx), else bin/../css/ (a Parser          */
+/*   release);                                                                */
+/* - style-chooser.js is ours, and sits in this directory, next to the        */
+/*   rexx-highlights-html.xsl that hldocprep generates for it; else it is     */
+/*   taken from a Parser release that still carries it (bin/../js/).          */
 /*                                                                            */
 /* The pages link every sheet, but all except the default carry               */
 /* media="not all", so a reader's browser only fetches the one it is asked    */
@@ -236,8 +246,13 @@
 
     binDir     = filespec('Location', loc)
     parserRoot = .file~new(binDir || '..')~absolutePath
-    cssSrc     = parserRoot || sep || 'css'
-    jsSrc      = parserRoot || sep || 'js' || sep || 'style-chooser.js'
+    cssSrc     = binDir || 'parser' || sep || 'css'
+    if \.file~new(cssSrc)~isDirectory then
+        cssSrc = parserRoot || sep || 'css'
+    jsSrc      = filespec('Location', .context~package~name) || -
+                 'style-chooser.js'
+    if \.file~new(jsSrc)~isFile then
+        jsSrc = parserRoot || sep || 'js' || sep || 'style-chooser.js'
 
     -- the highlighting sheets
     if .file~new(cssSrc)~exists then do
@@ -254,10 +269,10 @@
         end
         ctr = lst~items
         ? = (ctr = 1)~?('', 's')
-        say ctr 'stylesheet'? 'copied.'
+        say ctr 'stylesheet'? 'copied from' cssSrc'.'
     end
     else
-        say 'Warning: no css/ directory found at' cssSrc'.'
+        say 'Warning: no css/ directory found at' binDir'parser'sep'css nor at' cssSrc'.'
 
     -- the client-side style chooser
     if .file~new(jsSrc)~exists then do
@@ -269,10 +284,10 @@
         call rxcopy .file~new(jsSrc), destDir, lst
         ctr = lst~items
         ? = (ctr = 1)~?('', 's')
-        say ctr 'script'? 'copied.'
+        say ctr 'script'? 'copied from' jsSrc'.'
     end
     else
-        say 'Warning: style-chooser.js not found at' jsSrc'.'
+        say 'Warning: style-chooser.js not found here nor at' jsSrc'.'
 
     return
 

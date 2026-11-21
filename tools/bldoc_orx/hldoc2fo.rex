@@ -40,8 +40,11 @@
 /*                                                                            */
 -- Transform an ooRexx Docbook XML file to XSL-FO using a modified
 --  Docbook stylesheet
-    if arg(1) \= '' then    -- need to run docprep first
+    if arg(1) \= '' then do    -- need to run docprep first
         call hldocprep arg(1)
+        if result \== 0 then  -- hldocprep failed, and has said why
+            exit 1
+    end
     -- get the properties collection and verify docpath is set
     props = .doc.props
     docpath = props~getProperty('docpath', '')

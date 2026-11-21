@@ -49,6 +49,8 @@
     end
     -- first transform the docbook xml to xsl-fo
     call hldoc2fo arg(1)
+    if var('RESULT') then if result \== 0 then  -- hldoc2fo failed
+        exit 1
     -- then convert the xsl-fo to PDF using FOP
     call fo2pdf
 

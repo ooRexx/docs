@@ -272,11 +272,21 @@
     -- https://rexx.epbcn.com/rexx-parser/Rexx-Parser-latest.zip
     --
 
+    -- ooRexx 5.3.0 (r13572 or later) comes with the Parser, and one can
+    -- also be on REXX_PATH: then there is nothing to download.  A copy
+    -- unpacked here earlier is still used first (hldocprep puts it on
+    -- REXX_PATH): delete .\rexx-parser to use the one in the search path.
     ParserFolderName = ".\rexx-parser"
+    installedParser = .context~package~findProgram("parser.cls")
+    if installedParser \== .nil, -
+       \.file~new(ParserFolderName"\bin\parser.cls")~exists then
+        say "Bonus: The Rexx Parser is already in the search path" -
+            "("installedParser"): nothing to download."
     parserFolder = .file~new(ParserFolderName)
-    if \parserFolder~isDirectory then
+    if installedParser == .nil, \parserFolder~isDirectory then
         parserFolder~makeDir
-    if \.file~new(ParserFolderName"\bin\parser.cls")~exists then do
+    if installedParser == .nil, -
+       \.file~new(ParserFolderName"\bin\parser.cls")~exists then do
         say "Bonus: Making the Rexx Parser available."
         src_url = "https://rexx.epbcn.com/rexx-parser/"
         parser_pkg = "Rexx-Parser-latest"
@@ -311,7 +321,8 @@
         say "DocBook style sheets are now available. (4/5)"
     if .file~new(".\"fop_pkg)~isDirectory then
         say "Apache FOP package is now available. (5/5)"
-    if .file~new(ParserFolderName"\bin\parser.cls")~exists then
+    if .file~new(ParserFolderName"\bin\parser.cls")~exists | -
+       installedParser \== .nil then
         say "Bonus: The Rexx Parser is available"
     exit
 
