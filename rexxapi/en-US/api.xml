@@ -10518,6 +10518,13 @@ as THROW SYNTAX throws it, an error; for any other condition,
 <code>::OPTIONS</code> settings that turn a condition into a syntax error do
 not apply, as for THROW.
 </para>
+<para>The thread interface version of an interpreter that has this API is
+<code>THREAD_INTERFACE_VERSION_5_3_0</code> (105) or higher: check the
+<emphasis role="italic">interfaceVersion</emphasis> field of the
+RexxThreadInterface before calling it. The 5.3.0 betas from revision 13329
+to 13553 had version 104, with RaiseConditionObject and without
+ThrowObject.
+</para>
 <para><emphasis role="bold">Arguments</emphasis></para>
 <informaltable frame="none" colsep="0" rowsep="0" pgwide="1"><tgroup cols="2"><colspec colnum="1" colwidth="1*" /><colspec colnum="2" colwidth="5*" /><tbody>
     <row><entry><emphasis role="italic">condition</emphasis></entry>
