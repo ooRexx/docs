@@ -233,6 +233,13 @@
   -- The default style is always in the set (for blocks without hl-style=).
   -- We also scan the highlighted XML files for the container marker
   -- role="highlight-rexx-<style>" to discover per-block styles.
+  --
+  -- Only the words of a role attribute count.  The marker can also be in
+  -- the text of a book -- a book about the highlighter names it, and shows
+  -- the HTML it makes, '<div class="highlight-rexx-dark">' -- and that is
+  -- not a style in use.  A role can hold more than one word --
+  -- "highlight-rexx-dark rexx-style-locked", or an author's own role ahead
+  -- of ours -- so every word of it is looked at.
 
   usedStyles = .Set~new
   usedStyles~put(defaultStyle)
@@ -247,23 +254,25 @@
 
     pos = 1
     Loop
-      pos = Pos(marker, chunk, pos)
+      pos = Pos("role=", chunk, pos)
     If pos == 0 Then Leave
-      -- The style name runs up to the next blank or quote.  A role can
-      -- hold more than one token -- "highlight-rexx-dark
-      -- rexx-style-locked", or an author's own role ahead of ours -- so
-      -- we cannot just read to the closing quote.
-      startPos = pos + mLen
-      endPos   = startPos
-      Loop While endPos <= Length(chunk)
-        c = chunk[endPos]
-        If c == " " | c == '"' | c == "'" Then Leave
-        endPos += 1
+      pos += 5
+      -- Only an attribute: role= right after a blank, and with its value
+      -- in quotes (role= in the text of a book is not followed by one,
+      -- since a quote there would be &quot;)
+      If pos <= 6 Then Iterate
+      If Verify(chunk[pos - 6], " "||"09 0a 0d"x) > 0 Then Iterate
+      quote = chunk[pos]
+      If quote \== '"', quote \== "'" Then Iterate
+      close = Pos(quote, chunk, pos + 1)
+      If close == 0 Then Leave
+      value = chunk~substr(pos + 1, close - pos - 1)
+      pos = close + 1
+      Do word Over value~space~makeArray(" ")
+        If \word~startsWith(marker) Then Iterate
+        style = word~substr(mLen + 1)
+        If style \== "" Then usedStyles[] = style
       End
-      style = chunk~substr(startPos, endPos - startPos)
-      If style \== "" Then
-        usedStyles[] = style
-      pos = endPos
     End
   End
 
