@@ -276,7 +276,7 @@
     parserFolder = .file~new(ParserFolderName)
     if \parserFolder~isDirectory then
         parserFolder~makeDir
-    if \.file~new(ParserFolderName"\bin\Rexx.Parser.cls")~exists then do
+    if \.file~new(ParserFolderName"\bin\parser.cls")~exists then do
         say "Bonus: Making the Rexx Parser available."
         src_url = "https://rexx.epbcn.com/rexx-parser/"
         parser_pkg = "Rexx-Parser-latest"
@@ -311,7 +311,7 @@
         say "DocBook style sheets are now available. (4/5)"
     if .file~new(".\"fop_pkg)~isDirectory then
         say "Apache FOP package is now available. (5/5)"
-    if .file~new(ParserFolderName"\bin\Rexx.Parser.cls")~exists then
+    if .file~new(ParserFolderName"\bin\parser.cls")~exists then
         say "Bonus: The Rexx Parser is available"
     exit
 

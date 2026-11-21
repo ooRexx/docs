@@ -178,7 +178,7 @@
     binDir = .file~new('rexx-parser' || sep || 'bin')
 
     -- Nothing unpacked locally: leave the search path untouched.
-    if \.file~new(binDir~absolutePath || sep || 'Rexx.Parser.cls')~exists then
+    if \.file~new(binDir~absolutePath || sep || 'parser.cls')~exists then
         return .false
 
     absBin = binDir~absolutePath
@@ -214,7 +214,7 @@
 /*                                                                            */
 /* Copy the Rexx highlighting stylesheets and the client-side style chooser   */
 /* into the book's Common_Content, next to the sheets doc2HTML already puts   */
-/* there.  The sources are found relative to Rexx.Parser.cls, wherever the    */
+/* there.  The sources are found relative to parser.cls, wherever the         */
 /* Parser is installed, so nothing here depends on the current directory.     */
 /*                                                                            */
 /* The pages link every sheet, but all except the default carry               */
@@ -227,7 +227,7 @@
 
     sep = .file~separator
 
-    loc = .context~package~findProgram('Rexx.Parser.cls')
+    loc = .context~package~findProgram('parser.cls')
     if loc == .nil then do
         say 'Warning: the Rexx Parser was not found; highlighting'
         say '  stylesheets have not been copied. The pages will be unstyled.'

@@ -72,7 +72,7 @@
 /* Check that the Rexx Parser is available                                    */
 /******************************************************************************/
 
-  If .Context~package~findProgram( "Rexx.Parser.cls" ) == .Nil Then Do
+  If .Context~package~findProgram( "parser.cls" ) == .Nil Then Do
     Say "Error: The Rexx Parser is not installed or not in the search path."
     Say ""
     Say "The Rexx Parser provides the syntax highlighting engine used by"
@@ -84,15 +84,15 @@
     Exit 1
   End
 
-  -- Since the parser refactor, Rexx.Parser.cls in bin/ is an aggregator that
+  -- Since the parser refactor, parser.cls in bin/ is an aggregator that
   -- ::Requires the whole parser body from the "parser" subdirectory (and is
   -- what defines the public .Rexx.Parser class). The parser body, including
   -- Parser.DocBook.cls, lives in that subdirectory. So we must:
-  --   1. load Rexx.Parser.cls, so that .Rexx.Parser exists (the highlighter
+  --   1. load parser.cls, so that .Rexx.Parser exists (the highlighter
   --      calls .Rexx.Parser~new); merely finding it on the path is not enough.
-  --   2. load Parser.DocBook.cls from bin/parser/, relative to Rexx.Parser.cls,
+  --   2. load Parser.DocBook.cls from bin/parser/, relative to parser.cls,
   --      rather than assuming it sits next to it as it did before the refactor.
-  parserPath = .Context~package~findProgram( "Rexx.Parser.cls" )
+  parserPath = .Context~package~findProgram( "parser.cls" )
   binDir     = .File~new( parserPath )~parent
  .Context~package~loadPackage( parserPath )
   docBookCls = binDir || .File~separator || "parser" || -
@@ -674,7 +674,7 @@
 /* a style is a matter of dropping in a file.  rexx-test<N>.css sheets are    */
 /* development-only and excluded.                                             */
 /*                                                                            */
-/* The directory is found relative to Rexx.Parser.cls, wherever the Parser    */
+/* The directory is found relative to parser.cls, wherever the Parser         */
 /* happens to be installed, not relative to the current directory.            */
 /******************************************************************************/
 
@@ -682,7 +682,7 @@
 
   sep = .File~separator
 
-  loc = .Context~package~findProgram( "Rexx.Parser.cls" )
+  loc = .Context~package~findProgram( "parser.cls" )
   If loc == .Nil Then Return .Array~new
 
   binDir = FileSpec("Location", loc)
@@ -741,14 +741,14 @@ Return collected
 /* ======================================================================     */
 /*                                                                            */
 /* setup.rex unpacks the Rexx Parser into .\rexx-parser (relative to the      */
-/* tools/bldoc_orx/ directory), so that bin\Rexx.Parser.cls sits at           */
-/* .\rexx-parser\bin\Rexx.Parser.cls.  When the Parser has not been           */
+/* tools/bldoc_orx/ directory), so that bin\parser.cls sits at                */
+/* .\rexx-parser\bin\parser.cls.  When the Parser has not been                */
 /* installed system-wide, that copy is the one we want findProgram and        */
 /* loadPackage to see.                                                        */
 /*                                                                            */
 /* ooRexx consults REXX_PATH at the time of each program lookup, so           */
 /* prepending the local bin\ directory to this process's REXX_PATH is         */
-/* enough to make the subsequent findProgram( "Rexx.Parser.cls" ) resolve     */
+/* enough to make the subsequent findProgram( "parser.cls" ) resolve          */
 /* it.  The change is deliberately process-local: it is not meant to          */
 /* persist between runs, and each hl* script that needs the Parser calls      */
 /* this routine for itself at start-up.                                       */
@@ -769,7 +769,7 @@ Return collected
   binDir = .File~new("rexx-parser" || sep || "bin")
 
   -- Nothing unpacked locally: leave the search path as it is.
-  If \.File~new(binDir~absolutePath || sep || "Rexx.Parser.cls")~exists Then
+  If \.File~new(binDir~absolutePath || sep || "parser.cls")~exists Then
     Return .False
 
   absBin = binDir~absolutePath
