@@ -1,0 +1,531 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Parsing a Program
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chParsing"><title>Parsing a Program</title>
+<indexterm><primary>parsing</primary></indexterm>
+
+<para>A program is parsed by creating a <classname>Rexx.Parser</classname>
+object (see <xref linkend="clsRexxParser"/>). The
+parser reads the whole program when the object is created; if the program
+is correct, the result is a package object, the root of the tree of the
+program, with all its directives, clauses and expressions (see
+<xref linkend="chTree"/>), and an element chain that holds every
+character of its source (see <xref linkend="chElements"/>). If the program
+has a syntax error, no object is created: the parser throws a
+<classname>Rexx.Parser.Error</classname> (see
+<xref linkend="secParserErrors"/>).</para>
+
+<para>The parser follows the rules of the ooRexx interpreter: a program that
+the interpreter accepts is accepted by the parser, and a program that the
+interpreter rejects when it loads it is rejected by the parser with the
+same error code and the same message. Some errors that the interpreter only
+detects when a clause is executed can also be detected at parse time, on
+request (see <xref linkend="secEarlyChecks"/>).</para>
+
+<!-- ================================================================== -->
+<!--  The Rexx.Parser class                                             -->
+<!-- ================================================================== -->
+
+<section id="clsRexxParser"><title>The Rexx.Parser Class</title>
+<indexterm><primary>Rexx.Parser class</primary></indexterm>
+
+<para>The <classname>Rexx.Parser</classname> class is defined in the
+<literal>parser.cls</literal> package. A program that uses it
+says</para>
+
+<programlisting language="rexx">::Requires "parser.cls"</programlisting>
+
+<section id="mthRexxParserNew"><title>new (Class Method)</title>
+<indexterm><primary>Rexx.Parser class</primary>
+<secondary>new method</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rexxparser_new.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Parses a program and returns a new parser object.</para>
+
+<variablelist>
+ <varlistentry><term><parameter>name</parameter></term>
+  <listitem><para>The name of the program: it is used in the error
+  messages. When <parameter>source</parameter> is omitted,
+  <parameter>name</parameter> is also the name of the file that holds the
+  program, and the parser reads it. The file is read as the interpreter
+  does: a <literal>'1A'x</literal> character (end of file) ends the
+  program. A file that does not exist or cannot be read is a
+  <literal>SYNTAX</literal> error 3.1, as for
+  <literal>Routine~newFile</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><parameter>source</parameter></term>
+  <listitem><para>The source of the program: an array of strings, one per
+  line, or a single string, which is then a program of one line. A carriage
+  return at the end of a line is ignored, as in ooRexx; the array itself is
+  not changed.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><parameter>options</parameter></term>
+  <listitem><para>An array of options. Each item is an array of two items,
+  a name and a value, as for <literal>.Directory~of</literal>. The names are
+  case-insensitive; names that the parser does not know are ignored. The
+  options are described in <xref linkend="secParserOptions"/>.
+  <literal>.nil</literal> is the same as omitting the argument.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<example id="ex.chParsing-new"><title>Parsing a program</title>
+<programlisting language="rexx">source = .resources~square
+parser = .Rexx.Parser~new("square.rex", source)
+package = parser~package
+Say "Directives:" package~directives~items
+Do name Over package~routines~allIndexes~sort
+  Say "Routine:" name
+End
+::Resource square
+Say 'Hello'
+Exit
+::Routine Square Public
+  Return Arg(1)**2
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>Directives: 1
+Routine: SQUARE</screen>
+</example>
+
+</section>
+
+<section id="mthRexxParserPackage"><title>package</title>
+<indexterm><primary>Rexx.Parser class</primary>
+<secondary>package method</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rexxparser_package.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the parsed program, a <classname>Rexx.Package</classname>
+object. <classname>Rexx.Package</classname> is a class of the parser, not
+the <classname>Package</classname> class of ooRexx: a parsed program is
+not loaded, and none of its code can be run. Its methods follow the ones of
+the <classname>Package</classname> class: it has the
+methods <methodname>name</methodname>, <methodname>source</methodname>,
+<methodname>sourceLine</methodname>, <methodname>classes</methodname>,
+<methodname>publicClasses</methodname>, <methodname>routines</methodname>
+and <methodname>publicRoutines</methodname>; its
+<methodname>directives</methodname> method returns the directives of the
+program, in order, and its <methodname>prolog</methodname> method, the code
+before the first directive (see <xref linkend="secTreePackage"/>).</para>
+
+</section>
+
+<section id="mthRexxParserFirstElement"><title>firstElement</title>
+<indexterm><primary>Rexx.Parser class</primary>
+<secondary>firstElement method</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rexxparser_firstelement.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the first element of the element chain of the program (see
+<xref linkend="chElements"/>). <literal>parser~firstElement</literal> is
+the same as <literal>parser~package~firstElement</literal>.</para>
+
+</section>
+
+<section id="cstRexxParserVersion"><title>version (Class Constant)</title>
+<indexterm><primary>Rexx.Parser class</primary>
+<secondary>version constant</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rexxparser_version.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>The version of the parser: two words, the release and the refresh.
+The refresh is a date, <literal>YYYYMMDD</literal>, and so a whole number,
+which a program can compare with the one it needs.</para>
+
+<example id="ex.chParsing-version"><title>Checking the version of the parser</title>
+<programlisting language="rexx">Parse Value .Rexx.Parser~version With release refresh
+If refresh &lt; 20261121 Then Say "This parser is too old."
+Else Say "Release" release"."
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>Release 0.7.</screen>
+</example>
+
+</section>
+
+</section>
+
+<!-- ================================================================== -->
+<!--  Options                                                           -->
+<!-- ================================================================== -->
+
+<section id="secParserOptions"><title>Parser Options</title>
+<indexterm><primary>Rexx.Parser class</primary>
+<secondary>options</secondary></indexterm>
+
+<para>The <parameter>options</parameter> argument of
+<methodname>new</methodname> (see <xref linkend="mthRexxParserNew"/>) selects the variant of Rexx that is
+parsed and some details of the parsing. These are the options:</para>
+
+<variablelist>
+ <varlistentry><term><literal>docComments</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>docComments option</secondary></indexterm><indexterm><primary>docComments option</primary></indexterm>Which comments are examined to see if they are
+  documentation comments: a string of words separated by blanks or commas.
+  <literal>ALL</literal>, the default, selects both kinds;
+  <literal>STANDARD</literal>, <literal>BLOCK</literal> or
+  <literal>CLASSIC</literal>, the block comments
+  (<literal>/** ... */</literal>); <literal>LINE</literal> or
+  <literal>MARKDOWN</literal>, the line comments
+  (<literal>--- ...</literal>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>earlyCheck</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>earlyCheck option</secondary></indexterm><indexterm><primary>earlyCheck option</primary></indexterm>An array of uppercase words that select the checks
+  described in <xref linkend="secEarlyChecks"/>. The default is no
+  checks.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>extraLetters</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>extraLetters option</secondary></indexterm><indexterm><primary>extraLetters option</primary></indexterm>A string of characters that are letters, in addition to
+  the ones of ooRexx (see the ANSI standard, section 5.3.2).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>CMS</literal>, <literal>REXXVM</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>cms option</secondary></indexterm><indexterm><primary>cms option</primary></indexterm><indexterm><primary>Rexx.Parser class</primary><secondary>rexxvm option</secondary></indexterm><indexterm><primary>rexxvm option</primary></indexterm>Any value: the program is CMS Rexx (IBM's VM/CMS), not
+  ooRexx. The instructions and the features that CMS Rexx does not have
+  (<literal>LOOP</literal>, <literal>USE</literal>, line comments, the
+  <literal>~</literal> operator...) are not recognized, and the ones that
+  only CMS Rexx has (<literal>UPPER</literal>, <literal>PARSE
+  EXTERNAL</literal>, <literal>PARSE NUMERIC</literal>, multiline
+  strings...) are.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EXECUTOR</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>executor option</secondary></indexterm><indexterm><primary>executor option</primary></indexterm>Any value: the program is written for Executor, Jean
+  Louis Faucher's extended ooRexx.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EXPERIMENTAL</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>experimental option</secondary></indexterm><indexterm><primary>experimental option</primary></indexterm>Any value: the experimental features of the parser are
+  enabled.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>UNICODE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>unicode option</secondary></indexterm><indexterm><primary>unicode option</primary></indexterm>Any value: the Unicode extensions of TUTOR are
+  recognized.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>METHOD</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>method option</secondary></indexterm><indexterm><primary>method option</primary></indexterm>Any value: the code before the first directive is the
+  body of a method, as the source of <literal>Method~new</literal>, where
+  <literal>EXPOSE</literal>, <literal>USE LOCAL</literal> and
+  <literal>GUARD</literal> are allowed.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<example id="ex.chParsing-letters"><title>The extraLetters option</title>
+<programlisting language="rexx">source = .resources~letters
+Do
+  parser = .Rexx.Parser~new("letters.rex", source)
+Catch co = User Rexx.Parser.Error
+  Say co~additional
+End
+options = .Array~of( .Array~of("extraLetters", "@") )
+parser = .Rexx.Parser~new("letters.rex", source, options)
+Say "With extraLetters: no error"
+::Resource letters
+Price@ = 12
+Say Price@
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>Error 13.1 in letters.rex, line 1: Incorrect character in program "@" ('40'X)
+With extraLetters: no error</screen>
+</example>
+
+<example id="ex.chParsing-cms"><title>The same program, as ooRexx and as CMS Rexx</title>
+<programlisting language="rexx">source = .resources~loop
+parser = .Rexx.Parser~new("loop.rex", source)
+Say "ooRexx: no error"
+Do
+  options = .Array~of( .Array~of("CMS", 1) )
+  parser = .Rexx.Parser~new("loop.rex", source, options)
+Catch co = User Rexx.Parser.Error
+  Say "CMS:" co~additional
+End
+::Resource loop
+Loop 3
+  Say 'Hi'
+End
+::END
+::Requires "parser.cls"</programlisting>
+<para>In CMS Rexx, <literal>Loop 3</literal> is a command, and the
+<literal>END</literal> has no <literal>DO</literal>. Output:</para>
+<screen>ooRexx: no error
+CMS: Error 10.1 in loop.rex, line 3: END has no corresponding DO, LOOP, or SELECT</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+<!--  Early checks                                                      -->
+<!-- ================================================================== -->
+
+<section id="secEarlyChecks"><title>Early Checks</title>
+<indexterm><primary>early checks</primary></indexterm>
+
+<para>The interpreter detects some errors only when it executes the clause
+that has them: a call to a built-in function with too many arguments, a
+<literal>SIGNAL</literal> to a label that does not exist. The parser can
+detect them when it parses the program, also in code that is never
+executed. Each check is selected by a word in the array of the
+<literal>earlyCheck</literal> option:</para>
+
+<variablelist>
+ <varlistentry><term><literal>BIFS</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>BIFS</secondary></indexterm>The calls to built-in functions (and <literal>CALL
+  ON</literal> instructions whose trap name is one) are checked against the
+  definition of the function: the number of arguments (40.3, 40.4), the
+  arguments that are required (40.5), and the arguments that are literal:
+  options of one letter (40.904; 24.1 for <literal>TRACE</literal>), whole
+  numbers, numbers, pad characters and separators.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EXPOSE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>EXPOSE</secondary></indexterm>An <literal>EXPOSE</literal> that is the first instruction
+  of a body that is not a method is an error (98.992). (An
+  <literal>EXPOSE</literal> that is not the first instruction of its body is
+  always an error, 99.907, as in ooRexx.)</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>GUARD</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>GUARD</secondary></indexterm>A <literal>GUARD</literal> out of a method is an error
+  (99.911).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>ITERATE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>ITERATE</secondary></indexterm>An <literal>ITERATE</literal> out of a repetitive loop
+  (28.2), or whose name is not the name of a loop that contains it
+  (28.4).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>LEAVE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>LEAVE</secondary></indexterm>A <literal>LEAVE</literal> out of a repetitive loop
+  (28.1), or whose name is not the name of a loop or a
+  <literal>SELECT</literal> that contains it (28.3).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>PARSE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>PARSE</secondary></indexterm>A positional pattern of a <literal>PARSE</literal>
+  template that is a constant symbol but not a whole number
+  (26.4).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>SIGNAL</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>SIGNAL</secondary></indexterm>A <literal>SIGNAL</literal> to a label, given as a symbol
+  or a string, that does not exist (16.1).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>USELOCAL</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>USELOCAL</secondary></indexterm>As <literal>EXPOSE</literal>, for <literal>USE
+  LOCAL</literal> (98.993; 99.910 is always an error).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<example id="ex.chParsing-early"><title>An early check</title>
+<programlisting language="rexx">source = .resources~early
+parser = .Rexx.Parser~new("early.rex", source)
+Say "Without early checks: no error"
+options = .Array~of( .Array~of("earlyCheck", .Array~of("BIFS")) )
+Do
+  parser = .Rexx.Parser~new("early.rex", source, options)
+Catch co = User Rexx.Parser.Error
+  Say "With BIFS:" co~additional
+End
+::Resource early
+If .False Then Say Length(a,b)
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>Without early checks: no error
+With BIFS: Error 40.4 in early.rex, line 1: Too many arguments in invocation of LENGTH; maximum expected is 1</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+<!--  Errors                                                            -->
+<!-- ================================================================== -->
+
+<section id="secParserErrors"><title>Syntax Errors</title>
+<indexterm><primary>syntax errors</primary>
+<secondary>of the parsed program</secondary></indexterm>
+
+<para>When the parsed program has a syntax error, the parser creates a
+<classname>Rexx.Parser.Error</classname> object (see
+<xref linkend="clsRexxParserError"/>) and
+throws it as the <literal>USER</literal> condition
+<literal>REXX.PARSER.ERROR</literal><!--iy--><indexterm><primary>REXX.PARSER.ERROR condition</primary></indexterm><indexterm><primary>errors</primary><secondary>syntax</secondary></indexterm>, with the object as the additional
+information of the condition and its string value as the description. A
+<literal>SYNTAX</literal> condition is never an error of the parsed
+program: it is an error of the parser, or of its caller.</para>
+
+<para>A program catches the error with <literal>CATCH</literal>, or traps
+it with <literal>SIGNAL ON USER REXX.PARSER.ERROR</literal>, and finds the
+error object with <literal>co~additional</literal> (or with
+<literal>Condition("A")</literal>). An error that is not caught is error
+4.901, and ooRexx shows its description.</para>
+
+<example id="ex.chParsing-error"><title>Catching a syntax error</title>
+<programlisting language="rexx">source = .resources~bad
+Do
+  parser = .Rexx.Parser~new("bad.rex", source)
+Catch co = User Rexx.Parser.Error
+  error = co~additional
+  Say error
+  Say "code:" error~code "line:" error~line "column:" error~column
+  Do line Over error~report
+    Say line
+  End
+End
+::Resource bad
+Say 'Hello'
+If a Then
+Say (
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>Error 35.1 in bad.rex, line 3: Incorrect expression detected at "("
+code: 35.1 line: 3 column: 1
+     3 *-* Say (
+Error 35 running bad.rex line 3:  Invalid expression.
+Error 35.1:  Incorrect expression detected at "(".</screen>
+</example>
+
+<section id="clsRexxParserError"><title>The Rexx.Parser.Error Class</title>
+<indexterm><primary>Rexx.Parser.Error class</primary></indexterm>
+
+<para>A <classname>Rexx.Parser.Error</classname> object describes a syntax
+error of the parsed program: its code, where it is, and its messages. The
+messages are the ones of the interpreter (see the <literal>ERRORTEXT</literal> built-in function);
+some of them come with a hint (see <methodname>hint</methodname>,
+below).</para>
+
+<variablelist>
+ <varlistentry><term><methodname>code</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>code method</secondary></indexterm><indexterm><primary>code method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The error code, as <literal>35.1</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>major</methodname>, <methodname>minor</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>major method</secondary></indexterm><indexterm><primary>major method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>minor method</secondary></indexterm><indexterm><primary>minor method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The two parts of the code.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>substitutions</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>substitutions method</secondary></indexterm><indexterm><primary>substitutions method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>An array with the values that are substituted in the
+  secondary message.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>message</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>message method</secondary></indexterm><indexterm><primary>message method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The secondary message, with its
+  substitutions.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>majorMessage</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>majorMessage method</secondary></indexterm><indexterm><primary>majorMessage method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The message of the major code.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>line</methodname>, <methodname>column</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>line method</secondary></indexterm><indexterm><primary>line method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>column method</secondary></indexterm><indexterm><primary>column method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>Where the error is.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>clause</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>clause method</secondary></indexterm><indexterm><primary>clause method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The clause in error, as ooRexx shows it after
+  <literal>*-*</literal>, or a null string when it is not
+  known.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>sourceLine</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>sourceLine method</secondary></indexterm><indexterm><primary>sourceLine method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The line in error, or a null string.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>hint</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>hint method</secondary></indexterm><indexterm><primary>hint method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>A sentence, in addition to
+  the messages of the interpreter, that says what the programmer probably
+  meant, when the error is one where the messages alone are not clear (as an
+  <literal>EXPOSE</literal> out of a method); a null string for the other
+  errors.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>name</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>name method</secondary></indexterm><indexterm><primary>name method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The name of the program.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>description</methodname>, <methodname>string</methodname>, <methodname>makeString</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>description method</secondary></indexterm><indexterm><primary>description method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>string method</secondary></indexterm><indexterm><primary>string method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>makeString method</secondary></indexterm><indexterm><primary>makeString method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>One line: the code, where the error is, and the
+  message.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>report</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>report method</secondary></indexterm><indexterm><primary>report method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>An array with the report of the error, one line per item:
+  the clause (or the line), the major message, the secondary message and,
+  if there is one, the hint.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>in</methodname>(<parameter>name</parameter> [, <parameter>offset</parameter>])</term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>in method</secondary></indexterm><indexterm><primary>in method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>Sets the name of the program and moves the line
+  <parameter>offset</parameter> lines down; returns the error. Used when the
+  parsed program is part of something else, as a code block in a
+  document.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>throw</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>throw method</secondary></indexterm><indexterm><primary>throw method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>Throws the error again, as the parser
+  does.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<example id="ex.chParsing-hint"><title>An error with a hint</title>
+<programlisting language="rexx">Do
+  parser = .Rexx.Parser~new("hint.rex", .resources~hint)
+Catch co = User Rexx.Parser.Error
+  Say co~additional~message
+  Say co~additional~hint
+End
+::Resource hint
+Say 'Hello'
+Expose a
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>EXPOSE must be the first instruction executed after a method invocation.
+EXPOSE is only valid in a method; in an internal routine, variables are exposed with PROCEDURE EXPOSE.</screen>
+</example>
+
+</section>
+
+</section>
+
+</chapter>

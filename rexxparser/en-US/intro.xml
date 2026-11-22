@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Introduction
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chIntro"><title>Introduction</title>
+<indexterm><primary>Rexx Parser</primary></indexterm>
+
+<para>The Rexx Parser is a complete parser for Rexx, written in ooRexx. It
+reads a Rexx program, without running it, and returns an abstract syntax
+tree of the program: its directives, its code bodies, its clauses and
+instructions, and their expressions and terms, down to the keywords, the
+names, the operators and the literals. Nothing of the program is lost: the
+source of a program can be rebuilt, character by character, from its
+tree.</para>
+
+<para>A program that uses the parser can walk the result in two
+ways:</para>
+
+<itemizedlist>
+ <listitem><para><emphasis>The tree</emphasis><!--iy--><indexterm><primary>tree</primary></indexterm>, from the package down to
+ the terms of each expression, to know what the program does: a compiler,
+ an interpreter or a program that checks or transforms other programs works
+ on the tree (see <xref linkend="chTree"/>).</para></listitem>
+ <listitem><para><emphasis>The elements</emphasis>, a chain with all the
+ pieces of the program, in order, including the blanks and the comments,
+ each one with its category and its position in the source, to know how the
+ program is written: a highlighter or a formatter works on the elements (see
+ <xref linkend="chElements"/>).</para></listitem>
+</itemizedlist>
+
+<para>The two are linked: the leaves of the tree are elements, and every
+node knows where it begins and ends in the element chain.</para>
+
+<para>A program that has a syntax error is rejected with the error that the
+interpreter would give, with the same number and the same message (see
+<xref linkend="secParserErrors"/>), and the parser finds also some errors
+that the interpreter only finds when the program runs, as a
+<literal>SIGNAL</literal> to a label that does not exist (the
+<emphasis>early checks</emphasis>, see <xref linkend="secParserOptions"/>).
+Besides ooRexx, it reads some other variants of Rexx: CMS, Executor and
+TUTOR-flavored Unicode.</para>
+
+<para>On top of the parser, the <emphasis>highlighter</emphasis> writes a
+program with its elements marked by category, as HTML, as ANSI escape
+sequences for a terminal, or as DocBook, with the colors of a style sheet
+(see <xref linkend="chHighlighting"/>). The listings of the ooRexx
+documentation, as the ones of this book, are highlighted that way.</para>
+
+<!-- ================================================================== -->
+
+<section id="secIntroInstall"><title>The Files of the Parser</title>
+<indexterm><primary>Rexx Parser</primary><secondary>installation</secondary></indexterm>
+
+<para>The parser is part of ooRexx since version 5.3.0, revision 13571.
+These are its files, in the directory of the <command>rexx</command>
+program:</para>
+
+<variablelist>
+ <varlistentry><term><literal>parser.cls</literal><!--iy--><indexterm><primary>parser.cls</primary></indexterm></term>
+  <listitem><para>The parser: the <classname>Rexx.Parser</classname> class
+  (see <xref linkend="chParsing"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>parser/</literal></term>
+  <listitem><para>The rest of the parser, and the highlighter:
+  <literal>parser/Highlighter.cls</literal><!--iy--><indexterm><primary>Highlighter.cls</primary></indexterm>,
+  <literal>parser/StylePatch.cls</literal>, the drivers of the output formats
+  in <literal>parser/HLDrivers/</literal>, and the style sheets in
+  <literal>parser/css/</literal><!--iy--><indexterm><primary>style sheets</primary><secondary>location</secondary></indexterm>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>highlight.rex</literal>, <literal>fencedcode.rex</literal>, <literal>rexxcheck.rex</literal></term>
+  <listitem><para>The utilities (see <xref linkend="chUtilities"/>).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The samples <literal>elements.rex</literal>,
+<literal>elident.rex</literal> and <literal>rxcomp.rex</literal> are
+installed with the other samples of ooRexx.</para>
+
+<para>A program uses the parser with</para>
+
+<programlisting language="rexx">::Requires "parser.cls"</programlisting>
+
+<para>and the highlighter with</para>
+
+<programlisting language="rexx">::Requires "parser/Highlighter.cls"</programlisting>
+
+<para>which loads the parser too. The version of the parser is
+<literal>.Rexx.Parser~version</literal><!--iy--><indexterm><primary>version</primary><secondary>of the parser</secondary></indexterm> (see <xref linkend="clsRexxParser"/>).</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secIntroFirst"><title>A First Program</title>
+
+<para>This program parses a program of two lines, and shows the elements
+that are not ignorable, that is, all but the blanks and the comments, with
+their categories. The blank between <literal>'Hello,'</literal> and
+<literal>name</literal> is not ignorable: it is the concatenation
+operator. The program that it parses is in a
+<literal>::RESOURCE</literal> directive, and
+<literal>.resources~hello</literal> returns its lines as an array, as the
+parser wants them: the examples of this book are written that way.</para>
+
+<example id="ex.chIntro-first"><title>A first program</title>
+<programlisting language="rexx">source = .resources~hello
+parser = .Rexx.Parser~new("hello.rex", source)
+element = parser~firstElement
+Do Until element == .Nil
+  If \element~ignorable, element~source \== "" Then
+    Say Left(CategoryName(element~category), 24) element~source
+  element = element~next
+End
+::Resource hello
+/* A first program */
+Say 'Hello,' name   -- greet
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>EL.KEYWORD               Say
+EL.STRING                'Hello,'
+EL.OP.BLANK
+EL.SIMPLE_VARIABLE       name</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secIntroBook"><title>About This Book</title>
+
+<para><xref linkend="chParsing"/> describes the
+<classname>Rexx.Parser</classname> class, its options and its errors;
+<xref linkend="chTree"/>, the tree; and <xref linkend="chElements"/>, the
+elements and their categories.
+<xref linkend="chHighlighting"/> describes the
+<classname>Highlighter</classname> class, <xref linkend="chStyleSheets"/>
+the style sheets, <xref linkend="chStylePatch"/> the style patches, and
+<xref linkend="chOutputFormats"/> what each mode of the highlighter writes.
+<xref linkend="chUtilities"/> describes the utilities and the samples, and
+<xref linkend="chDocBook"/> how the books of ooRexx, as this one, get their
+listings highlighted. <xref linkend="appCategories"/> lists the element
+categories, and <xref linkend="appGlossary"/> the terms of this
+book.</para>
+
+</section>
+
+</chapter>

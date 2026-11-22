@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Output Formats
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chOutputFormats"><title>Output Formats</title>
+<indexterm><primary>output formats</primary></indexterm>
+
+<para>This chapter describes, mode by mode, what the highlighter writes (see
+<xref linkend="secHlModes"/>). In every mode, the result of
+<methodname>parse</methodname> is an array of strings, and every element of
+the program is written with its class names (see
+<xref linkend="appCategories"/>), never with its colors: the colors come
+from the style sheet (see <xref linkend="chStyleSheets"/>).</para>
+
+<!-- ================================================================== -->
+
+<section id="secFormatHTML"><title>HTML</title>
+<indexterm><primary>output formats</primary><secondary>HTML</secondary></indexterm>
+
+<para>A program is a block with this structure:</para>
+
+<itemizedlist>
+<listitem><para>A <literal>div</literal> whose classes are
+<literal>highlight-rexx-<replaceable>style</replaceable></literal>, which
+selects the rules of the style sheet, and <literal>rx-blockwrap</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-blockwrap</secondary></indexterm><!--iy--><indexterm><primary>rx-blockwrap class</primary></indexterm>.
+Its <literal>id</literal> is <literal>rx<replaceable>n</replaceable></literal>,
+where <replaceable>n</replaceable> counts the blocks highlighted by the
+program that runs the highlighter: <literal>rx1</literal>,
+<literal>rx2</literal>... A page made of several blocks has no two with the
+same <literal>id</literal>.</para></listitem>
+<listitem><para>When there is a style patch, a <literal>style</literal>
+element with its rules (see <xref linkend="secPatchApplied"/>).</para></listitem>
+<listitem><para>A <literal>pre</literal> and a <literal>code</literal>, for the
+whole program.</para></listitem>
+<listitem><para>For each line, a <literal>span</literal> whose
+<literal>id</literal> is that of the block, a dash and the number of the
+line (<literal>rx1-10</literal>), so that a line can be linked to. It starts
+with an empty anchor, <literal>a</literal>, that links to the line; the style
+sheet hangs the line number from it. When the lines are not numbered, the
+anchor is hidden from screen readers and is left out of the tab
+order.</para></listitem>
+<listitem><para>For each element, a <literal>span</literal> whose
+<literal>class</literal> attribute holds its class names, with the text of
+the element. <literal>&amp;</literal>, <literal>&lt;</literal> and
+<literal>&gt;</literal> are escaped.</para></listitem>
+</itemizedlist>
+
+<para>When the lines are numbered (the <literal>numberLines</literal>
+option), the <literal>pre</literal> has the classes
+<literal>rx-numbered</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-numbered</secondary></indexterm><!--iy--><indexterm><primary>rx-numbered class</primary></indexterm><indexterm><primary>line numbers</primary><secondary>HTML</secondary></indexterm> and
+<literal>rx-w<replaceable>n</replaceable></literal>, where
+<replaceable>n</replaceable> is the width of the numbers, and the numbers
+themselves are drawn by the style sheet: they are not in the text, and they
+are not copied with the code. When the first line is not
+<literal>1</literal> (the <literal>startFrom</literal> option), the
+<literal>code</literal> gives the number of the line before it in the
+custom property <literal>--rx-start</literal><!--iy--><indexterm><primary>--rx-start</primary></indexterm>.</para>
+
+<example id="ex.chOutputFormats-html"><title>Numbered lines in HTML</title>
+<programlisting language="rexx">options. = 0
+options.numberLines = 1
+options.startFrom   = 10
+highlighter = .Highlighter~new("x.rex", .resources~x, options.)
+Do line Over highlighter~parse
+  Say line~changeStr("&gt;&lt;", "&gt;"||"0a"x||"&lt;")   -- One tag per line
+End
+::Resource x
+Say 1
+Exit
+::END
+::Requires "parser/Highlighter.cls"</programlisting>
+<para>Output:</para>
+<screen>&lt;div class="highlight-rexx-dark rx-blockwrap" id="rx1"&gt;
+&lt;pre class="rx-numbered rx-w3"&gt;
+&lt;code style="--rx-start: 9;"&gt;
+&lt;span id="rx1-10"&gt;
+&lt;a href="#rx1-10"&gt;
+&lt;/a&gt;
+&lt;span class="rx-kw"&gt;Say&lt;/span&gt;
+&lt;span class="rx-ws"&gt; &lt;/span&gt;
+&lt;span class="rx-int rx-ipart"&gt;1&lt;/span&gt;
+&lt;/span&gt;
+&lt;span id="rx1-11"&gt;
+&lt;a href="#rx1-11"&gt;
+&lt;/a&gt;
+&lt;span class="rx-kw"&gt;Exit&lt;/span&gt;
+&lt;/span&gt;
+&lt;/code&gt;
+&lt;/pre&gt;
+&lt;/div&gt;</screen>
+</example>
+
+<para>With the <literal>size</literal> option, the <literal>pre</literal> has
+a <literal>style</literal> attribute with that font size. With the
+<literal>blanks</literal> option, each blank that is shown is a
+<literal>span</literal> of class <literal>rx-blank-mark</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-blank-mark</secondary></indexterm><!--iy--><indexterm><primary>rx-blank-mark class</primary></indexterm>, and each
+tab, one of class <literal>rx-tab-mark</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-tab-mark</secondary></indexterm>; the style sheet draws
+them.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secFormatHTMLInline"><title>HTML-INLINE</title>
+<indexterm><primary>output formats</primary><secondary>HTML-INLINE</secondary></indexterm>
+
+<para>The element spans alone, as in <literal>HTML</literal> mode, with no
+<literal>div</literal>, no <literal>pre</literal> and no
+<literal>code</literal>, and no line spans: the lines are separated by a
+newline. This is for code inside a line of text; the page has to put the
+spans inside an element of class
+<literal>highlight-rexx-<replaceable>style</replaceable></literal> for the
+style sheet to apply. Style patches are ignored.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secFormatANSI"><title>ANSI</title>
+<indexterm><primary>output formats</primary><secondary>ANSI</secondary></indexterm>
+
+<para>Each line of the program is a line of the result. Each element is
+written between an SGR escape sequence<!--iy--><indexterm><primary>SGR escape sequences</primary></indexterm>, with its attributes and its colors,
+and a sequence that resets them (<literal>ESC[0m</literal>). The attributes
+are bold (<literal>1</literal>), italics (<literal>3</literal>) and
+underline (<literal>4</literal>); the color and the background are 24-bit
+colors (<literal>38;2;<replaceable>r</replaceable>;<replaceable>g</replaceable>;<replaceable>b</replaceable></literal>
+and
+<literal>48;2;<replaceable>r</replaceable>;<replaceable>g</replaceable>;<replaceable>b</replaceable></literal>).
+A dotted underline is shown as an underline. An element without a background
+gets the one of the <literal>rexx</literal> class, and each line is extended
+to the right with blanks in that color, up to the
+<literal>width</literal> option, so that the program is a rectangle of
+color. The width is that of the whole visible line: with numbers, the number
+and its bar are part of it. A character takes one column, however many bytes
+its UTF-8 has.</para>
+
+<para>When the lines are numbered, each line starts with its number, in the
+colors of the <literal>rx-lineno</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-lineno</secondary></indexterm><!--iy--><indexterm><primary>line numbers</primary><secondary>ANSI</secondary></indexterm> class, and a bar
+(<literal> | </literal>), in those of <literal>rx-linebar</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-linebar</secondary></indexterm>.</para>
+
+<example id="ex.chOutputFormats-ansi"><title>Numbered lines in ANSI</title>
+<programlisting language="rexx">options. = 0
+options.mode        = "ANSI"
+options.numberLines = 1
+options.width       = 14
+Do line Over .Highlighter~new("x.rex", .resources~x, options.)~parse
+  Do piece Over line~makeArray("1b"x"[0m")  -- One element per line
+    If piece \== "" Then Say piece~changeStr("1b"x, "&lt;ESC&gt;")
+  End
+End
+::Resource x
+Say 1
+::END
+::Requires "parser/Highlighter.cls"</programlisting>
+<para>Output, one element per line, without the sequences that reset the
+attributes:</para>
+<screen>&lt;ESC&gt;[3;38;2;255;255;0;48;2;0;0;0m  1
+&lt;ESC&gt;[38;2;255;255;0;48;2;0;0;0m | 
+&lt;ESC&gt;[1;38;2;221;221;221;48;2;0;0;0mSay
+&lt;ESC&gt;[38;2;204;204;0;48;2;0;0;0m 
+&lt;ESC&gt;[38;2;51;204;204;48;2;0;0;0m1
+&lt;ESC&gt;[48;2;0;0;0m   </screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secFormatDocBook"><title>DOCBOOK</title>
+<indexterm><primary>output formats</primary><secondary>DocBook</secondary></indexterm>
+
+<para>The contents of a <literal>programlisting</literal>: each element is a
+<literal>phrase</literal> whose <literal>role</literal> holds its class
+names, and the lines are separated by newlines. Blanks between elements, and
+elements without a class, are written as they are, without a
+<literal>phrase</literal>. <literal>&amp;</literal>,
+<literal>&lt;</literal>, <literal>&gt;</literal>, <literal>"</literal> and
+<literal>'</literal> are escaped. Line numbers, the
+<literal>size</literal> and <literal>blanks</literal> options and style
+patches are ignored. The tools that build the book turn the roles into
+colors (see <xref linkend="chDocBook"/>).</para>
+
+<example id="ex.chOutputFormats-docbook"><title>DocBook</title>
+<programlisting language="rexx">options. = 0
+options.mode = "DOCBOOK"
+source = .resources~x
+Do line Over .Highlighter~new("x.rex", source, options.)~parse
+  Say line
+End
+::Resource x
+If a &lt; b &amp; c Then
+  Say 'It''s'
+::END
+::Requires "parser/Highlighter.cls"</programlisting>
+<para>Output:</para>
+<screen>&lt;phrase role="rx-kw"&gt;If&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;a&lt;/phrase&gt; &lt;phrase role="rx-op"&gt;&amp;lt;&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;b&lt;/phrase&gt; &lt;phrase role="rx-op"&gt;&amp;amp;&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;c&lt;/phrase&gt; &lt;phrase role="rx-kw"&gt;Then&lt;/phrase&gt;
+  &lt;phrase role="rx-kw"&gt;Say&lt;/phrase&gt; &lt;phrase role="rx-str rx-oquo"&gt;&amp;apos;&lt;/phrase&gt;&lt;phrase role="rx-str"&gt;It&amp;apos;&amp;apos;s&lt;/phrase&gt;&lt;phrase role="rx-str rx-cquo"&gt;&amp;apos;&lt;/phrase&gt;</screen>
+</example>
+
+</section>
+
+</chapter>

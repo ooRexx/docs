@@ -38,7 +38,7 @@
 #----------------------------------------------------------------------------
 
 
-SUBDIRS=oodialog oodguide oosqlite readme rexxpg rexxref rxftp rxmath rxsock rexxextensions winextensions unixextensions orxncurses
+SUBDIRS=oodialog oodguide oosqlite readme rexxpg rexxref rxftp rxmath rxsock rexxextensions rexxparser winextensions unixextensions orxncurses
 SUBDIRS_EX=$(SUBDIRS) ootest
 
 all:

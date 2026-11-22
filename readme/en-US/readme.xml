@@ -245,6 +245,12 @@ The following documents are available:
   This is the <citetitle>Open Object Rexx: Rexx Extensions Library Reference</citetitle>.
 </para>
 </listitem></varlistentry>
+<varlistentry><term>rexxparser.pdf</term>
+<listitem>
+<para>
+  This is the <citetitle>Open Object Rexx: The Rexx Parser: Parsing and Highlighting</citetitle>.
+</para>
+</listitem></varlistentry>
 <varlistentry><term>oorexxbuild.pdf</term>
 <listitem>
 <para>

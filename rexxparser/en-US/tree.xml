@@ -1,0 +1,1012 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, The Tree
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chTree"><title>The Tree</title>
+<indexterm><primary>tree</primary></indexterm>
+<indexterm><primary>abstract syntax tree</primary></indexterm>
+
+<para>The parser builds an abstract syntax tree of the program: a package,
+which holds the code before the first directive and the directives; the
+code bodies of the package; the clauses and instructions of each body; and
+the expressions and terms of each instruction. The leaves of the tree are
+elements, the same elements of the element chain (see
+<xref linkend="chElements"/>). The tree is complete: the
+<literal>identity</literal> compiler of the Rexx Parser rebuilds the source
+of a program, character by character, from its tree.</para>
+
+<para>The tree is a tree of objects. Each node is an instance of a class
+that the parser defines, with methods whose names are the names of the
+parts of the construct that it represents:
+<literal>thenInstruction</literal> for the instruction after the
+<literal>THEN</literal> of an <literal>IF</literal>,
+<literal>expression</literal> for the expression of a
+<literal>SAY</literal>. There is no generic way to visit the children of a
+node, except for expressions (see <xref linkend="secTreeArgs"/>): a program
+that walks the tree knows the classes that it visits.</para>
+
+<note><title>Draft</title>
+<para>This chapter describes an interface that is still being reviewed. Its
+classes and methods may change.</para></note>
+
+<para>A program can test the class of a node with <literal>isA</literal>,
+as <literal>node~isA(.If.Instruction)</literal>.</para>
+
+<!-- ================================================================== -->
+
+<section id="secTreeShape"><title>The Shape of the Tree</title>
+
+<variablelist>
+ <varlistentry><term>The package</term>
+  <listitem><para>A <classname>Rexx.Package</classname> object, returned by the
+  <methodname>package</methodname> method of the parser (see
+  <xref linkend="mthRexxParserPackage"/>). It holds the prolog (the code
+  before the first directive), the directives, in order, and the classes,
+  routines and resources that the directives define (see
+  <xref linkend="secTreePackage"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Code bodies</term>
+  <listitem><para>The code of the prolog, of each routine and of each
+  method: a list of instructions, with what the parser knows about the body
+  as a whole, such as its labels and its exposed variables (see
+  <xref linkend="secTreeBodies"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Clauses and instructions</term>
+  <listitem><para>Each instruction is a node. A block instruction
+  (<literal>DO</literal>, <literal>LOOP</literal>, <literal>IF</literal>,
+  <literal>SELECT</literal>) holds its clauses (as the
+  <literal>DO</literal> clause and the <literal>END</literal> clause) and
+  its instructions (see <xref linkend="secTreeClauses"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Expressions and terms</term>
+  <listitem><para>Each expression of an instruction is a node, with its
+  operands and operators; the operands are other expressions or terms (see
+  <xref linkend="secTreeExpressions"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Elements</term>
+  <listitem><para>Keywords, names, operators and literals appear in the
+  tree as the elements of the element chain. Each clause, expression and
+  term knows where it begins and where it ends in the chain (see
+  <xref linkend="secTreeElements"/>).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreePackage"><title>The Package</title>
+<indexterm><primary>Rexx.Package class</primary></indexterm>
+
+<para>A <classname>Rexx.Package</classname> object represents the whole
+program. It is a class of the parser, not the
+<classname>Package</classname> class of ooRexx: the program has been
+parsed, not loaded, and its classes, routines and methods are nodes of the
+tree, not objects that can be used or run. Its methods follow the ones of
+the <classname>Package</classname> class:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>name</methodname></term>
+  <listitem><para>The name of the program, as given to
+  <methodname>new</methodname> (see
+  <xref linkend="mthRexxParserNew"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>source</methodname>, <methodname>sourceLine</methodname>(<parameter>n</parameter>)</term>
+  <listitem><para>The source of the program, an array of lines, and its
+  line <parameter>n</parameter> (a null string when there is no such
+  line).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>prolog</methodname></term>
+  <listitem><para>The code before the first directive, a routine without a
+  name (see below).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>directives</methodname></term>
+  <listitem><para>An array with the directives of the program, in order
+  (see <xref linkend="secTreeDirectives"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>classes</methodname>, <methodname>publicClasses</methodname></term>
+  <listitem><para>String tables with the classes defined in the program, all
+  or only the public ones, indexed by their names in uppercase.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>routines</methodname>, <methodname>publicRoutines</methodname></term>
+  <listitem><para>The same, for the routines.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>resources</methodname></term>
+  <listitem><para>A string table with the resources of the program
+  (<literal>::RESOURCE</literal>), indexed by their names in
+  uppercase.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>firstElement</methodname></term>
+  <listitem><para>The first element of the element chain, as the
+  <methodname>firstElement</methodname> method of the parser (see
+  <xref linkend="mthRexxParserFirstElement"/>).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The items of <methodname>routines</methodname> and of
+<methodname>prolog</methodname> are routine objects; the items of
+<methodname>classes</methodname> are class objects. Each one of them has a
+<methodname>name</methodname> (the element of its name, in its directive;
+for the prolog, a null string), a <methodname>directive</methodname> (the directive
+that defines it; <literal>.nil</literal> for the prolog) and, for a routine,
+a <methodname>body</methodname>, its code body. A class object has two
+string tables of method objects, <methodname>instanceMethods</methodname>
+and <methodname>classMethods</methodname>, indexed by the names of the
+methods in uppercase; the methods that an <literal>::ATTRIBUTE</literal>
+defines are there too, as <literal>X</literal> and
+<literal>X=</literal>. A method object has a
+<methodname>name</methodname>, a <methodname>directive</methodname> and a
+<methodname>body</methodname>.</para>
+
+<example id="ex.chTree-outline"><title>The outline of a program</title>
+<programlisting language="rexx">package = .Rexx.Parser~new("outline.rex", .resources~outline)~package
+Say "Prolog:" package~prolog~body~instructions~items "instructions"
+Do directive Over package~directives
+  Say Left(directive~class~id, 20) directive~name~source -
+    "-" directive~body~instructions~items
+End
+point = package~classes["POINT"]
+Say "POINT methods:" point~instanceMethods~allIndexes~sort~toString(, " ")
+::Resource outline
+Call Hello
+Exit
+::Routine Hello
+  Say 'Hello'
+::Class Point Public
+::Method init
+  Expose x y
+  Use Arg x, y
+::Attribute x
+::END
+::Requires "parser.cls"</programlisting>
+<para>Each body ends with an implicit <literal>EXIT</literal> (see
+<xref linkend="secTreeBodies"/>), and so the prolog has three instructions.
+The body of a directive that has no code, as
+<literal>::CLASS</literal>, has only that one. Output:</para>
+<screen>Prolog: 3 instructions
+ROUTINE.DIRECTIVE    Hello - 2
+CLASS.DIRECTIVE      Point - 1
+METHOD.DIRECTIVE     init - 3
+ATTRIBUTE.DIRECTIVE  x - 1
+POINT methods: INIT X X=</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeBodies"><title>Code Bodies</title>
+<indexterm><primary>code body</primary></indexterm>
+
+<para>A code body is the code of the prolog, of a routine or of a method.
+The body of the prolog is <literal>package~prolog~body</literal>; the body
+of a directive is <literal>directive~body</literal>. Every directive has a
+body; the body of a directive that cannot have code, as
+<literal>::REQUIRES</literal>, is empty. A code body has these
+methods:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>instructions</methodname></term>
+  <listitem><para>An array with the instructions of the body, in order. The
+  last one is always an
+  <classname>Implicit.Exit.Instruction</classname>, the
+  <literal>EXIT</literal> that ooRexx executes when the code reaches the
+  end of the body.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>[</methodname><parameter>n</parameter><methodname>]</methodname></term>
+  <listitem><para>The instruction <parameter>n</parameter>:
+  <literal>body[1]</literal> is the same as
+  <literal>body~instructions[1]</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>clauses</methodname></term>
+  <listitem><para>An array with all the clauses of the body, in order, at
+  any depth: the null clauses, the labels, the instructions, and the
+  clauses of the block instructions (as the <literal>THEN</literal> and the
+  <literal>END</literal>), but not the block instructions themselves (see
+  <xref linkend="secTreeClauses"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>labels</methodname></term>
+  <listitem><para>A string table with the label clauses of the body that
+  are not trace-only (see <xref linkend="secTreeClauses"/>), indexed by
+  the value of the label.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>exposed</methodname></term>
+  <listitem><para>A set with the names, in uppercase, of the variables
+  exposed by the <literal>EXPOSE</literal> instruction of a method
+  body.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>uselocal</methodname></term>
+  <listitem><para>The variables of the <literal>USE LOCAL</literal>
+  instruction of a method body, or <literal>.nil</literal> when there is no
+  such instruction.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isAMethodBody</methodname>, <methodname>classMethod</methodname></term>
+  <listitem><para><literal>1</literal> when the body is the body of a
+  method, and of a class method; else
+  <literal>0</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>directive</methodname></term>
+  <listitem><para>The directive of the body; <literal>.nil</literal> for
+  the prolog.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>signature</methodname></term>
+  <listitem><para>When the body has a single <literal>USE ARG</literal>
+  instruction, which is its first instruction (or the second, after an
+  <literal>EXPOSE</literal>), and no <literal>ARG</literal> nor
+  <literal>PARSE ARG</literal> instruction, that <literal>USE
+  ARG</literal> instruction; else <literal>.nil</literal>. A compiler can
+  take the arguments of the body from it.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isEmpty</methodname></term>
+  <listitem><para><literal>1</literal> when the body has no instructions
+  (only the implicit <literal>EXIT</literal>) and no labels; else
+  <literal>0</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>begin</methodname>, <methodname>end</methodname></term>
+  <listitem><para>The elements where the body begins and ends (see
+  <xref linkend="secTreeElements"/>).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeClauses"><title>Clauses and Instructions</title>
+<indexterm><primary>clause</primary></indexterm>
+<indexterm><primary>instruction</primary></indexterm>
+
+<para>Every clause of the program is an instance of a subclass of
+<classname>Rexx.Clause</classname>. The instructions are instances of
+subclasses of <classname>Rexx.Instruction</classname>, a subclass of
+<classname>Rexx.Clause</classname>; the directives, of subclasses of
+<classname>Rexx.Directive</classname>, also a subclass of
+<classname>Rexx.Clause</classname>. Every clause has these
+methods:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>begin</methodname>, <methodname>end</methodname></term>
+  <listitem><para>The end-of-clause elements before the clause and after
+  it: the elements of the clause are the ones between them (see
+  <xref linkend="secTreeElements"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>labels</methodname></term>
+  <listitem><para>An array with the label clauses that come right before
+  this clause.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>nullClauses</methodname></term>
+  <listitem><para>An array with the null clauses that come right before
+  this clause.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>docComment</methodname></term>
+  <listitem><para>The documentation comment of the clause, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>package</methodname></term>
+  <listitem><para>The package of the clause.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>Every instruction has also a <methodname>terminating</methodname>
+method: <literal>1</literal> for <literal>EXIT</literal>,
+<literal>RETURN</literal> and the implicit <literal>EXIT</literal> at the
+end of a body, the instructions that end the code that runs them, and
+<literal>0</literal> for the others.</para>
+
+<para>These are the clauses that are not instructions nor
+directives:</para>
+
+<variablelist>
+ <varlistentry><term><classname>Null.Clause</classname></term>
+  <listitem><para>A null clause: only blanks and comments, or nothing
+  before a semicolon.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Label.Clause</classname></term>
+  <listitem><para>A label. <methodname>label</methodname> is the element
+  of its name; <methodname>labelFor</methodname>, the clause that comes
+  after it; <methodname>traceOnly</methodname> is <literal>1</literal>
+  when an earlier label of the body has the same name, and so this one is
+  only seen by <literal>TRACE</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>If.Clause</classname>, <classname>When.Clause</classname></term>
+  <listitem><para><methodname>expressions</methodname> is the list of
+  expressions after <literal>IF</literal> or <literal>WHEN</literal> (an
+  <classname>Expression.List</classname>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Then.Clause</classname>, <classname>Else.Clause</classname>, <classname>Otherwise.Clause</classname></term>
+  <listitem><para>The keyword alone.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Select.Clause</classname></term>
+  <listitem><para><methodname>name</methodname> is the element of the
+  <literal>LABEL</literal> name, or <literal>.nil</literal>;
+  <methodname>case</methodname>, the expression of <literal>SELECT
+  CASE</literal>, or <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>End.Clause</classname></term>
+  <listitem><para><methodname>name</methodname> is the name after
+  <literal>END</literal>, or a null string.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Catch.Clause</classname></term>
+  <listitem><para><methodname>variable</methodname> is the
+  <classname>Symbol.Term</classname> of <literal>CATCH variable
+  =</literal>, or <literal>.nil</literal>;
+  <methodname>conditions</methodname>, an array with the conditions that
+  it catches, each one with a <methodname>condition</methodname> (the
+  element of the condition keyword) and a
+  <methodname>userCondition</methodname> (the element of the name of a
+  <literal>USER</literal> condition, or
+  <literal>.nil</literal>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Finally.Clause</classname></term>
+  <listitem><para>The keyword alone.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>The <literal>DO</literal> and <literal>LOOP</literal> clauses</term>
+  <listitem><para>See <xref linkend="secTreeIterative"/>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<section id="secTreeBlocks"><title>Block Instructions</title>
+<indexterm><primary>block instruction</primary></indexterm>
+
+<para>A block instruction is an instruction made of several clauses:
+<literal>DO</literal>, <literal>LOOP</literal>, <literal>IF</literal> and
+<literal>SELECT</literal>. Its <methodname>isBlockInstruction</methodname>
+method returns <literal>1</literal> (<literal>0</literal> for the other
+instructions). A block instruction is not a clause of its body: its
+clauses are.</para>
+
+<variablelist>
+ <varlistentry><term><classname>Do.Instruction</classname>, <classname>Loop.Instruction</classname></term>
+  <listitem><para><methodname>doClause</methodname> is the
+  <literal>DO</literal> or <literal>LOOP</literal> clause (for
+  <literal>LOOP</literal>, also <methodname>loopClause</methodname>);
+  <methodname>instructions</methodname>, an array with the instructions of
+  the block, up to the first <literal>CATCH</literal> or
+  <literal>FINALLY</literal>; <methodname>endClause</methodname>, the
+  <literal>END</literal> clause.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>If.Instruction</classname></term>
+  <listitem><para><methodname>ifClause</methodname>,
+  <methodname>thenClause</methodname>,
+  <methodname>thenInstruction</methodname>,
+  <methodname>elseClause</methodname> and
+  <methodname>elseInstruction</methodname>; the last two are
+  <literal>.nil</literal> when there is no
+  <literal>ELSE</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Select.Instruction</classname></term>
+  <listitem><para><methodname>selectClause</methodname>;
+  <methodname>whenThenInstructions</methodname>, an array with an item for
+  each <literal>WHEN</literal>, an array of three items: the
+  <literal>WHEN</literal> clause, the <literal>THEN</literal> clause and
+  the instruction; <methodname>otherwiseClause</methodname>, or
+  <literal>.nil</literal>; <methodname>otherwiseSequence</methodname>, an
+  array with the instructions after <literal>OTHERWISE</literal>; and
+  <methodname>endClause</methodname>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The block instructions that can have <literal>CATCH</literal> and
+<literal>FINALLY</literal> clauses (<literal>DO</literal>,
+<literal>LOOP</literal> and <literal>SELECT</literal>) have also
+<methodname>catchSections</methodname>, an array with an item for each
+<literal>CATCH</literal> and for the <literal>FINALLY</literal>, an array of
+two items: the clause and an array with its instructions; and
+<methodname>finallyClause</methodname>, the
+<classname>Finally.Clause</classname>, or
+<literal>.nil</literal>.</para>
+
+<example id="ex.chTree-nested"><title>The instructions of a body, at any depth</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("nested.rex", .resources~nested)
+Call List parser~package~prolog~body~instructions, 0
+Exit
+
+List: Procedure
+  Use Arg instructions, depth
+  Do instruction Over instructions
+    element = instruction~begin~next
+    Do While element~ignorable
+      element = element~next
+    End
+    Parse Value element~from With line .
+    Say Right(line, 2) Copies("  ", depth) || instruction~class~id
+    Select
+      When instruction~isA(.Do.Instruction) Then
+        Call List instruction~instructions, depth + 1
+      When instruction~isA(.If.Instruction) Then Do
+        Call List .Array~of(instruction~thenInstruction), depth + 1
+        If instruction~elseInstruction \== .Nil Then
+          Call List .Array~of(instruction~elseInstruction), depth + 1
+      End
+      Otherwise Nop
+    End
+  End
+  Return
+::Resource nested
+Do i = 1 To 3
+  If i > 1 Then Say i
+  Else Do
+    Say 'one'
+  End
+End
+::END
+::Requires "parser.cls"</programlisting>
+<para>The line of an instruction is the line of its first element that is
+not ignorable. Output:</para>
+<screen> 1 DO.INSTRUCTION
+ 2   IF.INSTRUCTION
+ 2     SAY.INSTRUCTION
+ 3     DO.INSTRUCTION
+ 4       SAY.INSTRUCTION
+ 6 IMPLICIT.EXIT.INSTRUCTION</screen>
+</example>
+
+</section>
+
+<section id="secTreeIterative"><title>DO and LOOP Clauses</title>
+<indexterm><primary>DO clause</primary></indexterm>
+
+<para>The class of a <literal>DO</literal> clause says what kind of
+repetition it has: <classname>Simple.Do.Clause</classname> (no
+repetition), <classname>Simple.Repetitive.Do.Clause</classname>
+(<literal>DO</literal> <replaceable>exprr</replaceable>),
+<classname>Do.Forever.Clause</classname>,
+<classname>Do.Controlled.Clause</classname> (<literal>DO i =
+...</literal>), <classname>Do.Over.Clause</classname>,
+<classname>Do.With.Clause</classname> (<literal>DO WITH ...
+OVER</literal>), <classname>Do.While.Clause</classname> and
+<classname>Do.Until.Clause</classname>, all subclasses of
+<classname>Do.Clause</classname>. A <literal>LOOP</literal> clause has the
+same classes, with <literal>Loop</literal> instead of
+<literal>Do</literal> (as <classname>Simple.Loop.Clause</classname>), all
+subclasses of <classname>Loop.Clause</classname>. The classes are
+determined by the repetitor: a <literal>DO i = 1 TO 3 WHILE
+...</literal> is a <classname>Do.Controlled.Clause</classname> with a
+<literal>WHILE</literal> condition.</para>
+
+<para>All of them have the same methods. Each one returns the part of the
+clause that it names, or <literal>.nil</literal> when the clause does not
+have it:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>name</methodname></term>
+  <listitem><para>The element of the <literal>LABEL</literal>
+  name.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>ctr</methodname></term>
+  <listitem><para>The element of the <literal>COUNTER</literal>
+  variable.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>control</methodname></term>
+  <listitem><para>The element of the control variable, of a controlled
+  repetition or of <literal>DO ... OVER</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>expri</methodname>, <methodname>exprt</methodname>, <methodname>exprb</methodname>, <methodname>exprf</methodname></term>
+  <listitem><para>The initial value, and the expressions of
+  <literal>TO</literal>, <literal>BY</literal> and
+  <literal>FOR</literal>. <methodname>order</methodname> is a string with
+  the words <literal>TO</literal>, <literal>BY</literal> and
+  <literal>FOR</literal> in the order in which they appear.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>exprr</methodname></term>
+  <listitem><para>The expression of a simple repetitive
+  loop.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>forever</methodname></term>
+  <listitem><para><literal>1</literal> for <literal>FOREVER</literal>; else
+  <literal>0</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>collection</methodname></term>
+  <listitem><para>The expression after <literal>OVER</literal> in
+  <literal>DO ... OVER</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>index</methodname>, <methodname>item</methodname>, <methodname>supplier</methodname></term>
+  <listitem><para>The elements of the <literal>INDEX</literal> and
+  <literal>ITEM</literal> variables of <literal>DO WITH</literal>, and the
+  expression after its <literal>OVER</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>exprw</methodname>, <methodname>expru</methodname></term>
+  <listitem><para>The list of expressions of <literal>WHILE</literal> and of
+  <literal>UNTIL</literal> (an
+  <classname>Expression.List</classname>).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The <literal>ITERATE</literal> and <literal>LEAVE</literal>
+instructions have an <methodname>iteration</methodname> method that
+returns the <literal>DO</literal>, <literal>LOOP</literal> or
+<literal>SELECT</literal> clause that they refer to.</para>
+
+</section>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeInstructions"><title>Keyword Instructions</title>
+
+<para>The class of a keyword instruction is named after the instruction,
+as <classname>Say.Instruction</classname>; some instructions have a class
+for each form, as <classname>Call.Instruction</classname>,
+<classname>Call.Value.Instruction</classname>,
+<classname>Call.On.Instruction</classname> and
+<classname>Call.Off.Instruction</classname>. The parts of an instruction
+are elements (for keywords, names and constants), terms and expressions.
+These are the classes and their methods:</para>
+
+<variablelist>
+ <varlistentry><term><classname>Address.Instruction</classname></term>
+  <listitem><para><methodname>environment</methodname> (an element, or
+  <literal>.nil</literal>), <methodname>expression</methodname> (the
+  command), <methodname>env_expression</methodname> (the expression of
+  <literal>ADDRESS VALUE</literal>), <methodname>with</methodname>
+  (<literal>1</literal> when there is a <literal>WITH</literal>
+  part).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Arg.Instruction</classname>, <classname>Pull.Instruction</classname></term>
+  <listitem><para><methodname>templates</methodname>: the parsing templates
+  (see <classname>Parse.Instruction</classname>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Assignment.Instruction</classname></term>
+  <listitem><para><methodname>symbol</methodname> (the term assigned to),
+  <methodname>operator</methodname> (the element of <literal>=</literal>
+  or of an extended assignment operator, as <literal>+=</literal>),
+  <methodname>expression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Call.Instruction</classname></term>
+  <listitem><para><methodname>name</methodname> (the element of the
+  name), <methodname>arguments</methodname> (see
+  <xref linkend="secTreeArgs"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Call.Value.Instruction</classname></term>
+  <listitem><para><literal>CALL (expression)</literal>:
+  <methodname>expression</methodname>,
+  <methodname>arguments</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Call.On.Instruction</classname>, <classname>Call.Off.Instruction</classname>, <classname>Signal.On.Instruction</classname>, <classname>Signal.Off.Instruction</classname></term>
+  <listitem><para><methodname>condition</methodname> (the element of the
+  condition keyword), <methodname>userCondition</methodname> (the element
+  of the name of a <literal>USER</literal> condition, or
+  <literal>.nil</literal>); <literal>CALL ON</literal> has also
+  <methodname>trapName</methodname>, and <literal>SIGNAL ON</literal>,
+  <methodname>label</methodname>: the element after
+  <literal>NAME</literal>, or <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Command.Instruction</classname></term>
+  <listitem><para>A command: <methodname>expression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Drop.Instruction</classname></term>
+  <listitem><para><methodname>nameList</methodname>: an array of
+  terms.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Exit.Instruction</classname>, <classname>Push.Instruction</classname>, <classname>Queue.Instruction</classname>, <classname>Reply.Instruction</classname>, <classname>Return.Instruction</classname>, <classname>Say.Instruction</classname></term>
+  <listitem><para><methodname>expression</methodname>, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Expose.Instruction</classname>, <classname>Procedure.Instruction</classname></term>
+  <listitem><para><methodname>exposed</methodname>: an array of terms (for
+  <literal>PROCEDURE</literal>, the ones after
+  <literal>EXPOSE</literal>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Forward.Instruction</classname></term>
+  <listitem><para><methodname>continue</methodname>
+  (<literal>1</literal> or <literal>.nil</literal>), and the expressions of
+  <methodname>arguments</methodname>, <methodname>array</methodname>,
+  <methodname>message</methodname>, <methodname>theClass</methodname> and
+  <methodname>to</methodname>, or <literal>.nil</literal>. In the Executor
+  variant (see <xref linkend="secParserOptions"/>), also
+  <methodname>namedArguments</methodname>, the expression of
+  <literal>NAMEDARGUMENTS</literal>, or <literal>.nil</literal>; ooRexx
+  has no <literal>NAMEDARGUMENTS</literal> in
+  <literal>FORWARD</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Guard.Instruction</classname></term>
+  <listitem><para><methodname>on</methodname> (<literal>1</literal> for
+  <literal>GUARD ON</literal>, <literal>0</literal> for <literal>GUARD
+  OFF</literal>), <methodname>expression</methodname> (the list of
+  expressions after <literal>WHEN</literal>, or
+  <literal>.nil</literal>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Interpret.Instruction</classname>, <classname>Options.Instruction</classname>, <classname>Signal.Value.Instruction</classname></term>
+  <listitem><para><methodname>expression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Iterate.Instruction</classname>, <classname>Leave.Instruction</classname></term>
+  <listitem><para><methodname>name</methodname> (an element, or
+  <literal>.nil</literal>), <methodname>iteration</methodname> (see
+  <xref linkend="secTreeIterative"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Message.Instruction</classname></term>
+  <listitem><para>An instruction that is a message term, as
+  <literal>o~m(1)</literal>: <methodname>expression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Message.Assignment.Instruction</classname></term>
+  <listitem><para>An assignment to a message term, as <literal>o~a =
+  3</literal>: <methodname>lhs</methodname>,
+  <methodname>operator</methodname>,
+  <methodname>rhs</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Nop.Instruction</classname>, <classname>Implicit.Exit.Instruction</classname></term>
+  <listitem><para>No parts.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Numeric.Instruction</classname></term>
+  <listitem><para><methodname>option</methodname> (the word after
+  <literal>NUMERIC</literal>), <methodname>expression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Parse.Instruction</classname></term>
+  <listitem><para><methodname>upper</methodname>,
+  <methodname>lower</methodname>, <methodname>caseless</methodname>
+  (<literal>1</literal> or <literal>0</literal>);
+  <methodname>variant</methodname> (the source:
+  <literal>ARG</literal>, <literal>LINEIN</literal>,
+  <literal>PULL</literal>, <literal>SOURCE</literal>,
+  <literal>VALUE</literal>, <literal>VAR</literal>,
+  <literal>VERSION</literal>...); for <literal>PARSE VAR</literal>,
+  <methodname>variable</methodname> (the term); for <literal>PARSE
+  VALUE</literal>, <methodname>expression</methodname>;
+  <methodname>templates</methodname>, an array with a template for each
+  comma-separated part. A template is an array with its items, in order:
+  terms (the variables), elements (the literal patterns and the
+  placeholders) and, for the patterns with a prefix, as <literal>+(n)</literal>,
+  objects with a <methodname>prefix</methodname> (the element of the
+  sign) and an <methodname>elementOrSubExpression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Raise.Instruction</classname>, <classname>Throw.Instruction</classname></term>
+  <listitem><para><methodname>condition</methodname>,
+  <methodname>userCondition</methodname> and
+  <methodname>code</methodname> (elements, or
+  <literal>.nil</literal>); <methodname>propagate</methodname>
+  (<literal>1</literal> or <literal>0</literal>); and the values of
+  <methodname>additional</methodname>, <methodname>array</methodname>,
+  <methodname>description</methodname>, <methodname>exit</methodname> and
+  <methodname>return</methodname>, or <literal>.nil</literal> when the
+  keyword is not there (an <literal>EXIT</literal> or a
+  <literal>RETURN</literal> without a value is a null
+  string).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Signal.Instruction</classname></term>
+  <listitem><para><methodname>label</methodname>: the element of the
+  label.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Trace.Instruction</classname></term>
+  <listitem><para>One of <methodname>symbol</methodname>,
+  <methodname>theString</methodname> or <methodname>number</methodname>
+  (with its <methodname>sign</methodname>), elements, or
+  <methodname>expression</methodname>, for <literal>TRACE
+  VALUE</literal>; the others are <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Use.Arg.Instruction</classname></term>
+  <listitem><para><methodname>strict</methodname>,
+  <methodname>auto</methodname>, <methodname>named</methodname>
+  (<literal>1</literal> or <literal>0</literal>);
+  <methodname>arguments</methodname>, an array with an item for each
+  argument, an array of the term and its default value
+  (<literal>.nil</literal> when there is none);
+  <methodname>count</methodname>, the number of arguments, not counting
+  <literal>...</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Use.Local.Instruction</classname></term>
+  <listitem><para><methodname>local</methodname>: an array with the
+  elements of the names.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeDirectives"><title>Directives</title>
+<indexterm><primary>directive</primary></indexterm>
+
+<para>Each directive is an instance of a subclass of
+<classname>Rexx.Directive</classname>, named after the directive, as
+<classname>Routine.Directive</classname>. Every directive has a
+<methodname>body</methodname>, its code body (see
+<xref linkend="secTreeBodies"/>), which is empty when the directive cannot
+have code. These are the other methods:</para>
+
+<variablelist>
+ <varlistentry><term><classname>Annotate.Directive</classname></term>
+  <listitem><para>No other parts.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Attribute.Directive</classname></term>
+  <listitem><para><methodname>name</methodname> (an element),
+  <methodname>attribute</methodname> (the method object; see
+  <xref linkend="secTreePackage"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Class.Directive</classname></term>
+  <listitem><para><methodname>name</methodname>,
+  <methodname>theClass</methodname> (the class object).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Constant.Directive</classname></term>
+  <listitem><para><methodname>name</methodname>,
+  <methodname>value</methodname> (elements),
+  <methodname>constant</methodname> (the method object).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Method.Directive</classname></term>
+  <listitem><para><methodname>name</methodname>;
+  <methodname>method</methodname> (the method object; its
+  <methodname>body</methodname> is the body of the directive);
+  <methodname>isAbstract</methodname>,
+  <methodname>isAttribute</methodname>,
+  <methodname>isClassMethod</methodname>,
+  <methodname>isGuarded</methodname>,
+  <methodname>isPackage</methodname>,
+  <methodname>isPrivate</methodname>,
+  <methodname>isProtected</methodname> (<literal>1</literal> or
+  <literal>0</literal>); <methodname>isConstant</methodname>, always
+  <literal>0</literal> (a constant method comes from a
+  <literal>::CONSTANT</literal> directive; see
+  <classname>Constant.Directive</classname>);
+  <methodname>delegateName</methodname> and
+  <methodname>external</methodname>, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Options.Directive</classname></term>
+  <listitem><para><methodname>settings</methodname>: an array with an
+  item for each setting.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Requires.Directive</classname></term>
+  <listitem><para><methodname>programName</methodname> (an element),
+  <methodname>nameSpace</methodname> and
+  <methodname>library</methodname>, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Resource.Directive</classname></term>
+  <listitem><para><methodname>name</methodname> (an element),
+  <methodname>delimiter</methodname> (the string that ends the
+  resource), <methodname>fromLine</methodname> and
+  <methodname>toLine</methodname> (the numbers of the first and last lines
+  of the resource data; when the resource is empty,
+  <methodname>toLine</methodname> is smaller than
+  <methodname>fromLine</methodname>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Routine.Directive</classname></term>
+  <listitem><para><methodname>name</methodname>;
+  <methodname>routine</methodname> (the routine object);
+  <methodname>private</methodname> (<literal>1</literal> or
+  <literal>0</literal>); <methodname>external</methodname>, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeExpressions"><title>Expressions and Terms</title>
+<indexterm><primary>expression</primary></indexterm>
+<indexterm><primary>term</primary></indexterm>
+
+<para>An expression is an instance of a subclass of
+<classname>Rexx.Expression</classname>, or a term, an instance of a
+subclass of <classname>Rexx.Term</classname>. The operators of ooRexx
+build an expression for each level of priority:
+<classname>Or.Expression</classname> (<literal>|</literal>,
+<literal>&amp;&amp;</literal>), <classname>And.Expression</classname>,
+<classname>Comparison.Expression</classname>,
+<classname>Concatenation.Expression</classname> (also the blank
+operator), <classname>Addition.Expression</classname>,
+<classname>Multiplication.Expression</classname> and
+<classname>Power.Expression</classname>; and
+<classname>Prefix.Expression</classname> for the prefix operators. An
+expression with operators of a single level, as <literal>a + b -
+c</literal>, is a single node.</para>
+
+<para>These are the terms:</para>
+
+<variablelist>
+ <varlistentry><term><classname>Symbol.Term</classname></term>
+  <listitem><para>A simple variable or a constant symbol:
+  <methodname>symbol</methodname> is its element.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Compound.Variable.Term</classname></term>
+  <listitem><para><methodname>symbol</methodname> (the element of the
+  whole name), <methodname>parts</methodname> (an array with the elements
+  of the stem, of the dots, and of the parts of the
+  tail).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Stem.Variable.Term</classname></term>
+  <listitem><para><methodname>stem</methodname>: the element.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Literal.String.Term</classname></term>
+  <listitem><para><methodname>theString</methodname>: the element of the
+  string; its <methodname>value</methodname> is the value of the string,
+  as for a hexadecimal or a binary string.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>SubExpression</classname></term>
+  <listitem><para>An expression in parentheses:
+  <methodname>subExpression</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Function.Call.Term</classname></term>
+  <listitem><para><methodname>name</methodname> (the element of the name),
+  <methodname>argumentList</methodname> (see
+  <xref linkend="secTreeArgs"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Message.Term</classname></term>
+  <listitem><para><methodname>term</methodname> (the receiver),
+  <methodname>operator</methodname> (the element of <literal>~</literal> or
+  <literal>~~</literal>), <methodname>messageName</methodname>,
+  <methodname>scope</methodname> (the element after the colon, or
+  <literal>.nil</literal>), <methodname>arguments</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Indexed.Or.Invoked.Term</classname></term>
+  <listitem><para>A term followed by brackets or parentheses, as
+  <literal>a[1]</literal>: <methodname>term</methodname>,
+  <methodname>bracket</methodname> (the element of the opening bracket),
+  <methodname>arguments</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Array.Term</classname></term>
+  <listitem><para>An array term, as <literal>(1, 2, 3)</literal>:
+  <methodname>expression_list</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Variable.Reference.Term</classname></term>
+  <listitem><para><literal>&gt;a</literal> or <literal>&lt;a</literal>:
+  <methodname>operator</methodname>,
+  <methodname>variable</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>NameSpace.Qualified.ClassName</classname>, <classname>NameSpace.Qualified.Function.Call</classname></term>
+  <listitem><para><literal>namespace:name</literal>:
+  <methodname>nameSpace</methodname> and
+  <methodname>className</methodname> or
+  <methodname>name</methodname>; a function call has also
+  <methodname>arguments</methodname>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>An environment symbol, as <literal>.Array</literal>, is a
+<classname>Symbol.Term</classname>.</para>
+
+<section id="secTreeArgs"><title>The Operands of an Expression</title>
+<indexterm><primary>expression</primary><secondary>operands</secondary></indexterm>
+
+<para>The expressions of the operator levels have an
+<methodname>args</methodname> method that returns an array with their
+operands and operators, in order: <literal>a + b - c</literal> has five
+items, the terms <literal>a</literal>, <literal>b</literal> and
+<literal>c</literal>, and the elements of <literal>+</literal> and
+<literal>-</literal>. The value of the element of an operator is the
+operator: for <literal>||</literal>, it is
+<literal>||</literal>.</para>
+
+<para>Lists of expressions, as the arguments of a call, are
+<classname>Arguments</classname> or
+<classname>Expression.List</classname> objects. They have an
+<methodname>arg</methodname> method that works as the
+<literal>ARG</literal> built-in function: <literal>arg()</literal> returns
+the number of arguments, <literal>arg(n)</literal> the argument
+<parameter>n</parameter> (or <literal>.nil</literal>, when it is
+omitted), and <literal>arg(n, "E")</literal> whether it exists. Every
+expression and every term answers to <methodname>arg</methodname> as a list
+of one item, itself, and so a program can treat an expression as a
+list.</para>
+
+<example id="ex.chTree-expression"><title>The tree of an expression</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("expr.rex", .resources~expr)
+assignment = parser~package~prolog~body[1]
+Call Show assignment~expression, 0
+Exit
+
+Show: Procedure
+  Use Arg node, depth
+  indent = Copies("  ", depth)
+  If node~isA(.Element) Then
+    Say indent || "operator" node~value
+  Else Do
+    Say indent || node~class~id
+    If node~hasMethod("ARGS") Then
+      Do arg Over node~args
+        Call Show arg, depth + 1
+      End
+  End
+  Return
+::Resource expr
+x = 1 + f(2) * y
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>ADDITION.EXPRESSION
+  SYMBOL.TERM
+  operator +
+  MULTIPLICATION.EXPRESSION
+    FUNCTION.CALL.TERM
+    operator *
+    SYMBOL.TERM</screen>
+</example>
+
+</section>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeElements"><title>From the Tree to the Elements</title>
+<indexterm><primary>tree</primary><secondary>and elements</secondary></indexterm>
+
+<para>Every clause, expression and term has a
+<methodname>begin</methodname> and an <methodname>end</methodname>
+method, which return elements of the element chain:</para>
+
+<itemizedlist>
+ <listitem><para>For a clause, they are the end-of-clause elements (see
+ <xref linkend="chElements"/>) before and after it: its elements are the
+ ones after <methodname>begin</methodname> and before
+ <methodname>end</methodname>.</para></listitem>
+ <listitem><para>For an expression or a term,
+ <methodname>begin</methodname> is its first element, and
+ <methodname>end</methodname> the first element after it: its elements are
+ the ones from <methodname>begin</methodname> up to
+ <methodname>end</methodname>, not included.</para></listitem>
+</itemizedlist>
+
+<para>The other way, from an element to the tree, there is no link: a
+program that needs to know where an element is in the tree builds its own
+table, walking the tree.</para>
+
+<example id="ex.chTree-source"><title>The source of each instruction</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
+Do instruction Over parser~package~prolog~body~instructions
+  text = ""
+  element = instruction~begin~next
+  Do While element \== instruction~end
+    If element~category \== .EL.STANDARD_COMMENT, -
+       element~category \== .EL.LINE_COMMENT Then text ||= element~source
+    element = element~next
+  End
+  Say instruction~class~id": ["text~strip"]"
+End
+::Resource text
+a = 1;  b = a + 1
+Say a   b  -- show them
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>ASSIGNMENT.INSTRUCTION: [a = 1]
+ASSIGNMENT.INSTRUCTION: [b = a + 1]
+SAY.INSTRUCTION: [Say a   b]
+IMPLICIT.EXIT.INSTRUCTION: []</screen>
+</example>
+
+</section>
+
+</chapter>

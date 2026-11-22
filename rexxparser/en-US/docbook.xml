@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Highlighting in DocBook
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chDocBook"><title>Highlighting in DocBook</title>
+<indexterm><primary>DocBook</primary></indexterm>
+<indexterm><primary>hldocprep</primary></indexterm>
+
+<para>The books of ooRexx are written in DocBook and built with the scripts of
+<literal>tools/bldoc_orx</literal><!--iy--><indexterm><primary>bldoc_orx</primary></indexterm>, in the documentation tree. Next to the
+scripts that build a book (<literal>docprep</literal>,
+<literal>doc2pdf</literal>, <literal>doc2HTML</literal>), four more build it
+with its Rexx listings highlighted, as in this book:
+<literal>hldocprep</literal>, <literal>hldoc2fo</literal><!--iy--><indexterm><primary>hldoc2fo</primary></indexterm>,
+<literal>hldoc2pdf</literal><!--iy--><indexterm><primary>hldoc2pdf</primary></indexterm> and <literal>hldoc2HTML</literal><!--iy--><indexterm><primary>hldoc2HTML</primary></indexterm>. They use the
+installed parser, and the same style sheets as the rest of the
+highlighter (see <xref linkend="chStyleSheets"/>). The sources of the book are
+not changed: the highlighting is done in the working copy that
+<literal>hldocprep</literal> prepares, and a book can still be built without
+it.</para>
+
+<!-- ================================================================== -->
+
+<section id="secDocBookListings"><title>Highlighted Listings</title>
+
+<para>A listing is highlighted when its <literal>programlisting</literal> has
+the attribute <literal>language="rexx"</literal><!--iy--><indexterm><primary>language attribute</primary></indexterm>:</para>
+
+<programlisting>&lt;programlisting language="rexx"&gt;Say "Hello, world!"
+x = 42&lt;/programlisting&gt;</programlisting>
+
+<para>Other listings are left as they are. Some more attributes say how the
+listing is highlighted:</para>
+
+<table id="tblDocBookAttributes" frame="all"><title>Attributes of a highlighted listing</title>
+<tgroup cols="3">
+<colspec colwidth="2*"/><colspec colwidth="3*"/><colspec colwidth="2*"/>
+<thead><row><entry>Attribute</entry><entry>Values</entry><entry>Default</entry></row></thead>
+<tbody>
+<row><entry><literal>hl-style</literal><!--ix--><indexterm><primary>programlisting attributes</primary><secondary>hl-style</secondary></indexterm><indexterm><primary>hl-style attribute</primary></indexterm></entry><entry>A style (see <xref linkend="chStyleSheets"/>).</entry><entry><literal>print</literal>, or the one of <literal>--style</literal></entry></row>
+<row><entry><literal>operator, special, assignment, constant</literal><!--ix--><indexterm><primary>programlisting attributes</primary><secondary>operator, special, assignment, constant</secondary></indexterm><indexterm><primary>operator, special, assignment, constant attribute</primary></indexterm></entry><entry><literal>group</literal>, <literal>full</literal> or <literal>detail</literal> (see <xref linkend="secHlOptions"/>).</entry><entry><literal>group</literal>, also for <literal>constant</literal></entry></row>
+<row><entry><literal>doccomments</literal><!--ix--><indexterm><primary>programlisting attributes</primary><secondary>doccomments</secondary></indexterm><indexterm><primary>doccomments attribute</primary></indexterm></entry><entry><literal>detailed</literal> or <literal>block</literal>.</entry><entry><literal>detailed</literal></entry></row>
+<row><entry><literal>dialect</literal><!--ix--><indexterm><primary>programlisting attributes</primary><secondary>dialect</secondary></indexterm><indexterm><primary>dialect attribute</primary></indexterm></entry><entry><literal>executor</literal>, <literal>cms</literal> (or <literal>rexxvm</literal>), <literal>unicode</literal> (or <literal>tutor</literal>), or <literal>experimental</literal>.</entry><entry>none: ooRexx</entry></row>
+</tbody></tgroup></table>
+
+<para>A value that is not one of these is ignored, and the default is used.
+The attribute is called <literal>hl-style</literal>, and not
+<literal>style</literal>, because the DocBook DTD would drop an attribute that
+it does not know: <literal>hldocprep</literal> reads it from the text of the
+file, before the DTD is applied.</para>
+
+<para>This listing has <literal>hl-style="dark"</literal>; the others in this
+book use the <literal>print</literal> style:</para>
+
+<programlisting language="rexx" hl-style="dark">/* The dark style */
+Do i = 1 To 3
+  Say "Line" i
+End</programlisting>
+
+<para>A listing that cannot be parsed, because of a syntax error, or because
+it is a fragment that is not a program by itself (an
+<literal>EXPOSE</literal> outside a method, for example), is left as it is,
+without highlighting, and <literal>hldocprep</literal> says so, with the file
+and the line, and goes on:</para>
+
+<screen>  Warning: highlighting failed for block at line 1 in test.xml
+     13.1: Incorrect character in program "#" ('23'X).</screen>
+
+<para>Sometimes, the cure is a <literal>dialect</literal> attribute, and not a
+change in the code.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secDocBookBuild"><title>Building a Book</title>
+
+<para>The build is the usual one, with the <literal>hl</literal> scripts in
+place of the plain ones. From <literal>tools/bldoc_orx</literal>, once the
+path to the documentation is set (<literal>docpath</literal>):</para>
+
+<programlisting>rexx hldocprep rexxref
+rexx hldoc2pdf                  -- the PDF
+rexx hldoc2HTML                 -- the HTML</programlisting>
+
+<para><literal>hldocprep</literal> does what <literal>docprep</literal> does,
+and then highlights every listing of every XML file of the book, finds out
+which styles are used, and generates the XSL files that the PDF and the HTML
+need. It says which parser it uses, with its version and its directory, how
+many listings it highlighted and which styles it found. Its options, before
+the name of the book, are:</para>
+
+<variablelist>
+ <varlistentry><term><literal>--style <replaceable>style</replaceable></literal></term>
+  <listitem><para><!--ix--><indexterm><primary>hldocprep</primary><secondary>--style option</secondary></indexterm>The style of the listings that do not have an
+  <literal>hl-style</literal> attribute. Default:
+  <literal>print</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>--regen</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>hldocprep</primary><secondary>--regen option</secondary></indexterm>Generate the XSL files of the styles again, even when they
+  exist; to be used when the style sheets or the parser
+  change.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para><literal>hldoc2pdf</literal> and <literal>hldoc2HTML</literal> also
+accept the name of the book, and then run <literal>hldocprep</literal>
+first. A style that has no style sheet is an error, and the build stops.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secDocBookOutput"><title>What Is Generated</title>
+
+<para>Each highlighted listing is rewritten as standard DocBook, as in
+<xref linkend="secFormatDocBook"/>: the elements are
+<literal>phrase</literal> elements whose <literal>role</literal> holds their
+class names, and the style is named only once, in the
+<literal>role</literal> of the listing:</para>
+
+<programlisting>&lt;programlisting language="rexx" role="highlight-rexx-print"&gt;&lt;phrase
+role="rx-kw"&gt;Say&lt;/phrase&gt; &lt;phrase role="rx-str rx-oquo"&gt;&amp;quot;&lt;/phrase&gt;...&lt;/programlisting&gt;</programlisting>
+
+<para>A listing with an <literal>hl-style</literal> attribute has also
+<literal>rexx-style-locked</literal><!--iy--><indexterm><primary>rexx-style-locked</primary></indexterm> in its <literal>role</literal>. A
+<literal>role</literal> that the listing already had is kept, before
+these. The book is still valid DocBook.</para>
+
+<para>Since the markup of the elements is the same for every style, the two
+outputs only have to give color to the roles:</para>
+
+<itemizedlist>
+<listitem><para><emphasis>The PDF.</emphasis> For each style used in the
+book, <literal>hldocprep</literal> reads its style sheet, as described in
+<xref linkend="secStyleSheetSubset"/>, and generates an XSL file with a
+template for each role, which applies only to the listings of that style.
+The background of the listing is also that of the style.</para></listitem>
+<listitem><para><emphasis>The HTML.</emphasis> The DocBook style sheets
+already turn each <literal>phrase</literal> into a <literal>span</literal>
+with its roles as classes, and each listing is put inside a
+<literal>div</literal> of class
+<literal>highlight-rexx-<replaceable>style</replaceable></literal>.
+<literal>hldoc2HTML</literal> copies the style sheets to the book, and the
+pages link them all, but only the sheet in use is loaded by the
+browser.</para></listitem>
+</itemizedlist>
+
+<para>The HTML pages have a <emphasis>style chooser</emphasis><!--iy--><indexterm><primary>style chooser</primary></indexterm>: a control, in
+the banner of the pages that have highlighted listings, that changes the
+style of all the listings of the book, in the browser. The choice is kept
+from one page to the next and from one visit to the next, and it is written
+in the address of the page (<literal>?style=<replaceable>style</replaceable></literal>),
+so that a link shows the style that its sender was seeing. Listings with an
+<literal>hl-style</literal> attribute keep their style.</para>
+
+<para>The files that <literal>hldocprep</literal> generates in
+<literal>tools/bldoc_orx</literal> are
+<literal>hl-styles/rexx-highlight-<replaceable>style</replaceable>.xsl</literal>
+(one for each style used), <literal>rexx-highlights.xsl</literal> and
+<literal>rexx-highlights-html.xsl</literal>, and
+<literal>pdf-hl.xsl</literal> and <literal>html-hl.xsl</literal>, which are
+<literal>pdf.xsl</literal> and <literal>html.xsl</literal> with one more
+<literal>xsl:include</literal>. They should not be edited by hand.</para>
+
+</section>
+
+</chapter>

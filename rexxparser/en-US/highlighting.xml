@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Highlighting
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chHighlighting"><title>Highlighting</title>
+<indexterm><primary>highlighting</primary></indexterm>
+<indexterm><primary>Highlighter class</primary></indexterm>
+
+<para>The highlighter walks the element chain of a program (see
+<xref linkend="chElements"/>) and writes every element with the markup of
+its category: HTML spans, ANSI escape sequences for a terminal, DocBook
+phrases, or LaTeX macros. The markup names the category, never the color:
+the colors are in a style sheet (see <xref linkend="chStyleSheets"/>), and
+the same highlighted program can be shown in any style.</para>
+
+<!-- ================================================================== -->
+
+<section id="clsHighlighter"><title>The Highlighter Class</title>
+
+<para>The <classname>Highlighter</classname> class is in the
+<literal>parser/Highlighter.cls</literal> package, which loads
+<literal>parser.cls</literal> itself:</para>
+
+<programlisting language="rexx">::Requires "parser/Highlighter.cls"</programlisting>
+
+<section id="mthHighlighterNew"><title>new (Class Method)</title>
+<indexterm><primary>Highlighter class</primary>
+<secondary>new method</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/highlighter_new.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Creates a highlighter for a program. <parameter>name</parameter> is
+the name of the program, used in the error messages;
+<parameter>source</parameter> is an array of strings, one per line.
+<parameter>options.</parameter> is a stem whose default value must be
+<literal>0</literal> (<literal>options. = 0</literal>), with a tail for
+each option that is not the default (see <xref linkend="secHlOptions"/>).
+The values are case-insensitive.</para>
+
+</section>
+
+<section id="mthHighlighterParse"><title>parse</title>
+<indexterm><primary>Highlighter class</primary>
+<secondary>parse method</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/highlighter_parse.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Parses the program and returns the highlighted program, an array of
+strings. <parameter>patch</parameter>, optional, is a style patch: a
+<classname>StylePatch</classname> object, or a string or an array that
+<literal>StylePatch~of</literal> accepts (see
+<xref linkend="chStylePatch"/>). A syntax error in the program is thrown as
+by the parser (see <xref linkend="secParserErrors"/>), with the name of the
+program.</para>
+
+<example id="ex.chHighlighting-html"><title>Highlighting a program as HTML</title>
+<programlisting language="rexx">highlighter = .Highlighter~new("hi.rex", .resources~hi)
+Do line Over highlighter~parse
+  Say line
+End
+::Resource hi
+Say 'Hi'
+::END
+::Requires "parser/Highlighter.cls"</programlisting>
+<para>Output:</para>
+<screen>&lt;div class="highlight-rexx-dark rx-blockwrap" id="rx1"&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span id="rx1-1"&gt;&lt;a href="#rx1-1" aria-hidden="true" tabindex="-1"&gt;&lt;/a&gt;&lt;span class="rx-kw"&gt;Say&lt;/span&gt;&lt;span class="rx-ws"&gt; &lt;/span&gt;&lt;span class="rx-str rx-oquo"&gt;'&lt;/span&gt;&lt;span class="rx-str"&gt;Hi&lt;/span&gt;&lt;span class="rx-str rx-cquo"&gt;'&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</screen>
+</example>
+
+<para>In HTML, the program is a <literal>div</literal> whose class names the
+style (<literal>highlight-rexx-dark</literal>, the default), each line is a
+<literal>span</literal> with an anchor, and each element is a
+<literal>span</literal> whose classes name its category:
+<literal>rx-kw</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-kw</secondary></indexterm> is a keyword, <literal>rx-str</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-str</secondary></indexterm> a string,
+<literal>rx-oquo</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-oquo</secondary></indexterm> and <literal>rx-cquo</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-cquo</secondary></indexterm> its opening and
+closing quotes. The style sheet of the style gives the colors.</para>
+
+</section>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secHlModes"><title>Modes</title>
+<indexterm><primary>Highlighter class</primary>
+<secondary>modes</secondary></indexterm>
+
+<para>The <literal>mode</literal> option selects the markup (each one is
+described in detail in <xref linkend="chOutputFormats"/>):</para>
+
+<variablelist>
+ <varlistentry><term><literal>HTML</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>modes</primary><secondary>HTML</secondary></indexterm><indexterm><primary>HTML mode</primary></indexterm>The default: a block, as in the example above, for a
+  web page.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>HTML-INLINE</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>modes</primary><secondary>HTML-INLINE</secondary></indexterm><indexterm><primary>HTML-INLINE mode</primary></indexterm>The spans alone, with no block and no lines, for code
+  inside a paragraph.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>ANSI</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>modes</primary><secondary>ANSI</secondary></indexterm><indexterm><primary>ANSI mode</primary></indexterm>ANSI escape sequences with 24-bit colors, taken from the
+  style sheet, for a terminal. Each line is filled with the background
+  color up to <literal>width</literal> columns (80 by
+  default).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>DOCBOOK</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>modes</primary><secondary>DOCBOOK</secondary></indexterm><indexterm><primary>DOCBOOK mode</primary></indexterm>DocBook <literal>phrase</literal> elements, whose
+  <literal>role</literal> names the category, for the contents of a
+  <literal>programlisting</literal> (see <xref linkend="chDocBook"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>LATEX</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>modes</primary><secondary>LATEX</secondary></indexterm><indexterm><primary>LATEX mode</primary></indexterm>LaTeX macros. The LaTeX driver is part of RexxPub, not of
+  the parser; without it, this mode is an error that says
+  so.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secHlOptions"><title>Options</title>
+<indexterm><primary>Highlighter class</primary>
+<secondary>options</secondary></indexterm>
+
+<variablelist>
+ <varlistentry><term><literal>mode</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>mode option</secondary></indexterm><indexterm><primary>mode option</primary></indexterm>See <xref linkend="secHlModes"/>. Default:
+  <literal>HTML</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>style</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>style option</secondary></indexterm><indexterm><primary>style option</primary></indexterm>The style, the name of a style sheet (see
+  <xref linkend="chStyleSheets"/>): letters, digits,
+  <literal>.</literal>, <literal>-</literal> and <literal>_</literal>.
+  Default: <literal>dark</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>operator</literal>, <literal>assignment</literal>, <literal>special</literal>, <literal>constant</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>operator option</secondary></indexterm><indexterm><primary>operator option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>assignment option</secondary></indexterm><indexterm><primary>assignment option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>special option</secondary></indexterm><indexterm><primary>special option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>constant option</secondary></indexterm><indexterm><primary>constant option</primary></indexterm>The granularity of the classes of operators, assignment
+  sequences (<literal>=</literal>, <literal>+=</literal>...), special
+  characters (<literal>,</literal>, <literal>:</literal>, parentheses...)
+  and taken constants: <literal>group</literal>, one class for all of
+  them; <literal>detail</literal>, one class for each; or
+  <literal>full</literal>, both. Defaults: <literal>full</literal> for
+  <literal>constant</literal>, <literal>group</literal> for the
+  rest.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>docComments</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>docComments option</secondary></indexterm><indexterm><primary>docComments option</primary></indexterm><literal>detailed</literal> (the default): the parts of a
+  documentation comment (the summary, the tags...) get their own classes;
+  <literal>block</literal>: the comment is one piece.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>classPrefix</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>classPrefix option</secondary></indexterm><indexterm><primary>classPrefix option</primary></indexterm>The prefix of the class names. Default:
+  <literal>rx-</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>numberLines</literal>, <literal>startFrom</literal>, <literal>numberWidth</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>numberLines option</secondary></indexterm><indexterm><primary>numberLines option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>startFrom option</secondary></indexterm><indexterm><primary>startFrom option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>numberWidth option</secondary></indexterm><indexterm><primary>numberWidth option</primary></indexterm>Whether the lines are numbered (<literal>0</literal> or
+  <literal>1</literal>; default <literal>0</literal>), the number of the
+  first line (default <literal>1</literal>), and the minimum width of the
+  numbers.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>pad</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>pad option</secondary></indexterm><indexterm><primary>pad option</primary></indexterm>A minimum width for the lines of block comments,
+  documentation comments and resources, which are padded with blanks up to
+  it.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>size</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>size option</secondary></indexterm><indexterm><primary>size option</primary></indexterm>HTML: a font size for the block, as
+  <literal>0.8em</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>blanks</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>blanks option</secondary></indexterm><indexterm><primary>blanks option</primary></indexterm>HTML: <literal>all</literal> marks every blank and tab
+  with a visible sign; <literal>data</literal>, only the blanks that mean
+  something: the ones inside strings, and the blank operators. The blank itself stays, so the
+  code can still be copied out of the page.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>width</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>width option</secondary></indexterm><indexterm><primary>width option</primary></indexterm>ANSI: the width up to which the background is filled.
+  Default: <literal>80</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>additional</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>additional option</secondary></indexterm><indexterm><primary>additional option</primary></indexterm>A style patch, used when <methodname>parse</methodname>
+  gets none.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>extraLetters</literal>, <literal>cms</literal>, <literal>executor</literal>, <literal>experimental</literal>, <literal>unicode</literal> (or <literal>tutor</literal>)</term>
+  <listitem><para><!--ix--><indexterm><primary>Highlighter class</primary><secondary>extraLetters option</secondary></indexterm><indexterm><primary>extraLetters option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>cms option</secondary></indexterm><indexterm><primary>cms option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>executor option</secondary></indexterm><indexterm><primary>executor option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>experimental option</secondary></indexterm><indexterm><primary>experimental option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>unicode option</secondary></indexterm><indexterm><primary>unicode option</primary></indexterm><indexterm><primary>Highlighter class</primary><secondary>tutor option</secondary></indexterm><indexterm><primary>tutor option</primary></indexterm>The variant of Rexx, passed to the parser as the options of the
+  same names (see <xref linkend="secParserOptions"/>); the last four, when
+  their value is <literal>1</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<example id="ex.chHighlighting-granularity"><title>The granularity of operators</title>
+<programlisting language="rexx">Do granularity Over .Array~of("group", "full", "detail")
+  options. = 0
+  options.mode     = "DOCBOOK"
+  options.operator = granularity
+  highlighter = .Highlighter~new("x.rex", .resources~x, options.)
+  Say granularity":"
+  Do line Over highlighter~parse
+    Say line
+  End
+End
+::Resource x
+x = a + 1
+::END
+::Requires "parser/Highlighter.cls"</programlisting>
+<para>Output:</para>
+<screen>group:
+&lt;phrase role="rx-var"&gt;x&lt;/phrase&gt; &lt;phrase role="rx-asg"&gt;=&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;a&lt;/phrase&gt; &lt;phrase role="rx-op"&gt;+&lt;/phrase&gt; &lt;phrase role="rx-int rx-ipart"&gt;1&lt;/phrase&gt;
+full:
+&lt;phrase role="rx-var"&gt;x&lt;/phrase&gt; &lt;phrase role="rx-asg"&gt;=&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;a&lt;/phrase&gt; &lt;phrase role="rx-op rx-add"&gt;+&lt;/phrase&gt; &lt;phrase role="rx-int rx-ipart"&gt;1&lt;/phrase&gt;
+detail:
+&lt;phrase role="rx-var"&gt;x&lt;/phrase&gt; &lt;phrase role="rx-asg"&gt;=&lt;/phrase&gt; &lt;phrase role="rx-var"&gt;a&lt;/phrase&gt; &lt;phrase role="rx-add"&gt;+&lt;/phrase&gt; &lt;phrase role="rx-int rx-ipart"&gt;1&lt;/phrase&gt;</screen>
+</example>
+
+</section>
+
+</chapter>

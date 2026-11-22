@@ -1,0 +1,25 @@
+rexxparser_new ::= 'new(' name ( ',' source? ( ',' options )? )? ')'
+
+rexxparser_package ::= 'package'
+
+rexxparser_firstelement ::= 'firstElement'
+
+rexxparser_version ::= 'version'
+
+highlighter_new ::= 'new(' name ',' source ( ',' 'options.' )? ')'
+
+highlighter_parse ::= 'parse' ( '(' patch? ')' )?
+
+stylepatch_of ::= 'of(' patch ')'
+
+util_highlight ::= 'rexx' 'highlight' options? file
+
+util_fencedcode ::= 'rexx' 'fencedcode' options? file
+
+util_rexxcheck ::= 'rexx' 'rexxcheck' options? ( file | '-e' code )
+
+util_elements ::= 'rexx' 'elements' options? file
+
+util_elident ::= 'rexx' 'elident' options? file
+
+util_rxcomp ::= 'rexx' 'rxcomp' options? file1 file2

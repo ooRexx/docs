@@ -115,7 +115,7 @@ say 'Debug sfdocfolder' sfdocfolder
 /* Change 2025-05-27 ootest and oorexxbuild included in build and upload again */
 
 /* to enable add this to list below and to DocRevisions.txt IMPORTANT     */
-   outArray = .array~of("readme r1", "rexxref r1", "rexxapi r1", "rexxextensions r1", "rexxpg r1", "rxftp r1", "rxmath r1", "rxsock r1", "unixextensions r1", "winextensions r1", "oodguide r1", "oodialog r1", "oosqlite r1", "orxncurses r1", "ootest r1", "oorexxbuild r1")
+   outArray = .array~of("readme r1", "rexxref r1", "rexxapi r1", "rexxextensions r1", "rexxparser r1", "rexxpg r1", "rxftp r1", "rxmath r1", "rxsock r1", "unixextensions r1", "winextensions r1", "oodguide r1", "oodialog r1", "oosqlite r1", "orxncurses r1", "ootest r1", "oorexxbuild r1")
 
 /* These are the unix command used with full path           */
   svncmd  = '/usr/local/bin/svn'

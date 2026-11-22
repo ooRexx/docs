@@ -1,0 +1,346 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Utilities and Samples
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chUtilities"><title>Utilities and Samples</title>
+<indexterm><primary>utilities</primary></indexterm>
+
+<para>Three utilities come with the parser, next to
+<literal>parser.cls</literal>: <command>highlight</command>, which highlights
+a program; <command>fencedcode</command>, which highlights the Rexx code
+blocks of a Markdown or HTML document; and <command>rexxcheck</command>,
+which checks a program without running it. Three sample programs, installed
+in the <literal>samples</literal> directory of ooRexx, show how to use the
+element chain: <command>elements</command><!--iy--><indexterm><primary>elements sample</primary></indexterm>, <command>elident</command><!--iy--><indexterm><primary>elident sample</primary></indexterm> and
+<command>rxcomp</command><!--iy--><indexterm><primary>rxcomp sample</primary></indexterm>.</para>
+
+<para>They are run with <command>rexx</command>, as
+<literal>rexx highlight myprogram.rex</literal>. With no arguments, or with
+<literal>-h</literal> or <literal>--help</literal> as the only argument, each
+of them shows its help. A syntax error in the program that they read is
+shown as ooRexx shows it, and they end with a return code that is the
+negative of the error number<!--iy--><indexterm><primary>return codes</primary><secondary>of the utilities</secondary></indexterm> (on Unix-like systems, 256 minus the
+number).</para>
+
+<!-- ================================================================== -->
+
+<section id="secUtilHighlight"><title>highlight</title>
+<indexterm><primary>highlight utility</primary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_highlight.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Highlights <replaceable>file</replaceable>, a Rexx program, or the
+standard input when <replaceable>file</replaceable> is <literal>-</literal>,
+and writes the result to the standard output. The options are those of the
+<classname>Highlighter</classname> (see <xref linkend="secHlOptions"/>):</para>
+
+<table id="tblUtilHighlight" frame="all"><title>Options of highlight</title>
+<tgroup cols="2">
+<colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Option</entry><entry>Meaning</entry></row></thead>
+<tbody>
+<row><entry><literal>-a</literal>, <literal>--ansi</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-a option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--ansi option</secondary></indexterm></entry><entry>ANSI mode. The default, when <command>highlight</command> is run from the command line.</entry></row>
+<row><entry><literal>-h</literal>, <literal>--html</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-h option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--html option</secondary></indexterm></entry><entry>HTML mode. (<literal>-h</literal> alone shows the help.)</entry></row>
+<row><entry><literal>-d</literal>, <literal>--docbook</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-d option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--docbook option</secondary></indexterm></entry><entry>DocBook mode.</entry></row>
+<row><entry><literal>--css</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>--css option</secondary></indexterm></entry><entry>HTML only: write a whole page, with the style sheet inside, and a link to a <literal>rexx-<replaceable>style</replaceable>.css</literal> of the current directory, if there is one.</entry></row>
+<row><entry><literal>-s</literal>, <literal>--style</literal> <replaceable>style</replaceable><!--ix--><indexterm><primary>highlight utility</primary><secondary>-s option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--style option</secondary></indexterm></entry><entry>The style. Default: <literal>dark</literal>.</entry></row>
+<row><entry><literal>-n</literal>, <literal>--numberlines</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-n option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--numberlines option</secondary></indexterm></entry><entry>Number the lines.</entry></row>
+<row><entry><literal>--startFrom</literal> <replaceable>n</replaceable><!--ix--><indexterm><primary>highlight utility</primary><secondary>--startFrom option</secondary></indexterm></entry><entry>The number of the first line.</entry></row>
+<row><entry><literal>-w</literal>, <literal>--width</literal> <replaceable>n</replaceable><!--ix--><indexterm><primary>highlight utility</primary><secondary>-w option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--width option</secondary></indexterm></entry><entry>ANSI only: the width up to which the background is filled (the whole line, its number included).</entry></row>
+<row><entry><literal>--pad</literal> <replaceable>n</replaceable><!--ix--><indexterm><primary>highlight utility</primary><secondary>--pad option</secondary></indexterm></entry><entry>Pad documentation comments and resources to <replaceable>n</replaceable> characters.</entry></row>
+<row><entry><literal>--doccomments</literal> <literal>detailed</literal>|<literal>block</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>--doccomments option</secondary></indexterm></entry><entry>How documentation comments are highlighted.</entry></row>
+<row><entry><literal>--patch</literal> "<replaceable>patches</replaceable>"<!--ix--><indexterm><primary>highlight utility</primary><secondary>--patch option</secondary></indexterm></entry><entry>A style patch, its lines separated by semicolons (see <xref linkend="chStylePatch"/>).</entry></row>
+<row><entry><literal>--patchfile</literal> <replaceable>file</replaceable><!--ix--><indexterm><primary>highlight utility</primary><secondary>--patchfile option</secondary></indexterm></entry><entry>A style patch in a file.</entry></row>
+<row><entry><literal>-xtr</literal>, <literal>--executor</literal>; <literal>-cms</literal>, <literal>--cms</literal> (<literal>-rexxvm</literal>); <literal>-e</literal>, <literal>-exp</literal>, <literal>--experimental</literal>; <literal>-u</literal>, <literal>--unicode</literal>, <literal>--tutor</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-xtr option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--executor option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>-cms option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--cms option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>-rexxvm option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>-e option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>-exp option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--experimental option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>-u option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--unicode option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--tutor option</secondary></indexterm></entry><entry>The variant of Rexx (see <xref linkend="secParserOptions"/>).</entry></row>
+<row><entry><literal>-it</literal>, <literal>--itrace</literal><!--ix--><indexterm><primary>highlight utility</primary><secondary>-it option</secondary></indexterm><indexterm><primary>highlight utility</primary><secondary>--itrace option</secondary></indexterm></entry><entry>On an error, show the internal traceback.</entry></row>
+</tbody></tgroup></table>
+
+<screen>$ echo "Say 'Hi'" | rexx highlight -d -
+&lt;phrase role="rx-kw"&gt;Say&lt;/phrase&gt; &lt;phrase role="rx-str rx-oquo"&gt;&amp;apos;&lt;/phrase&gt;&lt;phrase role="rx-str"&gt;Hi&lt;/phrase&gt;&lt;phrase role="rx-str rx-cquo"&gt;&amp;apos;&lt;/phrase&gt;</screen>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secUtilFencedCode"><title>fencedcode</title>
+<indexterm><primary>fencedcode utility</primary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_fencedcode.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Highlights the Rexx code blocks of <replaceable>file</replaceable>, a
+Markdown or HTML document, or of the standard input when
+<replaceable>file</replaceable> is <literal>-</literal>, and writes the
+document, with the blocks highlighted as HTML, to the standard output. The
+rest of the document is copied as it is. A Rexx program
+(<literal>.rex</literal> or <literal>.cls</literal>) is refused: it is for
+<command>highlight</command>.</para>
+
+<para>A Rexx code block starts with a line of three or more backticks
+(<literal>```</literal>) or tildes (<literal>~~~</literal>), which may be indented or follow the
+marker of a list item, followed by
+<literal>rexx</literal> (in any case) or <literal>executor</literal>, and
+ends with a line with the same characters. Other code blocks are left as they
+are. How each block is highlighted is said by attributes, between braces
+after <literal>rexx</literal>, as names or <literal><replaceable>name</replaceable>=<replaceable>value</replaceable></literal>
+pairs separated by blanks; a value with blanks is quoted:</para>
+
+<programlisting>```rexx {style=light .numberLines startFrom=10}
+Say "Hello"
+```</programlisting>
+
+<table id="tblUtilFencedCode" frame="all"><title>Attributes of a Rexx code block</title>
+<tgroup cols="2">
+<colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Attribute</entry><entry>Meaning</entry></row></thead>
+<tbody>
+<row><entry><literal>style=<replaceable>style</replaceable></literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>style attribute</secondary></indexterm></entry><entry>The style (see <xref linkend="chStyleSheets"/>). Default: <literal>dark</literal>.</entry></row>
+<row><entry><literal>.numberLines</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>.numberLines attribute</secondary></indexterm></entry><entry>Number the lines (the dot is needed). <literal>startFrom=<replaceable>n</replaceable></literal> is the number of the first line, and <literal>numberWidth=<replaceable>n</replaceable></literal> the minimum width of the numbers.</entry></row>
+<row><entry><literal>patch="<replaceable>patches</replaceable>"</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>patch attribute</secondary></indexterm></entry><entry>A style patch, its lines separated by semicolons (see <xref linkend="chStylePatch"/>).</entry></row>
+<row><entry><literal>patchfile=<replaceable>file</replaceable></literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>patchfile attribute</secondary></indexterm></entry><entry>A style patch in a file.</entry></row>
+<row><entry><literal>source=<replaceable>file</replaceable></literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>source attribute</secondary></indexterm></entry><entry>Highlight the program in <replaceable>file</replaceable> instead of the contents of the block.</entry></row>
+<row><entry><literal>operator=, assignment=, special=, constant=</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>operator attribute</secondary></indexterm></entry><entry><literal>group</literal>, <literal>full</literal> or <literal>detail</literal>, as the options of the same names.</entry></row>
+<row><entry><literal>doccomments=</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>doccomments attribute</secondary></indexterm></entry><entry><literal>detailed</literal> or <literal>block</literal>.</entry></row>
+<row><entry><literal>classprefix=, pad=, size=, blanks=</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>classprefix attribute</secondary></indexterm></entry><entry>As the options of the same names.</entry></row>
+<row><entry><literal>executor, cms (or rexxvm), experimental, unicode (or tutor), extraletters="<replaceable>chars</replaceable>"</literal><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>executor, cms attribute</secondary></indexterm></entry><entry>The variant of Rexx (see <xref linkend="secParserOptions"/>). <literal>```executor</literal> is the same as <literal>```rexx {executor}</literal>.</entry></row>
+</tbody></tgroup></table>
+
+<para>Other attributes (<literal>caption</literal>,
+<literal>program</literal>, <literal>spot</literal>,
+<literal>background</literal>, <literal>border</literal>...) are used by
+RexxPub, and are not described here.</para>
+
+<para>The options are:</para>
+
+<variablelist>
+ <varlistentry><term><literal>--default "<replaceable>attributes</replaceable>"</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>--default option</secondary></indexterm>Attributes for every block, as if they were written in
+  each fence, as <literal>--default ".numberLines
+  style=light"</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>--continue</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>--continue option</secondary></indexterm>When a block has a syntax error, show the error in its
+  place, in a red box, and go on with the rest. Without it,
+  <command>fencedcode</command> stops at the first error, as
+  <command>highlight</command> does.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>--css</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>--css option</secondary></indexterm>Write a whole HTML page, with the style sheet of the
+  <literal>dark</literal> style inside, and a link to a
+  <literal>rexx-dark.css</literal> of the current directory, if there is one.
+  It is meant for a quick look at the result, not for pages to publish.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>-it</literal>, <literal>--itrace</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>fencedcode utility</primary><secondary>-it option</secondary></indexterm><indexterm><primary>fencedcode utility</primary><secondary>--itrace option</secondary></indexterm>On an error, show the internal traceback.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<screen>$ cat s.md
+Some text.
+
+```rexx {.numberLines}
+Exit
+```
+$ rexx fencedcode s.md
+Some text.
+
+&lt;div class="highlight-rexx-dark rx-blockwrap" id="rx1"&gt;
+&lt;pre class="rx-numbered rx-w3"&gt;&lt;code&gt;&lt;span id="rx1-1"&gt;&lt;a href="#rx1-1"&gt;&lt;/a&gt;&lt;span class="rx-kw"&gt;Exit&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</screen>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secUtilRexxCheck"><title>rexxcheck</title>
+<indexterm><primary>rexxcheck utility</primary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_rexxcheck.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Parses <replaceable>file</replaceable>, or the Rexx code that follows
+<literal>-e</literal> (which has to be the last argument), with the early
+checks of the parser (see <xref linkend="secParserOptions"/>). The checks
+are syntactic: they reach code that would never run, as a dead branch or a
+routine that is never called. The first error found is shown as ooRexx would
+show it; when there is none, <command>rexxcheck</command> says
+<computeroutput>No errors found.</computeroutput> and ends with return code
+0.</para>
+
+<screen>$ rexx rexxcheck -e "If a Then Signal nowhere"
+     1 *-* If a Then Signal nowhere
+Error 16 running INSTORE line 1:  Label not found.
+Error 16.1:  Label "NOWHERE" not found.</screen>
+
+<para>Each check can be turned on (<literal>+</literal>) or off
+(<literal>-</literal>):</para>
+
+<table id="tblUtilRexxCheck" frame="all"><title>Checks of rexxcheck</title>
+<tgroup cols="2">
+<colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Toggle</entry><entry>Checks</entry></row></thead>
+<tbody>
+<row><entry><literal>[+|-]signal</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>signal toggle</secondary></indexterm></entry><entry><literal>SIGNAL</literal> to a label that does not exist.</entry></row>
+<row><entry><literal>[+|-]leave</literal>, <literal>[+|-]iterate</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>leave toggle</secondary></indexterm><indexterm><primary>rexxcheck utility</primary><secondary>iterate toggle</secondary></indexterm></entry><entry><literal>LEAVE</literal> and <literal>ITERATE</literal> outside a loop, or to a target that does not exist.</entry></row>
+<row><entry><literal>[+|-]guard</literal>, <literal>[+|-]expose</literal>, <literal>[+|-]uselocal</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>guard toggle</secondary></indexterm><indexterm><primary>rexxcheck utility</primary><secondary>expose toggle</secondary></indexterm><indexterm><primary>rexxcheck utility</primary><secondary>uselocal toggle</secondary></indexterm></entry><entry><literal>GUARD</literal>, <literal>EXPOSE</literal> and <literal>USE LOCAL</literal> outside a method.</entry></row>
+<row><entry><literal>[+|-]parse</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>parse toggle</secondary></indexterm></entry><entry>Positional patterns of <literal>PARSE</literal> that are not whole numbers.</entry></row>
+<row><entry><literal>[+|-]bifs</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>bifs toggle</secondary></indexterm></entry><entry>The arguments of the built-in functions.</entry></row>
+<row><entry><literal>+all</literal>, <literal>-all</literal><!--ix--><indexterm><primary>rexxcheck utility</primary><secondary>+all toggle</secondary></indexterm><indexterm><primary>rexxcheck utility</primary><secondary>-all toggle</secondary></indexterm></entry><entry>All the checks on (the default), or all off.</entry></row>
+</tbody></tgroup></table>
+
+<para>The other options are the variant of Rexx (<literal>-cms</literal> or
+<literal>-rexxvm</literal>, <literal>-executor</literal> or
+<literal>-xtr</literal>, <literal>-experimental</literal> or
+<literal>-exp</literal>), <literal>-extraletters
+"<replaceable>chars</replaceable>"</literal>,
+<literal>-emptyassignments</literal> (accept <literal>var =</literal>),
+<literal>-itrace</literal>, and <literal>--warnings</literal> (or
+<literal>--warn</literal>), which also reports what is legal but most
+probably not what was meant. Warnings do not change the return code.</para>
+
+<screen>$ rexx rexxcheck --warnings -e "::Class c Inherit d Public"
+     1 *-* ::Class c Inherit d Public
+Warning in INSTORE, line 1: "Public" after INHERIT is the name of a class to inherit, not an option of ::CLASS; the options go before INHERIT.
+No errors found, 1 warning.</screen>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secUtilSamples"><title>The Samples</title>
+<indexterm><primary>samples</primary></indexterm>
+
+<para>The three samples take the options of the variants, as
+<command>highlight</command> (<literal>-xtr</literal>, <literal>-e</literal>,
+<literal>-u</literal>; <literal>-cms</literal>, all but
+<command>rxcomp</command>), and <literal>-it</literal>.</para>
+
+<section id="secSampleElements"><title>elements</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_elements.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Lists the elements of a program (see <xref linkend="chElements"/>),
+one per line: where each one starts and ends (line and column), whether it
+was inserted by the parser (<literal>&gt;</literal>), whether it is
+ignorable (<literal>X</literal>), whether it is assigned
+(<literal>A</literal>), its source and its category. <literal>--from</literal>
+and <literal>--to</literal> limit the list to some lines;
+<literal>--show-spaces</literal> (the default) shows the blanks as
+<literal>␣</literal>, and <literal>--no-show-spaces</literal>, as they
+are.</para>
+
+<screen>$ cat p.rex
+a = 1 -- one
+Say a
+$ rexx elements --to 1 p.rex
+...
+[   from  :    to   ] >XA 'value' (class)
+ --------- ---------  --- ---------------------------
+[    1   1:    1   1] >   ';' (An EL.END_OF_CLAUSE)
+[    1   1:    1   2]   A 'A' (An EL.SIMPLE_VARIABLE)
+[    1   2:    1   3]  X  '␣' (An EL.WHITESPACE)
+[    1   3:    1   4]     '=' (An EL.ASG.EQUAL)
+[    1   4:    1   5]  X  '␣' (An EL.WHITESPACE)
+[    1   5:    1   6]     '1' (An EL.INTEGER_NUMBER)
+[    1   6:    1   7]  X  '␣' (An EL.WHITESPACE)
+[    1   7:    1  13]  X  '--␣one' (An EL.LINE_COMMENT)
+[    1  13:    1  13] >   ';' (An EL.END_OF_CLAUSE)
+Total: 10 elements and 0 compound symbol elements examined.</screen>
+
+</section>
+
+<section id="secSampleElident"><title>elident</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_elident.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Rebuilds a program from its elements, as in
+<xref linkend="secElementChain"/>, and checks that the result is the program
+itself. It says nothing, and ends with return code 0, when they are the
+same; otherwise it shows the first line that differs, and ends with
+1.</para>
+
+</section>
+
+<section id="secSampleRxcomp"><title>rxcomp</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_rxcomp.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Compares two programs element by element, leaving out the ignorable
+elements (blanks and comments): two programs that differ only in their
+layout, their comments, or the case of their keywords are the same. When
+they differ, it shows the first two elements that differ, with their
+positions, and ends with return code 1.</para>
+
+<screen>$ cat r.rex
+a = 2
+Say a
+$ rexx rxcomp p.rex r.rex
+Elements '1' [1 5-1 6] and '2' [1 5-1 6] differ.</screen>
+
+</section>
+
+</section>
+
+</chapter>

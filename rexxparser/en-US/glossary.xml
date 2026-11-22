@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE appendix PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Glossary
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<appendix id="appGlossary"><title>Glossary</title>
+<indexterm><primary>glossary</primary></indexterm>
+
+<para>The terms that this book introduces, and some terms that are used in
+the literature of Rexx but are not defined there.</para>
+
+<glosslist>
+<glossentry><glossterm>category set</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>category sets</primary></indexterm>A set of element categories, as <literal>.ALL.STRINGS</literal>, which holds all the kinds of strings. <literal>element &lt; set</literal> is true when the category of the element is in the set. See <xref linkend="secCategories"/> and <xref linkend="secAppSets"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>code body</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>code body</primary></indexterm>A sequence of clauses, none of which is a directive: null clauses, labels and instructions. A code body is the prolog of a package, the body of a method, or the body of a <literal>::ROUTINE</literal>, and it ends with an implied <literal>EXIT</literal>. A code body that has only comments, null clauses and the implied <literal>EXIT</literal> is <emphasis>empty</emphasis>; some directives, as <literal>::CONSTANT</literal>, must be followed by an empty code body.</para></glossdef></glossentry>
+<glossentry><glossterm>documentation comment</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>documentation comment</primary></indexterm>A block comment that starts with <literal>/**</literal>, or a run of line comments that start with <literal>---</literal>. The parser splits it in parts: the summary, the description, the tags.</para></glossdef></glossentry>
+<glossentry><glossterm>early check</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>early checks</primary></indexterm>A check of the parser that finds, before the program runs, an error that the interpreter would only find when running it, as a <literal>SIGNAL</literal> to a label that does not exist. See <xref linkend="secParserOptions"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>element</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>elements</primary></indexterm>Anything that the parser finds in a program: the tokens of Rexx, and also blanks, comments, and the markers that the parser inserts. A program is the same as all its elements, one after the other; the tokens of Rexx do not have this property, since blanks and comments are not tokens. See <xref linkend="chElements"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>element category</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>element categories</primary></indexterm>What an element is: a keyword, a simple variable, a string... Every element has one. See <xref linkend="secCategories"/> and <xref linkend="appCategories"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>element chain</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>element chain</primary></indexterm>The elements of a program, in order, linked to each other: <literal>next</literal> and <literal>prev</literal> go from one to the next and to the previous, and <literal>firstElement</literal> of the parser is the first one. Also called the <emphasis>element stream</emphasis>. See <xref linkend="secElementChain"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>element stream</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>element stream</primary></indexterm>See <emphasis>element chain</emphasis>.</para></glossdef></glossentry>
+<glossentry><glossterm>ignorable element</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>ignorable element</primary></indexterm>An element that may separate others, but that adds nothing to the meaning of the program: comments always, and blanks, except when a blank is the concatenation operator.</para></glossdef></glossentry>
+<glossentry><glossterm>implied element</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>implied element</primary></indexterm>See <emphasis>inserted element</emphasis>.</para></glossdef></glossentry>
+<glossentry><glossterm>inserted element</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>inserted element</primary></indexterm>An element that the parser adds, and that is not in the text of the program; it has no length. Some are part of Rexx, as the semicolons that are implied after <literal>THEN</literal>, <literal>ELSE</literal> and <literal>OTHERWISE</literal>, or the <literal>EXIT</literal> at the end of a code body; others make the chain more regular, as the end of clause that is inserted at the beginning of the program, so that every clause is between two ends of clause. Also called <emphasis>implied element</emphasis>, <emphasis>marker</emphasis> or <emphasis>zero-length element</emphasis>.</para></glossdef></glossentry>
+<glossentry><glossterm>marker</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>marker</primary></indexterm>See <emphasis>inserted element</emphasis>.</para></glossdef></glossentry>
+<glossentry><glossterm>style</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>styles</primary></indexterm>A set of colors and font attributes for the categories of elements, in a style sheet, <literal>rexx-<replaceable>name</replaceable>.css</literal>. See <xref linkend="chStyleSheets"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>style patch</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>style patches</primary></indexterm>A change of the highlighting of some categories, for one program, without changing the style sheet. See <xref linkend="chStylePatch"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>subcategory</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>element subcategories</primary></indexterm>The kind of a taken constant: the name of a built-in function, of a method, of a label... See <xref linkend="secTakenConstants"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>taken constant</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>taken constants</primary></indexterm>A string or a symbol that, by its place in the program, is taken as a constant, and not as a variable: a label, the name in a <literal>CALL</literal> instruction, the name of a method... The name comes from the ANSI standard (6.3.2.22). See <xref linkend="secTakenConstants"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>tree</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>tree</primary><secondary>definition</secondary></indexterm>The abstract syntax tree of a program, as the parser builds it: the package, its code bodies, their clauses and instructions, and their expressions and terms; its leaves are elements. See <xref linkend="chTree"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>variant</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>variant</primary></indexterm>A form of Rexx, other than ooRexx, that the parser can read: CMS (or Rexx/VM), Executor, TUTOR-flavored Unicode, and the experimental features. See <xref linkend="secParserOptions"/>.</para></glossdef></glossentry>
+<glossentry><glossterm>zero-length element</glossterm>
+ <glossdef><para><!--iy--><indexterm><primary>zero-length element</primary></indexterm>See <emphasis>inserted element</emphasis>.</para></glossdef></glossentry>
+</glosslist>
+
+</appendix>

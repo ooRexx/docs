@@ -1,0 +1,368 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Elements
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chElements"><title>Elements</title>
+<indexterm><primary>elements</primary></indexterm>
+<indexterm><primary>element chain</primary></indexterm>
+
+<para>The parser turns the source of a program into a chain of
+<emphasis>elements</emphasis>. An element is a piece of the source (a
+keyword, a variable, a string, an operator, a blank, a comment), or a
+<emphasis>marker</emphasis> that the parser inserts and that occupies no
+space (the end of a clause, the implicit <literal>EXIT</literal> at the end
+of a program). Each element knows its place in the source, its text, and
+its syntactic category, as the parser determined it: a symbol is a simple
+variable, a compound variable, a keyword, a label, the name of a built-in
+function; a blank is a blank operator or just white space.</para>
+
+<para>Nothing of the source is lost: every character belongs to exactly one
+element, so the elements, in order, rebuild the program. This is what makes
+the chain the base of the highlighter (see
+<xref linkend="chHighlighting"/>), and of any tool that needs to know what
+each piece of a program is.</para>
+
+<!-- ================================================================== -->
+
+<section id="secElementChain"><title>The Element Chain</title>
+<indexterm><primary>element chain</primary>
+<secondary>walking</secondary></indexterm>
+
+<para>The elements form a doubly linked list. The first element is
+returned by the <methodname>firstElement</methodname> method of the parser
+(see <xref linkend="mthRexxParserFirstElement"/>); every element has a
+<methodname>next</methodname> and a <methodname>prev</methodname> method,
+which return <literal>.nil</literal> at the ends of the chain. Each element
+has a <methodname>from</methodname> and a <methodname>to</methodname>
+position, two words each, the line and the column: <methodname>to</methodname>
+is the position just after the element. The
+<methodname>CategoryName</methodname><!--iy--><indexterm><primary>CategoryName routine</primary></indexterm> routine returns the name of a
+category.</para>
+
+<example id="ex.chElements-walk"><title>Walking the element chain</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("hello.rex", .resources~hello)
+element = parser~firstElement
+Do Until element == .Nil
+  Say Left(CategoryName(element~category), 22) -
+    Left(element~from, 6) Left(element~to, 6) "["element~source"]"
+  element = element~next
+End
+::Resource hello
+Say 'Hello' -- greet
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>EL.END_OF_CLAUSE       1 1    1 1    []
+EL.KEYWORD             1 1    1 4    [Say]
+EL.WHITESPACE          1 4    1 5    [ ]
+EL.STRING              1 5    1 12   ['Hello']
+EL.WHITESPACE          1 12   1 13   [ ]
+EL.LINE_COMMENT        1 13   1 21   [-- greet]
+EL.END_OF_CLAUSE       1 21   1 21   []
+EL.IMPLICIT_EXIT       1 21   1 21   []
+EL.END_OF_CLAUSE       1 21   1 21   []
+EL.END_OF_SOURCE       1 21   1 21   []
+EL.END_OF_CLAUSE       1 21   1 21   []</screen>
+</example>
+
+<para>The elements whose <methodname>from</methodname> and
+<methodname>to</methodname> are the same are markers: the
+<methodname>isInserted</methodname> method says so. Every clause is
+delimited by two <literal>EL.END_OF_CLAUSE</literal><!--iy--><indexterm><primary>EL.END_OF_CLAUSE</primary></indexterm> markers, also where
+the source has no semicolon, and the chain always ends with an implicit
+<literal>EXIT</literal> and the end of the source. Line ends are not
+elements: an element that spans several lines (a comment, or a string in
+CMS Rexx) has an array of lines as its source, and its
+<methodname>isMultiLine</methodname> method returns
+<literal>.true</literal>.</para>
+
+<example id="ex.chElements-rebuild"><title>The elements rebuild the program</title>
+<programlisting language="rexx">source = .resources~sum
+parser = .Rexx.Parser~new("sum.rex", source)
+text = .MutableBuffer~new
+line = 1                               -- The line we are at
+element = parser~firstElement
+Do Until element == .Nil
+  If \element~isInserted Then Do
+    Parse Value element~from With from .
+    text~append( Copies("0A"x, from - line) )
+    piece = element~source             -- An array, if multi-line
+    If piece~isA(.Array) Then piece = piece~makeString("L", "0A"x)
+    text~append( piece )
+    Parse Value element~to With line .
+  End
+  element = element~next
+End
+If text~string == source~makeString("L", "0A"x) Then
+  Say "The elements rebuild the program."
+::Resource sum
+/* Sum
+   of three */ total = 0
+Do i = 1 To 3; total += i
+End
+Say 'Total:' total, -
+  'items'
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>The elements rebuild the program.</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secCategories"><title>Categories</title>
+<indexterm><primary>element categories</primary></indexterm>
+<indexterm><primary>category sets</primary></indexterm>
+
+<para>The <methodname>category</methodname> of an element is a one-byte
+string that says what the element is. The parser defines a name for each
+category in <literal>.environment</literal>, with the prefix
+<literal>EL.</literal>: <literal>.EL.KEYWORD</literal><!--iy--><indexterm><primary>EL.KEYWORD</primary></indexterm>,
+<literal>.EL.SIMPLE_VARIABLE</literal><!--iy--><indexterm><primary>EL.SIMPLE_VARIABLE</primary></indexterm>, <literal>.EL.STRING</literal><!--iy--><indexterm><primary>EL.STRING</primary></indexterm>,
+<literal>.EL.OP.BLANK</literal><!--iy--><indexterm><primary>EL.OP.BLANK</primary></indexterm>... It also defines sets of categories, with
+the prefix <literal>ALL.</literal>: <literal>.ALL.VAR_SYMBOLS</literal><!--iy--><indexterm><primary>ALL.VAR_SYMBOLS</primary></indexterm> (all
+the kinds of variables), <literal>.ALL.STRINGS</literal><!--iy--><indexterm><primary>ALL.STRINGS</primary></indexterm>,
+<literal>.ALL.COMMENTS</literal><!--iy--><indexterm><primary>ALL.COMMENTS</primary></indexterm>... A set is a string that holds its
+categories. All of them are listed in <xref linkend="appCategories"/>.</para>
+
+<para>An element is compared with a category, or with a set, with the
+<literal>&lt;</literal> operator, which reads <quote>is a</quote>:
+<literal>element &lt; .ALL.STRINGS</literal> is true when the element is
+any kind of string. <literal>\&lt;</literal> is its negation.</para>
+
+<para>The <methodname>source</methodname> of an element is its text, as in
+the program; its <methodname>value</methodname> is what it means: a symbol
+in uppercase, a string without its quotes, with its doubled quotes
+undoubled. White space that is not a blank operator, and comments, are
+<emphasis>ignorable</emphasis>: they separate tokens, but are not tokens
+themselves (the <methodname>ignorable</methodname> method). A blank that
+is the blank concatenation operator is an <literal>EL.OP.BLANK</literal>,
+and is not ignorable.</para>
+
+<example id="ex.chElements-categories"><title>Source, value, and parts</title>
+<programlisting language="rexx">source = .resources~values
+element = .Rexx.Parser~new("v.rex", source)~firstElement
+Do Until element == .Nil
+  If \element~ignorable, \element~isInserted Then
+    Say Left(CategoryName(element~category), 22) -
+      Left(element~source, 12) element~value
+  If element &lt; .ALL.COMPOUND_VARIABLES Then
+    Do part Over element~parts
+      Say "   part:" Left(CategoryName(part~category), 20) part~source
+    End
+  element = element~next
+End
+::Resource values
+x = 'It''s' 12.50 abc.def.3 .true
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>EL.SIMPLE_VARIABLE     x            X
+EL.ASG.EQUAL           =            =
+EL.STRING              'It''s'      It's
+EL.OP.BLANK
+EL.DECIMAL_NUMBER      12.50        12.50
+EL.OP.BLANK
+EL.COMPOUND_VARIABLE   abc.def.3    ABC.DEF.3
+   part: EL.STEM_VARIABLE     abc.
+   part: EL.SIMPLE_VARIABLE   def
+   part: EL.TAIL_SEPARATOR    .
+   part: EL.INTEGER_NUMBER    3
+EL.OP.BLANK
+EL.ENVIRONMENT_SYMBOL  .true        .TRUE</screen>
+</example>
+
+<para>A compound variable is one element, and also a sequence of parts,
+which its <methodname>parts</methodname> method returns: the stem (with its
+first period), and then simple variables, whole numbers, constant symbols
+and the periods that separate them.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTakenConstants"><title>Taken Constants and Subcategories</title>
+<indexterm><primary>taken constants</primary></indexterm>
+<indexterm><primary>element subcategories</primary></indexterm>
+
+<para>A <emphasis>taken constant</emphasis> is a symbol or a string that is
+taken as a constant, as the names of functions, subroutines, labels,
+classes, methods and routines are. Its category is
+<literal>.EL.TAKEN_CONSTANT</literal><!--iy--><indexterm><primary>EL.TAKEN_CONSTANT</primary></indexterm>, and its
+<methodname>subCategory</methodname> says which kind of name it is. For
+calls, the subcategories follow the search order of ooRexx: an internal
+routine (a label of the same body), a built-in function, a
+<literal>::ROUTINE</literal> of the same package, a routine of another
+package (a namespace-qualified name), or an external routine; each one, for
+a function call or for a <literal>CALL</literal>. The
+<methodname>ConstantName</methodname><!--iy--><indexterm><primary>ConstantName routine</primary></indexterm> routine returns the name of a
+subcategory.</para>
+
+<para>Subcategories, and their sets, are compared with the
+<literal>&lt;&lt;</literal> operator (and <literal>\&lt;&lt;</literal>),
+which is false for an element that is not a taken constant.</para>
+
+<example id="ex.chElements-names"><title>Variables and names</title>
+<programlisting language="rexx">source = .resources~names
+parser = .Rexx.Parser~new("names.rex", source)
+element = parser~firstElement
+Do Until element == .Nil
+  Select
+    When element &lt; .ALL.VAR_SYMBOLS, element~isAssigned Then
+      Say "assigned " element~value
+    When element &lt; .ALL.VAR_SYMBOLS Then
+      Say "used     " element~value
+    When element &lt;&lt; .BUILTIN.NAME Then
+      Say "built-in " element~value
+    When element &lt; .EL.TAKEN_CONSTANT Then
+      Say "constant " element~value "("ConstantName(element~subCategory)")"
+    Otherwise Nop
+  End
+  element = element~next
+End
+::Resource names
+Parse Arg name rest
+count = Words(rest)
+Call Show name, count
+Exit
+Show: Say Arg(1) Arg(2)
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>assigned  NAME
+assigned  REST
+assigned  COUNT
+built-in  WORDS
+used      REST
+constant  SHOW (INTERNAL.SUBROUTINE.NAME)
+used      NAME
+used      COUNT
+constant  SHOW (LABEL.NAME)
+built-in  ARG
+built-in  ARG</screen>
+</example>
+
+<para>A variable is <emphasis>assigned</emphasis> when the clause gives it
+a value: the target of an assignment, a variable of a
+<literal>PARSE</literal> template or of <literal>USE ARG</literal>, the
+control variable of a loop (the <methodname>isAssigned</methodname>
+method).</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="clsElement"><title>The Element Class</title>
+<indexterm><primary>Element class</primary></indexterm>
+
+<para>The methods of an element that a program can use:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>next</methodname>, <methodname>prev</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>next method</secondary></indexterm><indexterm><primary>next method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>prev method</secondary></indexterm><indexterm><primary>prev method</primary><secondary>of Element class</secondary></indexterm>The next and the previous element of the chain, or
+  <literal>.nil</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>from</methodname>, <methodname>to</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>from method</secondary></indexterm><indexterm><primary>from method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>to method</secondary></indexterm><indexterm><primary>to method</primary><secondary>of Element class</secondary></indexterm>Where the element begins, and where it ends: the line
+  and the column of the first character, and of the character after the
+  last one.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>source</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>source method</secondary></indexterm><indexterm><primary>source method</primary><secondary>of Element class</secondary></indexterm>The text of the element, as in the program; an array of
+  lines for an element that spans several lines.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>value</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>value method</secondary></indexterm><indexterm><primary>value method</primary><secondary>of Element class</secondary></indexterm>What the element means: a symbol in uppercase, a string
+  without its quotes.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>category</methodname>, <methodname>subCategory</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>category method</secondary></indexterm><indexterm><primary>category method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>subCategory method</secondary></indexterm><indexterm><primary>subCategory method</primary><secondary>of Element class</secondary></indexterm>The category, and, for a taken constant, the
+  subcategory (see <xref linkend="appCategories"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>&lt;</literal>, <literal>\&lt;</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>&lt; method</secondary></indexterm><indexterm><primary>&lt; method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>\&lt; method</secondary></indexterm><indexterm><primary>\&lt; method</primary><secondary>of Element class</secondary></indexterm>Whether the element is (is not) of a category, or of a
+  set of categories.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>&lt;&lt;</literal>, <literal>\&lt;&lt;</literal></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>&lt;&lt; method</secondary></indexterm><indexterm><primary>&lt;&lt; method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>\&lt;&lt; method</secondary></indexterm><indexterm><primary>\&lt;&lt; method</primary><secondary>of Element class</secondary></indexterm>Whether the element is (is not) a taken constant of a
+  subcategory, or of a set of subcategories.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>ignorable</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>ignorable method</secondary></indexterm><indexterm><primary>ignorable method</primary><secondary>of Element class</secondary></indexterm><literal>.true</literal> for white space that is not an
+  operator and for comments.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isInserted</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isInserted method</secondary></indexterm><indexterm><primary>isInserted method</primary><secondary>of Element class</secondary></indexterm><literal>.true</literal> for a marker inserted by the
+  parser.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isAssigned</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isAssigned method</secondary></indexterm><indexterm><primary>isAssigned method</primary><secondary>of Element class</secondary></indexterm><literal>.true</literal> for a variable that the clause
+  assigns.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isMultiLine</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isMultiLine method</secondary></indexterm><indexterm><primary>isMultiLine method</primary><secondary>of Element class</secondary></indexterm>For a block comment, a string or a symbol: whether it
+  spans several lines.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>parts</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>parts method</secondary></indexterm><indexterm><primary>parts method</primary><secondary>of Element class</secondary></indexterm>For a compound variable: its parts, an array of
+  elements. For a documentation comment: its parts (see
+  <xref linkend="appCategories"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>closing</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>closing method</secondary></indexterm><indexterm><primary>closing method</primary><secondary>of Element class</secondary></indexterm>For an opening parenthesis, bracket or brace: the element
+  that closes it.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>continuation</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>continuation method</secondary></indexterm><indexterm><primary>continuation method</primary><secondary>of Element class</secondary></indexterm>For a blank operator: <literal>1</literal> when it is a
+  continuation character at the end of a line (<literal>Say 1 -</literal>
+  followed by <literal>2</literal> is <literal>Say 1 2</literal>), and
+  <literal>0</literal> otherwise.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+</chapter>

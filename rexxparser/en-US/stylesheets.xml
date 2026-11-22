@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Style Sheets
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chStyleSheets"><title>Style Sheets</title>
+<indexterm><primary>style sheets</primary></indexterm>
+<indexterm><primary>styles</primary></indexterm>
+
+<para>A <emphasis>style</emphasis> is a set of colors and font attributes for the
+categories of elements. Each style is a CSS file,
+<literal>rexx-<replaceable>name</replaceable>.css</literal>, whose rules
+apply to the class names that the highlighter gives the elements (see
+<xref linkend="chHighlighting"/>). The same file serves every mode. In HTML,
+the page links the sheet, and the browser applies it. In ANSI and LaTeX,
+there is no browser: the highlighter reads the sheet itself. In DocBook, the
+tools that build the book read it (see <xref linkend="chDocBook"/>). Both
+use the same routines, which understand only a small, rigidly formatted part
+of CSS (see <xref linkend="secStyleSheetSubset"/>). The sheets that come with ooRexx are
+written in that part.</para>
+
+<!-- ================================================================== -->
+
+<section id="secStylesShipped"><title>The Styles That Come with ooRexx</title>
+<indexterm><primary>styles</primary><secondary>shipped</secondary></indexterm>
+
+<para>The sheets are installed in the <literal>parser/css</literal>
+directory, next to <literal>parser.cls</literal>. There are 24 styles:</para>
+
+<table id="tblStylesShipped" frame="all"><title>Styles</title>
+<tgroup cols="2">
+<colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Style</entry><entry>Description</entry></row></thead>
+<tbody>
+<row><entry><literal>dark</literal><!--ix--><indexterm><primary>styles</primary><secondary>dark</secondary></indexterm></entry><entry>Black background. The
+default.</entry></row>
+<row><entry><literal>light</literal><!--ix--><indexterm><primary>styles</primary><secondary>light</secondary></indexterm></entry><entry>Light grey
+background.</entry></row>
+<row><entry><literal>electric</literal><!--ix--><indexterm><primary>styles</primary><secondary>electric</secondary></indexterm></entry><entry>Near-black background,
+vivid colors.</entry></row>
+<row><entry><literal>tokio-night</literal>, <literal>tokio-day</literal><!--ix--><indexterm><primary>styles</primary><secondary>tokio-night</secondary></indexterm><indexterm><primary>styles</primary><secondary>tokio-day</secondary></indexterm></entry>
+<entry>A dark and a light style.</entry></row>
+<row><entry><literal>black-and-white</literal><!--ix--><indexterm><primary>styles</primary><secondary>black-and-white</secondary></indexterm></entry><entry>No colors: the
+categories are told apart by bold, italics and underlining.</entry></row>
+<row><entry><literal>print</literal><!--ix--><indexterm><primary>styles</primary><secondary>print</secondary></indexterm></entry><entry>White background, for
+printed books. The DocBook books of ooRexx use it.</entry></row>
+<row><entry><literal>vim-dark-blue</literal>, <literal>vim-dark-darkblue</literal>,
+<literal>vim-dark-desert</literal>, <literal>vim-dark-elflord</literal>,
+<literal>vim-dark-evening</literal>, <literal>vim-dark-industry</literal>,
+<literal>vim-dark-koehler</literal>, <literal>vim-dark-murphy</literal>,
+<literal>vim-dark-pablo</literal>, <literal>vim-dark-ron</literal>,
+<literal>vim-dark-slate</literal>, <literal>vim-dark-torte</literal><!--ix--><indexterm><primary>styles</primary><secondary>vim-dark-blue</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-darkblue</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-desert</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-elflord</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-evening</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-industry</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-koehler</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-murphy</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-pablo</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-ron</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-slate</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-dark-torte</secondary></indexterm></entry>
+<entry>Derived from the Vim color schemes of the same names, dark
+background.</entry></row>
+<row><entry><literal>vim-light-delek</literal>, <literal>vim-light-morning</literal>,
+<literal>vim-light-peachpuff</literal>, <literal>vim-light-shine</literal>,
+<literal>vim-light-zellner</literal><!--ix--><indexterm><primary>styles</primary><secondary>vim-light-delek</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-light-morning</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-light-peachpuff</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-light-shine</secondary></indexterm><indexterm><primary>styles</primary><secondary>vim-light-zellner</secondary></indexterm></entry>
+<entry>Derived from the Vim color schemes of the same names, light
+background.</entry></row>
+</tbody></tgroup></table>
+
+<para>A style is chosen with the <literal>style</literal> option of the
+highlighter (see <xref linkend="secHlOptions"/>). A style that has a
+<literal>/</literal> or a <literal>\</literal>, or that ends in
+<literal>.css</literal>, is the name of a file; any other is a name, which
+can have dots. A name is looked for first in <literal>parser/css</literal>,
+and then in each directory of the environment
+variable<!--iy--><indexterm><primary>REXX_PARSER_STYLE_PATH</primary></indexterm>
+<literal>REXX_PARSER_STYLE_PATH</literal>, in order, separated as in the
+<literal>PATH</literal> (<literal>;</literal> on Windows, <literal>:</literal>
+elsewhere). The sheets of <literal>parser/css</literal> come first, so that a
+copy of one of them elsewhere does not hide it. A style that is not found is
+an error (<literal>SYNTAX</literal> 98.900, whose message says where the
+style was looked for) when the sheet is read: in ANSI and LaTeX modes, by the highlighter; in DocBook, when
+the book is built. In HTML mode, the highlighter only writes the name of the
+style in the class of the block, and the page has to link the sheet.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secStyleSheetFormat"><title>The Format of a Style Sheet</title>
+<indexterm><primary>style sheets</primary><secondary>format</secondary></indexterm>
+
+<para>All the rules of the sheet of style <replaceable>name</replaceable>
+are nested inside one rule, whose selector is the class that the
+highlighter gives the block: <literal>.highlight-rexx-<replaceable>name</replaceable></literal><!--iy--><indexterm><primary>highlight-rexx- class</primary></indexterm>.
+Inside, each rule selects one or more class names of elements, as
+<literal>rx-kw</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-kw</secondary></indexterm> (keywords) or <literal>rx-str</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-str</secondary></indexterm> (strings).
+The <literal>rx-</literal> prefix is the default value of the
+<literal>classPrefix</literal> option; the class of each category is listed
+in <xref linkend="appCategories"/>.
+This is the beginning of the <literal>dark</literal> style, without its
+comments:</para>
+
+<programlisting>.highlight-rexx-dark {
+
+  pre, .rexx {
+    background-color: black;
+    color: #aaa;
+  }
+
+  .rx-ws, .rx-cont { color: #cc0; }
+
+  .rx-cm,
+  .rx-lncm {
+    color: #0c0;
+    font-style: italic;
+  }
+
+  .rx-doc-comment,
+  .rx-doc-comment-markdown {
+    color: #93a1ed;
+    font-style: italic;
+    &amp;.rx-doc-comment-summary {
+      color: yellow;
+      text-decoration: underline;
+      font-style: normal;
+    }
+    ...
+  }
+  ...
+}</programlisting>
+
+<para>Some rules are worth noting:</para>
+
+<itemizedlist>
+<listitem><para><literal>pre, .rexx</literal><!--iy--><indexterm><primary>rexx class</primary></indexterm> gives the default colors.
+The <literal>rexx</literal> class is the fallback of elements that have no
+class of their own, and its background is the background of every element
+that has none.</para></listitem>
+<listitem><para>A nested rule whose selector starts with
+<literal>&amp;</literal> adds classes to the outer selector:
+<literal>&amp;.rx-doc-comment-summary</literal>, inside
+<literal>.rx-doc-comment</literal>, applies to an element that has both
+classes. A nested rule without <literal>&amp;</literal> applies to a
+descendant, as in CSS.</para></listitem>
+<listitem><para>Some rules matter only to HTML: line numbers
+(<literal>pre.rx-numbered</literal>, <literal>rx-blockwrap</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-blockwrap</secondary></indexterm>), the
+visible blanks (see the <literal>blanks</literal> option), and the custom
+properties <literal>--rx-gutter-number</literal><!--iy--><indexterm><primary>--rx-gutter-number</primary></indexterm><indexterm><primary>custom properties</primary><secondary>--rx-gutter-number</secondary></indexterm> and
+<literal>--rx-gutter-bar</literal><!--iy--><indexterm><primary>--rx-gutter-bar</primary></indexterm><indexterm><primary>custom properties</primary><secondary>--rx-gutter-bar</secondary></indexterm> (the colors of the line numbers and of
+the rule next to them) and <literal>--rx-blank-ink</literal><!--iy--><indexterm><primary>--rx-blank-ink</primary></indexterm><indexterm><primary>custom properties</primary><secondary>--rx-blank-ink</secondary></indexterm> (the color
+of the visible blanks). The other modes ignore them.</para></listitem>
+<listitem><para><literal>rx-lineno</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-lineno</secondary></indexterm> and
+<literal>rx-linebar</literal><!--iy--><indexterm><primary>HTML classes</primary><secondary>rx-linebar</secondary></indexterm> are the line numbers and the bar after them
+in ANSI mode.</para></listitem>
+</itemizedlist>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secStyleSheetSubset"><title>What Is Read of a Sheet</title>
+<indexterm><primary>style sheets</primary><secondary>flattening</secondary></indexterm>
+
+<para>For the ANSI, DocBook and LaTeX modes, the sheet is read and
+<emphasis>flattened</emphasis>. A list of selectors becomes one rule
+for each selector; a block of declarations becomes one rule for each
+declaration; and nested rules are joined to the outer selector, with a blank
+(a descendant), or without it, when the inner selector starts with
+<literal>&amp;</literal>. What is left is a list of triples, (classes,
+property, value), in the order of the sheet.</para>
+
+<para>Only the triples whose selector has exactly two parts are kept: the
+base class, <literal>.highlight-rexx-<replaceable>name</replaceable></literal>,
+and then one or more classes, written together
+(<literal>.rx-str.rx-oquo</literal>). Selectors with elements, other
+combinators (<literal>&gt;</literal>, <literal>+</literal>,
+<literal>~</literal>) or pseudo-classes are ignored, with one exception:
+<literal>pre</literal> in <literal>pre, .rexx</literal> is ignored, but
+<literal>.rexx</literal> is kept. Of the declarations, only these are
+read:</para>
+
+<table id="tblStyleSheetProperties" frame="all"><title>Properties that are read</title>
+<tgroup cols="2">
+<colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Property</entry><entry>Values</entry></row></thead>
+<tbody>
+<row><entry><literal>color</literal>, <literal>background-color</literal><!--ix--><indexterm><primary>style sheets</primary><secondary>color property</secondary></indexterm><indexterm><primary>style sheets</primary><secondary>background-color property</secondary></indexterm></entry>
+<entry><literal>#rgb</literal>, <literal>#rgba</literal>,
+<literal>#rrggbb</literal>, <literal>#rrggbbaa</literal>, or a named
+color.</entry></row>
+<row><entry><literal>font-weight</literal><!--ix--><indexterm><primary>style sheets</primary><secondary>font-weight property</secondary></indexterm></entry>
+<entry><literal>bold</literal> or <literal>normal</literal>.</entry></row>
+<row><entry><literal>font-style</literal><!--ix--><indexterm><primary>style sheets</primary><secondary>font-style property</secondary></indexterm></entry>
+<entry><literal>italic</literal> or <literal>normal</literal>.</entry></row>
+<row><entry><literal>text-decoration</literal><!--ix--><indexterm><primary>style sheets</primary><secondary>text-decoration property</secondary></indexterm></entry>
+<entry><literal>underline</literal>, <literal>none</literal>, or a dotted
+underline (<literal>underline dotted</literal>, with or without a
+color).</entry></row>
+</tbody></tgroup></table>
+
+<para>Any other property or value is ignored. Comments are removed before
+the sheet is read; a comment, a brace, or a comma inside a function (as in
+<literal>rgb(1, 2, 3)</literal>) is not understood inside a string or a
+value.</para>
+
+<para>The cascade is reduced<!--iy--><indexterm><primary>cascade</primary><secondary>in the highlighter</secondary></indexterm> to the two rules that matter in such a sheet.
+For each property, a rule applies to an element when the element has all
+the classes of the rule. Of the rules that apply, the one with more
+classes wins; between rules with the same number of classes, the later
+one wins.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secStyleSheetWriting"><title>Writing a Style</title>
+<indexterm><primary>styles</primary><secondary>writing</secondary></indexterm>
+
+<para>The easiest way to write a style is to copy the sheet of a style that
+is near to what one wants, and to change the colors. The name of the style
+is in the base selector, so it has to be changed there:
+<literal>.highlight-rexx-dark</literal> becomes
+<literal>.highlight-rexx-<replaceable>name</replaceable></literal>, and the
+file, <literal>rexx-<replaceable>name</replaceable>.css</literal>. Placed in
+<literal>parser/css</literal>, the style can be used by its name. For the
+other modes to see the same colors as a browser, the sheet should keep to
+the part of CSS described in <xref linkend="secStyleSheetSubset"/>.</para>
+
+</section>
+
+</chapter>
