@@ -48,6 +48,7 @@
 #    use existing build script
 # 4: Upload the newly built documents to sourceforge
 #
+# Change 2026-11-22 Added rexxparser book to build
 # Change 2026-09-05 Update the script to use highligher and 5.3.0beta default
 # Change 2025-06-05 Update the script to set 5.2.0beta as default;
 # both parameters should be set on commandline or a new release will fail
@@ -112,10 +113,9 @@ say 'Debug sfdocfolder' sfdocfolder
 /* rexxgtk excluded from upload 2022-12-20              */
 /* ooconsole excluded from upload 2023-01-01                */
 /* ootest and oorexxbuild included in upload again 2025-05-27 */
-/* Change 2025-05-27 ootest and oorexxbuild included in build and upload again */
-
-/* to enable add this to list below and to DocRevisions.txt IMPORTANT     */
-   outArray = .array~of("readme r1", "rexxref r1", "rexxapi r1", "rexxextensions r1", "rexxparser r1", "rexxpg r1", "rxftp r1", "rxmath r1", "rxsock r1", "unixextensions r1", "winextensions r1", "oodguide r1", "oodialog r1", "oosqlite r1", "orxncurses r1", "ootest r1", "oorexxbuild r1")
+/* new book rexxparser added 2026-11-22					*/
+/* to enable add a book to this list and to DocRevisions.txt IMPORTANT     */
+   outArray = .array~of("readme r1", "rexxref r1", "rexxapi r1", "rexxextensions r1", "rexxpg r1", "rxftp r1", "rxmath r1", "rxsock r1", "unixextensions r1", "winextensions r1", "rexxparser r1", "oodguide r1", "oodialog r1", "oosqlite r1", "orxncurses r1", "ootest r1", "oorexxbuild r1")
 
 /* These are the unix command used with full path           */
   svncmd  = '/usr/local/bin/svn'
