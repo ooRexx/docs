@@ -1,0 +1,382 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Variants of Rexx
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chVariants"><title>Variants of Rexx</title>
+<indexterm><primary>variant</primary></indexterm>
+
+<para>By default, the parser reads ooRexx. An option of the parser (see
+<xref linkend="secParserOptions"/>) selects another variant of Rexx: CMS Rexx,
+Executor, or ooRexx with the experimental features of the parser. The
+utilities and the highlighter have options of the same names (see
+<xref linkend="chUtilities"/> and <xref linkend="chHighlighting"/>), and so
+do the Rexx fenced code blocks of a Markdown or HTML file and the listings of
+a DocBook book (see <xref linkend="chDocBook"/>); a document can mix listings
+in several variants.</para>
+
+<para>The Unicode extensions of TUTOR, which are not a variant of the
+language but an extension of its strings, are described in
+<xref linkend="chUnicode"/>.</para>
+
+<!-- ================================================================== -->
+<!--  CMS Rexx                                                          -->
+<!-- ================================================================== -->
+
+<section id="secVariantCMS"><title>CMS Rexx</title>
+<indexterm><primary>CMS Rexx</primary></indexterm>
+
+<para>The language that Mike Cowlishaw designed and first implemented in
+VM/CMS is what we now call <emphasis>Classic Rexx</emphasis>. With the
+<literal>CMS</literal> (or <literal>REXXVM</literal>) option, the parser
+reads a program as the CMS Rexx interpreter, IBM's Rexx for VM/CMS, would
+read it.</para>
+
+<para>The parser reproduces the behavior of CMS Rexx when it reads a
+program, not when it runs it. Not every ooRexx construct is an error: a
+<literal>DO var OVER collection</literal> instruction is parsed, as a
+<literal>DO</literal> whose repetitor is the expression <literal>var OVER
+collection</literal>, a concatenation, and would fail at run time unless
+that concatenation is a whole number. Other constructs, as
+<literal>CALL (expression)</literal>, are errors when the program is
+read (in this case, error 19.2, <quote>String or symbol expected after
+CALL keyword</quote>).</para>
+
+<para>In this listing, highlighted as CMS Rexx, <literal>FIND</literal> and
+<literal>LENGTH</literal> are built-in functions, and
+<literal>CHANGESTR</literal>, an addition of the ANSI standard, is an
+external function:</para>
+
+<programlisting language="rexx" dialect="cms">p = Find("a b c", "b")                  /* A CMS built-in function    */
+s = ChangeStr("a", "banana", "o")       /* External in CMS Rexx       */
+n = Length("banana")                    /* In CMS Rexx and in ooRexx  */</programlisting>
+
+<section id="secVariantCMSLexical"><title>Lexical Differences</title>
+
+<variablelist>
+ <varlistentry><term>Extra letters in symbols</term>
+  <listitem><para><literal>#</literal>, <literal>@</literal>,
+  <literal>$</literal> and <literal>¢</literal> are letters (both the Latin-1
+  <literal>¢</literal>, <literal>"A2"X</literal>, and the UTF-8 one,
+  <literal>"C2A2"X</literal>):</para>
+<programlisting language="rexx" dialect="cms">#a     = 1
+@x     = 2
+$total = 3</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Negation</term>
+  <listitem><para>The negation characters are <literal>\</literal> and
+  <literal>¬</literal> (the IBM-850 <literal>"AA"X</literal>, the Latin-1
+  <literal>"AC"X</literal> and the UTF-8 <literal>"C2AC"X</literal>):</para>
+<programlisting language="rexx" dialect="cms">Say 1 \= 1     /* 0 */
+Say 1 ¬= 1     /* 0 */</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Multiline strings</term>
+  <listitem><para>A string can span several lines; the lines are
+  concatenated without a separator:</para>
+<programlisting language="rexx" dialect="cms">Say "A multi-
+line string"        /* A multi-line string */</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Comments and continuations</term>
+  <listitem><para>There are only block comments, <literal>/* ...
+  */</literal>: the line comment, <literal>--</literal>, is an ooRexx
+  addition. The comma is the only continuation character:</para>
+<programlisting language="rexx" dialect="cms">x = 1 ,
+    + 2          /* A continuation */</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>No ooRexx characters and sequences</term>
+  <listitem><para>The <literal>~</literal>, <literal>[</literal> and
+  <literal>]</literal> characters are not recognized (error 13.1), and
+  neither are the <literal>::</literal> of the directives and the extended
+  assignments (<literal>+=</literal>, <literal>-=</literal>...): there is
+  only <literal>=</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Length of symbols and strings</term>
+  <listitem><para>A symbol or a string cannot have more than 250 characters
+  (error 30.900).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<section id="secVariantCMSInstructions"><title>Instructions</title>
+
+<variablelist>
+ <varlistentry><term>Instructions of ooRexx</term>
+  <listitem><para><literal>EXPOSE</literal>, <literal>FORWARD</literal>,
+  <literal>GUARD</literal>, <literal>LOOP</literal>,
+  <literal>RAISE</literal>, <literal>REPLY</literal> and
+  <literal>USE</literal> are not instructions.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Instructions of CMS Rexx</term>
+  <listitem><para><literal>UPPER</literal> translates the values of the
+  variables named to uppercase. <literal>PARSE</literal> has two more
+  sources, <literal>EXTERNAL</literal> and <literal>NUMERIC</literal>.
+  <literal>TRACE</literal> accepts <literal>SCAN</literal>, and
+  <literal>!</literal> as a prefix:</para>
+<programlisting language="rexx" dialect="cms">Upper a b c
+Parse External line
+Trace !Scan</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>ADDRESS</literal></term>
+  <listitem><para><literal>WITH</literal>, an ooRexx extension, is not an
+  expression terminator.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>DO</literal></term>
+  <listitem><para>Only <literal>DO [name = expri [TO exprt] [BY exprb]
+  [FOR exprf] | FOREVER | exprr] [WHILE exprw | UNTIL expru]</literal>.
+  <literal>LABEL</literal>, <literal>COUNTER</literal>,
+  <literal>OVER</literal> and <literal>WITH</literal> are not recognized:
+  they are read as part of the repetitor, as above.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>SELECT</literal>, <literal>PARSE</literal></term>
+  <listitem><para>There is no <literal>SELECT CASE</literal> nor
+  <literal>SELECT LABEL</literal> (error 21.902), and
+  <literal>PARSE</literal> accepts <literal>UPPER</literal> but not
+  <literal>LOWER</literal> nor <literal>CASELESS</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>SIGNAL ON</literal>, <literal>CALL ON</literal></term>
+  <listitem><para>The conditions are <literal>ERROR</literal>,
+  <literal>FAILURE</literal>, <literal>HALT</literal>,
+  <literal>NOTREADY</literal>, <literal>NOVALUE</literal> and
+  <literal>SYNTAX</literal>: <literal>LOSTDIGITS</literal>,
+  <literal>NOMETHOD</literal>, <literal>NOSTRING</literal>,
+  <literal>USER</literal> and <literal>ANY</literal> are ooRexx
+  extensions.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>CALL</literal></term>
+  <listitem><para>A symbol or a string must follow
+  <literal>CALL</literal>: there is no <literal>CALL (expression)</literal>
+  nor <literal>CALL namespace:name</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<section id="secVariantCMSExpressions"><title>Expressions and Built-in Functions</title>
+
+<para>There are no array terms, and no <literal>namespace:name</literal>
+qualifiers, neither in function calls nor in class references: the
+<literal>:</literal> is an incorrect expression.</para>
+
+<para>The built-in functions are the ones of CMS Rexx:</para>
+
+<variablelist>
+ <varlistentry><term>Only in CMS Rexx</term>
+  <listitem><para><literal>EXTERNALS</literal>, <literal>FIND</literal>,
+  <literal>INDEX</literal>, <literal>JUSTIFY</literal> and
+  <literal>LINESIZE</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Only in ooRexx</term>
+  <listitem><para><literal>BEEP</literal>, <literal>CHANGESTR</literal>,
+  <literal>COUNTSTR</literal>, <literal>DIRECTORY</literal>,
+  <literal>ENDLOCAL</literal>, <literal>FILESPEC</literal>,
+  <literal>GC</literal>, <literal>LOWER</literal>,
+  <literal>QUALIFY</literal>, <literal>RXFUNCADD</literal>,
+  <literal>RXFUNCDROP</literal>, <literal>RXFUNCQUERY</literal>,
+  <literal>RXQUEUE</literal>, <literal>SETLOCAL</literal>,
+  <literal>UPPER</literal> and <literal>VAR</literal>: in CMS Rexx, they
+  are external functions.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>With other arguments</term>
+  <listitem><para>The <literal>BIFS</literal> early check (see
+  <xref linkend="secEarlyChecks"/>) uses the arguments of CMS Rexx:
+  <literal>DELSTR</literal> requires the start position;
+  <literal>LASTPOS</literal>, <literal>POS</literal> and
+  <literal>VERIFY</literal> have no length argument;
+  <literal>LINES</literal> has no option; <literal>TRANSLATE</literal>
+  has no start and length; and the options of <literal>DATE</literal> and
+  <literal>TIME</literal>, and their number of arguments, are not the same
+  (<literal>TIME("F")</literal> is not CMS Rexx).</para></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+</section>
+
+<!-- ================================================================== -->
+<!--  Executor                                                          -->
+<!-- ================================================================== -->
+
+<section id="secVariantExecutor"><title>Executor</title>
+<indexterm><primary>Executor</primary></indexterm>
+
+<para>Executor, by Jean Louis Faucher, is an ooRexx with an important and
+very interesting set of extensions to the language
+(<ulink url="https://github.com/jlfaucher/executor"/>; its documentation is
+at <ulink url="https://jlfaucher.github.io/executor/"/>). With the
+<literal>EXECUTOR</literal> option, the parser reads a program written for
+Executor. These are some of its extensions, highlighted as Executor
+code.</para>
+
+<variablelist>
+ <varlistentry><term>Numbers followed by a symbol</term>
+  <listitem><para><literal>2i</literal> is a number,
+  <literal>2</literal>, followed by (concatenated to) a symbol,
+  <literal>i</literal>:</para>
+<programlisting language="rexx" dialect="executor">x = 3 + 2i</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>The <literal>::EXTENSION</literal> directive</term>
+  <listitem><para>It adds methods to a class, also to the predefined ones
+  (see <classname>Extension.Directive</classname> in
+  <xref linkend="secTreeDirectives"/>):</para>
+<programlisting language="rexx" dialect="executor">Say "1234"~thanks             -- You're welcome
+
+::Extension String
+::Method Thanks
+  Return "You're welcome"</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Named arguments</term>
+  <listitem><para>(See also <methodname>namedArguments</methodname> in
+  <classname>Forward.Instruction</classname>,
+  <xref linkend="secTreeInstructions"/>.)</para>
+<programlisting language="rexx" dialect="executor">Call Touch x: 2, y: 3         -- (2, 3)
+Call Touch y: 2, x: 3         -- (3, 2)
+Exit
+
+Touch: Procedure
+  Use Named Arg x, y
+  Say "(" || x", "y")"
+  Return</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Source literals</term>
+  <listitem><para>A block of code between braces is a routine, which is
+  called with <literal>~()</literal>. (Executor has already a
+  <literal>map</literal> method for arrays: this one shows how source
+  literals work.)</para>
+<programlisting language="rexx" dialect="executor">double = {Use Arg x; x+x}               -- A routine
+res    = .Array~of(1,2,3)~map(double)   -- 2, 4, 6
+
+::Extension Array
+::Method Map
+  Use Strict Arg fun
+  res = .Array~new
+  Do index Over self~allIndexes
+    res[index] = fun~(self[index])      -- Executor's way to call fun
+  End
+  Return res
+
+::Requires "extension/extensions.cls"</programlisting></listitem>
+ </varlistentry>
+ <varlistentry><term>Compatibility with Classic Rexx</term>
+  <listitem><para><literal>^</literal> and <literal>¬</literal> (Latin-1
+  or UTF-8) negate, as <literal>\</literal>; <literal>#</literal>,
+  <literal>@</literal>, <literal>$</literal> and <literal>¢</literal> are
+  letters; and <literal>symbol =</literal> assigns the null string:</para>
+<programlisting language="rexx" dialect="executor">Say 1 ^= 1                    -- 0
+Say 1 ¬= 1                    -- 0
+#2 = "ab"
+Say #2 #2                     -- ab ab
+V =
+Say V~length                  -- 0</programlisting>
+  <para>This last one is also the notation of ooRexxShell, the shell by
+  Jean Louis Faucher, for showing a value:</para>
+<programlisting language="rexx" dialect="executor">    a = 1                     -- An assignment
+Say a = 1                     -- A comparison
+    a =                       -- An assignment of the null string</programlisting></listitem>
+ </varlistentry>
+</variablelist>
+
+</section>
+
+<!-- ================================================================== -->
+<!--  Experimental                                                      -->
+<!-- ================================================================== -->
+
+<section id="secVariantExperimental"><title>Experimental Features</title>
+<indexterm><primary>experimental features</primary></indexterm>
+
+<para>The parser has some optional, experimental features, which it
+recognizes only with the <literal>EXPERIMENTAL</literal> option. They are
+not stable: they may not work as described, and they can change or
+disappear from one version to the next without warning. Today there is
+one: class extensions.</para>
+
+<section id="secVariantClassExtensions"><title>Class Extensions</title>
+<indexterm><primary>class extensions</primary></indexterm>
+
+<para>A number of mechanisms have been proposed to extend the classes of
+Rexx, the ones that the programmer defines and the predefined ones (see the
+synopsis of Jean Louis Faucher,
+<ulink url="https://github.com/jlfaucher/executor/blob/master/sandbox/jlf/_changes.md#2extensions"/>).
+The parser implements one that Gil Barmwater suggested, with some additions
+by Josep Maria Blasco. To extend a class is to add methods to it, or to
+replace some of its methods.</para>
+
+<para>To add a method to a class, use the <literal>EXTENDS</literal>
+subkeyword of <literal>::METHOD</literal>:</para>
+
+<programlisting language="rexx" dialect="experimental">::Method methodname Extends namespace:classname</programlisting>
+
+<para>The namespace is optional. If the class has already a method
+called <replaceable>methodname</replaceable>, it is an error (a
+<literal>SYNTAX</literal> condition when the program runs). To replace a
+method, or to add it when the class has none of that name, use
+<literal>OVERRIDES</literal>:</para>
+
+<programlisting language="rexx" dialect="experimental">::Method methodname Overrides namespace:classname</programlisting>
+
+<para>A directive can have <literal>EXTENDS</literal> or
+<literal>OVERRIDES</literal>, but not both. The methods that extend a class
+can be anywhere after the prolog: they need not come before the first
+<literal>::CLASS</literal>, if there is one. Without the
+<literal>EXPERIMENTAL</literal> option, the two subkeywords are an error
+(25.902).</para>
+
+<para>In the tree (see <xref linkend="secTreeDirectives"/>), a
+<classname>Method.Directive</classname> has two more methods,
+<methodname>extends</methodname> and <methodname>overrides</methodname>:
+<literal>.nil</literal> when the directive does not have that subkeyword,
+and otherwise an array of two items, the element of the namespace (or
+<literal>.nil</literal>) and the element of the name of the class.</para>
+
+<para>ooRexx does not run these programs: they have to be translated to
+standard ooRexx first. The package of the Rexx Parser
+(<ulink url="https://rexx.epbcn.com/rexx-parser/"/>) has a translator,
+<literal>erexx</literal>, built on the tree.</para>
+
+</section>
+
+</section>
+
+</chapter>

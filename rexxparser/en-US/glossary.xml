@@ -83,7 +83,7 @@ the literature of Rexx but are not defined there.</para>
 <glossentry><glossterm>taken constant</glossterm>
  <glossdef><para><!--iy--><indexterm><primary>taken constants</primary></indexterm>A string or a symbol that, by its place in the program, is taken as a constant, and not as a variable: a label, the name in a <literal>CALL</literal> instruction, the name of a method... The name comes from the ANSI standard (6.3.2.22). See <xref linkend="secTakenConstants"/>.</para></glossdef></glossentry>
 <glossentry><glossterm>tree</glossterm>
- <glossdef><para><!--iy--><indexterm><primary>tree</primary><secondary>definition</secondary></indexterm>The abstract syntax tree of a program, as the parser builds it: the package, its code bodies, their clauses and instructions, and their expressions and terms; its leaves are elements. See <xref linkend="chTree"/>.</para></glossdef></glossentry>
+ <glossdef><para><!--iy--><indexterm><primary>tree</primary></indexterm>The abstract syntax tree of a program, as the parser builds it: the package, its code bodies, their clauses and instructions, and their expressions and terms; its leaves are elements. See <xref linkend="chTree"/>.</para></glossdef></glossentry>
 <glossentry><glossterm>variant</glossterm>
  <glossdef><para><!--iy--><indexterm><primary>variant</primary></indexterm>A form of Rexx, other than ooRexx, that the parser can read: CMS (or Rexx/VM), Executor, TUTOR-flavored Unicode, and the experimental features. See <xref linkend="secParserOptions"/>.</para></glossdef></glossentry>
 <glossentry><glossterm>zero-length element</glossterm>

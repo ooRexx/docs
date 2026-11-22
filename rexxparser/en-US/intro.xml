@@ -58,7 +58,7 @@ tree.</para>
 ways:</para>
 
 <itemizedlist>
- <listitem><para><emphasis>The tree</emphasis><!--iy--><indexterm><primary>tree</primary></indexterm>, from the package down to
+ <listitem><para><emphasis>The tree</emphasis>, from the package down to
  the terms of each expression, to know what the program does: a compiler,
  an interpreter or a program that checks or transforms other programs works
  on the tree (see <xref linkend="chTree"/>).</para></listitem>
@@ -172,6 +172,9 @@ EL.SIMPLE_VARIABLE       name</screen>
 
 <para><xref linkend="chParsing"/> describes the
 <classname>Rexx.Parser</classname> class, its options and its errors;
+<xref linkend="chVariants"/>, the variants of Rexx that the parser reads
+(CMS Rexx, Executor, the experimental features);
+<xref linkend="chUnicode"/>, the Unicode strings of TUTOR;
 <xref linkend="chTree"/>, the tree; and <xref linkend="chElements"/>, the
 elements and their categories.
 <xref linkend="chHighlighting"/> describes the

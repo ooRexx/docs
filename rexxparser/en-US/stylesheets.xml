@@ -105,7 +105,7 @@ highlighter (see <xref linkend="secHlOptions"/>). A style that has a
 <literal>.css</literal>, is the name of a file; any other is a name, which
 can have dots. A name is looked for first in <literal>parser/css</literal>,
 and then in each directory of the environment
-variable<!--iy--><indexterm><primary>REXX_PARSER_STYLE_PATH</primary></indexterm>
+variable
 <literal>REXX_PARSER_STYLE_PATH</literal>, in order, separated as in the
 <literal>PATH</literal> (<literal>;</literal> on Windows, <literal>:</literal>
 elsewhere). The sheets of <literal>parser/css</literal> come first, so that a
@@ -115,6 +115,745 @@ style was looked for) when the sheet is read: in ANSI and LaTeX modes, by the hi
 the book is built. In HTML mode, the highlighter only writes the name of the
 style in the class of the block, and the page has to link the sheet.</para>
 
+</section>
+
+<!-- ================================================================== -->
+<!--  Gallery                                                           -->
+<!-- ================================================================== -->
+
+<section id="secStyleGallery"><title>A Gallery of Styles</title>
+<indexterm><primary>styles</primary><secondary>gallery</secondary></indexterm>
+
+<para>This is the same program, highlighted with each of the 24 styles that
+come with ooRexx: numbers with their parts, also inside a string; Unicode
+strings (see <xref linkend="chUnicode"/>); built-in functions, labels and
+constants; documentation comments; directive keywords; and an exposed
+variable. Each listing has its own <literal>hl-style</literal> attribute (see
+<xref linkend="chDocBook"/>).</para>
+<section id="secStyleGalleryDark"><title>Dark Styles</title>
+<bridgehead renderas="sect4"><literal>dark</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="dark">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>electric</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="electric">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>tokio-night</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="tokio-night">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-blue</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-blue">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-darkblue</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-darkblue">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-desert</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-desert">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-elflord</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-elflord">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-evening</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-evening">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-industry</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-industry">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-koehler</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-koehler">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-murphy</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-murphy">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-pablo</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-pablo">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-ron</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-ron">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-slate</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-slate">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-dark-torte</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-dark-torte">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+</section>
+<section id="secStyleGalleryLight"><title>Light Styles</title>
+<bridgehead renderas="sect4"><literal>light</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="light">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>print</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="print">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>black-and-white</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="black-and-white">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>tokio-day</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="tokio-day">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-light-delek</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-light-delek">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-light-morning</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-light-morning">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-light-peachpuff</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-light-peachpuff">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-light-shine</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-light-shine">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+<bridgehead renderas="sect4"><literal>vim-light-zellner</literal></bridgehead>
+<programlisting language="rexx" dialect="unicode" hl-style="vim-light-zellner">/**
+ * A gallery program. The first statement of a doc-comment is its summary.
+ * @param name  The name of the program
+ */
+Say -100.233 + .3e-44 + "-1.23E-567"   -- Numbers, also inside strings
+Say "(LATIN SMALL LETTER A)"U "bc"T    -- Unicode strings (TUTOR)
+Say Length("Barcelona") Pos("x", name) -- Built-in functions
+Call Greet "World"                     -- A call to a label
+Signal On Syntax Name Recover
+stem.i.12 = 3; Exit 0
+
+Greet: Procedure                       -- A label
+  Use Arg who
+  Say "Hello," who || "!"
+  Return
+
+Recover: Exit 1
+
+::Constant Ducks "abc"G                -- A constant, and a grapheme string
+
+::Class Counter Public                 -- Directive keywords
+
+--- The increment method. This is a Markdown doc-comment.
+--- @param n The increment
+::Method increment
+  Expose count                         -- An exposed variable
+  Use Strict Arg n = 1
+  count += n
+  Return count</programlisting>
+</section>
 </section>
 
 <!-- ================================================================== -->

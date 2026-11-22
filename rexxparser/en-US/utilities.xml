@@ -301,6 +301,28 @@ $ rexx elements --to 1 p.rex
 [    1  13:    1  13] >   ';' (An EL.END_OF_CLAUSE)
 Total: 10 elements and 0 compound symbol elements examined.</screen>
 
+<para>The parts of a compound variable (see
+<xref linkend="secCategories"/>) are listed below it, marked with
+<literal>-&gt;</literal>: the stem, the symbols of the tail and the
+separators, also when two of them are together.</para>
+
+<screen>$ cat c.rex
+Say stem.x..12.3ea56
+$ rexx elements c.rex
+...
+[    1   1:    1   4]     'SAY' (An EL.KEYWORD)
+[    1   4:    1   5]  X  '␣' (An EL.WHITESPACE)
+[    1   5:    1  21]     'STEM.X..12.3EA56' (An EL.COMPOUND_VARIABLE)
+     1   5:    1  10     -&gt; 'STEM.' (An EL.STEM_VARIABLE)
+     1  10:    1  11     -&gt; 'X' (An EL.SIMPLE_VARIABLE)
+     1  11:    1  12     -&gt; '.' (An EL.TAIL_SEPARATOR)
+     1  12:    1  13     -&gt; '.' (An EL.TAIL_SEPARATOR)
+     1  13:    1  15     -&gt; '12' (An EL.INTEGER_NUMBER)
+     1  15:    1  16     -&gt; '.' (An EL.TAIL_SEPARATOR)
+     1  16:    1  21     -&gt; '3EA56' (An EL.SYMBOL_LITERAL)
+...
+Total: 9 elements and 1 compound symbol elements examined.</screen>
+
 </section>
 
 <section id="secSampleElident"><title>elident</title>
@@ -338,6 +360,21 @@ a = 2
 Say a
 $ rexx rxcomp p.rex r.rex
 Elements '1' [1 5-1 6] and '2' [1 5-1 6] differ.</screen>
+
+<para>Continuations, comments and case do not count:</para>
+
+<screen>$ cat a.rex
+If a = b Then Say "Hello"
+$ cat b.rex
+if - /* A continuation and
+a multiline comment */
+A=B
+THEN
+SAY,    -- Another continuation
+"Hello"
+$ rexx rxcomp a.rex b.rex
+$ echo $?
+0</screen>
 
 </section>
 

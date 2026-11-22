@@ -204,6 +204,16 @@ attributes:</para>
 &lt;ESC&gt;[48;2;0;0;0m   </screen>
 </example>
 
+
+<para>Terminals differ widely in what they do with these sequences. To
+depend as little as possible on the basic palette of each terminal, which
+is not the same in any two of them, the highlighter writes every color as a
+24-bit RGB color, also the named colors of CSS: a <literal>blue</literal>
+foreground is always <literal>ESC[38;2;0;0;255m</literal>. How it looks
+still depends on the terminal: the default configuration of the Windows
+terminal, for example, shows bold as a lighter color, and only for the
+basic colors.</para>
+
 </section>
 
 <!-- ================================================================== -->

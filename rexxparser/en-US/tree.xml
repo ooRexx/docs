@@ -810,6 +810,30 @@ have code. These are the other methods:</para>
  </varlistentry>
 </variablelist>
 
+<para>In the Executor variant (see <xref linkend="secParserOptions"/>),
+<classname>Options.Directive</classname> has also
+<methodname>commands</methodname> and <methodname>macrospace</methodname>,
+and there are three more classes of directives:</para>
+
+<variablelist>
+ <varlistentry><term><classname>Coactivity.Directive</classname></term>
+  <listitem><para><literal>::COACTIVITY</literal>:
+  <methodname>directive</methodname> (the element of the
+  keyword).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>Extension.Directive</classname></term>
+  <listitem><para><literal>::EXTENSION</literal>:
+  <methodname>name</methodname> (an element),
+  <methodname>options.</methodname> (a stem with the options of the
+  directive) and <methodname>extension</methodname>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><classname>R.Directive</classname></term>
+  <listitem><para>A <literal>::ROUTINE</literal> directive inside a source
+  literal: <methodname>directive</methodname> (the element of the
+  keyword).</para></listitem>
+ </varlistentry>
+</variablelist>
+
 </section>
 
 <!-- ================================================================== -->

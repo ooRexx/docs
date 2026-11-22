@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN" "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+<!ENTITY % BOOK_ENTITIES SYSTEM "rexxparser.ent">
+%BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: Open Object Rexx: The Rexx Parser, Unicode Strings
+    #
+    # Copyright (c) 2024-2026 Josep Maria Blasco. All rights reserved.
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="chUnicode"><title>Unicode Strings</title>
+<indexterm><primary>Unicode</primary></indexterm>
+<indexterm><primary>TUTOR</primary></indexterm>
+
+<para>The parser can read the Unicode strings of TUTOR, the Unicode tools
+of the Rexx Architecture Review Board
+(<ulink url="https://github.com/RexxLA/rexx-repository/tree/master/ARB/standards/work-in-progress/unicode/UnicodeTools"/>).
+They are recognized only with the <literal>UNICODE</literal> option of the
+parser (see <xref linkend="secParserOptions"/>); the highlighter, the
+utilities, the Rexx fenced code blocks and the DocBook listings accept
+<literal>unicode</literal> or <literal>tutor</literal> (see
+<xref linkend="chHighlighting"/>, <xref linkend="chUtilities"/> and
+<xref linkend="chDocBook"/>).</para>
+
+<section id="secUnicodeStrings"><title>The Strings</title>
+
+<para>A TUTOR string is a string followed by one of five letters, which
+give it its own category (see <xref linkend="secCategories"/>) and its own
+HTML class (see <xref linkend="appCategories"/>):</para>
+
+<informaltable frame="all">
+<tgroup cols="3">
+<colspec colwidth="1*"/><colspec colwidth="2*"/><colspec colwidth="3*"/>
+<thead><row><entry>Suffix</entry><entry>Category</entry><entry>The string is</entry></row></thead>
+<tbody>
+<row><entry><literal>Y</literal></entry><entry><literal>EL.BYTES_STRING</literal></entry><entry>A string of bytes.</entry></row>
+<row><entry><literal>P</literal></entry><entry><literal>EL.CODEPOINTS_STRING</literal></entry><entry>A string of codepoints, in UTF-8.</entry></row>
+<row><entry><literal>G</literal></entry><entry><literal>EL.GRAPHEMES_STRING</literal></entry><entry>A string of grapheme clusters, in UTF-8.</entry></row>
+<row><entry><literal>T</literal></entry><entry><literal>EL.TEXT_STRING</literal></entry><entry>A string of text, in UTF-8.</entry></row>
+<row><entry><literal>U</literal></entry><entry><literal>EL.UNICODE_STRING</literal></entry><entry>A list of codepoints, by number or by name.</entry></row>
+</tbody></tgroup></informaltable>
+
+<programlisting language="rexx" dialect="unicode">a = "abc"Y
+b = "abc"P
+c = "abc"G
+d = "abc"T
+e = "61 U+0062 (LATIN SMALL LETTER C)"U   -- "abc"</programlisting>
+
+<para>Without the <literal>UNICODE</literal> option, as in ooRexx, each of
+these is a string followed by a symbol, a concatenation.</para>
+
+</section>
+
+<section id="secUnicodeChecks"><title>What Is Checked</title>
+
+<para>The parser checks the contents of the strings, as TUTOR does, and
+raises the corresponding syntax errors:</para>
+
+<itemizedlist>
+ <listitem><para>The <literal>P</literal>, <literal>G</literal> and
+ <literal>T</literal> strings must be well-formed UTF-8 (error 22.1).</para></listitem>
+ <listitem><para>In the <literal>U</literal> strings, the codepoints
+ (<literal>1F600</literal>, <literal>U+1F600</literal>) must be in range,
+ and the names, between parentheses, must be names of the Unicode Character
+ Database (version 18.0.0, <literal>DerivedName.txt</literal> and
+ <literal>NameAliases.txt</literal>), algorithmic names (<literal>CJK
+ UNIFIED IDEOGRAPH-4E00</literal>, <literal>TANGUT
+ IDEOGRAPH-17000</literal>...), or labels that match their definition
+ (<literal>&lt;control-0007&gt;</literal>,
+ <literal>&lt;reserved-0378&gt;</literal>...); otherwise, it is error
+ 22.900.</para></listitem>
+</itemizedlist>
+
+<programlisting language="rexx" dialect="unicode">x = "(&lt;control-0007&gt;) (TANGUT IDEOGRAPH-17000)"U</programlisting>
+
+<para>These two are errors:</para>
+
+<programlisting>y = "110000"U            -- 22.900: Invalid Unicode codepoint '110000'
+z = "(NO SUCH NAME)"U    -- 22.900: Invalid Unicode name 'NO SUCH NAME'</programlisting>
+
+<para>The tables of the Unicode Character Database are in the
+<literal>resources</literal> directory of the parser, with their license
+(<literal>Unicode-LICENSE.txt</literal>, the Unicode License V3).</para>
+
+</section>
+
+</chapter>

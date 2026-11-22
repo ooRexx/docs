@@ -264,4 +264,244 @@ detail:
 
 </section>
 
+<!-- ================================================================== -->
+<!--  What is highlighted                                               -->
+<!-- ================================================================== -->
+
+<section id="secHlWhat"><title>What Is Highlighted</title>
+
+<para>The highlighter gives each element the classes of its category and,
+for a taken constant, of its subcategory (see <xref linkend="chElements"/>
+and <xref linkend="appCategories"/>). Since the parser knows the role of
+every element, a style can tell apart things that look the same, and give
+its own color to the parts of some elements. These are the most visible
+cases. The listings of this section are highlighted with the style of the
+book; the gallery of <xref linkend="secStyleGallery"/> shows how each style
+renders them.</para>
+
+<section id="secHlWhatSymbols"><title>Variables, Keywords and Constants</title>
+
+<para>Depending on the context, a symbol with the form of a variable can be a
+local variable, an exposed variable, an instruction or directive keyword, or
+a constant, as a label or a method name:</para>
+
+<programlisting language="rexx">::Method then                           -- A method name
+  Expose then expose                    -- Instance variables
+
+If:                                     -- "If" is a label here
+  If (then = 2)                         -- "then" is an instance variable
+    Then else = 3                       -- "Then" keyword, "else" variable
+    Else Do Label 4                     -- Three keywords
+      end = 4                           -- A variable called "end"
+      Signal Then                       -- Signaling the "then" label
+    End 4                               -- A keyword
+  self~then                             -- "then" as a method name
+
+Then:                                   -- "Then" is a label
+  value = Else()                        -- A ::ROUTINE call
+
+::Routine Else                          -- A ::ROUTINE name
+  Use Arg while                         -- Assign to the "while" variable
+  Loop Label Forever forever = 1 By 1 - -- "forever", label and control variable
+       While (while > forever)          -- Two uses of "while"
+    If forever > 16 Then Return while   -- "forever" and "while" are variables
+  End Forever                           -- "Forever" as a label
+  Return forever                        -- "forever" as a variable</programlisting>
+
+</section>
+
+<section id="secHlWhatCalls"><title>Function and Subroutine Calls</title>
+
+<para>The parser tells apart the calls to internal routines, to built-in
+functions, to the routines of the package (<literal>::ROUTINE</literal>), to
+routines of a namespace, and to external routines. A namespaced call always
+refers to an external <literal>::ROUTINE</literal>.</para>
+
+<programlisting language="rexx">  len =  Length(  var )                 -- Call a BIF as a function
+  Call   Length   var                   -- Call a BIF as a subroutine
+  b   =  Verify(  var )                 -- Internal routine, as a function
+  Call   Verify   var                   -- Internal routine, as a subroutine
+  v   = "VERIFY"( var )                 -- BIF function call
+  Call  "VERIFY"  var                   -- BIF subroutine call
+  v   = "Verify"( var )                 -- External function
+  Call  "Verify"  var                   -- External subroutine
+  x   =  meaningOfLife()                -- Package-local ::ROUTINE, function
+  Call   meaningOfLife                  -- Package-local ::ROUTINE, subroutine
+  n   =  Name:myRoutine()               -- External ::ROUTINE as a function
+  Call   Name:myRoutine                 -- External ::ROUTINE as a subroutine
+  e   =  External()                     -- External function
+  Call   External                       -- External subroutine
+
+  Signal On Syntax Name  Verify         -- A label
+  Call   On Error  Name  Length         -- A BIF
+  Call   On Error  Name "Length"        -- External
+
+"VERIFY": Return .True                  -- An internal routine
+
+::Routine meaningOfLife                 -- A locally defined ::ROUTINE
+  Return 42</programlisting>
+
+</section>
+
+<section id="secHlWhatCompound"><title>Compound Variables and Taken Constants</title>
+
+<para>A compound variable is one element, with parts (see
+<xref linkend="secCategories"/>): the stem, with its first dot
+(<literal>EL.STEM_VARIABLE</literal><!--iy--><indexterm><primary>EL.STEM_VARIABLE</primary></indexterm> or
+<literal>EL.EXPOSED_STEM_VARIABLE</literal><!--iy--><indexterm><primary>EL.EXPOSED_STEM_VARIABLE</primary></indexterm>), and the tail, a sequence of
+local or exposed variables (<literal>EL.SIMPLE_VARIABLE</literal><!--iy--><indexterm><primary>EL.SIMPLE_VARIABLE</primary></indexterm>,
+<literal>EL.EXPOSED_SIMPLE_VARIABLE</literal><!--iy--><indexterm><primary>EL.EXPOSED_SIMPLE_VARIABLE</primary></indexterm>), integers without a sign
+(<literal>EL.INTEGER_NUMBER</literal><!--iy--><indexterm><primary>EL.INTEGER_NUMBER</primary></indexterm>), constant symbols without dots
+(<literal>EL.SYMBOL_LITERAL</literal><!--iy--><indexterm><primary>EL.SYMBOL_LITERAL</primary></indexterm>) and dots
+(<literal>EL.TAIL_SEPARATOR</literal><!--iy--><indexterm><primary>EL.TAIL_SEPARATOR</primary></indexterm>). The highlighter highlights each part
+on its own:</para>
+
+<programlisting language="rexx">::Method myMethod
+  Expose var stem.
+  local = var + 1
+  Say stem.12..2E.var.local</programlisting>
+
+<para>A taken constant can have the form of a compound variable, but it is a
+constant: there is no substitution, and it is highlighted as a constant of
+its kind:</para>
+
+<programlisting language="rexx">  Say    stem.abc.123.4FG..i            -- A compound variable
+  Signal stem.abc.123.4FG..i            -- SIGNALing a label
+stem.abc.123.4FG..i:                    -- A label
+  self~stem.abc.123.4FG..i              -- Calling a method
+  Nop
+::Method stem.abc.123.4FG..i            -- A method name</programlisting>
+
+<para>Each subcategory of taken constants has its own class, so that a style
+can give its own color to labels, and to the names of classes, methods,
+routines and resources:</para>
+
+<programlisting language="rexx">::Class    myClass  Public              -- A class name
+::Method   myMethod Class               -- A method name
+  Return   myRoutine(12)                -- Calling a ::Routine
+::Routine  myRoutine                    -- A routine name
+  Return  .Resources[myResource][2]|| -
+   .myClass~myMethod                    -- A message term
+::Resource myResource End "The end"     -- A resource
+A resource line
+Another resource line
+The end is near (and what follows "The end" is ignored)</programlisting>
+
+</section>
+
+<section id="secHlWhatNumbers"><title>Numbers and Strings</title>
+
+<para>A number is one element (<literal>EL.INTEGER_NUMBER</literal><!--iy--><indexterm><primary>EL.INTEGER_NUMBER</primary></indexterm>,
+<literal>EL.DECIMAL_NUMBER</literal><!--iy--><indexterm><primary>EL.DECIMAL_NUMBER</primary></indexterm> or
+<literal>EL.EXPONENTIAL_NUMBER</literal><!--iy--><indexterm><primary>EL.EXPONENTIAL_NUMBER</primary></indexterm>), and the highlighter divides it in
+its parts, each with its own category: the integer part
+(<literal>EL.INTEGER_PART</literal><!--iy--><indexterm><primary>EL.INTEGER_PART</primary></indexterm>), the decimal point
+(<literal>EL.DECIMAL_POINT</literal><!--iy--><indexterm><primary>EL.DECIMAL_POINT</primary></indexterm>), the fractional part
+(<literal>EL.FRACTIONAL_PART</literal><!--iy--><indexterm><primary>EL.FRACTIONAL_PART</primary></indexterm>), the exponent mark, <literal>E</literal>
+or <literal>e</literal> (<literal>EL.EXPONENT_MARK</literal><!--iy--><indexterm><primary>EL.EXPONENT_MARK</primary></indexterm>), the sign of the
+exponent (<literal>EL.EXPONENT_SIGN</literal><!--iy--><indexterm><primary>EL.EXPONENT_SIGN</primary></indexterm>) and the exponent
+(<literal>EL.EXPONENT</literal><!--iy--><indexterm><primary>EL.EXPONENT</primary></indexterm>). Every part is optional, but the integer and
+the fractional parts cannot both be missing:</para>
+
+<programlisting language="rexx">Say 12 + 12.34 - 12e34 * 12e-34 / 12.34e-56</programlisting>
+
+<para>A string is one element too, and the highlighter divides it in its
+opening delimiter (<literal>EL.STRING_OPENING_DELIMITER</literal><!--iy--><indexterm><primary>EL.STRING_OPENING_DELIMITER</primary></indexterm>), its
+contents, which keep the category of the string, its closing delimiter
+(<literal>EL.STRING_CLOSING_DELIMITER</literal><!--iy--><indexterm><primary>EL.STRING_CLOSING_DELIMITER</primary></indexterm>) and its suffix, if it has
+one (<literal>EL.STRING_SUFFIX</literal><!--iy--><indexterm><primary>EL.STRING_SUFFIX</primary></indexterm>):</para>
+
+<programlisting language="rexx" dialect="unicode">Say "This is a string with a suffix"T</programlisting>
+
+<para>When the string is not a binary, hexadecimal or Unicode
+(<literal>U</literal>) string, and its contents are a number (that is,
+<literal>DATATYPE</literal> returns <literal>NUM</literal>), the number is
+highlighted too. Inside a string, a number can have a sign
+(<literal>EL.NUMBER_SIGN</literal><!--iy--><indexterm><primary>EL.NUMBER_SIGN</primary></indexterm>), not necessarily next to it, and blanks
+around it:</para>
+
+<programlisting language="rexx">Say " + 1234.5678e-1027  "             -- A number inside a string</programlisting>
+
+</section>
+
+<section id="secHlWhatDocComments"><title>Documentation Comments</title>
+<indexterm><primary>documentation comment</primary></indexterm>
+
+<para>A documentation comment is one element. There are two kinds:
+standard doc-comments, which start with <literal>/**</literal> and end with
+<literal>*/</literal> (the initial asterisks of the lines are optional),
+and Markdown doc-comments, sequences of line comments that start with
+exactly three dashes (<literal>---</literal>, not
+<literal>----</literal>):</para>
+
+<programlisting language="rexx">/******************************************************************************/
+/* This is a set of three classic comments, forming a box.                    */
+/******************************************************************************/
+
+/**
+ *  This is a doc-comment. It is highlighted differently, and its first
+ *  statement (the "summary") gets its own style.
+ */
+
+/** A doc-comment. In a single line. */
+
+-- These are line comments: they start with less or more than three dashes  --
+
+---
+--- This is a Markdown doc-comment.
+---</programlisting>
+
+<para>With the <literal>docComments</literal> option set to
+<literal>detailed</literal>, the default (see
+<xref linkend="secHlOptions"/>), the highlighter divides a doc-comment in its
+parts:</para>
+
+<variablelist>
+ <varlistentry><term><literal>EL.DOC_COMMENT_ARMATURE</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_ARMATURE</primary></indexterm></term>
+  <listitem><para>The <literal>/**</literal>, <literal>*</literal>,
+  <literal>*/</literal> or <literal>---</literal> that enclose the text, and
+  the blanks around them.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EL.DOC_COMMENT_SUMMARY</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_SUMMARY</primary></indexterm></term>
+  <listitem><para>The first statement, ended by a period followed by a
+  blank, a tab or the end of a line.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EL.DOC_COMMENT_MAIN_DESCRIPTION</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_MAIN_DESCRIPTION</primary></indexterm></term>
+  <listitem><para>The rest of the text, up to the first tag.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>EL.DOC_COMMENT_TAG</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_TAG</primary></indexterm>, <literal>EL.DOC_COMMENT_TAG_VALUE</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_TAG_VALUE</primary></indexterm>, <literal>EL.DOC_COMMENT_TAG_DESCRIPTION</literal><!--iy--><indexterm><primary>EL.DOC_COMMENT_TAG_DESCRIPTION</primary></indexterm></term>
+  <listitem><para>The tags, which start with <literal>@</literal> at the
+  beginning of a line, and what follows them. The value of
+  <literal>@author</literal> is the rest of the line; the value of
+  <literal>@param</literal> is its first word, and the rest is its
+  description; the value of <literal>@condition</literal> is the name of
+  the condition (and, for <literal>ERROR</literal>,
+  <literal>FAILURE</literal>, <literal>SYNTAX</literal> and
+  <literal>USER</literal>, the word that follows it), and the rest is its
+  description. Any other tag is followed by a description.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<programlisting language="rexx">---
+--- This is a Markdown doc-comment.
+---
+--- The main description is styled differently from the summary.
+---
+--- @param     name          The first line starting with "@" starts the block
+---                          tags. Tag descriptions can span several lines.
+--- @author    J. M. Blasco
+--- @condition Syntax 47.002 Standard Rexx should not produce such an error.
+---</programlisting>
+
+<para>With <literal>docComments</literal> set to <literal>block</literal> (in a DocBook listing, the <literal>doccomments</literal> attribute), a
+doc-comment is highlighted as a whole:</para>
+
+<programlisting language="rexx" doccomments="block">---
+--- This is a Markdown doc-comment, highlighted as a block.
+---</programlisting>
+
+</section>
+
+</section>
+
 </chapter>

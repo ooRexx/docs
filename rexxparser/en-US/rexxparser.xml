@@ -48,6 +48,8 @@
 	<xi:include href="Preface.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="intro.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="parsing.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+	<xi:include href="variants.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+	<xi:include href="unicode.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="tree.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="elements.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="highlighting.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />

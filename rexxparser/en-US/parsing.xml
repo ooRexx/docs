@@ -244,19 +244,19 @@ parsed and some details of the parsing. These are the options:</para>
   <literal>~</literal> operator...) are not recognized, and the ones that
   only CMS Rexx has (<literal>UPPER</literal>, <literal>PARSE
   EXTERNAL</literal>, <literal>PARSE NUMERIC</literal>, multiline
-  strings...) are.</para></listitem>
+  strings...) are (see <xref linkend="secVariantCMS"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><literal>EXECUTOR</literal></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>executor option</secondary></indexterm><indexterm><primary>executor option</primary></indexterm>Any value: the program is written for Executor, Jean
-  Louis Faucher's extended ooRexx.</para></listitem>
+  Louis Faucher's extended ooRexx (see <xref linkend="secVariantExecutor"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><literal>EXPERIMENTAL</literal></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>experimental option</secondary></indexterm><indexterm><primary>experimental option</primary></indexterm>Any value: the experimental features of the parser are
-  enabled.</para></listitem>
+  enabled (see <xref linkend="secVariantExperimental"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><literal>UNICODE</literal></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>unicode option</secondary></indexterm><indexterm><primary>unicode option</primary></indexterm>Any value: the Unicode extensions of TUTOR are
-  recognized.</para></listitem>
+  recognized (see <xref linkend="chUnicode"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><literal>METHOD</literal></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser class</primary><secondary>method option</secondary></indexterm><indexterm><primary>method option</primary></indexterm>Any value: the code before the first directive is the
@@ -331,40 +331,68 @@ executed. Each check is selected by a word in the array of the
   definition of the function: the number of arguments (40.3, 40.4), the
   arguments that are required (40.5), and the arguments that are literal:
   options of one letter (40.904; 24.1 for <literal>TRACE</literal>), whole
-  numbers, numbers, pad characters and separators.</para></listitem>
+  numbers, numbers, pad characters and separators, and a few rules of
+  particular functions, as a <literal>D2C</literal> of a negative number
+  without a length (93.927). An argument that is not a literal is not
+  checked.</para>
+<programlisting language="rexx">Say ChangeStr(a,b,c,d,e)    -- 40.4: too many arguments
+Say Left("String")          -- 40.3: not enough arguments
+x = ChangeStr(,"b","c")     -- 40.5: argument 1 is required
+Call Trace "*"              -- 24.1: not a TRACE letter
+Say WordPos(a,string,0)     -- 40.14: must be positive
+Call Left "a",12,"ww"       -- 40.23: not a single character
+Call XRange "42"            -- 40.28: not a class name or a character
+Call D2C -1                 -- 93.927: a length is required
+var = "*"
+Call Trace var              -- A variable: not checked</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>EXPOSE</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>EXPOSE</secondary></indexterm>An <literal>EXPOSE</literal> that is the first instruction
   of a body that is not a method is an error (98.992). (An
   <literal>EXPOSE</literal> that is not the first instruction of its body is
-  always an error, 99.907, as in ooRexx.)</para></listitem>
+  always an error, 99.907, as in ooRexx.)</para>
+<programlisting language="rexx">::Routine R
+  Expose x                  -- 98.992</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>GUARD</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>GUARD</secondary></indexterm>A <literal>GUARD</literal> out of a method is an error
-  (99.911).</para></listitem>
+  (99.911).</para>
+<programlisting language="rexx">::Routine R
+  Guard On                  -- 99.911</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>ITERATE</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>ITERATE</secondary></indexterm>An <literal>ITERATE</literal> out of a repetitive loop
   (28.2), or whose name is not the name of a loop that contains it
-  (28.4).</para></listitem>
+  (28.4).</para>
+<programlisting language="rexx">Iterate                     -- 28.2
+Do i = 1 To 3
+  Iterate j                 -- 28.4
+End</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>LEAVE</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>LEAVE</secondary></indexterm>A <literal>LEAVE</literal> out of a repetitive loop
   (28.1), or whose name is not the name of a loop or a
-  <literal>SELECT</literal> that contains it (28.3).</para></listitem>
+  <literal>SELECT</literal> that contains it (28.3).</para>
+<programlisting language="rexx">Leave                       -- 28.1
+Do i = 1 To 3
+  Leave j                   -- 28.3
+End</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>PARSE</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>PARSE</secondary></indexterm>A positional pattern of a <literal>PARSE</literal>
   template that is a constant symbol but not a whole number
-  (26.4).</para></listitem>
+  (26.4).</para>
+<programlisting language="rexx">If .False Then Parse Var a 1y   -- 26.4, in a dead branch</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>SIGNAL</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>SIGNAL</secondary></indexterm>A <literal>SIGNAL</literal> to a label, given as a symbol
-  or a string, that does not exist (16.1).</para></listitem>
+  or a string, that does not exist (16.1).</para>
+<programlisting language="rexx">Signal NoNo                 -- 16.1</programlisting></listitem>
  </varlistentry>
  <varlistentry><term><literal>USELOCAL</literal></term>
   <listitem><para><!--ix--><indexterm><primary>early checks</primary><secondary>USELOCAL</secondary></indexterm>As <literal>EXPOSE</literal>, for <literal>USE
-  LOCAL</literal> (98.993; 99.910 is always an error).</para></listitem>
+  LOCAL</literal> (98.993; 99.910 is always an error).</para>
+<programlisting language="rexx">Use Local                   -- 98.993, out of a method</programlisting></listitem>
  </varlistentry>
 </variablelist>
 
@@ -486,6 +514,11 @@ below).</para>
  <varlistentry><term><methodname>name</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>name method</secondary></indexterm><indexterm><primary>name method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The name of the program.</para></listitem>
  </varlistentry>
+ <varlistentry><term><methodname>stackFrames</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>stackFrames method</secondary></indexterm><indexterm><primary>stackFrames method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>The stack frames (<literal>.context~stackFrames</literal>)
+  of the parser when it found the error: they say where, in the parser, the
+  error was detected.</para></listitem>
+ </varlistentry>
  <varlistentry><term><methodname>description</methodname>, <methodname>string</methodname>, <methodname>makeString</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>description method</secondary></indexterm><indexterm><primary>description method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>string method</secondary></indexterm><indexterm><primary>string method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm><indexterm><primary>Rexx.Parser.Error class</primary><secondary>makeString method</secondary></indexterm><indexterm><primary>makeString method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>One line: the code, where the error is, and the
   message.</para></listitem>
@@ -500,6 +533,12 @@ below).</para>
   <parameter>offset</parameter> lines down; returns the error. Used when the
   parsed program is part of something else, as a code block in a
   document.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>withSource</methodname>(<parameter>source</parameter>)</term>
+  <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>withSource method</secondary></indexterm><indexterm><primary>withSource method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>Takes the line in error from <parameter>source</parameter>,
+  an array of lines, when <methodname>sourceLine</methodname> is still a null
+  string; returns the error. Call it before <methodname>in</methodname>,
+  while the line is still the one of the parsed program.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>throw</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Rexx.Parser.Error class</primary><secondary>throw method</secondary></indexterm><indexterm><primary>throw method</primary><secondary>of Rexx.Parser.Error class</secondary></indexterm>Throws the error again, as the parser
