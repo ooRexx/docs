@@ -10251,8 +10251,26 @@ native code was called: if that level does not catch it, it goes on from
 caller to caller until something catches it, with a CATCH clause or SIGNAL
 ON (CALL ON does not catch a thrown condition). If nothing catches it, it is
 Error 4.1, <quote>Program interrupted with <emphasis role="italic">condition</emphasis>
-condition</quote>. The <code>THROWN</code> entry of its condition object is
-<code>.true</code>.
+condition</quote>, or Error 4.901 when it has a description. The
+<code>THROWN</code> entry of its condition object is <code>.true</code>.
+</para>
+<para>When an exit handler calls <code>Throw</code>, the condition is thrown in
+the Rexx code the exit was called for. An exit called for a clause (RXSIO for
+SAY, PULL, or trace output; RXMSQ; RXFNC, RXOFNC, and RXEXF for a function
+call; RXCMD; RXNOVAL; RXVALUE) throws it at that clause, and a CATCH clause
+around the clause catches it. RXHLT and RXTRC, which are called after each
+clause, throw it at the clause that has just run. The RXINI and RXTER exits of
+a program are called before its first clause and after its last one: nothing
+in the program can catch a condition they throw, and the program ends with
+it (CallProgram returns with the condition pending).
+</para>
+<para>The method, call, and exit interface versions of an interpreter that has
+this API are <code>METHOD_INTERFACE_VERSION_5_3_0</code> (103),
+<code>CALL_INTERFACE_VERSION_5_3_0</code> (102), and
+<code>EXIT_INTERFACE_VERSION_5_3_0</code> (102) or higher: check the
+<emphasis role="italic">interfaceVersion</emphasis> field of the context's
+function table (<code>context->functions->interfaceVersion</code>) before
+calling it.
 </para>
 <para><code>Throw(name, rc, description, additional)</code> is
 <code>THROW <emphasis role="italic">name</emphasis> <emphasis role="italic">rc</emphasis>
@@ -10290,7 +10308,12 @@ is <code>.true</code>).
     <entry><para>The RC of an ERROR or FAILURE condition, or, for SYNTAX,
     the error code (<code>"40.1"</code>, or <code>"40"</code> for error
     40.0). It is required for these three conditions, and it must be
-    <code>NULLOBJECT</code> for any other.</para></entry>
+    <code>NULLOBJECT</code> for any other. Check the order of
+    <emphasis role="italic">rc</emphasis> and
+    <emphasis role="italic">description</emphasis>: a String object is also a
+    RexxObjectPtr, so <code>Throw("ERROR", description, rc, NULLOBJECT)</code>
+    compiles when both are String objects, and since any value is a valid RC
+    for ERROR and FAILURE, the mistake is not reported.</para></entry>
     </row>
     <row><entry><emphasis role="italic">description</emphasis></entry>
     <entry><para>The optional condition description, as a String object, or
