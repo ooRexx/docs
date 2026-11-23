@@ -244,9 +244,9 @@
 /* Check that every style used has its sheet                                  */
 /******************************************************************************/
 
-  -- A style with no rexx-<style>.css would make css2xsl stop with a bare
-  -- HALT.  A book can name a style that ooRexx does not have, so say
-  -- plainly which one is missing, and where we looked.
+  -- A style with no rexx-<style>.css would make css2xsl stop with an
+  -- error (SYNTAX 98.900).  A book can name a style that ooRexx does not
+  -- have, so say plainly which one is missing, and where we looked.
 
   available = AvailableStyles()
   missing   = .Array~new
@@ -255,15 +255,10 @@
   End
 
   If missing~items > 0 Then Do
-    cssDir = StylesDir()
-    If cssDir == .Nil Then
-      Say "Error: the Rexx Parser in" Strip(parserBin, "T", .File~separator) -
-        "has no parser/css/ directory of highlighting styles."
-    Else Do
-      Say "Error: no style sheet for" missing~makeString("L", ", ") -
-        "(there is no rexx-<style>.css in" cssDir")."
-      Say "  The styles available are:" available~makeString("L", ", ")"."
-    End
+    Say "Error: no style sheet for" missing~makeString("L", ", ") -
+      "(there is no rexx-<style>.css in" -
+      StyleDirectories()~makeString("L", ", ")")."
+    Say "  The styles available are:" available~makeString("L", ", ")"."
     Exit 1
   End
 
@@ -684,12 +679,13 @@
   Return fallback
 
 /******************************************************************************/
-/* AvailableStyles - The highlighting styles shipped with the Parser          */
-/* =================================================================          */
+/* AvailableStyles - The highlighting styles the Parser can find              */
+/* =============================================================              */
 /*                                                                            */
 /* Returns a sorted array of style names, taken from the rexx-<style>.css     */
-/* sheets that actually sit in the Parser's style directory (see StylesDir),  */
-/* so that adding a style is a matter of dropping in a file.                  */
+/* sheets that actually sit in the Parser's style directories (see            */
+/* StyleDirectories), so that adding a style is a matter of dropping in a     */
+/* file.  A style in more than one directory is named once.                   */
 /* rexx-test<N>.css sheets are development-only and excluded.                 */
 /******************************************************************************/
 
@@ -697,18 +693,16 @@
 
   sep = .File~separator
 
-  cssDir = StylesDir()
-  If cssDir == .Nil Then Return .Array~new
-
-  Call SysFileTree cssDir || sep || "rexx-*.css", "sheets.", "FO"
-
   names = .Array~new
-  Do i = 1 To sheets.0
-    base = .File~new(sheets.i)~name              -- "rexx-<style>.css"
-    If base~caselessStartsWith("rexx-test") Then Iterate   -- dev-only
-    style = base~substr(6)                       -- drop leading "rexx-"
-    style = style~left(style~length - 4)         -- drop trailing ".css"
-    names~append(style)
+  Loop cssDir Over StyleDirectories()
+    Call SysFileTree cssDir || sep || "rexx-*.css", "sheets.", "FO"
+    Do i = 1 To sheets.0
+      base = .File~new(sheets.i)~name            -- "rexx-<style>.css"
+      If base~caselessStartsWith("rexx-test") Then Iterate   -- dev-only
+      style = base~substr(6)                     -- drop leading "rexx-"
+      style = style~left(style~length - 4)       -- drop trailing ".css"
+      If \HasStyle( names, style ) Then names~append(style)
+    End
   End
 
   names~sort
@@ -716,26 +710,39 @@
   Return names
 
 /******************************************************************************/
-/* StylesDir - Where the Parser keeps its rexx-<style>.css sheets             */
-/* ==============================================================             */
+/* StyleDirectories - Where the Parser looks for rexx-<style>.css sheets      */
+/* =====================================================================      */
 /*                                                                            */
-/* Returns the absolute path of the directory, or .Nil if there is none: the  */
-/* parser/css/ directory next to parser.cls, as ooRexx installs the Parser.   */
+/* Returns an array with the absolute paths of the directories that exist,    */
+/* in the order the Parser looks in them: the parser/css/ directory next to   */
+/* parser.cls, as ooRexx installs the Parser, and then the directories of     */
+/* REXX_PARSER_STYLE_PATH (separated as the PATH).  The rule is the one of    */
+/* the routine StyleDirectories in the Parser's StyleSheet.cls (r13586);      */
+/* hldoc2HTML follows it too.                                                 */
 /******************************************************************************/
 
-::Routine StylesDir
+::Routine StyleDirectories
 
   sep = .File~separator
 
+  candidates = .Array~new
   loc = .Context~package~findProgram( "parser.cls" )
-  If loc == .Nil Then Return .Nil
+  If loc \== .Nil Then
+    candidates~append( FileSpec("Location", loc) || "parser" || sep || "css" )
 
-  binDir = FileSpec("Location", loc)
+  list = Value("REXX_PARSER_STYLE_PATH", , "ENVIRONMENT")
+  Do While list \== ""
+    Parse Var list dir (.File~pathSeparator) list
+    dir = Strip(dir)
+    If dir \== "" Then candidates~append( dir )
+  End
 
-  cssDir = .File~new(binDir || "parser" || sep || "css")
-  If cssDir~isDirectory Then Return cssDir~absolutePath
+  dirs = .Array~new
+  Loop dir Over candidates
+    If .File~new(dir)~isDirectory Then dirs~append( .File~new(dir)~absolutePath )
+  End
 
-  Return .Nil
+  Return dirs
 
 /******************************************************************************/
 /* HasStyle - Is a style among the available ones?                            */

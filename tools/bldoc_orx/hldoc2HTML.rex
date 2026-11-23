@@ -165,8 +165,11 @@
 /* into the book's Common_Content, next to the sheets doc2HTML already puts   */
 /* there.  Nothing here depends on the current directory:                     */
 /*                                                                            */
-/* - the sheets are in the parser/css/ directory next to parser.cls, as      */
-/*   ooRexx installs the Rexx Parser;                                         */
+/* - the sheets are in the directories where the Rexx Parser looks for       */
+/*   them: parser/css/ next to parser.cls, as ooRexx installs the Parser,     */
+/*   and then those of REXX_PARSER_STYLE_PATH (the rule of StyleDirectories   */
+/*   in the Parser's StyleSheet.cls, and in hldocprep); a sheet in more than  */
+/*   one of them is taken from the first;                                     */
 /* - style-chooser.js is ours, and sits in this directory, next to the        */
 /*   rexx-highlights-html.xsl that hldocprep generates for it.                */
 /*                                                                            */
@@ -181,28 +184,45 @@
     sep = .file~separator
 
     binDir = filespec('Location', .context~package~findProgram('parser.cls'))
-    cssSrc = binDir || 'parser' || sep || 'css'
     jsSrc  = filespec('Location', .context~package~name) || 'style-chooser.js'
 
+    -- where the Parser looks for the sheets, in order
+    candidates = .array~of(binDir || 'parser' || sep || 'css')
+    list = value('REXX_PARSER_STYLE_PATH', , 'ENVIRONMENT')
+    do while list \== ''
+        parse var list dir (.file~pathSeparator) list
+        dir = dir~strip
+        if dir \== '' then candidates~append(dir)
+    end
+
     -- the highlighting sheets
-    if .file~new(cssSrc)~exists then do
-        say 'Updating the Rexx highlighting stylesheets if required.'
+    destDir = .file~new(common_dir'css')
+    seen    = .set~new          -- the sheets already taken, in lowercase
+    found   = .false
+    loop cssSrc over candidates
+        if \.file~new(cssSrc)~isDirectory then iterate
+        if \found then do
+            say 'Updating the Rexx highlighting stylesheets if required.'
+            if \destDir~exists then
+                destDir~makeDirs
+            found = .true
+        end
         call SysFileTree cssSrc || sep || 'rexx-*.css', 'sheets.', 'FO'
-        destDir = .file~new(common_dir'css')
-        if \destDir~exists then
-            destDir~makeDirs
         lst = .array~new
         do i = 1 to sheets.0
             base = .file~new(sheets.i)~name
             if base~caselessStartsWith('rexx-test') then iterate  -- dev-only
+            if seen~hasIndex(base~lower) then iterate  -- an earlier one wins
+            seen~put(base~lower)
             call rxcopy .file~new(sheets.i), destDir, lst
         end
         ctr = lst~items
         ? = (ctr = 1)~?('', 's')
         say ctr 'stylesheet'? 'copied from' cssSrc'.'
     end
-    else
-        say 'Warning: no css/ directory found at' cssSrc'.'
+    if \found then
+        say 'Warning: no directory of highlighting stylesheets found at' -
+            candidates~makeString('L', ', ')'.'
 
     -- the client-side style chooser
     if .file~new(jsSrc)~exists then do
