@@ -268,45 +268,6 @@
         end
     end
 
-    -- Bonus: the Rexx Parser
-    -- https://rexx.epbcn.com/rexx-parser/Rexx-Parser-latest.zip
-    --
-
-    -- ooRexx 5.3.0 (r13572 or later) comes with the Parser, and one can
-    -- also be on REXX_PATH: then there is nothing to download.  A copy
-    -- unpacked here earlier is still used first (hldocprep puts it on
-    -- REXX_PATH): delete .\rexx-parser to use the one in the search path.
-    ParserFolderName = ".\rexx-parser"
-    installedParser = .context~package~findProgram("parser.cls")
-    if installedParser \== .nil, -
-       \.file~new(ParserFolderName"\bin\parser.cls")~exists then
-        say "Bonus: The Rexx Parser is already in the search path" -
-            "("installedParser"): nothing to download."
-    parserFolder = .file~new(ParserFolderName)
-    if installedParser == .nil, \parserFolder~isDirectory then
-        parserFolder~makeDir
-    if installedParser == .nil, -
-       \.file~new(ParserFolderName"\bin\parser.cls")~exists then do
-        say "Bonus: Making the Rexx Parser available."
-        src_url = "https://rexx.epbcn.com/rexx-parser/"
-        parser_pkg = "Rexx-Parser-latest"
-        parser_zip_name = zips_dir"\"parser_pkg".zip"
-        parser_zip = .file~new(parser_zip_name)
-        if \parser_zip~exists then do
-            say _"Downloading" parser_pkg".zip"
-            say _"  from" src_url
-            call retrieve src_url||parser_pkg".zip", parser_zip_name
-            if result \= 0 then
-                say _"Error retrieving" parser_pkg".zip; RC was" result"."
-        end
-        if parser_zip~exists then do
-            say _"Unzipping" parser_pkg".zip"
-            call unzip parser_zip_name, ParserFolderName
-            if result \= 0 then
-                say _"Error unzipping" parser_pkg".zip; RC was" result"."
-        end
-    end
-
 
 /* check that all the packages have been installed and inform the user */
     if fonts~list~items >= 8 then
@@ -321,9 +282,6 @@
         say "DocBook style sheets are now available. (4/5)"
     if .file~new(".\"fop_pkg)~isDirectory then
         say "Apache FOP package is now available. (5/5)"
-    if .file~new(ParserFolderName"\bin\parser.cls")~exists | -
-       installedParser \== .nil then
-        say "Bonus: The Rexx Parser is available"
     exit
 
 retrieve: procedure -- get the package from the Internet

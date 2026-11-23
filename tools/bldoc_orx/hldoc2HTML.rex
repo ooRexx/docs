@@ -58,9 +58,6 @@
 /* a matter of relabelling the wrapper and activating another sheet.          */
 /*                                                                            */
 /*----------------------------------------------------------------------------*/
-    -- If setup.rex unpacked the Parser into .\rexx-parser, make its bin/
-    -- directory discoverable for this process before anything looks for it.
-    call AddLocalParser
     if arg(1) \= '' then do    -- need to run hldocprep first
         call hldocprep arg(1)
         if result \== 0 then  -- hldocprep failed, and has said why
@@ -159,57 +156,6 @@
     end
     say time() fileCount 'HTML files were created'
 
-/*----------------------------------------------------------------------------*/
-/* ADDLOCALPARSER                                                             */
-/*                                                                            */
-/* If setup.rex has unpacked the Rexx Parser into .\rexx-parser (relative to  */
-/* the tools/bldoc_orx/ directory), prepend its bin\ directory to this        */
-/* process's REXX_PATH so that findProgram and loadPackage resolve the local  */
-/* copy without a system-wide install.  ooRexx consults REXX_PATH at each     */
-/* program lookup, so the process-local change is enough; it is not meant to  */
-/* persist between runs.                                                      */
-/*                                                                            */
-/* Does nothing when the local copy is absent, so a system-wide install still */
-/* works as before, and is idempotent, so calling it here and again inside a  */
-/* nested hldocprep run does not stack duplicate path entries.                */
-/*----------------------------------------------------------------------------*/
-
-::routine AddLocalParser
-    sep = .file~separator                        -- "\" on Windows
-    pathSep = .file~pathSeparator                -- ";" on Windows
-
-    binDir = .file~new('rexx-parser' || sep || 'bin')
-
-    -- Nothing unpacked locally: leave the search path untouched.
-    if \.file~new(binDir~absolutePath || sep || 'parser.cls')~exists then
-        return .false
-
-    absBin = binDir~absolutePath
-    rexxPath = value('REXX_PATH', , 'ENVIRONMENT')
-
-    if rexxPath == '' then
-        call value 'REXX_PATH', absBin, 'ENVIRONMENT'
-    else if \CaselessPathHas(rexxPath, absBin, pathSep) then
-        call value 'REXX_PATH', absBin || pathSep || rexxPath, 'ENVIRONMENT'
-
-    return .true
-
-/*----------------------------------------------------------------------------*/
-/* CASELESSPATHHAS                                                            */
-/*                                                                            */
-/* True when dir is already one of the path-separator-delimited entries in    */
-/* pathString, compared without regard to case.                               */
-/*----------------------------------------------------------------------------*/
-
-::routine CaselessPathHas
-    use strict arg pathString, dir, pathSep
-
-    loop entry over pathString~makeArray(pathSep)
-        if entry~strip~caselessEquals(dir) then return .true
-    end
-
-    return .false
-
 ::requires "doc_props.rex"
 
 /*----------------------------------------------------------------------------*/
@@ -219,13 +165,10 @@
 /* into the book's Common_Content, next to the sheets doc2HTML already puts   */
 /* there.  Nothing here depends on the current directory:                     */
 /*                                                                            */
-/* - the sheets are found relative to parser.cls, wherever the Parser is      */
-/*   installed, by the rule of the Parser's StyleSheet.cls: bin/parser/css/   */
-/*   (the Parser that comes with ooRexx), else bin/../css/ (a Parser          */
-/*   release);                                                                */
+/* - the sheets are in the parser/css/ directory next to parser.cls, as      */
+/*   ooRexx installs the Rexx Parser;                                         */
 /* - style-chooser.js is ours, and sits in this directory, next to the        */
-/*   rexx-highlights-html.xsl that hldocprep generates for it; else it is     */
-/*   taken from a Parser release that still carries it (bin/../js/).          */
+/*   rexx-highlights-html.xsl that hldocprep generates for it.                */
 /*                                                                            */
 /* The pages link every sheet, but all except the default carry               */
 /* media="not all", so a reader's browser only fetches the one it is asked    */
@@ -237,22 +180,9 @@
 
     sep = .file~separator
 
-    loc = .context~package~findProgram('parser.cls')
-    if loc == .nil then do
-        say 'Warning: the Rexx Parser was not found; highlighting'
-        say '  stylesheets have not been copied. The pages will be unstyled.'
-        return
-    end
-
-    binDir     = filespec('Location', loc)
-    parserRoot = .file~new(binDir || '..')~absolutePath
-    cssSrc     = binDir || 'parser' || sep || 'css'
-    if \.file~new(cssSrc)~isDirectory then
-        cssSrc = parserRoot || sep || 'css'
-    jsSrc      = filespec('Location', .context~package~name) || -
-                 'style-chooser.js'
-    if \.file~new(jsSrc)~isFile then
-        jsSrc = parserRoot || sep || 'js' || sep || 'style-chooser.js'
+    binDir = filespec('Location', .context~package~findProgram('parser.cls'))
+    cssSrc = binDir || 'parser' || sep || 'css'
+    jsSrc  = filespec('Location', .context~package~name) || 'style-chooser.js'
 
     -- the highlighting sheets
     if .file~new(cssSrc)~exists then do
@@ -272,7 +202,7 @@
         say ctr 'stylesheet'? 'copied from' cssSrc'.'
     end
     else
-        say 'Warning: no css/ directory found at' binDir'parser'sep'css nor at' cssSrc'.'
+        say 'Warning: no css/ directory found at' cssSrc'.'
 
     -- the client-side style chooser
     if .file~new(jsSrc)~exists then do
@@ -287,7 +217,7 @@
         say ctr 'script'? 'copied from' jsSrc'.'
     end
     else
-        say 'Warning: style-chooser.js not found here nor at' jsSrc'.'
+        say 'Warning:' jsSrc 'not found.'
 
     return
 
