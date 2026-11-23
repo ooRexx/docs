@@ -390,12 +390,14 @@ $ echo $?
 </imageobject>
 </mediaobject>
 
-<para>Compiles a program with the identity compiler (see
+<para><command>trident</command> (<emphasis>tree identity</emphasis>)
+compiles a program with the identity compiler (see
 <xref linkend="secTreeIdentity"/>), and checks that the result is the
 program itself: what <command>elident</command> does with the elements,
 <command>trident</command> does with the tree. It says nothing, and ends
 with return code 0, when they are the same; otherwise it shows the first
-line that differs, and ends with 1.</para>
+line that differs, or, when all the lines that both have are the same, the
+number of lines of each, and ends with 1.</para>
 
 <screen>$ rexx trident p.rex
 $ echo $?
@@ -411,7 +413,8 @@ $ echo $?
 </imageobject>
 </mediaobject>
 
-<para>Runs <command>elident</command> and <command>trident</command> on
+<para><command>identtest</command> (<emphasis>identity test</emphasis>)
+runs <command>elident</command> and <command>trident</command> on
 every Rexx file of the current directory and its subdirectories:
 <literal>.cls</literal>, <literal>.rex</literal>,
 <literal>.testGroup</literal>, <literal>.jrexx</literal>,
@@ -427,7 +430,10 @@ help), and stops at the first file that is not the same, with return code
 <literal>-nt</literal> (<literal>--notree</literal>), the
 <command>elident</command> and the <command>trident</command> test. A few
 files of the ooRexx, Executor and test trees, which the parser does not
-accept on purpose, are skipped.</para>
+accept on purpose, are skipped. Run in the <literal>test/trunk</literal>
+directory of ooRexx, it checks the parser with the test suite of the
+interpreter; with <literal>-xtr</literal>, in the samples of Executor, with
+those of Executor.</para>
 
 <screen>$ rexx identtest start
 Checking /tmp/dir/sub/g.cls...
