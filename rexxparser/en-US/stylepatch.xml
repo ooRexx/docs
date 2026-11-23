@@ -124,7 +124,6 @@ kinds of taken constants are:</para>
 <member><literal>ROUTINE.NAME</literal></member>
 <member><literal>USER.CONDITION.NAME</literal></member>
 <member><literal>ARGUMENT.NAME</literal></member>
-<member><literal>TABLE.FIELD.NAME</literal></member>
 <member><literal>ANNOTATION.VALUE</literal></member>
 <member><literal>CONSTANT.VALUE</literal></member>
 </simplelist>

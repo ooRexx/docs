@@ -274,7 +274,6 @@ prefix.</para>
 <row><entry><literal>ROUTINE.NAME</literal><!--ix--><indexterm><primary>ROUTINE.NAME</primary></indexterm></entry><entry><literal>rx-const rx-routine</literal></entry></row>
 <row><entry><literal>USER.CONDITION.NAME</literal><!--ix--><indexterm><primary>USER.CONDITION.NAME</primary></indexterm></entry><entry><literal>rx-const rx-user-condition</literal></entry></row>
 <row><entry><literal>ARGUMENT.NAME</literal><!--ix--><indexterm><primary>ARGUMENT.NAME</primary></indexterm></entry><entry><literal>rx-const rx-argument-name</literal></entry></row>
-<row><entry><literal>TABLE.FIELD.NAME</literal><!--ix--><indexterm><primary>TABLE.FIELD.NAME</primary></indexterm></entry><entry><literal>rx-const rx-table-field-name</literal></entry></row>
 <row><entry><literal>ANNOTATION.VALUE</literal><!--ix--><indexterm><primary>ANNOTATION.VALUE</primary></indexterm></entry><entry><literal>rx-const rx-annotation-value</literal></entry></row>
 <row><entry><literal>CONSTANT.VALUE</literal><!--ix--><indexterm><primary>CONSTANT.VALUE</primary></indexterm></entry><entry><literal>rx-const rx-constant-value</literal></entry></row>
 </tbody></tgroup></table>
