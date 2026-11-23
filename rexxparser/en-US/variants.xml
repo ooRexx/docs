@@ -382,7 +382,18 @@ method that extends a class a name that says which class, and how
 and leaves the subkeyword and the class in a comment. The translated
 program starts with a call to
 <literal>parser/modules/experimental/EnableExperimentalFeatures.rex</literal>,
-which defines each of these methods in its class.</para>
+which defines each of these methods in its class, and removes it from where
+it was: from the floating methods of the package, or from the class in whose
+body it was written. For <literal>EXTENDS</literal>, it checks first that
+the class does not have a method of that name.</para>
+
+<para>The translation has two limits. A method whose name contains
+<literal>&lt;+&gt;</literal> or <literal>&lt;*&gt;</literal>, or a class
+whose name contains a colon, cannot be extended, since the new name could
+not be taken apart again. And the methods written in the body of a class
+are moved in no particular order: the classes of a package are a
+<classname>StringTable</classname>, which does not keep the order in which
+they were defined.</para>
 
 <para>The classes of ooRexx itself (<classname>String</classname>,
 <classname>Array</classname> and the rest of the classes of the
