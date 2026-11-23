@@ -371,9 +371,32 @@ and otherwise an array of two items, the element of the namespace (or
 <literal>.nil</literal>) and the element of the name of the class.</para>
 
 <para>ooRexx does not run these programs: they have to be translated to
-standard ooRexx first. The package of the Rexx Parser
-(<ulink url="https://rexx.epbcn.com/rexx-parser/"/>) has a translator,
-<literal>erexx</literal>, built on the tree.</para>
+standard ooRexx first. The sample <command>erexx</command> (see
+<xref linkend="secSampleErexx"/>) does it, and runs the result. Its
+translator, <literal>parser/modules/experimental/classextensions.cls</literal>,
+is a compiler built on the identity compiler (see
+<xref linkend="secTreeIdentity"/>): it copies the program, but gives each
+method that extends a class a name that says which class, and how
+(<literal>"GREET&lt;+&gt;THING"</literal> for <literal>EXTENDS</literal>,
+<literal>"GREET&lt;*&gt;THING"</literal> for <literal>OVERRIDES</literal>),
+and leaves the subkeyword and the class in a comment. The translated
+program starts with a call to
+<literal>parser/modules/experimental/EnableExperimentalFeatures.rex</literal>,
+which defines each of these methods in its class.</para>
+
+<para>The classes of ooRexx itself (<classname>String</classname>,
+<classname>Array</classname> and the rest of the classes of the
+<literal>REXX</literal> package) cannot be extended this way: ooRexx does
+not let a program add methods to them, and the program stops with a
+<literal>SYNTAX</literal> condition, 98.985 (<quote>User additions are not
+allowed to the REXX language classes</quote>), when the methods are
+defined.</para>
+
+<para>The translated program passes its <literal>.METHODS</literal>
+directory, the floating methods of its package, as an argument to
+<literal>EnableExperimentalFeatures</literal>: a routine has no way to
+reach the floating methods of the package that calls it (see ooRexx bug
+2037, <ulink url="https://sourceforge.net/p/oorexx/bugs/2037/"/>).</para>
 
 </section>
 

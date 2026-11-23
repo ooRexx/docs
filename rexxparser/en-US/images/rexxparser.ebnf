@@ -27,3 +27,5 @@ util_rxcomp ::= 'rexx' 'rxcomp' options? file1 file2
 util_trident ::= 'rexx' 'trident' options? file
 
 util_identtest ::= 'rexx' 'identtest' options? 'start'
+
+util_erexx ::= 'rexx' 'erexx' options? file arguments?

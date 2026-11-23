@@ -50,13 +50,15 @@
 <literal>parser.cls</literal>: <command>highlight</command>, which highlights
 a program; <command>fencedcode</command>, which highlights the Rexx code
 blocks of a Markdown or HTML document; and <command>rexxcheck</command>,
-which checks a program without running it. Five sample programs are
+which checks a program without running it. Six sample programs are
 installed in the <literal>samples</literal> directory of ooRexx. Three of
 them show how to use the element chain:
 <command>elements</command><!--iy--><indexterm><primary>elements sample</primary></indexterm>, <command>elident</command><!--iy--><indexterm><primary>elident sample</primary></indexterm> and
 <command>rxcomp</command><!--iy--><indexterm><primary>rxcomp sample</primary></indexterm>; <command>trident</command><indexterm><primary>trident sample</primary></indexterm> uses the identity compiler, and
 <command>identtest</command><indexterm><primary>identtest sample</primary></indexterm> runs <command>elident</command> and
-<command>trident</command> on a directory tree.</para>
+<command>trident</command> on a directory tree; and
+<command>erexx</command><indexterm><primary>erexx sample</primary></indexterm> translates and runs a program with class
+extensions, with a compiler built on the identity compiler.</para>
 
 <para>They are run with <command>rexx</command>, as
 <literal>rexx highlight myprogram.rex</literal>. With no arguments, or with
@@ -442,6 +444,51 @@ Checking /tmp/dir/sub/g.cls...
 Checking /tmp/dir/p.rex...
 --&gt; Elements
 --&gt; Tree</screen>
+
+</section>
+
+<section id="secSampleErexx"><title>erexx</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_erexx.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para><command>erexx</command> (<emphasis>experimental Rexx</emphasis>)
+parses a program with the <literal>EXPERIMENTAL</literal> option,
+translates its class extensions (see
+<xref linkend="secVariantClassExtensions"/>) to standard ooRexx, and runs
+the result, with the arguments that follow the name of the program. When
+the file is not found, it tries the name with <literal>.erx</literal>.
+With <literal>-l</literal>, it shows the translated program instead of
+running it. It takes <literal>-xtr</literal> and
+<literal>-it</literal>, as the other samples.</para>
+
+<screen>$ cat greet.erx
+Say .Thing~new~greet
+::Class Thing
+::Method name
+  Return "Thing"
+::Method greet Extends Thing
+  Return "Hello from" self~name
+$ rexx erexx greet
+Hello from Thing
+$ rexx erexx -l greet
+Call "parser/modules/experimental/EnableExperimentalFeatures.rex" .Methods; Say .Thing~new~greet
+::Class Thing
+::Method name
+  Return "Thing"
+::Method /*greet*/"GREET&lt;+&gt;THING" /*Extends*/ /*Thing*/
+  Return "Hello from" self~name</screen>
+
+<para>The translator is
+<literal>parser/modules/experimental/classextensions.cls</literal>, a
+compiler built on the identity compiler (see
+<xref linkend="secTreeIdentity"/>): it replaces the
+<literal>compile</literal> method of
+<classname>Method.Directive</classname>, and everything else is copied as
+it is.</para>
 
 </section>
 
