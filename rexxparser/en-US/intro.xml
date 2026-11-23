@@ -113,8 +113,11 @@ program:</para>
  </varlistentry>
 </variablelist>
 
-<para>The samples <literal>elements.rex</literal>,
-<literal>elident.rex</literal> and <literal>rxcomp.rex</literal> are
+<para><literal>parser/modules/</literal> holds the modules of the parser:
+the identity compiler (see <xref linkend="secTreeIdentity"/>), and their
+loader. The samples <literal>elements.rex</literal>,
+<literal>elident.rex</literal>, <literal>rxcomp.rex</literal>,
+<literal>trident.rex</literal> and <literal>identtest.rex</literal> are
 installed with the other samples of ooRexx.</para>
 
 <para>A program uses the parser with</para>

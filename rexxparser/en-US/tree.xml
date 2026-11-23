@@ -54,7 +54,8 @@ the expressions and terms of each instruction. The leaves of the tree are
 elements, the same elements of the element chain (see
 <xref linkend="chElements"/>). The tree is complete: the
 <literal>identity</literal> compiler of the Rexx Parser rebuilds the source
-of a program, character by character, from its tree.</para>
+of a program, character by character, from its tree (see
+<xref linkend="secTreeIdentity"/>).</para>
 
 <para>The tree is a tree of objects. Each node is an instance of a class
 that the parser defines, with methods whose names are the names of the
@@ -1030,6 +1031,110 @@ ASSIGNMENT.INSTRUCTION: [b = a + 1]
 SAY.INSTRUCTION: [Say a   b]
 IMPLICIT.EXIT.INSTRUCTION: []</screen>
 </example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeIdentity"><title>The Identity Compiler</title>
+<indexterm><primary>identity compiler</primary></indexterm>
+
+<para>The identity compiler walks the tree of a program and writes the
+program again, character by character. It shows that the tree is
+complete, and it is a skeleton for other compilers: a compiler that
+translates some constructs, and copies the rest, changes the methods of
+those constructs only. A program uses it with</para>
+
+<programlisting language="rexx">::Requires "parser.cls"
+::Requires "parser/modules/identity.cls"</programlisting>
+
+<para>Its files are in <literal>parser/modules/</literal>, next to the
+classes of the parser: <literal>identity.cls</literal> requires the files of
+<literal>identity/</literal>, which add a <literal>compile</literal>
+method to the classes of the tree (packages, code bodies, clauses,
+instructions, directives, expressions and terms).</para>
+
+<para><literal>compile(element, stream, context)</literal><indexterm><primary>compile method</primary></indexterm> writes on
+<literal>stream</literal> the node on which it is called, and returns the
+element that follows it. <literal>element</literal> is the first element
+that the node has not written yet: before it, there can be blanks,
+comments, ends of clause and labels, which the node writes too.
+<literal>stream</literal> is an output stream, or any object that
+understands <literal>say</literal> and <literal>charOut</literal>, and
+<literal>context</literal> is a <classname>StringTable</classname> that the
+methods can use to share what they need. Called on the package of a
+program, with its first element, it writes the whole program.</para>
+
+<example id="ex.chTree-identity"><title>The identity compiler</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("hello.rex", .resources~hello)
+parser~package~compile(parser~firstElement, .stdout, .StringTable~new)
+::Resource hello
+/* A greeting */
+Say "Hello," name   -- who
+Exit
+::END
+::Requires "parser.cls"
+::Requires "parser/modules/identity.cls"</programlisting>
+<para>Output:</para>
+<screen>/* A greeting */
+Say "Hello," name   -- who
+Exit</screen>
+</example>
+
+<para>Two public routines help to write the <literal>compile</literal>
+methods: <literal>Clone(element, stream, context)</literal><indexterm><primary>Clone routine</primary></indexterm> writes an
+element as it is, with the line ends that follow it, and returns the next
+one; <literal>PrepareClause(element, stream, context)</literal><indexterm><primary>PrepareClause routine</primary></indexterm> writes,
+with <literal>Clone</literal>, the blanks, comments, ends of clause and
+labels before a clause, and returns its first element.</para>
+
+<para>A compiler built on the identity compiler gives its own
+<literal>compile</literal> method to the classes that it translates. The
+methods are floating methods whose name is the name of the class, two
+colons and the name of the method, and the loader of the modules of the
+parser, <literal>parser/modules/Load.Parser.Module.rex</literal><indexterm><primary>Load.Parser.Module.rex</primary></indexterm>, called
+from the prolog of the package, defines them in their classes. Its first
+argument is a list of packages to load (here, none), and its second one
+must be <literal>.True</literal> to replace a method that is already
+defined, as the methods of the identity compiler.</para>
+
+<example id="ex.chTree-identity-say"><title>A compiler built on the identity compiler</title>
+<programlisting language="rexx">Call "parser/modules/Load.Parser.Module.rex" "", .True
+parser = .Rexx.Parser~new("hello.rex", .resources~hello)
+parser~package~compile(parser~firstElement, .stdout, .StringTable~new)
+::Resource hello
+/* A greeting */
+Say "Hello," name   -- who
+Say
+Exit
+::END
+::Method "Say.Instruction::compile"
+  Use Strict Arg element, stream, context
+  element = PrepareClause( element, stream, context )
+  stream~charOut(".Error~Say(")
+  element = element~next              -- the SAY keyword is not copied,
+  Loop While element &lt; .EL.WHITESPACE  -- nor the blanks after it
+    element = element~next
+  End
+  If self~expression \== .Nil Then
+    element = self~expression~compile( element, stream, context )
+  stream~charOut(")")
+  Loop While element \&lt; .EL.END_OF_CLAUSE
+    element = Clone( element, stream, context )
+  End
+  Return element
+::Requires "parser.cls"
+::Requires "parser/modules/identity.cls"</programlisting>
+<para>Output:</para>
+<screen>/* A greeting */
+.Error~Say("Hello," name)   -- who
+.Error~Say()
+Exit</screen>
+</example>
+
+<para>The sample <command>trident</command> (see
+<xref linkend="secSampleTrident"/>) checks that the identity compiler
+writes a program exactly as it is.</para>
 
 </section>
 

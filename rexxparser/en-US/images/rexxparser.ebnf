@@ -23,3 +23,7 @@ util_elements ::= 'rexx' 'elements' options? file
 util_elident ::= 'rexx' 'elident' options? file
 
 util_rxcomp ::= 'rexx' 'rxcomp' options? file1 file2
+
+util_trident ::= 'rexx' 'trident' options? file
+
+util_identtest ::= 'rexx' 'identtest' options? 'start'

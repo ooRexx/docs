@@ -50,10 +50,13 @@
 <literal>parser.cls</literal>: <command>highlight</command>, which highlights
 a program; <command>fencedcode</command>, which highlights the Rexx code
 blocks of a Markdown or HTML document; and <command>rexxcheck</command>,
-which checks a program without running it. Three sample programs, installed
-in the <literal>samples</literal> directory of ooRexx, show how to use the
-element chain: <command>elements</command><!--iy--><indexterm><primary>elements sample</primary></indexterm>, <command>elident</command><!--iy--><indexterm><primary>elident sample</primary></indexterm> and
-<command>rxcomp</command><!--iy--><indexterm><primary>rxcomp sample</primary></indexterm>.</para>
+which checks a program without running it. Five sample programs are
+installed in the <literal>samples</literal> directory of ooRexx. Three of
+them show how to use the element chain:
+<command>elements</command><!--iy--><indexterm><primary>elements sample</primary></indexterm>, <command>elident</command><!--iy--><indexterm><primary>elident sample</primary></indexterm> and
+<command>rxcomp</command><!--iy--><indexterm><primary>rxcomp sample</primary></indexterm>; <command>trident</command><indexterm><primary>trident sample</primary></indexterm> uses the identity compiler, and
+<command>identtest</command><indexterm><primary>identtest sample</primary></indexterm> runs <command>elident</command> and
+<command>trident</command> on a directory tree.</para>
 
 <para>They are run with <command>rexx</command>, as
 <literal>rexx highlight myprogram.rex</literal>. With no arguments, or with
@@ -260,9 +263,10 @@ No errors found, 1 warning.</screen>
 <section id="secUtilSamples"><title>The Samples</title>
 <indexterm><primary>samples</primary></indexterm>
 
-<para>The three samples take the options of the variants, as
-<command>highlight</command> (<literal>-xtr</literal>, <literal>-e</literal>,
-<literal>-u</literal>; <literal>-cms</literal>, all but
+<para>The samples take the options of the variants, as
+<command>highlight</command> (<literal>-xtr</literal>, all of them;
+<literal>-e</literal> and <literal>-u</literal>, all but
+<command>identtest</command>; <literal>-cms</literal>, all but
 <command>rxcomp</command>), and <literal>-it</literal>.</para>
 
 <section id="secSampleElements"><title>elements</title>
@@ -375,6 +379,63 @@ SAY,    -- Another continuation
 $ rexx rxcomp a.rex b.rex
 $ echo $?
 0</screen>
+
+</section>
+
+<section id="secSampleTrident"><title>trident</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_trident.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Compiles a program with the identity compiler (see
+<xref linkend="secTreeIdentity"/>), and checks that the result is the
+program itself: what <command>elident</command> does with the elements,
+<command>trident</command> does with the tree. It says nothing, and ends
+with return code 0, when they are the same; otherwise it shows the first
+line that differs, and ends with 1.</para>
+
+<screen>$ rexx trident p.rex
+$ echo $?
+0</screen>
+
+</section>
+
+<section id="secSampleIdenttest"><title>identtest</title>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/util_identtest.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Runs <command>elident</command> and <command>trident</command> on
+every Rexx file of the current directory and its subdirectories:
+<literal>.cls</literal>, <literal>.rex</literal>,
+<literal>.testGroup</literal>, <literal>.jrexx</literal>,
+<literal>.oodTestGroup</literal>, <literal>.rxj</literal>,
+<literal>.rxo</literal>, <literal>.testUnit</literal> and
+<literal>.rxu</literal> (these last ones with <literal>-u</literal>). It
+needs <literal>start</literal> as an argument (without it, it shows its
+help), and stops at the first file that is not the same, with return code
+1. <literal>-nc</literal> (<literal>--nocls</literal>) and
+<literal>-nr</literal> (<literal>--norex</literal>) leave out the
+<literal>.cls</literal> and the <literal>.rex</literal> files, and
+<literal>-ne</literal> (<literal>--noelements</literal>) and
+<literal>-nt</literal> (<literal>--notree</literal>), the
+<command>elident</command> and the <command>trident</command> test. A few
+files of the ooRexx, Executor and test trees, which the parser does not
+accept on purpose, are skipped.</para>
+
+<screen>$ rexx identtest start
+Checking /tmp/dir/sub/g.cls...
+--&gt; Elements
+--&gt; Tree
+Checking /tmp/dir/p.rex...
+--&gt; Elements
+--&gt; Tree</screen>
 
 </section>
 
