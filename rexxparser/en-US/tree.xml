@@ -114,6 +114,10 @@ as <literal>node~isA(.If.Instruction)</literal>.</para>
  </varlistentry>
 </variablelist>
 
+<para>Every node knows its <methodname>children</methodname>, the nodes
+it contains, and its <methodname>parent</methodname>, the node that
+contains it (see <xref linkend="secTreeWalking"/>).</para>
+
 </section>
 
 <!-- ================================================================== -->
@@ -170,6 +174,11 @@ the <classname>Package</classname> class:</para>
   <listitem><para>Always <literal>.nil</literal>: the package is the root of
   the tree (see <methodname>parent</methodname> in
   <xref linkend="secTreeClauses"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>children</methodname></term>
+  <listitem><para>An array with the body of the prolog, the directives, in
+  order, and the <methodname>endOfSource</methodname> clause (see
+  <xref linkend="secTreeWalking"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>resources</methodname></term>
   <listitem><para>A string table with the resources of the program
@@ -366,8 +375,13 @@ methods:</para>
   </itemizedlist>
   So, following <methodname>parent</methodname> from any clause, a program
   gets to the package, whose <methodname>parent</methodname> is
-  <literal>.nil</literal>. Expressions and terms have no
-  <methodname>parent</methodname>.</para></listitem>
+  <literal>.nil</literal>. Expressions and terms have a
+  <methodname>parent</methodname> too (see
+  <xref linkend="secTreeWalking"/>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>children</methodname></term>
+  <listitem><para>An array with the nodes that the clause contains, in
+  source order (see <xref linkend="secTreeWalking"/>).</para></listitem>
  </varlistentry>
 </variablelist>
 
@@ -1055,7 +1069,9 @@ next clause: the elements of a clause are the ones after its
 included. From the clause, <methodname>parent</methodname> goes up to the
 instruction, the body, the directive and the package (see
 <xref linkend="secTreeClauses"/>). To know in which expression or term an
-element is, a program walks down from its clause.</para>
+element is, a program walks down from its clause, with
+<methodname>children</methodname> (see
+<xref linkend="secTreeWalking"/>).</para>
 
 <example id="ex.chTree-source"><title>The source of each instruction</title>
 <programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
@@ -1079,6 +1095,132 @@ Say a   b  -- show them
 ASSIGNMENT.INSTRUCTION: [b = a + 1]
 SAY.INSTRUCTION: [Say a   b]
 IMPLICIT.EXIT.INSTRUCTION: []</screen>
+</example>
+
+</section>
+
+<!-- ================================================================== -->
+
+<section id="secTreeWalking"><title>Walking the Tree</title>
+<indexterm><primary>tree</primary><secondary>walking</secondary></indexterm>
+<indexterm><primary>children method</primary></indexterm>
+<indexterm><primary>parent method</primary></indexterm>
+
+<para>Every node of the tree (the package, a clause, an expression, a term,
+a template) has two methods to go from node to node:</para>
+
+<variablelist>
+ <varlistentry><term><methodname>children</methodname></term>
+  <listitem><para>A new array with the nodes that the node contains, in the
+  order of the element chain. The elements are not children: keywords,
+  commas, operators and parentheses are in the chain, between the
+  children.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>parent</methodname></term>
+  <listitem><para>The node that contains it: <literal>.nil</literal> for the
+  package. For a clause, the parser keeps it (see
+  <xref linkend="secTreeClauses"/>); for an expression, a term or a
+  template, it is found walking down from the clause of its first
+  element.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The children of a node are the nodes among the values of some of
+its attributes, looking inside arrays; the constant
+<methodname>childAttributes</methodname> of each class has their names.
+For an instruction, the clauses and the instructions it holds, and its
+expressions; for an expression, its operands; for a term, its parts (the
+term and the arguments of a message, the arguments of a function call);
+for a template list, its templates, and for a template, its items. The
+other attributes are not followed, because they are not parts of the node:
+<methodname>signature</methodname>, <methodname>calledRoutineNames</methodname>,
+<methodname>labels</methodname> and <methodname>clauses</methodname> of a
+code body hold nodes that are elsewhere in the tree; the
+<methodname>routine</methodname>, <methodname>method</methodname> and
+<methodname>theClass</methodname> of a directive are the objects of the
+package (see <xref linkend="secTreePackage"/>), not nodes; the conditions
+of a <literal>CATCH</literal> clause are values that hold only
+elements.</para>
+
+<para>Some cases to keep in mind:</para>
+
+<itemizedlist>
+ <listitem><para>The labels and the null clauses that come before a clause
+ are children of the same node, before it: they are its
+ siblings.</para></listitem>
+ <listitem><para>The body of a directive is its child, but it comes after
+ it: a directive spans its own line (its <methodname>begin</methodname>
+ and its <methodname>end</methodname> are the end-of-clause elements
+ around it, as for any clause), and its body follows. It is the only node
+ whose children are outside its span.</para></listitem>
+ <listitem><para>The implicit <literal>EXIT</literal> at the end of a body
+ has no elements: it begins and ends at an inserted
+ semicolon.</para></listitem>
+ <listitem><para>In the Executor variant, the instructions of a source
+ literal (<literal>{...}</literal>) and the clause that ends it (its
+ <methodname>endClause</methodname>) are its children, and the literal is
+ their parent. Those clauses are inside the clause that holds the literal,
+ to which the <literal>{</literal> and what comes before it
+ belong.</para></listitem>
+</itemizedlist>
+
+<example id="ex.chTree-children"><title>The tree of a program</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
+Call Show parser~package, ""
+Exit
+Show: Procedure
+  Use Arg node, indent
+  Say indent || node~class~id
+  Do child Over node~children
+    Call Show child, indent"  "
+  End
+  Return
+::Resource text
+If a > 1 Then Say f(a, 2)
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>REXX.PACKAGE
+  CODE.BODY
+    IF.INSTRUCTION
+      IF.CLAUSE
+        EXPRESSION.LIST
+          COMPARISON.EXPRESSION
+            SYMBOL.TERM
+            SYMBOL.TERM
+      THEN.CLAUSE
+      SAY.INSTRUCTION
+        FUNCTION.CALL.TERM
+          ARGUMENTS
+            SYMBOL.TERM
+            SYMBOL.TERM
+    IMPLICIT.EXIT.INSTRUCTION
+  END.OF.SOURCE</screen>
+</example>
+
+<example id="ex.chTree-parent"><title>Where an element is</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
+element = parser~firstElement
+Do While element \== .Nil
+  If element~value == "B" Then Do
+    node = element~clause
+    path = ""
+    Do While node \== .Nil
+      path = node~class~id path
+      node = node~parent
+    End
+    Say path
+  End
+  element = element~next
+End
+::Resource text
+Do i = 1 To 3
+  If i > 1 Then Say b
+End
+::END
+::Requires "parser.cls"</programlisting>
+<para>Output:</para>
+<screen>REXX.PACKAGE CODE.BODY DO.INSTRUCTION IF.INSTRUCTION SAY.INSTRUCTION</screen>
 </example>
 
 </section>
