@@ -1125,6 +1125,15 @@ a template) has two methods to go from node to node:</para>
  </varlistentry>
 </variablelist>
 
+<indexterm><primary>Rexx.Node class</primary></indexterm>
+<para>Both come from <classname>Rexx.Node</classname>, a mixin class
+that all the nodes inherit. It also defines
+<methodname>childAttributes</methodname>, with no names; the clauses and
+the package redefine <methodname>parent</methodname>. So
+<literal>x~isA(.Rexx.Node)</literal> tells a node from what is not one:
+an element, a string, or an array that holds nodes without being one, as
+the <methodname>instructions</methodname> of a body.</para>
+
 <para>The children of a node are the nodes among the values of some of
 its attributes, looking inside arrays; the constant
 <methodname>childAttributes</methodname> of each class has their names.
