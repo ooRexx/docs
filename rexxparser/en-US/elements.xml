@@ -305,6 +305,13 @@ method).</para>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>next method</secondary></indexterm><indexterm><primary>next method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>prev method</secondary></indexterm><indexterm><primary>prev method</primary><secondary>of Element class</secondary></indexterm>The next and the previous element of the chain, or
   <literal>.nil</literal>.</para></listitem>
  </varlistentry>
+ <varlistentry><term><methodname>clause</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>clause method</secondary></indexterm><indexterm><primary>clause method</primary><secondary>of Element class</secondary></indexterm>The clause the element belongs to: an end-of-clause
+  element belongs to the clause it ends, and any other element to the
+  clause of the next end-of-clause element (see
+  <xref linkend="secTreeElements"/>). The inserted semicolon at the head of
+  the chain belongs to the first clause.</para></listitem>
+ </varlistentry>
  <varlistentry><term><methodname>from</methodname>, <methodname>to</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>from method</secondary></indexterm><indexterm><primary>from method</primary><secondary>of Element class</secondary></indexterm><indexterm><primary>Element class</primary><secondary>to method</secondary></indexterm><indexterm><primary>to method</primary><secondary>of Element class</secondary></indexterm>Where the element begins, and where it ends: the line
   and the column of the first character, and of the character after the

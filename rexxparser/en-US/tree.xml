@@ -108,7 +108,8 @@ as <literal>node~isA(.If.Instruction)</literal>.</para>
  <varlistentry><term>Elements</term>
   <listitem><para>Keywords, names, operators and literals appear in the
   tree as the elements of the element chain. Each clause, expression and
-  term knows where it begins and where it ends in the chain (see
+  term knows where it begins and where it ends in the chain, and each
+  element knows the clause it belongs to (see
   <xref linkend="secTreeElements"/>).</para></listitem>
  </varlistentry>
 </variablelist>
@@ -146,12 +147,29 @@ the <classname>Package</classname> class:</para>
   <listitem><para>An array with the directives of the program, in order
   (see <xref linkend="secTreeDirectives"/>).</para></listitem>
  </varlistentry>
+ <varlistentry><term><methodname>endOfSource</methodname></term>
+  <listitem><para>The clause that ends the program, after the last
+  directive (an <classname>End.Of.Source</classname>
+  object).</para></listitem>
+ </varlistentry>
  <varlistentry><term><methodname>classes</methodname>, <methodname>publicClasses</methodname></term>
   <listitem><para>String tables with the classes defined in the program, all
   or only the public ones, indexed by their names in uppercase.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>routines</methodname>, <methodname>publicRoutines</methodname></term>
   <listitem><para>The same, for the routines.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>hasClass</methodname>(<parameter>name</parameter>), <methodname>hasRoutine</methodname>(<parameter>name</parameter>)</term>
+  <listitem><para>Whether the program defines a class (a routine) called
+  <parameter>name</parameter>, in uppercase: the same as
+  <methodname>hasIndex</methodname> on <methodname>classes</methodname> (on
+  <methodname>routines</methodname>), without building the
+  table.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>parent</methodname></term>
+  <listitem><para>Always <literal>.nil</literal>: the package is the root of
+  the tree (see <methodname>parent</methodname> in
+  <xref linkend="secTreeClauses"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>resources</methodname></term>
   <listitem><para>A string table with the resources of the program
@@ -326,6 +344,30 @@ methods:</para>
  </varlistentry>
  <varlistentry><term><methodname>package</methodname></term>
   <listitem><para>The package of the clause.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>parent</methodname></term>
+  <listitem><para>The node that contains the clause:
+  <itemizedlist>
+   <listitem><para>for the clauses and the instructions of a block
+   instruction (its <literal>DO</literal>, <literal>THEN</literal> or
+   <literal>END</literal> clause, the instructions inside it, a
+   <literal>CATCH</literal> clause and its instructions), the block
+   instruction;</para></listitem>
+   <listitem><para>for the other instructions, the code body they are
+   in;</para></listitem>
+   <listitem><para>for a label or a null clause, the parent of the clause
+   that follows it: the label of a <literal>DO</literal> instruction is in
+   the body, with the instruction;</para></listitem>
+   <listitem><para>for a code body, its directive; for the body of the
+   prolog, the package;</para></listitem>
+   <listitem><para>for a directive and for the
+   <methodname>endOfSource</methodname> clause, the
+   package.</para></listitem>
+  </itemizedlist>
+  So, following <methodname>parent</methodname> from any clause, a program
+  gets to the package, whose <methodname>parent</methodname> is
+  <literal>.nil</literal>. Expressions and terms have no
+  <methodname>parent</methodname>.</para></listitem>
  </varlistentry>
 </variablelist>
 
@@ -1004,9 +1046,16 @@ method, which return elements of the element chain:</para>
  <methodname>end</methodname>, not included.</para></listitem>
 </itemizedlist>
 
-<para>The other way, from an element to the tree, there is no link: a
-program that needs to know where an element is in the tree builds its own
-table, walking the tree.</para>
+<para>The other way, from an element to the tree, the
+<methodname>clause</methodname> method of the element (see
+<xref linkend="clsElement"/>) returns the clause it belongs to. A clause
+ends with its end-of-clause element, and what comes after it belongs to the
+next clause: the elements of a clause are the ones after its
+<methodname>begin</methodname>, up to its <methodname>end</methodname>
+included. From the clause, <methodname>parent</methodname> goes up to the
+instruction, the body, the directive and the package (see
+<xref linkend="secTreeClauses"/>). To know in which expression or term an
+element is, a program walks down from its clause.</para>
 
 <example id="ex.chTree-source"><title>The source of each instruction</title>
 <programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
