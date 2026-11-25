@@ -639,7 +639,17 @@ These are the classes and their methods:</para>
   command), <methodname>env_expression</methodname> (the expression of
   <literal>ADDRESS VALUE</literal>), <methodname>with</methodname>
   (<literal>1</literal> when there is a <literal>WITH</literal>
-  part).</para></listitem>
+  part); for each stream (<literal>INPUT</literal>,
+  <literal>OUTPUT</literal> or <literal>ERROR</literal>, the argument),
+  <methodname>redirectionType</methodname> (<literal>NORMAL</literal>,
+  <literal>STEM</literal>, <literal>STREAM</literal>,
+  <literal>USING</literal>, or a null string when the stream is not
+  there), <methodname>redirectionTarget</methodname> (the stem, the
+  string or symbol, or the subexpression; <literal>.nil</literal> for
+  <literal>NORMAL</literal>) and <methodname>redirectionOption</methodname>
+  (<literal>APPEND</literal>, <literal>REPLACE</literal> or a null
+  string); and <methodname>redirectionTargets</methodname>, an array with
+  the targets there are.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Arg.Instruction</classname>, <classname>Pull.Instruction</classname></term>
   <listitem><para><methodname>templates</methodname>: the parsing templates
