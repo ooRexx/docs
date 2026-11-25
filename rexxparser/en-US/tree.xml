@@ -817,7 +817,22 @@ These are the classes and their methods:</para>
 <classname>Routine.Directive</classname>. Every directive has a
 <methodname>body</methodname>, its code body (see
 <xref linkend="secTreeBodies"/>), which is empty when the directive cannot
-have code. These are the other methods:</para>
+have code, and a <methodname>directiveClause</methodname>, its clause.</para>
+
+<indexterm><primary>Directive.Clause class</primary></indexterm>
+<para>A directive is like a block instruction: it goes from its clause to
+the end of its body, as a <literal>DO</literal> goes to its
+<literal>END</literal>, and its clause is a node of its own, as the
+<methodname>doClause</methodname> of a <literal>DO</literal>. That clause
+is an instance of <classname>Directive.Clause</classname>, a subclass of
+<classname>Rexx.Clause</classname>: it ends with the semicolon of the
+directive, and the elements of the directive belong to it (see
+<xref linkend="secTreeElements"/>). Its <methodname>directive</methodname>
+method returns the directive, which is also its
+<methodname>parent</methodname>; its children are the nodes of the
+directive that are inside it, as the value of a
+<literal>::CONSTANT</literal>. These are the other methods of the
+directives:</para>
 
 <variablelist>
  <varlistentry><term><classname>Annotate.Directive</classname></term>
@@ -1082,8 +1097,9 @@ node:</para>
  <listitem><para>A block instruction or a code body goes from the first
  element of its first clause to the last element of its last
  clause.</para></listitem>
- <listitem><para>A directive goes from the first element of its clause to
- the last element of its body.</para></listitem>
+ <listitem><para>A directive goes from the first element of its clause
+ (its <methodname>directiveClause</methodname>) to the last element of its
+ body.</para></listitem>
  <listitem><para>An expression, a term or a template goes from its first
  token to its last one. The blanks and comments inside it are its own; the
  ones at its edges belong to the node that contains it, as its keywords,
@@ -1209,9 +1225,10 @@ elements.</para>
  <listitem><para>The labels and the null clauses that come before a clause
  are children of the same node, before it: they are its
  siblings.</para></listitem>
- <listitem><para>The body of a directive is its child, and comes after its
- clause: the directive goes to the end of its body, as a block
- instruction goes to its <literal>END</literal>.</para></listitem>
+ <listitem><para>The children of a directive are its clause and its body,
+ in that order: the directive goes to the end of its body, as a block
+ instruction goes to its <literal>END</literal> (see
+ <xref linkend="secTreeDirectives"/>).</para></listitem>
  <listitem><para>The implicit <literal>EXIT</literal> at the end of a body
  has two elements, both inserted: an <literal>EXIT</literal> without
  source, and a semicolon.</para></listitem>
