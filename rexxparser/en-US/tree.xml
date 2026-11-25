@@ -107,9 +107,9 @@ as <literal>node~isA(.If.Instruction)</literal>.</para>
  </varlistentry>
  <varlistentry><term>Elements</term>
   <listitem><para>Keywords, names, operators and literals appear in the
-  tree as the elements of the element chain. Each clause, expression and
-  term knows where it begins and where it ends in the chain, and each
-  element knows the clause it belongs to (see
+  tree as the elements of the element chain. Each node knows its first
+  and its last element in the chain, and each element knows the clause it
+  belongs to (see
   <xref linkend="secTreeElements"/>).</para></listitem>
  </varlistentry>
 </variablelist>
@@ -185,10 +185,12 @@ the <classname>Package</classname> class:</para>
   (<literal>::RESOURCE</literal>), indexed by their names in
   uppercase.</para></listitem>
  </varlistentry>
- <varlistentry><term><methodname>firstElement</methodname></term>
-  <listitem><para>The first element of the element chain, as the
+ <varlistentry><term><methodname>firstElement</methodname>, <methodname>lastElement</methodname></term>
+  <listitem><para>The first and the last element of the element chain:
+  <methodname>firstElement</methodname> is the same as the
   <methodname>firstElement</methodname> method of the parser (see
-  <xref linkend="mthRexxParserFirstElement"/>).</para></listitem>
+  <xref linkend="mthRexxParserFirstElement"/>). The package is the whole
+  program (see <xref linkend="secTreeElements"/>).</para></listitem>
  </varlistentry>
 </variablelist>
 
@@ -312,7 +314,10 @@ methods:</para>
   <literal>0</literal>.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>begin</methodname>, <methodname>end</methodname></term>
-  <listitem><para>The elements where the body begins and ends (see
+  <listitem><para>The end-of-clause element before the body, not
+  included, and the one that ends it, included. A program uses
+  <methodname>firstElement</methodname> and
+  <methodname>lastElement</methodname> instead (see
   <xref linkend="secTreeElements"/>).</para></listitem>
  </varlistentry>
 </variablelist>
@@ -335,8 +340,10 @@ methods:</para>
 
 <variablelist>
  <varlistentry><term><methodname>begin</methodname>, <methodname>end</methodname></term>
-  <listitem><para>The end-of-clause elements before the clause and after
-  it: the elements of the clause are the ones between them (see
+  <listitem><para>The end-of-clause element before the clause, not
+  included, and its own, included. A program uses
+  <methodname>firstElement</methodname> and
+  <methodname>lastElement</methodname> instead (see
   <xref linkend="secTreeElements"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>labels</methodname></term>
@@ -502,7 +509,7 @@ Exit
 List: Procedure
   Use Arg instructions, depth
   Do instruction Over instructions
-    element = instruction~begin~next
+    element = instruction~firstElement
     Do While element~ignorable
       element = element~next
     End
@@ -1053,44 +1060,76 @@ x = 1 + f(2) * y
 
 <section id="secTreeElements"><title>From the Tree to the Elements</title>
 <indexterm><primary>tree</primary><secondary>and elements</secondary></indexterm>
+<indexterm><primary>firstElement method</primary></indexterm>
+<indexterm><primary>lastElement method</primary></indexterm>
 
-<para>Every clause, expression and term has a
-<methodname>begin</methodname> and an <methodname>end</methodname>
-method, which return elements of the element chain:</para>
+<para>Every node of the tree is a stretch of the element chain. Its
+<methodname>firstElement</methodname> and
+<methodname>lastElement</methodname> methods return the first and the last
+element of that stretch, both included, and mean the same in every
+node:</para>
 
 <itemizedlist>
- <listitem><para>For a clause, they are the end-of-clause elements (see
- <xref linkend="chElements"/>) before and after it: its elements are the
- ones after <methodname>begin</methodname> and before
- <methodname>end</methodname>.</para></listitem>
- <listitem><para>For an expression or a term,
- <methodname>begin</methodname> is its first element, and
- <methodname>end</methodname> the first element after it: its elements are
- the ones from <methodname>begin</methodname> up to
- <methodname>end</methodname>, not included.</para></listitem>
+ <listitem><para>The package is the whole program: it goes from the first
+ element of the chain to the last one.</para></listitem>
+ <listitem><para>A clause ends with its end-of-clause element (see
+ <xref linkend="chElements"/>), inserted or not, and what comes after it
+ belongs to the next clause: a clause goes from the element that follows
+ the end of the previous clause up to its own end-of-clause element. The
+ blanks and comments before it are its own. The clauses share out the
+ whole chain: the inserted semicolon at its head belongs to the first
+ clause.</para></listitem>
+ <listitem><para>A block instruction or a code body goes from the first
+ element of its first clause to the last element of its last
+ clause.</para></listitem>
+ <listitem><para>A directive goes from the first element of its clause to
+ the last element of its body.</para></listitem>
+ <listitem><para>An expression, a term or a template goes from its first
+ token to its last one. The blanks and comments inside it are its own; the
+ ones at its edges belong to the node that contains it, as its keywords,
+ operators and commas do.</para></listitem>
+ <listitem><para>A node without elements, as the arguments of a
+ <literal>CALL</literal> that has none, returns <literal>.nil</literal>
+ for both.</para></listitem>
 </itemizedlist>
+
+<para>So the elements of a node are the ones of its children and the ones
+between them, and a node contains its children: their stretches are inside
+its own.</para>
 
 <para>The other way, from an element to the tree, the
 <methodname>clause</methodname> method of the element (see
-<xref linkend="clsElement"/>) returns the clause it belongs to. A clause
-ends with its end-of-clause element, and what comes after it belongs to the
-next clause: the elements of a clause are the ones after its
-<methodname>begin</methodname>, up to its <methodname>end</methodname>
-included. From the clause, <methodname>parent</methodname> goes up to the
-instruction, the body, the directive and the package (see
+<xref linkend="clsElement"/>) returns the clause it belongs to, the one in
+whose stretch it is. From the clause, <methodname>parent</methodname> goes
+up to the instruction, the body, the directive and the package (see
 <xref linkend="secTreeClauses"/>). To know in which expression or term an
 element is, a program walks down from its clause, with
 <methodname>children</methodname> (see
 <xref linkend="secTreeWalking"/>).</para>
 
+<para>The parser keeps the stretch in two elements,
+<methodname>begin</methodname> and <methodname>end</methodname>, which
+say it in three ways: in the package, both are included; in a clause, a
+block instruction and a code body, <methodname>begin</methodname> is the
+end-of-clause element before it, not included, and
+<methodname>end</methodname> its own, included; in an expression, a term
+and a template, <methodname>begin</methodname> is its first element,
+included, and <methodname>end</methodname> the first token after it, not
+included, with the blanks and comments that come before it. A directive
+does not count its body. They are for the parser: a program uses
+<methodname>firstElement</methodname> and
+<methodname>lastElement</methodname>.</para>
+
 <example id="ex.chTree-source"><title>The source of each instruction</title>
 <programlisting language="rexx">parser = .Rexx.Parser~new("text.rex", .resources~text)
 Do instruction Over parser~package~prolog~body~instructions
   text = ""
-  element = instruction~begin~next
-  Do While element \== instruction~end
+  element = instruction~firstElement
+  Loop
     If element~category \== .EL.STANDARD_COMMENT, -
-       element~category \== .EL.LINE_COMMENT Then text ||= element~source
+       element~category \== .EL.LINE_COMMENT, -
+       element~category \== .EL.END_OF_CLAUSE Then text ||= element~source
+    If element == instruction~lastElement Then Leave
     element = element~next
   End
   Say instruction~class~id": ["text~strip"]"
@@ -1138,6 +1177,9 @@ a template) has two methods to go from node to node:</para>
 <indexterm><primary>Rexx.Node class</primary></indexterm>
 <para>Both come from <classname>Rexx.Node</classname>, a mixin class
 that all the nodes inherit. It also defines
+<methodname>firstElement</methodname> and
+<methodname>lastElement</methodname> (see
+<xref linkend="secTreeElements"/>), and
 <methodname>childAttributes</methodname>, with no names; the clauses and
 the package redefine <methodname>parent</methodname>. So
 <literal>x~isA(.Rexx.Node)</literal> tells a node from what is not one:
@@ -1167,14 +1209,12 @@ elements.</para>
  <listitem><para>The labels and the null clauses that come before a clause
  are children of the same node, before it: they are its
  siblings.</para></listitem>
- <listitem><para>The body of a directive is its child, but it comes after
- it: a directive spans its own line (its <methodname>begin</methodname>
- and its <methodname>end</methodname> are the end-of-clause elements
- around it, as for any clause), and its body follows. It is the only node
- whose children are outside its span.</para></listitem>
+ <listitem><para>The body of a directive is its child, and comes after its
+ clause: the directive goes to the end of its body, as a block
+ instruction goes to its <literal>END</literal>.</para></listitem>
  <listitem><para>The implicit <literal>EXIT</literal> at the end of a body
- has no elements: it begins and ends at an inserted
- semicolon.</para></listitem>
+ has two elements, both inserted: an <literal>EXIT</literal> without
+ source, and a semicolon.</para></listitem>
  <listitem><para>In the Executor variant, the instructions of a source
  literal (<literal>{...}</literal>) and the clause that ends it (its
  <methodname>endClause</methodname>) are its children, and the literal is
