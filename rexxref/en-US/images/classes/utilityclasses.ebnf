@@ -277,17 +277,17 @@ monitor_unknown ::= 'unknown(' messagename ',' messageargs ')'
 
 /* MutableBuffer: see fundclasses.ebnf together with String */
 
-regexp_new ::= 'new(' pattern? ',' ( | '"MAXIMAL"' | '"MINIMAL"' ) ')'
+regexp_new ::= 'new(' pattern? ',' ( $'"MAXIMAL"' | '"MINIMAL"' ) ')'
 
 regexp_match ::= 'match(' string ')'
 
-regexp_parse ::= 'parse(' pattern ',' ( | '"CURRENT"' | '"MAXIMAL"' | '"MINIMAL"' ) ')'
+regexp_parse ::= 'parse(' pattern ',' ( $'"CURRENT"' | '"MAXIMAL"' | '"MINIMAL"' ) ')'
 
 regexp_pos ::= 'pos(' haystack ')'
 
 regexp_position ::= 'position'
 
-rexxqueue_new          ::= 'new(' name? ')'
+rexxqueue_new          ::= 'new(' ( $'"SESSION"' | name ) ')'
 rexxqueue_create       ::= 'create(' name? ')'
 rexxqueue_delete_class ::= 'delete(' name ')'
 rexxqueue_exists       ::= 'exists(' name ')'
@@ -437,8 +437,8 @@ file_makestring             ::= 'makeString'
 file_temporarypath          ::= 'temporaryPath'
 file_readlines              ::= 'readLines(' filename ')'
 file_readchars              ::= 'readChars(' filename ')'
-file_writelines             ::= 'writeLines(' filename ',' collection  ( ',' ( | '"Append"' | '"Replace"' ) ) ')'
-file_writechars             ::= 'writeChars(' filename ',' string      ( ',' ( | '"Append"' | '"Replace"' ) ) ')'
+file_writelines             ::= 'writeLines(' filename ',' collection  ( ',' ( $'"Append"' | '"Replace"' ) ) ')'
+file_writechars             ::= 'writeChars(' filename ',' string      ( ',' ( $'"Append"' | '"Replace"' ) ) ')'
 
 rexxinfo_architecture       ::= 'architecture'
 rexxinfo_casesensitivefiles ::= 'caseSensitiveFiles'

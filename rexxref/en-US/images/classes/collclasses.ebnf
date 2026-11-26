@@ -131,7 +131,7 @@ array_lastitem ::= 'lastItem'
 
 array_makearray ::= 'makeArray'
 
-array_makestring ::= 'makeString(' ( '"Line"'? (',' separator)? | '"Char"' ) ')'
+array_makestring ::= 'makeString(' ( $'"Line"' | '"Line"'? ',' separator | '"Char"' ) ')'
 
 array_next ::= 'next(' index (',' index )* ')'
 
@@ -157,7 +157,7 @@ array_stablesortwith ::= 'stableSortWith(' comparator ')'
 
 array_supplier ::= 'supplier'
 
-array_tostring ::= 'toString(' ( '"Line"'? (',' separator)? | '"Char"' ) ')'
+array_tostring ::= 'toString(' ( $'"Line"' | '"Line"'? ',' separator | '"Char"' ) ')'
 
 bag_new ::= 'new(' size? ')'
 
@@ -225,23 +225,23 @@ circularqueue_insert ::= 'insert(' item ( ',' index )? ')'
 
 circularqueue_intersection ::= 'intersection(' argument ')'
 
-circularqueue_makearray ::= 'makeArray(' ( order )? ')'
+circularqueue_makearray ::= 'makeArray(' ( $'"Fifo"' | order ) ')'
 
-circularqueue_push ::= 'push(' item ( ',' option )? ')'
+circularqueue_push ::= 'push(' item ( ',' ( $'"Normal"' | option ) )? ')'
 
-circularqueue_queue ::= 'queue(' item ( ',' 'Normal' | ',' 'Unique' )? ')'
+circularqueue_queue ::= 'queue(' item ( $( ',' '"Normal"' ) | ',' '"Unique"' ) ')'
 
-circularqueue_resize ::= 'resize(' newsize ( ',' order )? ')'
+circularqueue_resize ::= 'resize(' newsize ( ',' ( $'"Fifo"' | order ) )? ')'
 
 circularqueue_section ::= 'section(' start ( ',' items )? ')'
 
 circularqueue_size ::= 'size'
 
-circularqueue_string ::= 'string(' delimiter? ( ',' order )? ')'
+circularqueue_string ::= 'string(' ( $'","' | delimiter ) ( ',' ( $'"Fifo"' | order ) )? ')'
 /* New in 5.0 */
-circularqueue_makestring ::= 'makeString(' delimiter? ( ',' order )? ')'
+circularqueue_makestring ::= 'makeString(' ( $'","' | delimiter ) ( ',' ( $'"Fifo"' | order ) )? ')'
 
-circularqueue_supplier ::= 'supplier(' ( order )? ')'
+circularqueue_supplier ::= 'supplier(' ( $'"Fifo"' | order ) ')'
 
 circularqueue_union ::= 'union(' argument ')'
 

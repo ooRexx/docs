@@ -6,25 +6,25 @@ annotate ::= '::ANNOTATE' ( 'ATTRIBUTE' attribute |
                             'ROUTINE' routine ) ( name value )*
 
 attribute ::= '::ATTRIBUTE' name ( 'GET' | 'SET' )? ( 'CLASS' )?
-                            ( 'PUBLIC' | 'PACKAGE' | 'PRIVATE' )?
-                            ( 'GUARDED' | 'UNGUARDED' )?
-                            ( 'UNPROTECTED' | 'PROTECTED' )?
+                            ( $'PUBLIC' | 'PACKAGE' | 'PRIVATE' )
+                            ( $'GUARDED' | 'UNGUARDED' )
+                            ( $'UNPROTECTED' | 'PROTECTED' )
                             ( 'ABSTRACT' |
                               'DELEGATE' delegatename |
                               'EXTERNAL' spec )?
 
 class ::= '::CLASS' classname ( 'METACLASS' metaclass )?
-                    ( 'PRIVATE' | 'PUBLIC' )?
-                    ( 'MIXINCLASS' mclass | 'SUBCLASS' sclass )?
+                    ( $'PRIVATE' | 'PUBLIC' )
+                    ( $( 'SUBCLASS' 'Object' ) | 'MIXINCLASS' mclass | 'SUBCLASS' sclass )
                     ( 'ABSTRACT' )?
                     ( 'INHERIT' iclass+ )?
 
 constant ::= '::CONSTANT' name value?
 
 method ::= '::METHOD' methodname 'ATTRIBUTE'? 'CLASS'?
-                      ( 'PUBLIC' | 'PACKAGE' | 'PRIVATE' )?
-                      ( 'GUARDED' | 'UNGUARDED' )?
-                      ( 'UNPROTECTED' | 'PROTECTED' )?
+                      ( $'PUBLIC' | 'PACKAGE' | 'PRIVATE' )
+                      ( $'GUARDED' | 'UNGUARDED' )
+                      ( $'UNPROTECTED' | 'PROTECTED' )
                       ( 'ABSTRACT' |
                         'DELEGATE' delegatename |
                         'EXTERNAL' spec )?
@@ -46,5 +46,5 @@ resource ::= '::RESOURCE' name ( 'END' delimiter )? (";" ignored_data1)?
 resourcedata ::= resource_data*
 resourceend ::= ( '::END' | delimiter ) ignored_data2?
 
-routine ::= '::ROUTINE' routinename ( 'PRIVATE' | 'PUBLIC' )? ( 'EXTERNAL' spec )?
+routine ::= '::ROUTINE' routinename ( $'PRIVATE' | 'PUBLIC' ) ( 'EXTERNAL' spec )?
 

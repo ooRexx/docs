@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="775" height="331">
+<svg xmlns="http://www.w3.org/2000/svg" width="773" height="361">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,58 +28,86 @@
 
             </style>
          </defs>
-
-         <polygon points="9 17 1 13 1 21"/>
-         <polygon points="17 17 9 13 9 21"/>
-         <rect x="31" y="3" width="106" height="32" rx="10"/>
-         <rect x="29" y="1" width="106" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">::ATTRIBUTE</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#name" xlink:title="name">
-            <rect x="157" y="3" width="56" height="32"/>
-            <rect x="155" y="1" width="56" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="165" y="21">name</text></a><rect x="253" y="35" width="46" height="32" rx="10"/>
-         <rect x="251" y="33" width="46" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="261" y="53">GET</text>
-         <rect x="253" y="79" width="44" height="32" rx="10"/>
-         <rect x="251" y="77" width="44" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="261" y="97">SET</text>
-         <rect x="359" y="35" width="64" height="32" rx="10"/>
-         <rect x="357" y="33" width="64" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="367" y="53">CLASS</text>
-         <rect x="483" y="35" width="70" height="32" rx="10"/>
-         <rect x="481" y="33" width="70" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="491" y="53">PUBLIC</text>
-         <rect x="483" y="79" width="84" height="32" rx="10"/>
-         <rect x="481" y="77" width="84" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="491" y="97">PACKAGE</text>
-         <rect x="483" y="123" width="80" height="32" rx="10"/>
-         <rect x="481" y="121" width="80" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="491" y="141">PRIVATE</text>
-         <rect x="627" y="35" width="86" height="32" rx="10"/>
-         <rect x="625" y="33" width="86" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="635" y="53">GUARDED</text>
-         <rect x="627" y="79" width="106" height="32" rx="10"/>
-         <rect x="625" y="77" width="106" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="635" y="97">UNGUARDED</text>
-         <rect x="325" y="209" width="120" height="32" rx="10"/>
-         <rect x="323" y="207" width="120" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="333" y="227">UNPROTECTED</text>
-         <rect x="325" y="253" width="100" height="32" rx="10"/>
-         <rect x="323" y="251" width="100" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="333" y="271">PROTECTED</text>
-         <rect x="505" y="209" width="92" height="32" rx="10"/>
-         <rect x="503" y="207" width="92" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="513" y="227">ABSTRACT</text>
-         <rect x="505" y="253" width="90" height="32" rx="10"/>
-         <rect x="503" y="251" width="90" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="513" y="271">DELEGATE</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#delegatename" xlink:title="delegatename">
-            <rect x="615" y="253" width="112" height="32"/>
-            <rect x="613" y="251" width="112" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="623" y="271">delegatename</text></a><rect x="505" y="297" width="90" height="32" rx="10"/>
-         <rect x="503" y="295" width="90" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="513" y="315">EXTERNAL</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#spec" xlink:title="spec">
-            <rect x="615" y="297" width="48" height="32"/>
-            <rect x="613" y="295" width="48" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="623" y="315">spec</text></a><path class="line" d="m17 17 h2 m0 0 h10 m106 0 h10 m0 0 h10 m56 0 h10 m20 0 h10 m0 0 h56 m-86 0 h20 m66 0 h20 m-106 0 q10 0 10 10 m86 0 q0 -10 10 -10 m-96 10 v12 m86 0 v-12 m-86 12 q0 10 10 10 m66 0 q10 0 10 -10 m-76 10 h10 m46 0 h10 m-76 -10 v20 m86 0 v-20 m-86 20 v24 m86 0 v-24 m-86 24 q0 10 10 10 m66 0 q10 0 10 -10 m-76 10 h10 m44 0 h10 m0 0 h2 m40 -76 h10 m0 0 h74 m-104 0 h20 m84 0 h20 m-124 0 q10 0 10 10 m104 0 q0 -10 10 -10 m-114 10 v12 m104 0 v-12 m-104 12 q0 10 10 10 m84 0 q10 0 10 -10 m-94 10 h10 m64 0 h10 m40 -32 h10 m0 0 h94 m-124 0 h20 m104 0 h20 m-144 0 q10 0 10 10 m124 0 q0 -10 10 -10 m-134 10 v12 m124 0 v-12 m-124 12 q0 10 10 10 m104 0 q10 0 10 -10 m-114 10 h10 m70 0 h10 m0 0 h14 m-114 -10 v20 m124 0 v-20 m-124 20 v24 m124 0 v-24 m-124 24 q0 10 10 10 m104 0 q10 0 10 -10 m-114 10 h10 m84 0 h10 m-114 -10 v20 m124 0 v-20 m-124 20 v24 m124 0 v-24 m-124 24 q0 10 10 10 m104 0 q10 0 10 -10 m-114 10 h10 m80 0 h10 m0 0 h4 m40 -120 h10 m0 0 h116 m-146 0 h20 m126 0 h20 m-166 0 q10 0 10 10 m146 0 q0 -10 10 -10 m-156 10 v12 m146 0 v-12 m-146 12 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m86 0 h10 m0 0 h20 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m106 0 h10 m22 -76 l2 0 m2 0 l2 0 m2 0 l2 0 m-492 174 l2 0 m2 0 l2 0 m2 0 l2 0 m22 0 h10 m0 0 h130 m-160 0 h20 m140 0 h20 m-180 0 q10 0 10 10 m160 0 q0 -10 10 -10 m-170 10 v12 m160 0 v-12 m-160 12 q0 10 10 10 m140 0 q10 0 10 -10 m-150 10 h10 m120 0 h10 m-150 -10 v20 m160 0 v-20 m-160 20 v24 m160 0 v-24 m-160 24 q0 10 10 10 m140 0 q10 0 10 -10 m-150 10 h10 m100 0 h10 m0 0 h20 m40 -76 h10 m0 0 h232 m-262 0 h20 m242 0 h20 m-282 0 q10 0 10 10 m262 0 q0 -10 10 -10 m-272 10 v12 m262 0 v-12 m-262 12 q0 10 10 10 m242 0 q10 0 10 -10 m-252 10 h10 m92 0 h10 m0 0 h130 m-252 -10 v20 m262 0 v-20 m-262 20 v24 m262 0 v-24 m-262 24 q0 10 10 10 m242 0 q10 0 10 -10 m-252 10 h10 m90 0 h10 m0 0 h10 m112 0 h10 m-252 -10 v20 m262 0 v-20 m-262 20 v24 m262 0 v-24 m-262 24 q0 10 10 10 m242 0 q10 0 10 -10 m-252 10 h10 m90 0 h10 m0 0 h10 m48 0 h10 m0 0 h64 m23 -120 h-3"/>
-         <polygon points="765 191 773 187 773 195"/>
-         <polygon points="765 191 757 187 757 195"/>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="106" height="32" rx="10"/>
+         <rect x="29" y="33" width="106" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">::ATTRIBUTE</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#name" xlink:title="name">
+            <rect x="157" y="35" width="56" height="32"/>
+            <rect x="155" y="33" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="165" y="53">name</text></a>
+         <rect x="253" y="67" width="46" height="32" rx="10"/>
+         <rect x="251" y="65" width="46" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="261" y="85">GET</text>
+         <rect x="253" y="111" width="46" height="32" rx="10"/>
+         <rect x="251" y="109" width="46" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="261" y="129">SET</text>
+         <rect x="359" y="67" width="64" height="32" rx="10"/>
+         <rect x="357" y="65" width="64" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="367" y="85">CLASS</text>
+         <rect x="483" y="67" width="84" height="32" rx="10"/>
+         <rect x="481" y="65" width="84" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="491" y="85">PACKAGE</text>
+         <rect x="483" y="111" width="80" height="32" rx="10"/>
+         <rect x="481" y="109" width="80" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="491" y="129">PRIVATE</text>
+         <rect x="483" y="3" width="70" height="32" rx="10"/>
+         <rect x="481" y="1" width="70" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="491" y="21">PUBLIC</text>
+         <rect x="627" y="67" width="106" height="32" rx="10"/>
+         <rect x="625" y="65" width="106" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="635" y="85">UNGUARDED</text>
+         <rect x="627" y="3" width="86" height="32" rx="10"/>
+         <rect x="625" y="1" width="86" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="635" y="21">GUARDED</text>
+         <rect x="51" y="239" width="100" height="32" rx="10"/>
+         <rect x="49" y="237" width="100" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="257">PROTECTED</text>
+         <rect x="51" y="175" width="120" height="32" rx="10"/>
+         <rect x="49" y="173" width="120" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="193">UNPROTECTED</text>
+         <rect x="231" y="239" width="92" height="32" rx="10"/>
+         <rect x="229" y="237" width="92" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="239" y="257">ABSTRACT</text>
+         <rect x="231" y="283" width="90" height="32" rx="10"/>
+         <rect x="229" y="281" width="90" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="239" y="301">DELEGATE</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#delegatename" xlink:title="delegatename">
+            <rect x="341" y="283" width="110" height="32"/>
+            <rect x="339" y="281" width="110" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="349" y="301">delegatename</text></a>
+         <rect x="231" y="327" width="90" height="32" rx="10"/>
+         <rect x="229" y="325" width="90" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="239" y="345">EXTERNAL</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#spec" xlink:title="spec">
+            <rect x="341" y="327" width="48" height="32"/>
+            <rect x="339" y="325" width="48" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="349" y="345">spec</text></a>
+         <polygon points="489 221 497 217 497 225"/>
+         <polygon points="489 221 481 217 481 225"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M135 49 h10 M145 49 h10 M211 49 h10 M221 49 h20
+            M241 49 h86 M221 49 q10 0 10 10 v12 q0 10 10 10 M241 81 h10 M297 81 h10
+            M307 81 q10 0 10 -10 v-12 q0 -10 10 -10 M221 49 q10 0 10 10 v56 q0 10 10 10 M241 125 h10
+            M297 125 h10 M307 125 q10 0 10 -10 v-56 q0 -10 10 -10 M327 49 h20 M347 49 h104
+            M327 49 q10 0 10 10 v12 q0 10 10 10 M347 81 h10 M421 81 h10
+            M431 81 q10 0 10 -10 v-12 q0 -10 10 -10 M451 49 h20 M471 49 h124
+            M451 49 q10 0 10 10 v12 q0 10 10 10 M471 81 h10 M565 81 h10
+            M575 81 q10 0 10 -10 v-12 q0 -10 10 -10 M451 49 q10 0 10 10 v56 q0 10 10 10 M471 125 h10
+            M561 125 h10 M571 125 h4 M575 125 q10 0 10 -10 v-56 q0 -10 10 -10
+            M451 49 q10 0 10 -10 v-12 q0 -10 10 -10 M471 17 h10 M551 17 h10 M561 17 h14
+            M575 17 q10 0 10 10 v12 q0 10 10 10 M595 49 h20 M615 49 h146
+            M595 49 q10 0 10 10 v12 q0 10 10 10 M615 81 h10 M731 81 h10
+            M741 81 q10 0 10 -10 v-12 q0 -10 10 -10 M595 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M615 17 h10 M711 17 h10 M721 17 h20 M741 17 q10 0 10 10 v12 q0 10 10 10
+            M761 49 h2 m2 0 h2 m2 0 h2 M7 221 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 221 h20 M39 221 h160
+            M19 221 q10 0 10 10 v12 q0 10 10 10 M39 253 h10 M149 253 h10 M159 253 h20
+            M179 253 q10 0 10 -10 v-12 q0 -10 10 -10 M19 221 q10 0 10 -10 v-12 q0 -10 10 -10
+            M39 189 h10 M169 189 h10 M179 189 q10 0 10 10 v12 q0 10 10 10 M199 221 h20 M219 221 h260
+            M199 221 q10 0 10 10 v12 q0 10 10 10 M219 253 h10 M321 253 h10 M331 253 h128
+            M459 253 q10 0 10 -10 v-12 q0 -10 10 -10 M199 221 q10 0 10 10 v56 q0 10 10 10
+            M219 297 h10 M319 297 h10 M329 297 h10 M449 297 h10
+            M459 297 q10 0 10 -10 v-56 q0 -10 10 -10 M199 221 q10 0 10 10 v100 q0 10 10 10
+            M219 341 h10 M319 341 h10 M329 341 h10 M387 341 h10 M397 341 h62
+            M459 341 q10 0 10 -10 v-100 q0 -10 10 -10 M479 221 h3"/>
 </svg>

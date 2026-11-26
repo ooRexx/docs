@@ -120,8 +120,8 @@ sysstemdelete ::= 'SysStemDelete(' stem ',' startitem ( ',' itemcount )? ')'
 
 syssteminsert ::= 'SysStemInsert(' stem ',' position ',' value ')'
 
-sysstemsort ::= 'SysStemSort(' stem ',' ( '"A"' | '"D"' ) ',' ( '"C"' | '"I"' ) ','
-                                        ( '"1"' | start ) ',' end ',' ( '"1"' | firstcol ) ',' lastcol ')'
+sysstemsort ::= 'SysStemSort(' stem ',' ( $'"A"' | '"D"' ) ',' ( $'"C"' | '"I"' ) ','
+                                        ( $'"1"' | start ) ',' end ',' ( $'"1"' | firstcol ) ',' lastcol ')'
 
 sysswitchsession ::= 'SysSwitchSession(' name ')'
 

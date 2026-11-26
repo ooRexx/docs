@@ -3,7 +3,7 @@ address ::= 'ADDRESS' (  |
                            'VALUE'? env_expression ) ( WITH - fragment )? )
 address_with ::=      'WITH' ( 'INPUT' ( 'NORMAL' | 'STEM' stem | 'STREAM' stream | 'USING' expr ) |
                              ( 'OUTPUT' | 'ERROR' ) ( 'NORMAL' |
-                                                    ( | 'REPLACE' | 'APPEND' ) ( 'STEM' stem | 'STREAM' stream | 'USING' expr ) ) )+
+                                                    ( $'REPLACE' | 'APPEND' ) ( 'STEM' stem | 'STREAM' stream | 'USING' expr ) ) )+
 
 arg ::= 'ARG' ( template_list )?
 
@@ -52,7 +52,7 @@ leave ::= 'LEAVE' ( name )?
 nop ::= 'NOP'
 
 numeric ::= 'NUMERIC' ( 'DIGITS' expression1? |
-                      'FORM' ( 'SCIENTIFIC' | 'ENGINEERING' | 'VALUE'? expression2 )? |
+                      'FORM' ( $'SCIENTIFIC' | 'ENGINEERING' | 'VALUE'? expression2 ) |
                       'FUZZ' expression3? )
 
 options ::= 'OPTIONS' expression
@@ -79,7 +79,7 @@ raise ::= 'RAISE' ( 'ERROR' errorcode | 'FAILURE' failurecode |
 
 raise_options ::= ( 'ADDITIONAL' expra | 'ARRAY' '(' (expri ( ',' expri )* )? ')' )?
                   ( 'DESCRIPTION' exprd )?
-                  ( 'EXIT' expre? | 'RETURN' exprr? )?
+                  ( $'EXIT' | 'EXIT' expre | 'RETURN' exprr? )
 
 reply ::= 'REPLY' expression?
 
