@@ -113,7 +113,8 @@ delimited by two <literal>EL.END_OF_CLAUSE</literal><!--iy--><indexterm><primary
 the source has no semicolon, and the chain always ends with an implicit
 <literal>EXIT</literal> and the end of the source. Line ends are not
 elements: an element that spans several lines (a comment, or a string in
-CMS Rexx) has an array of lines as its source, and its
+CMS Rexx) has its lines joined with a line feed in its source, and its
+<methodname>sourceLines</methodname> as an array; its
 <methodname>isMultiLine</methodname> method returns
 <literal>.true</literal>.</para>
 
@@ -127,9 +128,7 @@ Do Until element == .Nil
   If \element~isInserted Then Do
     Parse Value element~from With from .
     text~append( Copies("0A"x, from - line) )
-    piece = element~source             -- An array, if multi-line
-    If piece~isA(.Array) Then piece = piece~makeString("L", "0A"x)
-    text~append( piece )
+    text~append( element~source )      -- Line feeds, if multi-line
     Parse Value element~to With line .
   End
   element = element~next
@@ -298,7 +297,8 @@ method).</para>
 <section id="clsElement"><title>The Element Class</title>
 <indexterm><primary>Element class</primary></indexterm>
 
-<para>The methods of an element that a program can use:</para>
+<para>The methods of an element that a program can use. They only read:
+the parser builds the elements, and a program cannot change them.</para>
 
 <variablelist>
  <varlistentry><term><methodname>next</methodname>, <methodname>prev</methodname></term>
@@ -318,8 +318,15 @@ method).</para>
   last one.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>source</methodname></term>
-  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>source method</secondary></indexterm><indexterm><primary>source method</primary><secondary>of Element class</secondary></indexterm>The text of the element, as in the program; an array of
-  lines for an element that spans several lines.</para></listitem>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>source method</secondary></indexterm><indexterm><primary>source method</primary><secondary>of Element class</secondary></indexterm>The text of the element, as in the program, always a
+  string: the lines of an element that spans several lines (a comment, a
+  resource, a string in the CMS variant) are joined with a line feed
+  (<literal>"0a"x</literal>).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>sourceLines</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>sourceLines method</secondary></indexterm><indexterm><primary>sourceLines method</primary><secondary>of Element class</secondary></indexterm>The text of the element, as an array with the part of
+  each line it spans (one item for an element on one
+  line).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>value</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>value method</secondary></indexterm><indexterm><primary>value method</primary><secondary>of Element class</secondary></indexterm>What the element means: a symbol in uppercase, a string
@@ -350,8 +357,9 @@ method).</para>
   assigns.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>isMultiLine</methodname></term>
-  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isMultiLine method</secondary></indexterm><indexterm><primary>isMultiLine method</primary><secondary>of Element class</secondary></indexterm>For a block comment, a string or a symbol: whether it
-  spans several lines.</para></listitem>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isMultiLine method</secondary></indexterm><indexterm><primary>isMultiLine method</primary><secondary>of Element class</secondary></indexterm>Whether the element spans several lines (whether
+  <methodname>sourceLines</methodname> has more than one
+  item).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>parts</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>parts method</secondary></indexterm><indexterm><primary>parts method</primary><secondary>of Element class</secondary></indexterm>For a compound variable: its parts, an array of
@@ -361,6 +369,10 @@ method).</para>
  <varlistentry><term><methodname>closing</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>closing method</secondary></indexterm><indexterm><primary>closing method</primary><secondary>of Element class</secondary></indexterm>For an opening parenthesis, bracket or brace: the element
   that closes it.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><methodname>isAString</methodname></term>
+  <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>isAString method</secondary></indexterm><indexterm><primary>isAString method</primary><secondary>of Element class</secondary></indexterm>For a string or a symbol: <literal>1</literal> when it is
+  a string, and <literal>0</literal> when it is a symbol.</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>continuation</methodname></term>
   <listitem><para><!--ix--><indexterm><primary>Element class</primary><secondary>continuation method</secondary></indexterm><indexterm><primary>continuation method</primary><secondary>of Element class</secondary></indexterm>For a blank operator: <literal>1</literal> when it is a

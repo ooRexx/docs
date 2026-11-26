@@ -153,7 +153,7 @@ the <classname>Package</classname> class:</para>
  </varlistentry>
  <varlistentry><term><methodname>endOfSource</methodname></term>
   <listitem><para>The clause that ends the program, after the last
-  directive (an <classname>End.Of.Source</classname>
+  directive (an <classname>End.Of.Source.Clause</classname>
   object).</para></listitem>
  </varlistentry>
  <varlistentry><term><methodname>classes</methodname>, <methodname>publicClasses</methodname></term>
@@ -198,7 +198,7 @@ the <classname>Package</classname> class:</para>
 <methodname>prolog</methodname> are routine objects; the items of
 <methodname>classes</methodname> are class objects. Each one of them has a
 <methodname>name</methodname> (the element of its name, in its directive;
-for the prolog, a null string), a <methodname>directive</methodname> (the directive
+for the prolog, <literal>.nil</literal>), a <methodname>directive</methodname> (the directive
 that defines it; <literal>.nil</literal> for the prolog) and, for a routine,
 a <methodname>body</methodname>, its code body. A class object has two
 string tables of method objects, <methodname>instanceMethods</methodname>
@@ -415,32 +415,30 @@ directives:</para>
  </varlistentry>
  <varlistentry><term><classname>If.Clause</classname>, <classname>When.Clause</classname></term>
   <listitem><para><methodname>expressions</methodname> is the list of
-  expressions after <literal>IF</literal> or <literal>WHEN</literal> (an
-  <classname>Expression.List</classname>).</para></listitem>
+  expressions after <literal>IF</literal> or <literal>WHEN</literal> (a
+  <classname>Logical.Expression.List</classname>: see <xref
+  linkend="secTreeExpressionLists"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Then.Clause</classname>, <classname>Else.Clause</classname>, <classname>Otherwise.Clause</classname></term>
   <listitem><para>The keyword alone.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Select.Clause</classname></term>
-  <listitem><para><methodname>name</methodname> is the element of the
+  <listitem><para><methodname>label</methodname> is the element of the
   <literal>LABEL</literal> name, or <literal>.nil</literal>;
   <methodname>case</methodname>, the expression of <literal>SELECT
   CASE</literal>, or <literal>.nil</literal>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>End.Clause</classname></term>
-  <listitem><para><methodname>name</methodname> is the name after
-  <literal>END</literal>, or a null string.</para></listitem>
+  <listitem><para><methodname>name</methodname> is the element of the
+  name after <literal>END</literal>, or <literal>.nil</literal>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Catch.Clause</classname></term>
   <listitem><para><methodname>variable</methodname> is the
   <classname>Symbol.Term</classname> of <literal>CATCH variable
   =</literal>, or <literal>.nil</literal>;
   <methodname>conditions</methodname>, an array with the conditions that
-  it catches, each one with a <methodname>condition</methodname> (the
-  element of the condition keyword) and a
-  <methodname>userCondition</methodname> (the element of the name of a
-  <literal>USER</literal> condition, or
-  <literal>.nil</literal>).</para></listitem>
+  it catches, each one a <classname>Condition.Reference</classname> (see
+  <xref linkend="secTreeConditions"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Finally.Clause</classname></term>
   <listitem><para>The keyword alone.</para></listitem>
@@ -463,9 +461,8 @@ clauses are.</para>
 <variablelist>
  <varlistentry><term><classname>Do.Instruction</classname>, <classname>Loop.Instruction</classname></term>
   <listitem><para><methodname>doClause</methodname> is the
-  <literal>DO</literal> or <literal>LOOP</literal> clause (for
-  <literal>LOOP</literal>, also <methodname>loopClause</methodname>);
-  <methodname>instructions</methodname>, an array with the instructions of
+  <literal>DO</literal> clause, and <methodname>loopClause</methodname> the
+  <literal>LOOP</literal> clause; <methodname>instructions</methodname>, an array with the instructions of
   the block, up to the first <literal>CATCH</literal> or
   <literal>FINALLY</literal>; <methodname>endClause</methodname>, the
   <literal>END</literal> clause.</para></listitem>
@@ -481,12 +478,14 @@ clauses are.</para>
  </varlistentry>
  <varlistentry><term><classname>Select.Instruction</classname></term>
   <listitem><para><methodname>selectClause</methodname>;
-  <methodname>whenThenInstructions</methodname>, an array with an item for
-  each <literal>WHEN</literal>, an array of three items: the
-  <literal>WHEN</literal> clause, the <literal>THEN</literal> clause and
-  the instruction; <methodname>otherwiseClause</methodname>, or
-  <literal>.nil</literal>; <methodname>otherwiseSequence</methodname>, an
-  array with the instructions after <literal>OTHERWISE</literal>; and
+  <methodname>whenSections</methodname>, an array with a
+  <classname>When.Section</classname> for each <literal>WHEN</literal>,
+  with its <methodname>whenClause</methodname>,
+  <methodname>thenClause</methodname> and
+  <methodname>thenInstruction</methodname>;
+  <methodname>otherwiseClause</methodname>, or <literal>.nil</literal>;
+  <methodname>otherwiseInstructions</methodname>, an array with the
+  instructions after <literal>OTHERWISE</literal>; and
   <methodname>endClause</methodname>.</para></listitem>
  </varlistentry>
 </variablelist>
@@ -494,12 +493,20 @@ clauses are.</para>
 <para>The block instructions that can have <literal>CATCH</literal> and
 <literal>FINALLY</literal> clauses (<literal>DO</literal>,
 <literal>LOOP</literal> and <literal>SELECT</literal>) have also
-<methodname>catchSections</methodname>, an array with an item for each
-<literal>CATCH</literal> and for the <literal>FINALLY</literal>, an array of
-two items: the clause and an array with its instructions; and
-<methodname>finallyClause</methodname>, the
-<classname>Finally.Clause</classname>, or
-<literal>.nil</literal>.</para>
+<methodname>catchSections</methodname>, an array with a
+<classname>Catch.Section</classname> for each <literal>CATCH</literal>,
+with its <methodname>catchClause</methodname> and its
+<methodname>instructions</methodname> (an array); and
+<methodname>finallySection</methodname>, a
+<classname>Finally.Section</classname>, with its
+<methodname>finallyClause</methodname> and its
+<methodname>instructions</methodname>, or <literal>.nil</literal>. The
+sections, like the other small arrays with named methods of this chapter
+(<classname>Use.Argument</classname>, <classname>Annotation</classname>,
+<classname>Class.Reference</classname>,
+<classname>Condition.Reference</classname>,
+<classname>Address.Redirection</classname>), are not nodes: their items
+are.</para>
 
 <example id="ex.chTree-nested"><title>The instructions of a body, at any depth</title>
 <programlisting language="rexx">parser = .Rexx.Parser~new("nested.rex", .resources~nested)
@@ -554,7 +561,7 @@ not ignorable. Output:</para>
 <para>The class of a <literal>DO</literal> clause says what kind of
 repetition it has: <classname>Simple.Do.Clause</classname> (no
 repetition), <classname>Simple.Repetitive.Do.Clause</classname>
-(<literal>DO</literal> <replaceable>exprr</replaceable>),
+(<literal>DO</literal> <replaceable>expression</replaceable>),
 <classname>Do.Forever.Clause</classname>,
 <classname>Do.Controlled.Clause</classname> (<literal>DO i =
 ...</literal>), <classname>Do.Over.Clause</classname>,
@@ -574,11 +581,11 @@ clause that it names, or <literal>.nil</literal> when the clause does not
 have it:</para>
 
 <variablelist>
- <varlistentry><term><methodname>name</methodname></term>
+ <varlistentry><term><methodname>label</methodname></term>
   <listitem><para>The element of the <literal>LABEL</literal>
   name.</para></listitem>
  </varlistentry>
- <varlistentry><term><methodname>ctr</methodname></term>
+ <varlistentry><term><methodname>counter</methodname></term>
   <listitem><para>The element of the <literal>COUNTER</literal>
   variable.</para></listitem>
  </varlistentry>
@@ -586,14 +593,14 @@ have it:</para>
   <listitem><para>The element of the control variable, of a controlled
   repetition or of <literal>DO ... OVER</literal>.</para></listitem>
  </varlistentry>
- <varlistentry><term><methodname>expri</methodname>, <methodname>exprt</methodname>, <methodname>exprb</methodname>, <methodname>exprf</methodname></term>
+ <varlistentry><term><methodname>initialExpression</methodname>, <methodname>toExpression</methodname>, <methodname>byExpression</methodname>, <methodname>forExpression</methodname></term>
   <listitem><para>The initial value, and the expressions of
   <literal>TO</literal>, <literal>BY</literal> and
   <literal>FOR</literal>. <methodname>order</methodname> is a string with
   the words <literal>TO</literal>, <literal>BY</literal> and
   <literal>FOR</literal> in the order in which they appear.</para></listitem>
  </varlistentry>
- <varlistentry><term><methodname>exprr</methodname></term>
+ <varlistentry><term><methodname>repeatExpression</methodname></term>
   <listitem><para>The expression of a simple repetitive
   loop.</para></listitem>
  </varlistentry>
@@ -610,17 +617,19 @@ have it:</para>
   <literal>ITEM</literal> variables of <literal>DO WITH</literal>, and the
   expression after its <literal>OVER</literal>.</para></listitem>
  </varlistentry>
- <varlistentry><term><methodname>exprw</methodname>, <methodname>expru</methodname></term>
+ <varlistentry><term><methodname>whileExpressions</methodname>, <methodname>untilExpressions</methodname></term>
   <listitem><para>The list of expressions of <literal>WHILE</literal> and of
-  <literal>UNTIL</literal> (an
-  <classname>Expression.List</classname>).</para></listitem>
+  <literal>UNTIL</literal> (a
+  <classname>Logical.Expression.List</classname>).</para></listitem>
  </varlistentry>
 </variablelist>
 
 <para>The <literal>ITERATE</literal> and <literal>LEAVE</literal>
-instructions have an <methodname>iteration</methodname> method that
+instructions have a <methodname>loopClause</methodname> method that
 returns the <literal>DO</literal>, <literal>LOOP</literal> or
-<literal>SELECT</literal> clause that they refer to.</para>
+<literal>SELECT</literal> clause that they refer to (or
+<literal>.nil</literal>), and a <methodname>name</methodname> method, the
+element of the name after the keyword, or <literal>.nil</literal>.</para>
 
 </section>
 
@@ -643,30 +652,33 @@ These are the classes and their methods:</para>
  <varlistentry><term><classname>Address.Instruction</classname></term>
   <listitem><para><methodname>environment</methodname> (an element, or
   <literal>.nil</literal>), <methodname>expression</methodname> (the
-  command), <methodname>env_expression</methodname> (the expression of
-  <literal>ADDRESS VALUE</literal>), <methodname>with</methodname>
-  (<literal>1</literal> when there is a <literal>WITH</literal>
-  part); for each stream (<literal>INPUT</literal>,
-  <literal>OUTPUT</literal> or <literal>ERROR</literal>, the argument),
-  <methodname>redirectionType</methodname> (<literal>NORMAL</literal>,
-  <literal>STEM</literal>, <literal>STREAM</literal>,
-  <literal>USING</literal>, or a null string when the stream is not
-  there), <methodname>redirectionTarget</methodname> (the stem, the
-  string or symbol, or the subexpression; <literal>.nil</literal> for
-  <literal>NORMAL</literal>) and <methodname>redirectionOption</methodname>
-  (<literal>APPEND</literal>, <literal>REPLACE</literal> or a null
-  string); and <methodname>redirectionTargets</methodname>, an array with
-  the targets there are.</para></listitem>
+  command), <methodname>environmentExpression</methodname> (the
+  expression of <literal>ADDRESS VALUE</literal>),
+  <methodname>with</methodname> (<literal>1</literal> when there is a
+  <literal>WITH</literal> part); and <methodname>input</methodname>,
+  <methodname>output</methodname> and <methodname>error</methodname>, the
+  redirection of each stream, or <literal>.nil</literal> when the stream
+  is not there. A redirection is an
+  <classname>Address.Redirection</classname>, with its
+  <methodname>type</methodname> (<literal>NORMAL</literal>,
+  <literal>STEM</literal>, <literal>STREAM</literal> or
+  <literal>USING</literal>), its <methodname>target</methodname> (the
+  stem, the string or symbol, or the subexpression;
+  <literal>.nil</literal> for <literal>NORMAL</literal>) and its
+  <methodname>option</methodname> (<literal>APPEND</literal>,
+  <literal>REPLACE</literal> or a null string).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Arg.Instruction</classname>, <classname>Pull.Instruction</classname></term>
   <listitem><para><methodname>templates</methodname>: the parsing templates
   (see <classname>Parse.Instruction</classname>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Assignment.Instruction</classname></term>
-  <listitem><para><methodname>symbol</methodname> (the term assigned to),
+  <listitem><para><methodname>target</methodname> (the term assigned to),
   <methodname>operator</methodname> (the element of <literal>=</literal>
   or of an extended assignment operator, as <literal>+=</literal>),
-  <methodname>expression</methodname>.</para></listitem>
+  <methodname>expression</methodname> (<literal>.nil</literal> for an
+  empty assignment, as <literal>a =</literal>, when the parser allows it:
+  see <xref linkend="secParserOptions"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Call.Instruction</classname></term>
   <listitem><para><methodname>name</methodname> (the element of the
@@ -679,10 +691,9 @@ These are the classes and their methods:</para>
   <methodname>arguments</methodname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Call.On.Instruction</classname>, <classname>Call.Off.Instruction</classname>, <classname>Signal.On.Instruction</classname>, <classname>Signal.Off.Instruction</classname></term>
-  <listitem><para><methodname>condition</methodname> (the element of the
-  condition keyword), <methodname>userCondition</methodname> (the element
-  of the name of a <literal>USER</literal> condition, or
-  <literal>.nil</literal>); <literal>CALL ON</literal> has also
+  <listitem><para><methodname>condition</methodname>, a
+  <classname>Condition.Reference</classname> (see <xref
+  linkend="secTreeConditions"/>); <literal>CALL ON</literal> has also
   <methodname>trapName</methodname>, and <literal>SIGNAL ON</literal>,
   <methodname>label</methodname>: the element after
   <literal>NAME</literal>, or <literal>.nil</literal>.</para></listitem>
@@ -718,8 +729,9 @@ These are the classes and their methods:</para>
  <varlistentry><term><classname>Guard.Instruction</classname></term>
   <listitem><para><methodname>on</methodname> (<literal>1</literal> for
   <literal>GUARD ON</literal>, <literal>0</literal> for <literal>GUARD
-  OFF</literal>), <methodname>expression</methodname> (the list of
-  expressions after <literal>WHEN</literal>, or
+  OFF</literal>), <methodname>whenExpressions</methodname> (the list of
+  expressions after <literal>WHEN</literal>, a
+  <classname>Logical.Expression.List</classname>, or
   <literal>.nil</literal>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Interpret.Instruction</classname>, <classname>Options.Instruction</classname>, <classname>Signal.Value.Instruction</classname></term>
@@ -727,7 +739,7 @@ These are the classes and their methods:</para>
  </varlistentry>
  <varlistentry><term><classname>Iterate.Instruction</classname>, <classname>Leave.Instruction</classname></term>
   <listitem><para><methodname>name</methodname> (an element, or
-  <literal>.nil</literal>), <methodname>iteration</methodname> (see
+  <literal>.nil</literal>), <methodname>loopClause</methodname> (see
   <xref linkend="secTreeIterative"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Message.Instruction</classname></term>
@@ -736,9 +748,9 @@ These are the classes and their methods:</para>
  </varlistentry>
  <varlistentry><term><classname>Message.Assignment.Instruction</classname></term>
   <listitem><para>An assignment to a message term, as <literal>o~a =
-  3</literal>: <methodname>lhs</methodname>,
+  3</literal>: <methodname>target</methodname>,
   <methodname>operator</methodname>,
-  <methodname>rhs</methodname>.</para></listitem>
+  <methodname>expression</methodname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Nop.Instruction</classname>, <classname>Implicit.Exit.Instruction</classname></term>
   <listitem><para>No parts.</para></listitem>
@@ -766,10 +778,10 @@ These are the classes and their methods:</para>
   sign) and an <methodname>elementOrSubExpression</methodname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Raise.Instruction</classname>, <classname>Throw.Instruction</classname></term>
-  <listitem><para><methodname>condition</methodname>,
-  <methodname>userCondition</methodname> and
-  <methodname>code</methodname> (elements, or
-  <literal>.nil</literal>); <methodname>propagate</methodname>
+  <listitem><para><methodname>condition</methodname>, a
+  <classname>Condition.Reference</classname> (see <xref
+  linkend="secTreeConditions"/>), or <literal>.nil</literal> for
+  <literal>RAISE PROPAGATE</literal>; <methodname>propagate</methodname>
   (<literal>1</literal> or <literal>0</literal>); and the values of
   <methodname>additional</methodname>, <methodname>array</methodname>,
   <methodname>description</methodname>, <methodname>exit</methodname> and
@@ -793,11 +805,15 @@ These are the classes and their methods:</para>
   <listitem><para><methodname>strict</methodname>,
   <methodname>auto</methodname>, <methodname>named</methodname>
   (<literal>1</literal> or <literal>0</literal>);
-  <methodname>arguments</methodname>, an array with an item for each
-  argument, an array of the term and its default value
-  (<literal>.nil</literal> when there is none);
-  <methodname>count</methodname>, the number of arguments, not counting
-  <literal>...</literal>.</para></listitem>
+  <methodname>arguments</methodname>, an array with a
+  <classname>Use.Argument</classname> for each argument, with its
+  <methodname>target</methodname> (the term) and its
+  <methodname>defaultValue</methodname> (<literal>.nil</literal> when
+  there is none), and a hole for an omitted one, as in <literal>USE ARG a,
+  , b</literal>; <methodname>count</methodname>, the number of arguments,
+  not counting <literal>...</literal>; and
+  <methodname>ellipsis</methodname>, the element of
+  <literal>...</literal>, or <literal>.nil</literal>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Use.Local.Instruction</classname></term>
   <listitem><para><methodname>local</methodname>: an array with the
@@ -817,7 +833,13 @@ These are the classes and their methods:</para>
 <classname>Routine.Directive</classname>. Every directive has a
 <methodname>body</methodname>, its code body (see
 <xref linkend="secTreeBodies"/>), which is empty when the directive cannot
-have code, and a <methodname>directiveClause</methodname>, its clause.</para>
+have code; a <methodname>directiveClause</methodname>, its clause; and a
+<methodname>definition</methodname>, the object of the package that it
+defines (see <xref linkend="secTreePackage"/>: the class of a
+<literal>::CLASS</literal>, the method of a <literal>::METHOD</literal>,
+<literal>::ATTRIBUTE</literal> or <literal>::CONSTANT</literal>, the
+routine of a <literal>::ROUTINE</literal>), or
+<literal>.nil</literal>.</para>
 
 <indexterm><primary>Directive.Clause class</primary></indexterm>
 <para>A directive is like a block instruction: it goes from its clause to
@@ -836,26 +858,56 @@ directives:</para>
 
 <variablelist>
  <varlistentry><term><classname>Annotate.Directive</classname></term>
-  <listitem><para>No other parts.</para></listitem>
+  <listitem><para><methodname>kind</methodname> (<literal>CLASS</literal>,
+  <literal>METHOD</literal>, <literal>ROUTINE</literal>,
+  <literal>ATTRIBUTE</literal>, <literal>CONSTANT</literal> or
+  <literal>PACKAGE</literal>), <methodname>name</methodname> (the element
+  of the name of what it annotates, or <literal>.nil</literal> for
+  <literal>PACKAGE</literal>), and <methodname>annotations</methodname>,
+  an array with an <classname>Annotation</classname> for each pair, with
+  its <methodname>name</methodname> and its
+  <methodname>value</methodname> (elements) and its
+  <methodname>sign</methodname> (the element of the sign of a signed
+  number, or <literal>.nil</literal>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Attribute.Directive</classname></term>
-  <listitem><para><methodname>name</methodname> (an element),
-  <methodname>attribute</methodname> (the method object; see
-  <xref linkend="secTreePackage"/>).</para></listitem>
+  <listitem><para><methodname>name</methodname> (an element);
+  <methodname>hasGetter</methodname> and
+  <methodname>hasSetter</methodname> (<literal>1</literal> or
+  <literal>0</literal>: <literal>GET</literal>, <literal>SET</literal>,
+  or both); <methodname>isAbstract</methodname>,
+  <methodname>isClassMethod</methodname>,
+  <methodname>isGuarded</methodname>,
+  <methodname>isPackage</methodname>,
+  <methodname>isPrivate</methodname>,
+  <methodname>isProtected</methodname> (<literal>1</literal> or
+  <literal>0</literal>); <methodname>delegateName</methodname> and
+  <methodname>external</methodname>, or <literal>.nil</literal>, as in
+  <classname>Method.Directive</classname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Class.Directive</classname></term>
-  <listitem><para><methodname>name</methodname>,
-  <methodname>theClass</methodname> (the class object).</para></listitem>
+  <listitem><para><methodname>name</methodname> (an element);
+  <methodname>isPrivate</methodname> (<literal>1</literal> unless
+  <literal>PUBLIC</literal>), <methodname>isAbstract</methodname> and
+  <methodname>isMixinClass</methodname> (<literal>1</literal> or
+  <literal>0</literal>); <methodname>metaclass</methodname> and
+  <methodname>superclass</methodname> (the class after
+  <literal>SUBCLASS</literal> or <literal>MIXINCLASS</literal>), or
+  <literal>.nil</literal>; and <methodname>inherits</methodname>, an
+  array with the classes after <literal>INHERIT</literal>. Each class is
+  a <classname>Class.Reference</classname>, with its
+  <methodname>namespace</methodname> (an element, or
+  <literal>.nil</literal>) and its <methodname>name</methodname> (an
+  element).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Constant.Directive</classname></term>
   <listitem><para><methodname>name</methodname>,
-  <methodname>value</methodname> (elements),
-  <methodname>constant</methodname> (the method object).</para></listitem>
+  <methodname>value</methodname> (an element, an array with the elements
+  of the sign and of the number, an expression in parentheses, or
+  <literal>.nil</literal> when there is no value).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Method.Directive</classname></term>
   <listitem><para><methodname>name</methodname>;
-  <methodname>method</methodname> (the method object; its
-  <methodname>body</methodname> is the body of the directive);
   <methodname>isAbstract</methodname>,
   <methodname>isAttribute</methodname>,
   <methodname>isClassMethod</methodname>,
@@ -863,11 +915,7 @@ directives:</para>
   <methodname>isPackage</methodname>,
   <methodname>isPrivate</methodname>,
   <methodname>isProtected</methodname> (<literal>1</literal> or
-  <literal>0</literal>); <methodname>isConstant</methodname>, always
-  <literal>0</literal> (a constant method comes from a
-  <literal>::CONSTANT</literal> directive; see
-  <classname>Constant.Directive</classname>);
-  <methodname>delegateName</methodname> and
+  <literal>0</literal>); <methodname>delegateName</methodname> and
   <methodname>external</methodname>, or
   <literal>.nil</literal>.</para></listitem>
  </varlistentry>
@@ -877,7 +925,7 @@ directives:</para>
  </varlistentry>
  <varlistentry><term><classname>Requires.Directive</classname></term>
   <listitem><para><methodname>programName</methodname> (an element),
-  <methodname>nameSpace</methodname> and
+  <methodname>namespace</methodname> and
   <methodname>library</methodname>, or
   <literal>.nil</literal>.</para></listitem>
  </varlistentry>
@@ -892,8 +940,7 @@ directives:</para>
  </varlistentry>
  <varlistentry><term><classname>Routine.Directive</classname></term>
   <listitem><para><methodname>name</methodname>;
-  <methodname>routine</methodname> (the routine object);
-  <methodname>private</methodname> (<literal>1</literal> or
+  <methodname>isPrivate</methodname> (<literal>1</literal> or
   <literal>0</literal>); <methodname>external</methodname>, or
   <literal>.nil</literal>.</para></listitem>
  </varlistentry>
@@ -907,18 +954,18 @@ and there are three more classes of directives:</para>
 <variablelist>
  <varlistentry><term><classname>Coactivity.Directive</classname></term>
   <listitem><para><literal>::COACTIVITY</literal>:
-  <methodname>directive</methodname> (the element of the
+  <methodname>keyword</methodname> (the element of the
   keyword).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Extension.Directive</classname></term>
   <listitem><para><literal>::EXTENSION</literal>:
-  <methodname>name</methodname> (an element),
-  <methodname>options.</methodname> (a stem with the options of the
-  directive) and <methodname>extension</methodname>.</para></listitem>
+  <methodname>name</methodname> (an element) and
+  <methodname>inherits</methodname>, as in
+  <classname>Class.Directive</classname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>R.Directive</classname></term>
   <listitem><para>A <literal>::ROUTINE</literal> directive inside a source
-  literal: <methodname>directive</methodname> (the element of the
+  literal: <methodname>keyword</methodname> (the element of the
   keyword).</para></listitem>
  </varlistentry>
 </variablelist>
@@ -942,9 +989,13 @@ build an expression for each level of priority:
 operator), <classname>Addition.Expression</classname>,
 <classname>Multiplication.Expression</classname> and
 <classname>Power.Expression</classname>; and
-<classname>Prefix.Expression</classname> for the prefix operators. An
+<classname>Prefix.Expression</classname> for the prefix operators, with
+its <methodname>prefixes</methodname> (an array with the elements of the
+operators, in order) and its <methodname>term</methodname>. An
 expression with operators of a single level, as <literal>a + b -
-c</literal>, is a single node.</para>
+c</literal>, is a single node. A term is also an expression:
+<classname>Rexx.Term</classname> is a subclass of
+<classname>Rexx.Expression</classname>.</para>
 
 <para>These are the terms:</para>
 
@@ -960,20 +1011,20 @@ c</literal>, is a single node.</para>
   tail).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Stem.Variable.Term</classname></term>
-  <listitem><para><methodname>stem</methodname>: the element.</para></listitem>
+  <listitem><para><methodname>symbol</methodname>: the element.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Literal.String.Term</classname></term>
   <listitem><para><methodname>theString</methodname>: the element of the
   string; its <methodname>value</methodname> is the value of the string,
   as for a hexadecimal or a binary string.</para></listitem>
  </varlistentry>
- <varlistentry><term><classname>SubExpression</classname></term>
+ <varlistentry><term><classname>SubExpression.Term</classname></term>
   <listitem><para>An expression in parentheses:
-  <methodname>subExpression</methodname>.</para></listitem>
+  <methodname>expression</methodname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Function.Call.Term</classname></term>
   <listitem><para><methodname>name</methodname> (the element of the name),
-  <methodname>argumentList</methodname> (see
+  <methodname>arguments</methodname> (see
   <xref linkend="secTreeArgs"/>).</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Message.Term</classname></term>
@@ -990,17 +1041,22 @@ c</literal>, is a single node.</para>
   <methodname>arguments</methodname>.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Array.Term</classname></term>
-  <listitem><para>An array term, as <literal>(1, 2, 3)</literal>:
-  <methodname>expression_list</methodname>.</para></listitem>
+  <listitem><para>An array term, as <literal>(1, 2, 3)</literal>, or the
+  expressions separated by commas of an instruction, as <literal>say 1,
+  2</literal> (see <xref linkend="secTreeExpressionLists"/>):
+  <methodname>expressionList</methodname>, an array with the expressions,
+  with a hole for an omitted one, and <methodname>sequence</methodname>,
+  the expressions and the elements of the commas, in
+  order.</para></listitem>
  </varlistentry>
  <varlistentry><term><classname>Variable.Reference.Term</classname></term>
   <listitem><para><literal>&gt;a</literal> or <literal>&lt;a</literal>:
   <methodname>operator</methodname>,
-  <methodname>variable</methodname>.</para></listitem>
+  <methodname>symbol</methodname> (the element of the variable).</para></listitem>
  </varlistentry>
- <varlistentry><term><classname>NameSpace.Qualified.ClassName</classname>, <classname>NameSpace.Qualified.Function.Call</classname></term>
+ <varlistentry><term><classname>Namespace.Qualified.ClassName.Term</classname>, <classname>Namespace.Qualified.Function.Call.Term</classname></term>
   <listitem><para><literal>namespace:name</literal>:
-  <methodname>nameSpace</methodname> and
+  <methodname>namespace</methodname> and
   <methodname>className</methodname> or
   <methodname>name</methodname>; a function call has also
   <methodname>arguments</methodname>.</para></listitem>
@@ -1008,13 +1064,17 @@ c</literal>, is a single node.</para>
 </variablelist>
 
 <para>An environment symbol, as <literal>.Array</literal>, is a
-<classname>Symbol.Term</classname>.</para>
+<classname>Symbol.Term</classname>. In the Executor variant (see <xref
+linkend="secParserOptions"/>), a function call, a message term and a
+namespace-qualified call can be followed by a source literal: their
+<methodname>trailingBlock</methodname> is it, or
+<literal>.nil</literal>.</para>
 
 <section id="secTreeArgs"><title>The Operands of an Expression</title>
 <indexterm><primary>expression</primary><secondary>operands</secondary></indexterm>
 
-<para>The expressions of the operator levels have an
-<methodname>args</methodname> method that returns an array with their
+<para>The expressions of the operator levels have a
+<methodname>sequence</methodname> method that returns an array with their
 operands and operators, in order: <literal>a + b - c</literal> has five
 items, the terms <literal>a</literal>, <literal>b</literal> and
 <literal>c</literal>, and the elements of <literal>+</literal> and
@@ -1022,10 +1082,14 @@ items, the terms <literal>a</literal>, <literal>b</literal> and
 operator: for <literal>||</literal>, it is
 <literal>||</literal>.</para>
 
-<para>Lists of expressions, as the arguments of a call, are
-<classname>Arguments</classname> or
-<classname>Expression.List</classname> objects. They have an
-<methodname>arg</methodname> method that works as the
+<para>The arguments of a call are an <classname>Arguments</classname>
+object, with its <methodname>positionalArguments</methodname> (an array
+with the expressions, with a hole for an omitted one) and its
+<methodname>sequence</methodname> (the expressions and the elements of the
+commas, in order). <classname>Arguments</classname>,
+<classname>Logical.Expression.List</classname> (see <xref
+linkend="secTreeExpressionLists"/>) and <classname>Array.Term</classname>
+have an <methodname>arg</methodname> method that works as the
 <literal>ARG</literal> built-in function: <literal>arg()</literal> returns
 the number of arguments, <literal>arg(n)</literal> the argument
 <parameter>n</parameter> (or <literal>.nil</literal>, when it is
@@ -1047,8 +1111,8 @@ Show: Procedure
     Say indent || "operator" node~value
   Else Do
     Say indent || node~class~id
-    If node~hasMethod("ARGS") Then
-      Do arg Over node~args
+    If node~hasMethod("SEQUENCE") Then
+      Do arg Over node~sequence
         Call Show arg, depth + 1
       End
   End
@@ -1066,6 +1130,54 @@ x = 1 + f(2) * y
     operator *
     SYMBOL.TERM</screen>
 </example>
+
+</section>
+
+<section id="secTreeExpressionLists"><title>Lists of Expressions</title>
+<indexterm><primary>Logical.Expression.List class</primary></indexterm>
+<indexterm><primary>Array.Term class</primary></indexterm>
+
+<para>Where ooRexx takes a list of expressions separated by commas, the
+tree has one of two things. After <literal>IF</literal>,
+<literal>WHEN</literal> (also the <literal>WHEN</literal> of
+<literal>SELECT CASE</literal>), <literal>WHILE</literal>,
+<literal>UNTIL</literal> and <literal>GUARD ... WHEN</literal>, a logical
+expression list (rexxref's name): a
+<classname>Logical.Expression.List</classname>, with its
+<methodname>expressions</methodname> (an array: none can be omitted) and
+its <methodname>sequence</methodname> (the expressions and the elements of
+the commas, in order). It is a node, but not an expression. Everywhere
+else (the value of an assignment, <literal>SAY</literal>,
+<literal>RETURN</literal>, the command of <literal>ADDRESS</literal>,
+<literal>INTERPRET</literal>, <literal>PARSE VALUE</literal>, the
+expressions of <literal>DO</literal>...), the instruction has the
+expression alone when there are no commas, an
+<classname>Array.Term</classname> when there are (as ooRexx, which makes
+it an array), or <literal>.nil</literal> when there is nothing. The
+arguments of a call are an <classname>Arguments</classname> object (see
+<xref linkend="secTreeArgs"/>).</para>
+
+</section>
+
+<section id="secTreeConditions"><title>Conditions</title>
+<indexterm><primary>Condition.Reference class</primary></indexterm>
+
+<para>The instructions that name a condition (<literal>CALL
+ON</literal> and <literal>OFF</literal>, <literal>SIGNAL ON</literal> and
+<literal>OFF</literal>, <literal>RAISE</literal>,
+<literal>THROW</literal>, and each condition of <literal>CATCH</literal>)
+have a <classname>Condition.Reference</classname>: its
+<methodname>name</methodname> (the element of the condition keyword, as
+<literal>SYNTAX</literal> or <literal>ANY</literal>), its
+<methodname>userCondition</methodname> (the element of the name of a
+<literal>USER</literal> condition, or <literal>.nil</literal>), its
+<methodname>code</methodname> (the code of <literal>SYNTAX</literal>,
+<literal>ERROR</literal> or <literal>FAILURE</literal>: an element, an
+expression in parentheses for <literal>RAISE</literal> and
+<literal>THROW</literal>, or <literal>.nil</literal>) and its
+<methodname>sign</methodname> (the element of the sign of a signed
+code of <literal>ERROR</literal> or <literal>FAILURE</literal>, or
+<literal>.nil</literal>).</para>
 
 </section>
 
@@ -1213,9 +1325,8 @@ other attributes are not followed, because they are not parts of the node:
 <methodname>signature</methodname>, <methodname>calledRoutineNames</methodname>,
 <methodname>labels</methodname> and <methodname>clauses</methodname> of a
 code body hold nodes that are elsewhere in the tree; the
-<methodname>routine</methodname>, <methodname>method</methodname> and
-<methodname>theClass</methodname> of a directive are the objects of the
-package (see <xref linkend="secTreePackage"/>), not nodes; the conditions
+<methodname>definition</methodname> of a directive is an object of the
+package (see <xref linkend="secTreePackage"/>), not a node; the conditions
 of a <literal>CATCH</literal> clause are values that hold only
 elements.</para>
 
@@ -1260,7 +1371,7 @@ If a > 1 Then Say f(a, 2)
   CODE.BODY
     IF.INSTRUCTION
       IF.CLAUSE
-        EXPRESSION.LIST
+        LOGICAL.EXPRESSION.LIST
           COMPARISON.EXPRESSION
             SYMBOL.TERM
             SYMBOL.TERM
@@ -1271,7 +1382,7 @@ If a > 1 Then Say f(a, 2)
             SYMBOL.TERM
             SYMBOL.TERM
     IMPLICIT.EXIT.INSTRUCTION
-  END.OF.SOURCE</screen>
+  END.OF.SOURCE.CLAUSE</screen>
 </example>
 
 <example id="ex.chTree-parent"><title>Where an element is</title>
