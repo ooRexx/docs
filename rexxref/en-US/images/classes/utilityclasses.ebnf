@@ -30,15 +30,15 @@ datetime_maxdate ::= 'maxDate'
 
 datetime_today ::= 'today(' offset? ')'
 
-datetime_fromnormaldate ::= 'fromNormalDate(' date ',' separator? (',' offset)? ')'
+datetime_fromnormaldate ::= 'fromNormalDate(' date ( ',' separator? (',' offset)? )? ')'
 
-datetime_fromeuropeandate ::= 'fromEuropeanDate(' date ',' separator? (',' offset)? ')'
+datetime_fromeuropeandate ::= 'fromEuropeanDate(' date ( ',' separator? (',' offset)? )? ')'
 
-datetime_fromordereddate ::= 'fromOrderedDate(' date ',' separator? (',' offset)? ')'
+datetime_fromordereddate ::= 'fromOrderedDate(' date ( ',' separator? (',' offset)? )? ')'
 
-datetime_fromstandarddate ::= 'fromStandardDate(' date ',' separator? (',' offset)? ')'
+datetime_fromstandarddate ::= 'fromStandardDate(' date ( ',' separator? (',' offset)? )? ')'
 
-datetime_fromusadate ::= 'fromUsaDate(' date ',' separator? (',' offset)? ')'
+datetime_fromusadate ::= 'fromUsaDate(' date ( ',' separator? (',' offset)? )? ')'
 
 datetime_fromnormaltime ::= 'fromNormalTime(' time ( ',' offset )? ')'
 
@@ -61,8 +61,8 @@ datetime_fromweeknumberdate ::= 'fromWeekNumberDate(' date (',' offset)? ')'
 datetime_init1 ::= 'init'
 datetime_init2 ::= 'init(' fulldate ( ',' offset )? ')'
 datetime_init3 ::= 'init(' year ',' month ',' day ( ',' offset )? ')'
-datetime_init4 ::= 'init(' year ',' month ',' day ',' hours ',' minutes ',' seconds?
-                          ',' microseconds? (',' offset)? ')'
+datetime_init4 ::= 'init(' year ',' month ',' day ',' hours ',' minutes
+                          ( ',' seconds? ( ',' microseconds? (',' offset)? )? )? ')'
 
 datetime_arithmeticoperator ::= arithmetic_operator '(' argument ')'
 
@@ -428,7 +428,7 @@ file_parentfile             ::= 'parentFile'
 file_path                   ::= 'path'
 file_pathseparator          ::= 'pathSeparator'
 file_renameto               ::= 'renameTo(' dest ')'
-file_searchpath             ::= 'searchPath(' name ',' path? ')'
+file_searchpath             ::= 'searchPath(' name ( ',' path )? ')'
 file_separator              ::= 'separator'
 file_setreadonly            ::= 'setReadOnly'
 file_setwritable            ::= 'setWritable'
@@ -470,18 +470,18 @@ rexxinfo_revision           ::= 'revision'
 rexxinfo_version            ::= 'version'
 
 validate_classtype              ::= 'classType(' name ',' object ',' class ')'
-validate_length                 ::= 'length(' name ',' number ',' digits? ')'
+validate_length                 ::= 'length(' name ',' number ( ',' digits )? ')'
 validate_logical                ::= 'logical(' name ',' number ')'
-validate_nonnegativenumber      ::= 'nonNegativeNumber(' name ',' number ',' digits? ')'
-validate_nonnegativewholenumber ::= 'nonNegativeWholeNumber(' name ',' number ',' digits? ')'
+validate_nonnegativenumber      ::= 'nonNegativeNumber(' name ',' number ( ',' digits )? ')'
+validate_nonnegativewholenumber ::= 'nonNegativeWholeNumber(' name ',' number ( ',' digits )? ')'
 validate_number                 ::= 'number(' name ',' number ')'
-validate_numberrange            ::= 'numberRange(' name ',' number ',' min ',' max ',' digits? ')'
-validate_position               ::= 'position(' name ',' number ',' digits? ')'
-validate_positivenumber         ::= 'positiveNumber(' name ',' number ',' digits? ')'
-validate_positivewholenumber    ::= 'positiveWholeNumber(' name ',' number ',' digits? ')'
+validate_numberrange            ::= 'numberRange(' name ',' number ',' min ',' max ( ',' digits )? ')'
+validate_position               ::= 'position(' name ',' number ( ',' digits )? ')'
+validate_positivenumber         ::= 'positiveNumber(' name ',' number ( ',' digits )? ')'
+validate_positivewholenumber    ::= 'positiveWholeNumber(' name ',' number ( ',' digits )? ')'
 validate_requestclasstype       ::= 'requestClassType(' name ',' object ',' class ')'
-validate_wholenumber            ::= 'wholeNumber(' name ',' number ',' digits? ')'
-validate_wholenumberrange       ::= 'wholeNumberRange(' name ',' number ',' min ',' max ',' digits? ')'
+validate_wholenumber            ::= 'wholeNumber(' name ',' number ( ',' digits )? ')'
+validate_wholenumberrange       ::= 'wholeNumberRange(' name ',' number ',' min ',' max ( ',' digits )? ')'
 
 variablereference_name      ::= 'name'
 variablereference_request   ::= 'request(' classid ')'

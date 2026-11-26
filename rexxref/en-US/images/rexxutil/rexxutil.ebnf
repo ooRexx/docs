@@ -1,4 +1,4 @@
-rxmessagebox ::= 'RxMessageBox(' text ',' title? ',' button? ',' icon? ',' options? ')'
+rxmessagebox ::= 'RxMessageBox(' text ( ',' title? ( ',' button? ( ',' icon? ( ',' options )? )? )? )? ')'
 
 rxwinexec ::= 'RxWinExec(' cmdline ( ',' cmdshow )? ')'
 
@@ -18,7 +18,7 @@ syscurstate ::= 'SysCurState(' state ')'
 
 sysdriveinfo ::= 'SysDriveInfo(' drive? ')'
 
-sysdrivemap ::= 'SysDriveInfo(' drive? ( ',' opt )? ')'
+sysdrivemap ::= 'SysDriveMap(' drive? ( ',' opt )? ')'
 
 sysdroprexxmacro ::= 'SysDropRexxMacro(' name ')'
 
@@ -36,7 +36,7 @@ sysfilesearch ::= 'SysFileSearch(' target ',' file ',' stemarray ( ',' options )
 
 sysfilesystemtype ::= 'SysFileSystemType(' drive? ')'
 
-sysfiletree ::= 'SysFileTree(' filespec ',' stemarray ',' options? ',' tattrib? ',' nattrib? ')'
+sysfiletree ::= 'SysFileTree(' filespec ',' stemarray ( ',' options? ( ',' tattrib? ( ',' nattrib )? )? )? ')'
 
 sysfork ::= 'SysFork()'
 
@@ -52,9 +52,9 @@ sysgetkey ::= 'SysGetKey(' ( opt )? ')'
 
 sysgetlongpathname ::= 'SysGetLongPathName(' path ')'
 
-sysgetmessage ::= 'SysGetMessage(' num ',' filename? ( ',' str )*
+sysgetmessage ::= 'SysGetMessage(' num ( ',' filename? ( ',' str )* )? ')'
 
-sysgetmessagex ::= 'SysGetMessage(' set ',' num ',' filename? ( ',' str )*
+sysgetmessagex ::= 'SysGetMessageX(' set ',' num ( ',' filename? ( ',' str )* )? ')'
 
 sysgetshortpathname ::= 'SysGetShortPathName(' path ')'
 
@@ -109,7 +109,7 @@ syssetfiledatetime ::= 'SysSetFileDateTime(' filename ( ',' ( newdate )? ( ',' n
 
 syssetpriority ::= 'SysSetPriority(' class ',' delta ')'
 
-sysshutdownsystem ::= 'SysShutdownSystem(' computer? ',' message? ',' timeout? ',' force? ',' reboot? ')'
+sysshutdownsystem ::= 'SysShutdownSystem(' computer? ( ',' message? ( ',' timeout? ( ',' force? ( ',' reboot )? )? )? )? ')'
 
 syssleep ::= 'SysSleep(' delay ')'
 
@@ -120,8 +120,8 @@ sysstemdelete ::= 'SysStemDelete(' stem ',' startitem ( ',' itemcount )? ')'
 
 syssteminsert ::= 'SysStemInsert(' stem ',' position ',' value ')'
 
-sysstemsort ::= 'SysStemSort(' stem ',' ( $'"A"' | '"D"' ) ',' ( $'"C"' | '"I"' ) ','
-                                        ( $'"1"' | start ) ',' end ',' ( $'"1"' | firstcol ) ',' lastcol ')'
+sysstemsort ::= 'SysStemSort(' stem ( ',' ( $'"A"' | '"D"' ) ( ',' ( $'"C"' | '"I"' )
+                                ( ',' ( $'"1"' | start ) ( ',' end? ( ',' ( $'"1"' | firstcol ) ( ',' lastcol )? )? )? )? )? )? ')'
 
 sysswitchsession ::= 'SysSwitchSession(' name ')'
 

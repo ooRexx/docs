@@ -87,7 +87,7 @@ class_method ::= 'method(' methodname ')'
 
 class_methods ::= 'methods(' class_object? ')'
 
-class_mixinclass ::= 'mixinClass(' classid ',' metaclass? (',' methods)? ')'
+class_mixinclass ::= 'mixinClass(' classid ( ',' metaclass? (',' methods)? )? ')'
 
 class_new ::= 'new(' arg? (',' arg?)* ')'
 
@@ -95,7 +95,7 @@ class_package ::= 'package'
 
 class_querymixinclass ::= 'queryMixinClass'
 
-class_subclass ::= 'subclass(' classid ',' metaclass? (',' methods)? ')'
+class_subclass ::= 'subclass(' classid ( ',' metaclass? (',' methods)? )? ')'
 
 class_subclasses ::= 'subclasses'
 
@@ -316,7 +316,7 @@ mutablebuffer_settext       ::= 'setText(' string ')'
 
 mutablebuffer_string        ::= 'string'
 
-mutablebuffer_translate     ::= 'translate(' tableo? ',' tablei? ',' pad? ',' pos? (',' length)? ')'
+mutablebuffer_translate     ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' pos? (',' length)? )? )? )? ')'
 
 
 method_new ::= 'new(' name ',' source ( ',' context )? ')'
@@ -371,7 +371,7 @@ routine_setsecuritymanager ::= 'setSecurityManager(' security_manager_object? ')
 routine_source ::= 'source'
 
 
-package_new ::= 'new(' name ',' source? ( ',' context )? ')'
+package_new ::= 'new(' name ( ',' source? ( ',' context )? )? ')'
 
 package_default_options ::= 'defaultOptions(' ( ( '"DefineDefaultOptions"'   ( ',' 'optionsDirective' )? )  |
                                                 '"CountOverrides"' ( ',' 'count' )? )

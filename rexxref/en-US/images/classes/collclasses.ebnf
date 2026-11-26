@@ -47,7 +47,7 @@ orderedcollection_append ::= 'append(' item ')'
 
 orderedcollection_appendall ::= 'appendAll(' collection ')'
 
-orderedcollection_delete ::= 'delete(' index (',' index )* ')'
+orderedcollection_delete ::= 'delete(' index ')'
 
 orderedcollection_difference ::= 'difference(' argument ')'
 
@@ -63,7 +63,7 @@ orderedcollection_last ::= 'last'
 
 orderedcollection_lastitem ::= 'lastItem'
 
-orderedcollection_next ::= 'next'
+orderedcollection_next ::= 'next(' index ')'
 
 orderedcollection_previous ::= 'previous(' index ')'
 
@@ -103,7 +103,7 @@ array_at ::= 'at(' index (',' index )* ')'
 
 array_delete ::= 'delete(' index ')'
 
-array_dimension ::= 'dimension(' n ')'
+array_dimension ::= 'dimension(' n? ')'
 
 array_dimensions ::= 'dimensions'
 
