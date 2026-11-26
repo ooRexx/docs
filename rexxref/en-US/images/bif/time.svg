@@ -47,13 +47,16 @@
             <rect x="295" y="95" width="56" height="32"/>
             <rect x="293" y="93" width="56" height="32" class="nonterminal"/>
             <text class="nonterminal" x="303" y="113">string</text></a>
-         <rect x="371" y="95" width="24" height="32" rx="10"/>
-         <rect x="369" y="93" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="379" y="113">,</text>
+         <rect x="391" y="127" width="24" height="32" rx="10"/>
+         <rect x="389" y="125" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="399" y="145">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#option2" xlink:title="option2">
             <rect x="435" y="127" width="68" height="32"/>
             <rect x="433" y="125" width="68" height="32" class="nonterminal"/>
             <text class="nonterminal" x="443" y="145">option2</text></a>
+         <rect x="391" y="63" width="24" height="32" rx="10"/>
+         <rect x="389" y="61" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="399" y="81">,</text>
          <rect x="435" y="63" width="44" height="32" rx="10"/>
          <rect x="433" y="61" width="44" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="443" y="81">&quot;N&quot;</text>
@@ -67,9 +70,9 @@
             M199 81 q10 0 10 -10 v-12 q0 -10 10 -10 M99 49 q10 0 10 -10 v-12 q0 -10 10 -10
             M119 17 h10 M173 17 h10 M183 17 h16 M199 17 q10 0 10 10 v12 q0 10 10 10 M219 49 h20
             M239 49 h312 M219 49 q10 0 10 10 v40 q0 10 10 10 M239 109 h10 M273 109 h10 M283 109 h10
-            M349 109 h10 M359 109 h10 M393 109 h10 M403 109 h20 M423 109 h108
-            M403 109 q10 0 10 10 v12 q0 10 10 10 M423 141 h10 M501 141 h10
-            M511 141 q10 0 10 -10 v-12 q0 -10 10 -10 M403 109 q10 0 10 -10 v-12 q0 -10 10 -10
-            M423 77 h10 M477 77 h10 M487 77 h24 M511 77 q10 0 10 10 v12 q0 10 10 10
-            M531 109 q10 0 10 -10 v-40 q0 -10 10 -10 M551 49 h10 M587 49 h10 M597 49 h3"/>
+            M349 109 h10 M359 109 h20 M379 109 h152 M359 109 q10 0 10 10 v12 q0 10 10 10 M379 141 h10
+            M413 141 h10 M423 141 h10 M501 141 h10 M511 141 q10 0 10 -10 v-12 q0 -10 10 -10
+            M359 109 q10 0 10 -10 v-12 q0 -10 10 -10 M379 77 h10 M413 77 h10 M423 77 h10 M477 77 h10
+            M487 77 h24 M511 77 q10 0 10 10 v12 q0 10 10 10 M531 109 q10 0 10 -10 v-40 q0 -10 10 -10
+            M551 49 h10 M587 49 h10 M597 49 h3"/>
 </svg>

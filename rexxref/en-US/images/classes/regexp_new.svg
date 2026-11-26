@@ -37,12 +37,15 @@
             <rect x="127" y="67" width="66" height="32"/>
             <rect x="125" y="65" width="66" height="32" class="nonterminal"/>
             <text class="nonterminal" x="135" y="85">pattern</text></a>
-         <rect x="233" y="35" width="24" height="32" rx="10"/>
-         <rect x="231" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="241" y="53">,</text>
+         <rect x="253" y="67" width="24" height="32" rx="10"/>
+         <rect x="251" y="65" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="261" y="85">,</text>
          <rect x="297" y="67" width="96" height="32" rx="10"/>
          <rect x="295" y="65" width="96" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="305" y="85">&quot;MINIMAL&quot;</text>
+         <rect x="253" y="3" width="24" height="32" rx="10"/>
+         <rect x="251" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="261" y="21">,</text>
          <rect x="297" y="3" width="98" height="32" rx="10"/>
          <rect x="295" y="1" width="98" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="305" y="21">&quot;MAXIMAL&quot;</text>
@@ -53,9 +56,9 @@
          <polygon points="479 49 471 45 471 53"/>
          <path class="line" d="M17 49 h2 M19 49 h10 M85 49 h10 M95 49 h20 M115 49 h106
             M95 49 q10 0 10 10 v12 q0 10 10 10 M115 81 h10 M191 81 h10
-            M201 81 q10 0 10 -10 v-12 q0 -10 10 -10 M221 49 h10 M255 49 h10 M265 49 h20 M285 49 h138
-            M265 49 q10 0 10 10 v12 q0 10 10 10 M285 81 h10 M391 81 h10 M401 81 h2
-            M403 81 q10 0 10 -10 v-12 q0 -10 10 -10 M265 49 q10 0 10 -10 v-12 q0 -10 10 -10
-            M285 17 h10 M393 17 h10 M403 17 q10 0 10 10 v12 q0 10 10 10 M423 49 h10 M459 49 h10
-            M469 49 h3"/>
+            M201 81 q10 0 10 -10 v-12 q0 -10 10 -10 M221 49 h20 M241 49 h182
+            M221 49 q10 0 10 10 v12 q0 10 10 10 M241 81 h10 M275 81 h10 M285 81 h10 M391 81 h10
+            M401 81 h2 M403 81 q10 0 10 -10 v-12 q0 -10 10 -10
+            M221 49 q10 0 10 -10 v-12 q0 -10 10 -10 M241 17 h10 M275 17 h10 M285 17 h10 M393 17 h10
+            M403 17 q10 0 10 10 v12 q0 10 10 10 M423 49 h10 M459 49 h10 M469 49 h3"/>
 </svg>

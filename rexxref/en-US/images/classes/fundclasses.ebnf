@@ -276,7 +276,7 @@ string_trunc ::= 'trunc(' n? ')'
 
 string_upper ::= 'upper(' ( n )? ( ',' length )? ')'
 
-string_verify ::= 'verify(' reference ',' ( $'"N"' | option ) ',' start? (',' length)? ')'
+string_verify ::= 'verify(' reference ( ',' ( $'"N"' | option ) ( ',' start? ( ',' length )? )? )? ')'
 
 string_word ::= 'word(' n ')'
 

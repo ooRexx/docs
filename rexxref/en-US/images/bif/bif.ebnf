@@ -49,7 +49,9 @@ d2x ::= 'D2X(' wholenumber ( ',' n )? ')'
 
 datatype ::= 'DATATYPE(' string ( ',' type )? ')'
 
-date ::= 'DATE(' ( $'"N"' | option ) ',' ( ',' | string ',' ( $'"N"' | option2 ) ) ',' osep? (',' isep)? ')'
+date ::= 'DATE(' ( $'"N"' | option )
+                 ( ',' string ( ',' ( $'"N"' | option2 ) )?
+                 | ',' ( ',' | string ',' ( $'"N"' | option2 ) ) ',' osep? ( ',' isep )? )? ')'
 
 delstr ::= 'DELSTR(' string ',' n? ( ',' length )? ')'
 
@@ -151,7 +153,7 @@ stream_command ::= ( 'Open' ( ( ( $'BOth' | 'Write' ( $'APpend' | 'REPlace' ) )
 
 stream_options ::= ( $'SHARED' | 'SHARERead' | 'SHAREWrite' ) 'NOBuffer'? ('BInary' ('REClength' length)? )?
 
-strip ::= 'STRIP(' string ',' ( $'"B"' | option ) (',' chars)? ')'
+strip ::= 'STRIP(' string ( ',' ( $'"B"' | option ) ( ',' chars )? )? ')'
 
 substr ::= 'SUBSTR(' string ',' n ',' length? (',' pad)? ')'
 
@@ -159,7 +161,7 @@ subword ::= 'SUBWORD(' string ',' n ( ',' length )? ')'
 
 symbol ::= 'SYMBOL(' name ')'
 
-time ::= 'TIME(' ( $'"N"' | option ) ( | ',' string ',' ( $'"N"' | option2 ) ) ')'
+time ::= 'TIME(' ( $'"N"' | option ) ( ',' string ( ',' ( $'"N"' | option2 ) )? )? ')'
 
 trace ::= 'TRACE(' option? ')'
 
@@ -175,7 +177,7 @@ value ::= 'VALUE(' name ',' newvalue? (',' selector)? ')'
 
 var ::= 'VAR(' name ')'
 
-verify ::= 'VERIFY(' string ',' reference ',' ( $'"N"' | option ) ',' start? (',' length)? ')'
+verify ::= 'VERIFY(' string ',' reference ( ',' ( $'"N"' | option ) ( ',' start? ( ',' length )? )? )? ')'
 
 word ::= 'WORD(' string ',' n ')'
 

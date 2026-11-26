@@ -37,15 +37,21 @@
             <rect x="115" y="35" width="66" height="32"/>
             <rect x="113" y="33" width="66" height="32" class="nonterminal"/>
             <text class="nonterminal" x="123" y="53">pattern</text></a>
-         <rect x="201" y="35" width="24" height="32" rx="10"/>
-         <rect x="199" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="209" y="53">,</text>
+         <rect x="221" y="67" width="24" height="32" rx="10"/>
+         <rect x="219" y="65" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="229" y="85">,</text>
          <rect x="265" y="67" width="98" height="32" rx="10"/>
          <rect x="263" y="65" width="98" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="273" y="85">&quot;MAXIMAL&quot;</text>
+         <rect x="221" y="111" width="24" height="32" rx="10"/>
+         <rect x="219" y="109" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="229" y="129">,</text>
          <rect x="265" y="111" width="96" height="32" rx="10"/>
          <rect x="263" y="109" width="96" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="273" y="129">&quot;MINIMAL&quot;</text>
+         <rect x="221" y="3" width="24" height="32" rx="10"/>
+         <rect x="219" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="229" y="21">,</text>
          <rect x="265" y="3" width="98" height="32" rx="10"/>
          <rect x="263" y="1" width="98" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="273" y="21">&quot;CURRENT&quot;</text>
@@ -54,10 +60,11 @@
          <text class="terminal" x="411" y="53">)</text>
          <polygon points="447 49 455 45 455 53"/>
          <polygon points="447 49 439 45 439 53"/>
-         <path class="line" d="M17 49 h2 M19 49 h10 M93 49 h10 M103 49 h10 M179 49 h10 M189 49 h10
-            M223 49 h10 M233 49 h20 M253 49 h138 M233 49 q10 0 10 10 v12 q0 10 10 10 M253 81 h10
-            M361 81 h10 M371 81 q10 0 10 -10 v-12 q0 -10 10 -10 M233 49 q10 0 10 10 v56 q0 10 10 10
-            M253 125 h10 M359 125 h10 M369 125 h2 M371 125 q10 0 10 -10 v-56 q0 -10 10 -10
-            M233 49 q10 0 10 -10 v-12 q0 -10 10 -10 M253 17 h10 M361 17 h10
-            M371 17 q10 0 10 10 v12 q0 10 10 10 M391 49 h10 M427 49 h10 M437 49 h3"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M93 49 h10 M103 49 h10 M179 49 h10 M189 49 h20
+            M209 49 h182 M189 49 q10 0 10 10 v12 q0 10 10 10 M209 81 h10 M243 81 h10 M253 81 h10
+            M361 81 h10 M371 81 q10 0 10 -10 v-12 q0 -10 10 -10 M189 49 q10 0 10 10 v56 q0 10 10 10
+            M209 125 h10 M243 125 h10 M253 125 h10 M359 125 h10 M369 125 h2
+            M371 125 q10 0 10 -10 v-56 q0 -10 10 -10 M189 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M209 17 h10 M243 17 h10 M253 17 h10 M361 17 h10 M371 17 q10 0 10 10 v12 q0 10 10 10
+            M391 49 h10 M427 49 h10 M437 49 h3"/>
 </svg>

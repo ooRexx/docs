@@ -44,12 +44,15 @@
             <rect x="291" y="35" width="56" height="32"/>
             <rect x="289" y="33" width="56" height="32" class="nonterminal"/>
             <text class="nonterminal" x="299" y="53">string</text></a>
-         <rect x="367" y="35" width="24" height="32" rx="10"/>
-         <rect x="365" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="375" y="53">,</text>
+         <rect x="387" y="67" width="24" height="32" rx="10"/>
+         <rect x="385" y="65" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="395" y="85">,</text>
          <rect x="431" y="67" width="86" height="32" rx="10"/>
          <rect x="429" y="65" width="86" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="439" y="85">&quot;Replace&quot;</text>
+         <rect x="387" y="3" width="24" height="32" rx="10"/>
+         <rect x="385" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="395" y="21">,</text>
          <rect x="431" y="3" width="84" height="32" rx="10"/>
          <rect x="429" y="1" width="84" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="439" y="21">&quot;Append&quot;</text>
@@ -59,9 +62,9 @@
          <polygon points="601 49 609 45 609 53"/>
          <polygon points="601 49 593 45 593 53"/>
          <path class="line" d="M17 49 h2 M19 49 h10 M131 49 h10 M141 49 h10 M225 49 h10 M235 49 h10
-            M269 49 h10 M279 49 h10 M345 49 h10 M355 49 h10 M389 49 h10 M399 49 h20 M419 49 h126
-            M399 49 q10 0 10 10 v12 q0 10 10 10 M419 81 h10 M515 81 h10
-            M525 81 q10 0 10 -10 v-12 q0 -10 10 -10 M399 49 q10 0 10 -10 v-12 q0 -10 10 -10
-            M419 17 h10 M513 17 h10 M523 17 h2 M525 17 q10 0 10 10 v12 q0 10 10 10 M545 49 h10
-            M581 49 h10 M591 49 h3"/>
+            M269 49 h10 M279 49 h10 M345 49 h10 M355 49 h20 M375 49 h170
+            M355 49 q10 0 10 10 v12 q0 10 10 10 M375 81 h10 M409 81 h10 M419 81 h10 M515 81 h10
+            M525 81 q10 0 10 -10 v-12 q0 -10 10 -10 M355 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M375 17 h10 M409 17 h10 M419 17 h10 M513 17 h10 M523 17 h2
+            M525 17 q10 0 10 10 v12 q0 10 10 10 M545 49 h10 M581 49 h10 M591 49 h3"/>
 </svg>
