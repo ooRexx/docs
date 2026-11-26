@@ -1414,6 +1414,132 @@ End
 
 <!-- ================================================================== -->
 
+<section id="secTreePrint"><title>The Print Module</title>
+<indexterm><primary>print module</primary></indexterm>
+<indexterm><primary>module</primary></indexterm>
+
+<para>A module of the parser is a package that adds methods to the classes
+of the tree. The parser does not load any: a program loads the ones that
+it needs. The simplest one is the print module, which makes the nodes of
+the tree printable, as normalized source. A program uses it with</para>
+
+<programlisting language="rexx">::Requires "parser.cls"
+::Requires "parser/modules/print.cls"</programlisting>
+
+<para>and then has three methods:</para>
+
+<variablelist>
+ <varlistentry><term><literal>node~string(indent)</literal><indexterm><primary>string method</primary><secondary>print module</secondary></indexterm></term>
+  <listitem><para>Any node (a clause, an instruction, an expression, a
+  term, a template) as one line of normalized source: one blank where the
+  source has blanks, a comment or a continuation, and nothing where it has
+  none; symbols in uppercase; strings as they are written; no comments. A
+  clause has its labels in front, and <literal>indent</literal> blanks
+  before them (by default, none).</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>instruction~makeArray(indent)</literal></term>
+  <listitem><para>An instruction as an array of lines: one line, or, for
+  <literal>DO</literal>, <literal>LOOP</literal>, <literal>IF</literal>
+  and <literal>SELECT</literal>, its clauses with the instructions inside
+  them two columns further in, and its <literal>CATCH</literal> and
+  <literal>FINALLY</literal> clauses at the indent of its
+  <literal>END</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><literal>package~makeArray</literal><indexterm><primary>makeArray method</primary><secondary>print module</secondary></indexterm></term>
+  <listitem><para>The whole package: the prolog, and each directive with
+  its body two columns in; a <literal>::RESOURCE</literal> with its data,
+  as it is, and its delimiter.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para>The printed source parses to the same elements as the original
+(except for blanks, comments and ends of clause), and a blank
+concatenation stays a blank concatenation, also when it was written as a
+continuation.</para>
+
+<example id="ex.chTree-print"><title>Printing a program</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("count.rex", .resources~count)
+Do line Over parser~package~makeArray
+  Say line
+End
+::Resource count
+/* Count the words of a line */
+Parse Arg line
+n = 0; Do While line \= ""    -- one word each time
+  Parse Var line . line; n = n + 1
+End
+If n == 1 Then Say "One word"; Else Say n ,
+  "words"
+::END
+::Requires "parser.cls"
+::Requires "parser/modules/print.cls"</programlisting>
+<para>Output:</para>
+<screen>PARSE ARG LINE
+N = 0
+DO WHILE LINE \= ""
+  PARSE VAR LINE . LINE
+  N = N + 1
+END
+IF N == 1 THEN
+  SAY "One word"
+ELSE
+  SAY N "words"</screen>
+</example>
+
+<example id="ex.chTree-print-node"><title>Printing a node</title>
+<programlisting language="rexx">parser = .Rexx.Parser~new("show.rex", .resources~show)
+if = parser~package~prolog~body[1]
+Say if~ifClause~string
+Say if~thenInstruction~string(2)
+Say if~thenInstruction~expression~string
+::Resource show
+if a>1 &amp; b&lt;(c+2)then  say 'Big'   b /* why not */
+::END
+::Requires "parser.cls"
+::Requires "parser/modules/print.cls"</programlisting>
+<para>Output:</para>
+<screen>IF A>1 &amp; B&lt;(C+2)
+  SAY 'Big' B
+'Big' B</screen>
+</example>
+
+<para>The methods of a module are floating methods<indexterm><primary>floating methods</primary></indexterm>, whose name is
+the name of a class, two colons and the name of the method. The prolog of
+the package calls the loader of the modules,
+<literal>parser/modules/Load.Parser.Module.rex</literal><indexterm><primary>Load.Parser.Module.rex</primary></indexterm>, which defines
+each of them in its class. Its first argument is a list of packages to
+load (here, none), and its second one must be <literal>.True</literal> to
+replace a method that is already defined: every class has a
+<literal>string</literal> method, which the print module replaces. This
+is how <literal>print.cls</literal> begins, and how it prints an
+<literal>IF</literal>:</para>
+
+<programlisting language="rexx">  Call "Load.Parser.Module.rex" "", .True
+
+::Requires "../BaseClassesAndRoutines.cls"
+...
+::Method "If.Instruction::makeArray"
+  Use Strict Arg indent = 0
+  array = .Array~of( self~ifClause~string(indent) self~thenClause~string )
+  Call Append array, self~thenInstruction~makeArray(indent + 2)
+  If self~elseInstruction \== .Nil Then Do
+    array~append( self~elseClause~string(indent) )
+    Call Append array, self~elseInstruction~makeArray(indent + 2)
+  End
+  Return array</programlisting>
+
+<para>The whole module is a few hundred lines: one
+<literal>string</literal> method for every node, which writes its elements
+(see <xref linkend="secTreeElements"/>), and one
+<literal>makeArray</literal> method for the code bodies, the package and
+each block instruction. To write another module, or to change what one of
+these methods does, a program gives its own floating methods to the
+classes that it needs, and calls the loader in the same way.</para>
+
+</section>
+
+<!-- ================================================================== -->
+
 <section id="secTreeIdentity"><title>The Identity Compiler</title>
 <indexterm><primary>identity compiler</primary></indexterm>
 
@@ -1467,14 +1593,13 @@ with <literal>Clone</literal>, the blanks, comments, ends of clause and
 labels before a clause, and returns its first element.</para>
 
 <para>A compiler built on the identity compiler gives its own
-<literal>compile</literal> method to the classes that it translates. The
-methods are floating methods whose name is the name of the class, two
-colons and the name of the method, and the loader of the modules of the
-parser, <literal>parser/modules/Load.Parser.Module.rex</literal><indexterm><primary>Load.Parser.Module.rex</primary></indexterm>, called
-from the prolog of the package, defines them in their classes. Its first
-argument is a list of packages to load (here, none), and its second one
-must be <literal>.True</literal> to replace a method that is already
-defined, as the methods of the identity compiler.</para>
+<literal>compile</literal> method to the classes that it translates. As in
+the print module (see <xref linkend="secTreePrint"/>), the methods are
+floating methods, and the loader of the modules,
+<literal>parser/modules/Load.Parser.Module.rex</literal><indexterm><primary>Load.Parser.Module.rex</primary></indexterm>, called
+from the prolog of the package, defines them in their classes; its second
+argument must be <literal>.True</literal>, to replace the methods of the
+identity compiler.</para>
 
 <example id="ex.chTree-identity-say"><title>A compiler built on the identity compiler</title>
 <programlisting language="rexx">Call "parser/modules/Load.Parser.Module.rex" "", .True
