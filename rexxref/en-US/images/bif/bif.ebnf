@@ -51,7 +51,8 @@ datatype ::= 'DATATYPE(' string ( ',' type )? ')'
 
 date ::= 'DATE(' ( $'"N"' | option )
                  ( ',' string ( ',' ( $'"N"' | option2 ) )?
-                 | ',' ( ',' | string ',' ( $'"N"' | option2 ) ) ',' osep? ( ',' isep )? )? ')'
+                 | ',' ( ',' ',' osep
+                       | string ',' ( $'"N"' | option2 ) ',' osep? ( ',' isep )? ) )? ')'
 
 delstr ::= 'DELSTR(' string ( ',' n? ( ',' length )? )? ')'
 
@@ -196,7 +197,7 @@ x2c ::= 'X2C(' hexstring ')'
 x2d ::= 'X2D(' hexstring ( ',' n )? ')'
 
 xrange ::= 'XRANGE('
-                ( (start? ',' end? | 'ALNUM' | 'ALPHA' | 'BLANK' | 'CNTRL' | 'DIGIT' | 'GRAPH' | 'LOWER' | 'PRINT' | 'PUNCT' | 'SPACE' | 'UPPER' | 'XDIGIT' )
-             (',' (start? ',' end? | 'ALNUM' | 'ALPHA' | 'BLANK' | 'CNTRL' | 'DIGIT' | 'GRAPH' | 'LOWER' | 'PRINT' | 'PUNCT' | 'SPACE' | 'UPPER' | 'XDIGIT'))* )?
+                ( ( ( start? ',' end? | ( 'ALNUM' | 'ALPHA' | 'BLANK' | 'CNTRL' | 'DIGIT' | 'GRAPH' | 'LOWER' | 'PRINT' | 'PUNCT' | 'SPACE' | 'UPPER' | 'XDIGIT' ) ) ',' )*
+                  ( start? ',' end? | ( 'ALNUM' | 'ALPHA' | 'BLANK' | 'CNTRL' | 'DIGIT' | 'GRAPH' | 'LOWER' | 'PRINT' | 'PUNCT' | 'SPACE' | 'UPPER' | 'XDIGIT' ) | start ) )?
            ')'
 
