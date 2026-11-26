@@ -510,8 +510,8 @@ class that appears later in the program has been created. </para>
 
 <para><emphasis role="bold">Notes:</emphasis></para>
 <orderedlist>
-<listitem><para>You can specify the options <option>METACLASS</option>, <option>MIXINCLASS</option>, <option>SUBCLASS</option>, and
-PUBLIC in any order. </para></listitem>
+<listitem><para>You can specify the options <option>METACLASS</option>, <option>MIXINCLASS</option>, <option>SUBCLASS</option>,
+<option>PUBLIC</option>, <option>PRIVATE</option>, and <option>ABSTRACT</option> in any order. </para></listitem>
 <listitem><para>If you specify <option>INHERIT</option>, it must be the last option.</para></listitem>
 </orderedlist>
 </section>
