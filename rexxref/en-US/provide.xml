@@ -1046,6 +1046,13 @@ from their Rexx superclass.</para>
 <para>The <xref linkend="mthObjectIsA" xrefstyle="select:title"/> method
 of the Object class can perform this validation.
 </para></listitem>
+<listitem><para>As with built-in functions, if the last argument of a method is
+optional, you can always include a comma to indicate that you have omitted it.
+For example, <computeroutput>"abc"~pos("b",)</computeroutput>, like
+<computeroutput>"abc"~pos("b")</computeroutput>, returns
+<computeroutput>2</computeroutput>. You can include any number of trailing
+commas; they are ignored, and the syntax diagrams do not show
+them.</para></listitem>
 </orderedlist>
 </section>
 </section>

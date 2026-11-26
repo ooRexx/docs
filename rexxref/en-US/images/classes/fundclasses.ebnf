@@ -141,8 +141,8 @@ string_endswith             ::= 'endsWith(' other ')'
 string_caselessstartswith   ::= 'caselessStartsWith(' other ')'
 string_caselessendswith     ::= 'caselessEndsWith(' other ')'
 
-string_contains             ::= 'contains(' other ',' start? ( ',' length )? ')'
-string_caselesscontains     ::= 'caselessContains(' other ',' start? ( ',' length )? ')'
+string_contains             ::= 'contains(' other ( ',' start? ( ',' length )? )? ')'
+string_caselesscontains     ::= 'caselessContains(' other ( ',' start? ( ',' length )? )? ')'
 string_containsword         ::= 'containsWord(' phrase ( ',' start )? ')'
 string_caselesscontainsword ::= 'caselessContainsWord(' phrase ( ',' start )? ')'
 
@@ -168,17 +168,17 @@ string_caselesschangestr ::= 'caselessChangeStr(' needle ',' newneedle ( ',' cou
 
 string_caselesscompare ::= 'caselessCompare(' string ( ',' pad )? ')'
 
-string_caselesscompareto ::= 'caselessCompareTo(' string ',' n? (',' length)? ')'
+string_caselesscompareto ::= 'caselessCompareTo(' string ( ',' n? (',' length)? )? ')'
 
 string_caselesscountstr ::= 'caselessCountStr(' needle ')'
 
 string_caselessequals ::= 'caselessEquals(' other ')'
 
-string_caselesslastpos ::= 'caselessLastPos(' needle ',' start? (',' length)? ')'
+string_caselesslastpos ::= 'caselessLastPos(' needle ( ',' start? (',' length)? )? ')'
 
-string_caselesspos ::= 'caselessPos(' needle ',' start? (',' length)? ')'
+string_caselesspos ::= 'caselessPos(' needle ( ',' start? (',' length)? )? ')'
 
-string_caselessmatch ::= 'caselessMatch(' start ',' other ',' n? (',' length)? ')'
+string_caselessmatch ::= 'caselessMatch(' start ',' other ( ',' n? (',' length)? )? ')'
 
 string_caselessmatchchar ::= 'caselessMatchChar(' n ',' chars ')'
 
@@ -192,7 +192,7 @@ string_changestr ::= 'changeStr(' needle ',' newneedle ( ',' count )? ')'
 
 string_compare ::= 'compare(' string ( ',' pad )? ')'
 
-string_compareto ::= 'compareTo(' string ',' n? (',' length)? ')'
+string_compareto ::= 'compareTo(' string ( ',' n? (',' length)? )? ')'
 
 string_copies ::= 'copies(' n ')'
 
@@ -216,13 +216,13 @@ string_equals ::= 'equals(' other ')'
 
 string_floor ::= 'floor'
 
-string_format ::= 'format(' before? ',' after? ',' expp? (',' expt)? ')'
+string_format ::= 'format(' before? ( ',' after? ( ',' expp? (',' expt)? )? )? ')'
 
 string_hashcode ::= 'hashCode'
 
-string_insert ::= 'insert(' new ',' n? ',' length? (',' pad)? ')'
+string_insert ::= 'insert(' new ( ',' n? ( ',' length? (',' pad)? )? )? ')'
 
-string_lastpos ::= 'lastPos(' needle ',' start? (',' length)? ')'
+string_lastpos ::= 'lastPos(' needle ( ',' start? (',' length)? )? ')'
 
 string_left ::= 'left(' length ( ',' pad )? ')'
 
@@ -234,7 +234,7 @@ string_makearray ::= 'makeArray(' ( separator )? ')'
 
 string_makestring ::= 'makeString'
 
-string_match ::= 'match(' start ',' other ',' n? (',' length)? ')'
+string_match ::= 'match(' start ',' other ( ',' n? (',' length)? )? ')'
 
 string_matchchar ::= 'matchChar(' n ',' chars ')'
 
@@ -244,11 +244,11 @@ string_min ::= 'min(' (number ( ',' number )*)? ')'
 
 string_modulo ::= 'modulo(' n ')'
 
-string_overlay ::= 'overlay(' new ',' n? ',' length? (',' pad)? ')'
+string_overlay ::= 'overlay(' new ( ',' n? ( ',' length? (',' pad)? )? )? ')'
 
-string_pos ::= 'pos(' needle ',' start? (',' length)? ')'
+string_pos ::= 'pos(' needle ( ',' start? (',' length)? )? ')'
 
-string_replaceat ::= 'replaceAt(' new ',' n ',' length? (',' pad)? ')'
+string_replaceat ::= 'replaceAt(' new ',' n ( ',' length? (',' pad)? )? ')'
 
 string_reverse ::= 'reverse'
 
@@ -264,13 +264,13 @@ string_strip ::= 'strip(' option? (',' chars)? ')'
 
 string_subchar ::= 'subChar(' n ')'
 
-string_substr ::= 'substr(' n ',' length? (',' pad)? ')'
+string_substr ::= 'substr(' n ( ',' length? (',' pad)? )? ')'
 
 string_subword ::= 'subWord(' n ( ',' length )? ')'
 
 string_subwords ::= 'subWords(' n? (',' length)? ')'
 
-string_translate ::= 'translate(' tableo? ',' tablei? ',' pad? ',' n? (',' length)? ')'
+string_translate ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' n? (',' length)? )? )? )? ')'
 
 string_trunc ::= 'trunc(' n? ')'
 

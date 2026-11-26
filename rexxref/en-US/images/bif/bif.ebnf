@@ -15,11 +15,11 @@ b2x ::= 'B2X(' binary_string ')'
 
 beep ::= 'BEEP(' frequency ',' duration ')'
 
-bitand ::= 'BITAND(' string1 ',' string2? (',' pad)? ')'
+bitand ::= 'BITAND(' string1 ( ',' string2? (',' pad)? )? ')'
 
-bitor ::= 'BITOR(' string1 ',' string2? (',' pad)? ')'
+bitor ::= 'BITOR(' string1 ( ',' string2? (',' pad)? )? ')'
 
-bitxor ::= 'BITXOR(' string1 ',' string2? (',' pad)? ')'
+bitxor ::= 'BITXOR(' string1 ( ',' string2? (',' pad)? )? ')'
 
 c2d ::= 'C2D(' string ( ',' n )? ')'
 
@@ -29,9 +29,9 @@ center ::= ( 'CENTER(' | 'CENTRE(' ) string ',' length ( ',' pad )? ')'
 
 changestr ::= 'CHANGESTR(' needle ',' haystack ',' newneedle ( ',' count )? ')'
 
-charin ::= 'CHARIN(' name? ',' start? (',' length)? ')'
+charin ::= 'CHARIN(' name? ( ',' start? (',' length)? )? ')'
 
-charout ::= 'CHAROUT(' name? ',' string? (',' start)? ')'
+charout ::= 'CHAROUT(' name? ( ',' string? (',' start)? )? ')'
 
 chars ::= 'CHARS(' ( name )? ')'
 
@@ -53,7 +53,7 @@ date ::= 'DATE(' ( $'"N"' | option )
                  ( ',' string ( ',' ( $'"N"' | option2 ) )?
                  | ',' ( ',' | string ',' ( $'"N"' | option2 ) ) ',' osep? ( ',' isep )? )? ')'
 
-delstr ::= 'DELSTR(' string ',' n? ( ',' length )? ')'
+delstr ::= 'DELSTR(' string ( ',' n? ( ',' length )? )? ')'
 
 delword ::= 'DELWORD(' string ',' n ( ',' length )? ')'
 
@@ -69,41 +69,41 @@ filespec ::= 'FILESPEC(' option ',' filespec ')'
 
 form ::= 'FORM()'
 
-format ::= 'FORMAT(' number ',' before? ',' after? ',' expp? (',' expt)? ')'
+format ::= 'FORMAT(' number ( ',' before? ( ',' after? ( ',' expp? (',' expt)? )? )? )? ')'
 
 fuzz ::= 'FUZZ()'
 
 gc ::= 'GC(' ('"Force"')? ')'
 
-insert ::= 'INSERT(' new ',' target ',' n? ',' length? (',' pad)? ')'
+insert ::= 'INSERT(' new ',' target ( ',' n? ( ',' length? (',' pad)? )? )? ')'
 
-lastpos ::= 'LASTPOS(' needle ',' haystack ',' start? (',' length)? ')'
+lastpos ::= 'LASTPOS(' needle ',' haystack ( ',' start? (',' length)? )? ')'
 
 left ::= 'LEFT(' string ',' length ( ',' pad )? ')'
 
 length ::= 'LENGTH(' string ')'
 
-linein ::= 'LINEIN('name? ',' line? (',' count)? ')'
+linein ::= 'LINEIN(' name? ( ',' line? (',' count)? )? ')'
 
-lineout ::= 'LINEOUT(' name? ',' string? (',' line)? ')'
+lineout ::= 'LINEOUT(' name? ( ',' string? (',' line)? )? ')'
 
 lines ::= 'LINES(' name? ( $( ',' '"Normal"' ) | ',' '"Count"' ) ')'
 
-lower ::= 'LOWER(' string ',' n? (',' length)? ')'
+lower ::= 'LOWER(' string ( ',' n? (',' length)? )? ')'
 
 max ::= 'MAX(' number ( ',' number )* ')'
 
 min ::= 'MIN(' number ( ',' number )* ')'
 
-overlay ::= 'OVERLAY(' new ',' target ',' n? ',' length? (',' pad)? ')'
+overlay ::= 'OVERLAY(' new ',' target ( ',' n? ( ',' length? (',' pad)? )? )? ')'
 
-pos ::= 'POS(' needle ',' haystack ',' start? (',' length)? ')'
+pos ::= 'POS(' needle ',' haystack ( ',' start? (',' length)? )? ')'
 
 qualify ::= 'QUALIFY(' name ')'
 
 queued ::= 'QUEUED()'
 
-random ::= 'RANDOM(' ( max | min? ',' max? (',' seed)? ) ')'
+random ::= 'RANDOM(' ( max | min? ',' max? (',' seed)? )? ')'
 
 reverse ::= 'REVERSE(' string ')'
 
@@ -128,11 +128,11 @@ sign ::= 'SIGN(' number ')'
 
 sourceline ::= 'SOURCELINE(' n? ')'
 
-space ::= 'SPACE(' string ',' n? (',' pad)? ')'
+space ::= 'SPACE(' string ( ',' n? (',' pad)? )? ')'
 
-stream ::= 'STREAM(' name ',' ( $'"State"' |
+stream ::= 'STREAM(' name ( ',' ( $'"State"' |
                                 '"Command"' ',' stream_command |
-                                '"Description"' ) ')'
+                                '"Description"' ) )? ')'
 
 stream_command_syntax ::= 'STREAM(' name ',' '"Command"' ',' stream_command ')'
 
@@ -155,7 +155,7 @@ stream_options ::= ( $'SHARED' | 'SHARERead' | 'SHAREWrite' ) 'NOBuffer'? ('BIna
 
 strip ::= 'STRIP(' string ( ',' ( $'"B"' | option ) ( ',' chars )? )? ')'
 
-substr ::= 'SUBSTR(' string ',' n ',' length? (',' pad)? ')'
+substr ::= 'SUBSTR(' string ',' n ( ',' length? (',' pad)? )? ')'
 
 subword ::= 'SUBWORD(' string ',' n ( ',' length )? ')'
 
@@ -165,15 +165,15 @@ time ::= 'TIME(' ( $'"N"' | option ) ( ',' string ( ',' ( $'"N"' | option2 ) )? 
 
 trace ::= 'TRACE(' option? ')'
 
-translate ::= 'TRANSLATE(' string ',' tableo? ',' tablei? ',' pad? ',' pos? (',' length)? ')'
+translate ::= 'TRANSLATE(' string ( ',' tableo? ( ',' tablei? ( ',' pad? ( ',' pos? (',' length)? )? )? )? )? ')'
 
 trunc ::= 'TRUNC(' number ( ',' n )? ')'
 
-upper ::= 'UPPER(' string ',' n? (',' length)? ')'
+upper ::= 'UPPER(' string ( ',' n? (',' length)? )? ')'
 
 userid ::= 'USERID()'
 
-value ::= 'VALUE(' name ',' newvalue? (',' selector)? ')'
+value ::= 'VALUE(' name ( ',' newvalue? (',' selector)? )? ')'
 
 var ::= 'VAR(' name ')'
 
