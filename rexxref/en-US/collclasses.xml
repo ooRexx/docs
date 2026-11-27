@@ -1933,6 +1933,10 @@ position <emphasis role="italic">index</emphasis> to have their indexes
 shifted by the Array object.
 The index values for any items in the Array are incremented by the insertion.
 </para>
+<para>If you omit <emphasis role="italic">item</emphasis>, an empty slot is inserted:
+the items after it are shifted in the same way, but no item is added (the number of
+items does not change), and the index returned is the index of the empty slot.
+</para>
 <para>
 The <methodname>insert</methodname> method is only valid with &singledimarray;s.
 The <emphasis role="italic">index</emphasis> argument may also be specified as an array of a single index.

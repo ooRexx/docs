@@ -83,7 +83,7 @@ orderedcollection_union ::= 'union(' argument ')'
 
 orderedcollection_xor ::= 'xor(' argument ')'
 
-array_insert ::= 'insert(' item ( ',' index )? ')'
+array_insert ::= 'insert(' item? ( ',' index )? ')'
 
 array_new ::= 'new(' ( size ( ',' size )* )? ')'
 
