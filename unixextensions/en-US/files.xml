@@ -597,7 +597,7 @@ call SysUmask 2
 C API to perform the action.</para>
 <para><emphasis role="bold">Parameter:</emphasis></para>
 <variablelist>
-<varlistentry><term><emphasis role="italic">opt</emphasis></term>
+<varlistentry><term><emphasis role="italic">option</emphasis></term>
 <listitem><para>An option specifying the information to return.
 The values are all case insensitive and only the first letter of the option value is checked.
 Allowed values are:

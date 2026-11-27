@@ -463,7 +463,7 @@ call SysSetegid 520
 C API to perform the action.</para>
 <para><emphasis role="bold">Parameter:</emphasis></para>
 <variablelist>
-<varlistentry><term><emphasis role="italic">uid</emphasis></term>
+<varlistentry><term><emphasis role="italic">euid</emphasis></term>
 <listitem><para>The new numerical effective user id.
 </para></listitem></varlistentry>
 </variablelist>

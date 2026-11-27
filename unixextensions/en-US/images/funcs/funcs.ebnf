@@ -26,11 +26,11 @@ files_syssymlink ::= 'SysSymlink(' srcpath ',' targetpath ')'
 
 files_sysumask ::= 'SysUmask(' umask ')'
 
-files_sysuname ::= 'SysUname(' option ')'
+files_sysuname ::= 'SysUname(' ( $'"SYSTEM"' | option ) ')'
 
 files_sysunlink ::= 'SysUnLink(' srcpath ')'
 
-files_syswordexp ::= 'SysWordexp(' option ')'
+files_syswordexp ::= 'SysWordexp(' exp ')'
 
 misc_syscrypt ::= 'SysCrypt(' str ',' salt ')'
 
@@ -70,7 +70,7 @@ usergrps_sysgeteuid ::= 'SysGeteuid()'
 
 usergrps_sysgetgid ::= 'SysGetgid()'
 
-usergrps_sysgetgrgid ::= 'SysGetgrgid()'
+usergrps_sysgetgrgid ::= 'SysGetgrgid(' gid ',' option ')'
 
 usergrps_sysgetgrnam ::= 'SysGetgrnam(' grpname ',' option ')'
 
