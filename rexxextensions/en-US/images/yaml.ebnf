@@ -41,143 +41,143 @@
 /* YamlError class                                                          */
 /* ======================================================================== */
 
-YamlError_init
-         ::= 'init(' message ( ',' lineNumber ( ',' column ( ',' contextLine )? )? )? ')'
+yamlError_init
+         ::= 'init(' message ( ',' ( $'0' | lineNumber ) ( ',' ( $'0' | column ) ( ',' ( $'""' | contextLine ) )? )? )? ')'
 
-YamlError_makeString
+yamlError_makeString
          ::= 'makeString'
 
 /* ======================================================================== */
 /* YamlTagged class                                                         */
 /* ======================================================================== */
 
-YamlTagged_init
+yamlTagged_init
          ::= 'init(' tag ',' value ')'
 
-YamlTagged_tag
+yamlTagged_tag
          ::= 'tag'
 
-YamlTagged_value
+yamlTagged_value
          ::= 'value'
 
-YamlTagged_makeString
+yamlTagged_makeString
          ::= 'makeString'
 
 /* ======================================================================== */
 /* YamlBoolean class                                                        */
 /* ======================================================================== */
 
-YamlBoolean_true
+yamlBoolean_true
          ::= 'true'
 
-YamlBoolean_false
+yamlBoolean_false
          ::= 'false'
 
-YamlBoolean_makeYAML
+yamlBoolean_makeYAML
          ::= 'makeYAML'
 
 /* ======================================================================== */
 /* Yaml class — class attributes                                            */
 /* ======================================================================== */
 
-Yaml_true
+yaml_true
          ::= 'true'
 
-Yaml_false
+yaml_false
          ::= 'false'
 
 /* ======================================================================== */
 /* Yaml class — instance creation                                           */
 /* ======================================================================== */
 
-Yaml_init_class
+yaml_init_class
          ::= 'init'
 
-Yaml_init
-         ::= 'init(' ( unescapeUnicode ( ',' preserveTags )? )? ')'
+yaml_init
+         ::= 'init(' ( $'.true' | unescapeUnicode ) ( ',' ( $'.false' | preserveTags ) )? ')'
 
 /* ======================================================================== */
 /* Yaml class — instance attributes                                         */
 /* ======================================================================== */
 
-Yaml_anchorMap
+yaml_anchorMap
          ::= 'anchorMap'
 
-Yaml_directivesMap
+yaml_directivesMap
          ::= 'directivesMap'
 
-Yaml_mergeSourceMap
+yaml_mergeSourceMap
          ::= 'mergeSourceMap'
 
 /* ======================================================================== */
 /* Yaml class — parsing (instance methods)                                  */
 /* ======================================================================== */
 
-Yaml_parseString
+yaml_parseString
          ::= 'parseString(' input ')'
 
-Yaml_parseFile
+yaml_parseFile
          ::= 'parseFile(' path ')'
 
-Yaml_parseAll
+yaml_parseAll
          ::= 'parseAll(' input ')'
 
-Yaml_parseAllFile
+yaml_parseAllFile
          ::= 'parseAllFile(' path ')'
 
-Yaml_parseFrontMatter
+yaml_parseFrontMatter
          ::= 'parseFrontMatter(' input ')'
 
-Yaml_parseFrontMatterFile
+yaml_parseFrontMatterFile
          ::= 'parseFrontMatterFile(' path ')'
 
-Yaml_parseArray
+yaml_parseArray
          ::= 'parseArray(' anArray ')'
 
-Yaml_parseXml
+yaml_parseXml
          ::= 'parseXml(' input ')'
 
-Yaml_parseXmlFile
+yaml_parseXmlFile
          ::= 'parseXmlFile(' path ')'
 
 /* ======================================================================== */
 /* Yaml class — tag resolution (instance methods)                           */
 /* ======================================================================== */
 
-Yaml_resolveTagHandle
+yaml_resolveTagHandle
          ::= 'resolveTagHandle(' tag ',' tagHandles ')'
 
 /* ======================================================================== */
 /* Yaml class — file utility (instance methods)                             */
 /* ======================================================================== */
 
-Yaml_readFileLines
+yaml_readFileLines
          ::= 'readFileLines(' path ')'
 
 /* ======================================================================== */
 /* Yaml class — serialisation (class methods)                               */
 /* ======================================================================== */
 
-Yaml_toYaml
-         ::= 'toYaml(' obj ( ',' indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yaml_toYaml
+         ::= 'toYaml(' obj ( ',' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? )? ')'
 
-Yaml_toYamlAll
-         ::= 'toYamlAll(' docs ( ',' indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yaml_toYamlAll
+         ::= 'toYamlAll(' docs ( ',' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? )? ')'
 
-Yaml_toYamlArray
-         ::= 'toYamlArray(' obj ( ',' indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yaml_toYamlArray
+         ::= 'toYamlArray(' obj ( ',' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? )? ')'
 
-Yaml_toYamlFile
-         ::= 'toYamlFile(' obj ',' path ( ',' indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yaml_toYamlFile
+         ::= 'toYamlFile(' obj ',' path ( ',' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? )? ')'
 
-Yaml_toYamlFMFile
-         ::= 'toYamlFMFile(' obj ',' path ( ',' indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yaml_toYamlFMFile
+         ::= 'toYamlFMFile(' obj ',' path ( ',' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? )? ')'
 
-Yaml_yamlToXml
-         ::= 'yamlToXml(' obj ( ',' schema ( ',' anchorMap ( ',' directivesMap ( ',' mergeSourceMap )? )? )? )? ')'
+yaml_yamlToXml
+         ::= 'yamlToXml(' obj ( ',' ( $'"xsd"' | schema ) ( ',' anchorMap? ( ',' directivesMap? ( ',' mergeSourceMap )? )? )? )? ')'
 
-Yaml_yamlToXmlFile
-         ::= 'yamlToXmlFile(' obj ',' path ( ',' schema ( ',' anchorMap ( ',' directivesMap ( ',' mergeSourceMap )? )? )? )? ')'
+yaml_yamlToXmlFile
+         ::= 'yamlToXmlFile(' obj ',' path ( ',' ( $'"xsd"' | schema ) ( ',' anchorMap? ( ',' directivesMap? ( ',' mergeSourceMap )? )? )? )? ')'
 
 /* ======================================================================== */
 /* yaml.deepEqual routine                                                        */
@@ -190,25 +190,25 @@ yaml.deepEqual
 /* YamlEmitter class                                                        */
 /* ======================================================================== */
 
-YamlEmitter_init
-         ::= 'init(' ( indentSize ( ',' anchorMap ( ',' mergeSourceMap )? )? )? ')'
+yamlEmitter_init
+         ::= 'init(' ( $'2' | indentSize ) ( ',' anchorMap? ( ',' mergeSourceMap? ( ',' directivesMap )? )? )? ')'
 
-YamlEmitter_emit
+yamlEmitter_emit
          ::= 'emit(' obj ')'
 
 /* ======================================================================== */
 /* YamlXmlEmitter class                                                     */
 /* ======================================================================== */
 
-YamlXmlEmitter_init
-         ::= 'init(' ( schema ( ',' anchorMap ( ',' directivesMap ( ',' mergeSourceMap )? )? )? )? ')'
+yamlXmlEmitter_init
+         ::= 'init(' ( $'"xsd"' | schema ) ( ',' anchorMap? ( ',' directivesMap? ( ',' mergeSourceMap )? )? )? ')'
 
-YamlXmlEmitter_emit
+yamlXmlEmitter_emit
          ::= 'emit(' obj ')'
 
 /* ======================================================================== */
 /* YamlXmlParser class                                                      */
 /* ======================================================================== */
 
-YamlXmlParser_parse
+yamlXmlParser_parse
          ::= 'parse(' input ')'

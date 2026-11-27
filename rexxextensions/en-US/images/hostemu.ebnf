@@ -1,7 +1,7 @@
 hostemu_execio_diskr ::= 'EXECIO' ( lines | '*' ) 'DISKR' filename linenum?
                          ( '('
                            'FINIS'? 
-                           ( 'FIFO' | 'LIFO' | 'STEM' stemname. )?
+                           ( $'FIFO' | 'LIFO' | 'STEM' stemname. )
                            'SKIP'? 
                            ')'?
                          )?

@@ -6,7 +6,7 @@ csvstream_csvlineout ::= 'csvlineout(' collection_object ')'
 
 csvstream_getheaders ::= 'getheaders'
 
-csvstream_init ::= 'init(' name ',' headers_exist? ')'
+csvstream_init ::= 'init(' name ( ',' headers_exist )? ')'
 
 csvstream_setheaders ::= 'setheaders(' header_obj ')'
 

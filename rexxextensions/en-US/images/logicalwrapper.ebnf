@@ -42,50 +42,50 @@
 /* LogicalWrapper class                                                     */
 /* ======================================================================== */
 
-LogicalWrapper_true
+logicalWrapper_true
          ::= 'true'
 
-LogicalWrapper_false
+logicalWrapper_false
          ::= 'false'
 
-LogicalWrapper_of
+logicalWrapper_of
          ::= 'of(' value ')'
 
-LogicalWrapper_activate
+logicalWrapper_activate
          ::= 'activate'
 
-LogicalWrapper_init
+logicalWrapper_init
          ::= 'init(' value ')'
 
-LogicalWrapper_value
+logicalWrapper_value
          ::= 'value'
 
-LogicalWrapper_makeString
+logicalWrapper_makeString
          ::= 'makeString'
 
-LogicalWrapper_string
+logicalWrapper_string
          ::= 'string'
 
-LogicalWrapper_defaultName
+logicalWrapper_defaultName
          ::= 'defaultName'
 
-LogicalWrapper_hashCode
+logicalWrapper_hashCode
          ::= 'hashCode'
 
-LogicalWrapper_unknown
+logicalWrapper_unknown
          ::= 'unknown(' messageName ',' arguments ')'
 
-LogicalWrapper_equal
+logicalWrapper_equal
          ::= '=(' other ')'
 
-LogicalWrapper_notEqual
+logicalWrapper_notEqual
          ::= ( '\=(' | '<>(' | '><(' ) other ')'
 
-LogicalWrapper_strictEqual
+logicalWrapper_strictEqual
          ::= '==(' other ')'
 
-LogicalWrapper_strictNotEqual
+logicalWrapper_strictNotEqual
          ::= '\==(' other ')'
 
-LogicalWrapper_compareTo
+logicalWrapper_compareTo
          ::= 'compareTo(' other ')'

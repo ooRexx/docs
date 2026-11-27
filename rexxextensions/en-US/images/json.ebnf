@@ -41,116 +41,116 @@
 /* JsonError class                                                          */
 /* ======================================================================== */
 
-JsonError_init
-         ::= 'init(' message ( ',' lineNumber ( ',' column ( ',' contextLine )? )? )? ')'
+jsonError_init
+         ::= 'init(' message ( ',' ( $'0' | lineNumber ) ( ',' ( $'0' | column ) ( ',' ( $'""' | contextLine ) )? )? )? ')'
 
-JsonError_makeString
+jsonError_makeString
          ::= 'makeString'
 
-JsonError_message
+jsonError_message
          ::= 'message'
 
-JsonError_lineNumber
+jsonError_lineNumber
          ::= 'lineNumber'
 
-JsonError_column
+jsonError_column
          ::= 'column'
 
-JsonError_contextLine
+jsonError_contextLine
          ::= 'contextLine'
 
 /* ======================================================================== */
 /* JsonBoolean class                                                        */
 /* ======================================================================== */
 
-JsonBoolean_true
+jsonBoolean_true
          ::= 'true'
 
-JsonBoolean_false
+jsonBoolean_false
          ::= 'false'
 
-JsonBoolean_makeJSON
+jsonBoolean_makeJSON
          ::= 'makeJSON'
 
 /* ======================================================================== */
 /* JsonString class                                                         */
 /* ======================================================================== */
 
-JsonString_makeJSON
+jsonString_makeJSON
          ::= 'makeJSON'
 
 /* ======================================================================== */
 /* Json class — class attributes                                            */
 /* ======================================================================== */
 
-Json_true
+json_true
          ::= 'true'
 
-Json_false
+json_false
          ::= 'false'
 
 /* ======================================================================== */
 /* Json class — instance creation                                           */
 /* ======================================================================== */
 
-Json_init
+json_init
          ::= 'init'
 
 /* ======================================================================== */
 /* Json class — file utilities (class methods)                              */
 /* ======================================================================== */
 
-Json_fromJsonFile
+json_fromJsonFile
          ::= 'fromJsonFile(' fn ')'
 
-Json_toJsonFile
-         ::= 'toJsonFile(' fn ',' rexxObject ( ',' legible )? ')'
+json_toJsonFile
+         ::= 'toJsonFile(' fn ',' rexxObject ( ',' ( $'.false' | legible ) )? ')'
 
 /* ======================================================================== */
 /* Json class — encoding/decoding (instance and class methods)              */
 /* ======================================================================== */
 
-Json_toJSON
-         ::= 'toJSON(' rexxObject ( ',' legible )? ')'
+json_toJSON
+         ::= 'toJSON(' rexxObject ( ',' ( $'.false' | legible ) )? ')'
 
-Json_fromJSON
+json_fromJSON
          ::= 'fromJSON(' jsonString ')'
 
 /* ======================================================================== */
 /* Json class — XML support (class methods)                                */
 /* ======================================================================== */
 
-Json_jsonToXml
-         ::= 'jsonToXml(' rexxObject ( ',' schema )? ')'
+json_jsonToXml
+         ::= 'jsonToXml(' rexxObject ( ',' ( $'"xsd"' | schema ) )? ')'
 
-Json_jsonToXmlFile
-         ::= 'jsonToXmlFile(' rexxObject ',' path ( ',' schema )? ')'
+json_jsonToXmlFile
+         ::= 'jsonToXmlFile(' rexxObject ',' path ( ',' ( $'"xsd"' | schema ) )? ')'
 
 /* ======================================================================== */
 /* Json class — XML support (instance methods)                             */
 /* ======================================================================== */
 
-Json_parseXml
+json_parseXml
          ::= 'parseXml(' input ')'
 
-Json_parseXmlFile
+json_parseXmlFile
          ::= 'parseXmlFile(' path ')'
 
 /* ======================================================================== */
 /* JsonXmlEmitter class                                                     */
 /* ======================================================================== */
 
-JsonXmlEmitter_init
-         ::= 'init(' ( schema )? ')'
+jsonXmlEmitter_init
+         ::= 'init(' ( $'"xsd"' | schema ) ')'
 
-JsonXmlEmitter_emit
+jsonXmlEmitter_emit
          ::= 'emit(' rexxObject ')'
 
 /* ======================================================================== */
 /* JsonXmlParser class                                                      */
 /* ======================================================================== */
 
-JsonXmlParser_parse
+jsonXmlParser_parse
          ::= 'parse(' input ')'
 
 /* ======================================================================== */
