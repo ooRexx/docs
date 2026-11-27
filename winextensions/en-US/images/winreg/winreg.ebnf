@@ -10,7 +10,7 @@ winreg_create ::= 'create(' ( parent )? ',' subkey ')'
 
 winreg_current_key ::= 'current_key()'
 
-winreg_current_key_equal ::= 'current_key' '='
+winreg_current_key_equal ::= 'current_key' '=' key_handle
 
 winreg_current_user ::= 'current_user' 
 
@@ -24,9 +24,9 @@ winreg_flush ::= 'flush(' ( key_handle )? ')'
 
 winreg_getvalue ::= 'getValue(' ( key_handle )? ( ',' value )? ')'
 
-winreg_list ::= 'list(' ( key_handle )? ',' 'stem.' ')'
+winreg_list ::= 'list(' ( key_handle )? ',' stem. ')'
 
-winreg_listvalues ::= 'listValues(' ( key_handle )? ',' 'variable.' ')'
+winreg_listvalues ::= 'listValues(' ( key_handle )? ',' variable. ')'
 
 winreg_load ::= 'load(' ( key_handle )? ',' subkeyname ',' filename ')'
 
