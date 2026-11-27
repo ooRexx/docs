@@ -52,9 +52,9 @@ sysgetkey ::= 'SysGetKey(' ( opt )? ')'
 
 sysgetlongpathname ::= 'SysGetLongPathName(' path ')'
 
-sysgetmessage ::= 'SysGetMessage(' num ( ',' filename? ( ',' str )* )? ')'
+sysgetmessage ::= 'SysGetMessage(' num ( ',' filename? ( ',' str? )* )? ')'
 
-sysgetmessagex ::= 'SysGetMessageX(' set ',' num ( ',' filename? ( ',' str )* )? ')'
+sysgetmessagex ::= 'SysGetMessageX(' set ',' num ( ',' filename? ( ',' str? )* )? ')'
 
 sysgetshortpathname ::= 'SysGetShortPathName(' path ')'
 
