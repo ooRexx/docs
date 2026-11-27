@@ -64,12 +64,12 @@ winobj_sendcommand ::= 'sendCommand(' command ')'
 
 winobj_sendmenucommand ::= 'sendMenuCommand(' id ')'
 
-winobj_sendmouseclick ::= 'sendMouseClick(' ( 'RIGHT' | 'LEFT' | 'MIDDLE' ) ','
-                                                    ( 'UP' | 'DOWN' | 'DBLCLK' ) ','
+winobj_sendmouseclick ::= 'sendMouseClick(' ( $'LEFT' | 'RIGHT' | 'MIDDLE' ) ','
+                                                    ( $'DBLCLK' | 'UP' | 'DOWN' ) ','
                                                     x ',' y ( ','
                                                     ( 'LEFTDOWN' | 'RIGHTDOWN' |
                                                       'MIDDLEDOWN' | 'SHIFT' |
-                                                      'CONTROL' ) )+ ')'
+                                                      'CONTROL' )+ )? ')'
 
 winobj_sendsyscommand ::= 'sendSysCommand(' ( 'SIZE' | 'MOVE' | 'MINIMIZE' | 'MAXIMIZE' |
                                                       'NEXTWINDOW' | 'PREVWINDOW' | 'CLOSE' |
@@ -94,5 +94,5 @@ winobj_systemmenu ::= 'systemMenu'
 
 winobj_ismenu ::= 'isMenu'
 
-winobj_processmenucommand ::= 'processMenuCommand(' ( menu )? ( ',' submenu )+ ',' menuitem ')'
+winobj_processmenucommand ::= 'processMenuCommand(' ( submenu ',' )* menuItem ')'
 

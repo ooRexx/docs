@@ -12,10 +12,9 @@ winmgr_consoletitle_equal ::= 'consoleTitle' '=' title
 
 winmgr_sendtexttowindow ::= 'sendTextToWindow(' title ',' text ')'
 
-winmgr_pushbuttoninwindow ::= 'pushButtonInwindow(' title ',' text ')'
+winmgr_pushbuttoninwindow ::= 'pushButtonInWindow(' title ',' text ')'
 
-winmgr_processmenucommand ::= 'processMenuCommand(' ( title )? ',' ( popup )?
-                                                             ( ',' ( submenu )? )+ ',' menuItem ')'
+winmgr_processmenucommand ::= 'processMenuCommand(' title ( ',' submenu )* ',' menuItem ')'
 
 winmgr_broadcastsettingchanged ::= 'broadcastSettingChanged' ( '(' timeOut ')' )?
 
