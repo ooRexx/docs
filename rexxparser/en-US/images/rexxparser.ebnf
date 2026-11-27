@@ -6,7 +6,7 @@ rexxparser_firstelement ::= 'firstElement'
 
 rexxparser_version ::= 'version'
 
-highlighter_new ::= 'new(' name ',' source ( ',' 'options.' )? ')'
+highlighter_new ::= 'new(' name ',' source ( ',' options. )? ')'
 
 highlighter_parse ::= 'parse' ( '(' patch? ')' )?
 
