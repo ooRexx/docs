@@ -8,27 +8,27 @@ winevent_minimumreadbuffer ::= 'minimumReadBuffer'
 
 winevent_events ::= 'events'
 
-winevent_open ::= 'open(' server? ',' source? ')'
+winevent_open ::= 'open(' server? ( ',' source )? ')'
 
 winevent_close ::= 'close'
 
-winevent_readrecords ::= 'readRecords(' direction? ',' server? ',' source? ',' start? ',' count? ')'
+winevent_readrecords ::= 'readRecords(' ( $'FORWARDS' | 'BACKWARDS' ) ( ',' server? ( ',' source? ( ',' start ',' count )? )? )? ')'
 
-winevent_write ::= 'write(' srvr ',' src? ',' type? ',' category? ',' id? ',' data? ',' string* ')'
+winevent_write ::= 'write(' srvr? ( ',' src? ( ',' ( $'1' | type ) ( ',' ( $'0' | category ) ( ',' ( $'0' | id ) ( ',' data? ( ',' string )* )? )? )? )? )? ')'
 
-winevent_clear ::= 'clear(' srvr? ',' src? ',' type? ',' backupFileName? ')'
+winevent_clear ::= 'clear(' srvr? ( ',' src? ( ',' backupFileName )? )? ')'
 
 winevent_minimumread ::= 'minimumRead'
 
 winevent_minimumread_equal ::= 'minimumRead' '=' sizeKB
 
-winevent_isfull ::= 'isFull(' server? ',' source? ')'
+winevent_isfull ::= 'isFull(' server? ( ',' source )? ')'
 
-winevent_getnumber ::= 'getNumber(' server? ',' source? ')'
+winevent_getnumber ::= 'getNumber(' server? ( ',' source )? ')'
 
 winevent_getlognames ::= 'getLogNames(' names ')'
 
-winevent_getlast ::= 'getLast(' server? ',' source? ')'
+winevent_getlast ::= 'getLast(' server? ( ',' source )? ')'
 
-winevent_getfirst ::= 'getFirst(' server? ',' source? ')'
+winevent_getfirst ::= 'getFirst(' server? ( ',' source )? ')'
 
