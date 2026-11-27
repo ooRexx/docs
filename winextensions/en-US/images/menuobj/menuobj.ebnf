@@ -12,7 +12,7 @@ menuobj_idof ::= 'idOf(' position ')'
 
 menuobj_textof_pos ::= 'textOf(' position ')'
 
-menuobj_textof_id ::= 'textOf(' id ')'
+menuobj_textof_id ::= 'textOfId(' id ')'
 
 menuobj_submenu ::= 'submenu(' position ')'
 

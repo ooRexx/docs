@@ -65,15 +65,15 @@
 <listitem><para>findItem</para></listitem>
 <listitem><para>findSubmenu</para></listitem>
 <listitem><para>idOf</para></listitem>
-<listitem><para>ischecked</para></listitem>
+<listitem><para>isChecked</para></listitem>
 <listitem><para>isMenu</para></listitem>
 <listitem><para>isSubMenu</para></listitem>
 <listitem><para>isSeparator</para></listitem>
 <listitem><para>items</para></listitem>
 <listitem><para>processItem</para></listitem>
 <listitem><para>submenu</para></listitem>
-<listitem><para>textOf(id)</para></listitem>
-<listitem><para>textOf(position)</para></listitem></itemizedlist>
+<listitem><para>textOf(position)</para></listitem>
+<listitem><para>textOfId</para></listitem></itemizedlist>
 
 <section id="ismenumo"><title>isMenu</title>
 <indexterm><primary>isMenu method</primary>
@@ -209,11 +209,11 @@ with 0. A mnemonic (underscored letter) is represented by a leading ampersand
 </para>
 </section>
 
-<section id="textofidmo"><title>textOf(id)</title>
-<indexterm><primary>textOf(id) method</primary>
+<section id="textofidmo"><title>textOfId</title>
+<indexterm><primary>textOfId method</primary>
 <secondary>of MenuObject class</secondary></indexterm>
 <indexterm><primary>method</primary>
-<secondary>textOf(id) method</secondary>
+<secondary>textOfId method</secondary>
 <tertiary>of MenuObject class</tertiary></indexterm>
 
 <mediaobject>
