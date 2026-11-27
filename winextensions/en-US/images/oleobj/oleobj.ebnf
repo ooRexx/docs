@@ -24,11 +24,11 @@ oleobj_removeeventmethod ::= 'removeEventMethod(' name ')'
 
 oleobj_getknownmethods ::= 'getKnownMethods'
 
-oleobj_getobject ::= 'getObject(' moniker ',' class ')'
+oleobj_getobject ::= 'getObject(' moniker ( ',' class )? ')'
 
 oleobj_getoutparameters ::= 'getOutParameters'
 
-oleobj_unknown ::= 'unknown(' messageName ( ',' messageArgs )? ')'
+oleobj_unknown ::= 'unknown(' messageName ',' messageArgs ')'
 
 olevar_new ::= 'new(' valueObject ( ',' ( varType )? ( ',' paramFlags )? )? ')'
 
@@ -54,7 +54,7 @@ oleobj_hasolemethod  ::= 'hasOleMethod(' methodName ')'
 
 oleobj_progid        ::= 'ProgID'
 
-oleobj_start         ::= 'start( … )'
+oleobj_start         ::= 'start( ... )'
 
-oleobj_startWith     ::= 'startWith( … )'
+oleobj_startwith     ::= 'startWith( ... )'
 
