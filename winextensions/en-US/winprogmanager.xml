@@ -178,7 +178,7 @@ the icon of <emphasis role="italic">program</emphasis> is used.
 <variablelist>
 <varlistentry><term>&quot;PERSONAL&quot;</term>
 <listitem><para>The shortcut is personal and displayed only on the desktop of
-the user.</para></listitem></varlistentry>
+the user. This is the default.</para></listitem></varlistentry>
 <varlistentry><term>&quot;COMMON&quot;</term>
 <listitem><para>The shortcut is common to all users and displayed on the
 desktop of all users.
@@ -427,10 +427,9 @@ versa.</para></note>
 pm = .WindowsProgramManager~new
 if pm~InitCode \= 0 then exit
 
-rc = pm~deleteDesktopIcon("MyNotepad1", ,
-     "%SystemRoot%\system32\notepad.exe")
+rc = pm~deleteDesktopIcon("MyNotepad1")
 if rc \= 0 then do
-  say "Error deleting shortcut: My Notepad 1"
+  say "Error deleting shortcut: MyNotepad1"
   exit
 end
 
