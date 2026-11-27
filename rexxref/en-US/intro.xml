@@ -1297,7 +1297,7 @@ are of the following form:
 
 <para>The <emphasis role="italic">function_name</emphasis> is a literal string
 or a symbol, which is taken as a constant. When it is a
-symbol, it can be optionally preceeded by a
+symbol, it can be optionally preceded by a
 <xref linkend="namespacesym" xrefstyle="template:namespace"/>
 followed by a colon.</para>
 <para>An <emphasis role="italic">expression</emphasis> consists of

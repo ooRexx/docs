@@ -9377,7 +9377,7 @@ say .RexxInfo~languageLevel    -- 6.05 /* e. g. ooRexx 5.0.0 */
 <indexterm><primary>method</primary><secondary>libraryPath method</secondary><tertiary>of RexxInfo class</tertiary></indexterm>
 <para>
 <mediaobject><imageobject>
-<imagedata fileref="images/classes/rexxinfo_librarypath.svg" scale="55"/>
+<imagedata fileref="images/classes/rexxinfo_libraryPath.svg" scale="55"/>
 </imageobject></mediaobject>
 </para>
 <para>Returns a new File instance of the path of the shared or dynamic libraries
