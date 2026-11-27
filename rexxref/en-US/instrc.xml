@@ -2904,6 +2904,12 @@ can be literal strings, constant symbols, environment symbols, or expressions en
 If you specify an expression enclosed in parentheses, a subexpression, the
 language processor evaluates the expression to obtain its character string
 value.</para>
+<para revisionflag="added">&added53;A number given as
+<emphasis role="italic">errorcode</emphasis> or
+<emphasis role="italic">failurecode</emphasis> can be preceded by a sign, as in
+<computeroutput>raise error -3</computeroutput>, the same way as in a CATCH
+clause (see <xref linkend="catchcond" />), which catches it with
+<computeroutput>catch error -3</computeroutput>.</para>
 <para>If the SYNTAX condition is raised, you must supply the associated Rexx
 error number as <emphasis role="italic">number</emphasis>. This error
 <emphasis role="italic">number</emphasis> can be either
