@@ -425,7 +425,11 @@ string or an optionally
 <xref linkend="namespacesym" xrefstyle="template:namespace"/>-qualified
 symbol that is taken as a constant. In the search order for methods,
 the metaclass methods precede inherited class methods and follow any class
-methods defined by ::METHOD directives with the <option>CLASS</option> option.</para>
+methods defined by ::METHOD directives with the <option>CLASS</option> option.
+If you do not specify the <option>METACLASS</option> option, the metaclass is the
+default metaclass of the superclass (see
+<xref linkend="mthClassMetaclass" xrefstyle="select:title"/>); for subclasses of
+the Object class, it is the Class class.</para>
 <para>If you specify the <option>PUBLIC</option> option, the class is visible beyond its containing
 Rexx program to any other program that references this program with a
 <xref linkend="requ" xrefstyle="template:::REQUIRES directive"/>.

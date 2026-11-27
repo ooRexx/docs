@@ -56,8 +56,8 @@ the entire stack appears below the main path.
 </imageobject></mediaobject>
 </para></listitem>
 
-<listitem><para>If one of the items is the default,
-it is usually the topmost item of the stack of items below the main path.
+<listitem><para>If one of the items is the default, it appears above the main path and
+the remaining choices are shown below.
 <mediaobject><imageobject>
 <imagedata fileref="Common_Content/images/diagrams/xmpsyntax05.svg" scale="55" />
 </imageobject></mediaobject>
