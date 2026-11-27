@@ -1,8 +1,8 @@
-rxmessagebox ::= 'RxMessageBox(' text ( ',' title? ( ',' button? ( ',' icon? ( ',' options )? )? )? )? ')'
+rxmessagebox ::= 'RxMessageBox(' text ( ',' ( $'"Error"' | title ) ( ',' button? ( ',' icon? ( ',' options )? )? )? )? ')'
 
 rxwinexec ::= 'RxWinExec(' cmdline ( ',' cmdshow )? ')'
 
-sysaddrexxmacro ::= 'SysAddRexxMacro(' name ',' file ( ',' order )? ')'
+sysaddrexxmacro ::= 'SysAddRexxMacro(' name ',' file ( ',' ( $'"B"' | order ) )? ')'
 
 sysbootdrive ::= 'SysBootDrive()'
 
@@ -46,7 +46,7 @@ sysfromunicode ::= 'SysFromUnicode(' string ',' codepage? ',' mappingflags? ',' 
 
 sysgeterrortext ::= 'SysGetErrorText(' errornumber ')'
 
-sysgetfiledatetime ::= 'SysGetFileDateTime(' filename ( ',' timesel )? ')'
+sysgetfiledatetime ::= 'SysGetFileDateTime(' filename ( ',' ( $'"WRITE"' | timesel ) )? ')'
 
 sysgetkey ::= 'SysGetKey(' ( opt )? ')'
 
@@ -88,7 +88,7 @@ syslinver ::= 'SysLinVer()'
 sysloadrexxmacrospace ::= 'SysLoadRexxMacroSpace(' file ')'
 
 sysmkdir ::= 'SysMkDir(' dirspec ')'
-sysmkdir_unix ::= 'SysMkDir(' dirspec (',' mode)? ')'
+sysmkdir_unix ::= 'SysMkDir(' dirspec ( ',' ( $'511' | mode ) )? ')'
 
 sysqueryprocess1 ::= 'SysQueryProcess(' ( '"PID"' | '"TID"' | '"PPRIO"' | '"TPRIO"' |
                                          '"PTIME"' | '"TTIME"' )? ')'
@@ -113,7 +113,7 @@ sysshutdownsystem ::= 'SysShutdownSystem(' computer? ( ',' message? ( ',' timeou
 
 syssleep ::= 'SysSleep(' delay ')'
 
-sysstemcopy ::= 'SysStemCopy(' fromstem ',' tostrm ( ',' ( from )? ( ',' ( to )? ( ',' ( count )?
+sysstemcopy ::= 'SysStemCopy(' fromstem ',' tostrm ( ',' ( $'1' | from ) ( ',' ( $'1' | to ) ( ',' ( count )?
                                ( ',' ( '"I"' | '"O"' ) )? )? )? )? ')'
 
 sysstemdelete ::= 'SysStemDelete(' stem ',' startitem ( ',' itemcount )? ')'
@@ -127,7 +127,7 @@ sysswitchsession ::= 'SysSwitchSession(' name ')'
 
 syssystemdirectory ::= 'SysSystemDirectory()'
 
-systempfilename ::= 'SysTempFileName(' template ( ',' filler )? ')'
+systempfilename ::= 'SysTempFileName(' template ( ',' ( $'"?"' | filler ) )? ')'
 
 systextscreenread ::= 'SysTextScreenRead(' row ',' column ( ',' len )? ')'
 

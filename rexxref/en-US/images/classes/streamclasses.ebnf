@@ -4,7 +4,7 @@ stream_arrayin ::= 'arrayIn(' ( $'"Lines"' | '"Chars"' ) ')'
 
 stream_arrayout ::= 'arrayOut(' array ( ',' ( $'"Lines"' | '"Chars"' ) )? ')'
 
-stream_charin ::= 'charIn(' start? (',' length)? ')'
+stream_charin ::= 'charIn(' start? ( ',' ( $'1' | length ) )? ')'
 
 stream_charout ::= 'charOut(' string? (',' start)? ')'
 
@@ -21,7 +21,7 @@ stream_flush ::= 'flush'
 
 stream_init ::= 'init(' name ')'
 
-stream_linein ::= 'lineIn(' line? (',' count)? ')'
+stream_linein ::= 'lineIn(' line? ( ',' ( $'1' | count ) )? ')'
 
 stream_lineout ::= 'lineOut(' string? (',' line)? ')'
 

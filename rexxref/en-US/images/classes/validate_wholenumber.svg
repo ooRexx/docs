@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="593" height="69">
+<svg xmlns="http://www.w3.org/2000/svg" width="593" height="101">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,36 +28,44 @@
 
             </style>
          </defs>
-         <polygon points="9 17 1 13 1 21"/>
-         <polygon points="17 17 9 13 9 21"/>
-         <rect x="31" y="3" width="122" height="32" rx="10"/>
-         <rect x="29" y="1" width="122" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">wholeNumber(</text>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="122" height="32" rx="10"/>
+         <rect x="29" y="33" width="122" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">wholeNumber(</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#name" xlink:title="name">
-            <rect x="173" y="3" width="56" height="32"/>
-            <rect x="171" y="1" width="56" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="181" y="21">name</text></a>
-         <rect x="249" y="3" width="24" height="32" rx="10"/>
-         <rect x="247" y="1" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="257" y="21">,</text>
+            <rect x="173" y="35" width="56" height="32"/>
+            <rect x="171" y="33" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="181" y="53">name</text></a>
+         <rect x="249" y="35" width="24" height="32" rx="10"/>
+         <rect x="247" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="257" y="53">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#number" xlink:title="number">
-            <rect x="293" y="3" width="68" height="32"/>
-            <rect x="291" y="1" width="68" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="301" y="21">number</text></a>
-         <rect x="401" y="35" width="24" height="32" rx="10"/>
-         <rect x="399" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="409" y="53">,</text>
+            <rect x="293" y="35" width="68" height="32"/>
+            <rect x="291" y="33" width="68" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="301" y="53">number</text></a>
+         <rect x="401" y="67" width="24" height="32" rx="10"/>
+         <rect x="399" y="65" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="409" y="85">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
-            <rect x="445" y="35" width="54" height="32"/>
-            <rect x="443" y="33" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="453" y="53">digits</text></a>
-         <rect x="539" y="3" width="26" height="32" rx="10"/>
-         <rect x="537" y="1" width="26" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="547" y="21">)</text>
-         <polygon points="583 17 591 13 591 21"/>
-         <polygon points="583 17 575 13 575 21"/>
-         <path class="line" d="M17 17 h2 M19 17 h10 M151 17 h10 M161 17 h10 M227 17 h10 M237 17 h10
-            M271 17 h10 M281 17 h10 M359 17 h10 M369 17 h20 M389 17 h138
-            M369 17 q10 0 10 10 v12 q0 10 10 10 M389 49 h10 M423 49 h10 M433 49 h10 M497 49 h10
-            M507 49 q10 0 10 -10 v-12 q0 -10 10 -10 M527 17 h10 M563 17 h10 M573 17 h3"/>
+            <rect x="445" y="67" width="54" height="32"/>
+            <rect x="443" y="65" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="453" y="85">digits</text></a>
+         <rect x="401" y="3" width="24" height="32" rx="10"/>
+         <rect x="399" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="409" y="21">,</text>
+         <rect x="445" y="3" width="28" height="32" rx="10"/>
+         <rect x="443" y="1" width="28" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="453" y="21">9</text>
+         <rect x="539" y="35" width="26" height="32" rx="10"/>
+         <rect x="537" y="33" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="547" y="53">)</text>
+         <polygon points="583 49 591 45 591 53"/>
+         <polygon points="583 49 575 45 575 53"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M151 49 h10 M161 49 h10 M227 49 h10 M237 49 h10
+            M271 49 h10 M281 49 h10 M359 49 h10 M369 49 h20 M389 49 h138
+            M369 49 q10 0 10 10 v12 q0 10 10 10 M389 81 h10 M423 81 h10 M433 81 h10 M497 81 h10
+            M507 81 q10 0 10 -10 v-12 q0 -10 10 -10 M369 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M389 17 h10 M423 17 h10 M433 17 h10 M471 17 h10 M481 17 h26
+            M507 17 q10 0 10 10 v12 q0 10 10 10 M527 49 h10 M563 49 h10 M573 49 h3"/>
 </svg>

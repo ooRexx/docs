@@ -561,7 +561,7 @@ set_supplier ::= 'supplier'
 set_union ::= 'union(' argument ')'
 set_xor ::= 'xor(' argument ')'
 
-stem_new ::= 'new(' name? ')'
+stem_new ::= 'new(' ( $'""' | name ) ')'
 
 stem_atget ::= '[' index? (',' index?)* ']'
 

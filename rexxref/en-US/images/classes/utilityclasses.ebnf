@@ -30,15 +30,15 @@ datetime_maxdate ::= 'maxDate'
 
 datetime_today ::= 'today(' offset? ')'
 
-datetime_fromnormaldate ::= 'fromNormalDate(' date ( ',' separator? (',' offset)? )? ')'
+datetime_fromnormaldate ::= 'fromNormalDate(' date ( ',' ( $'" "' | separator ) (',' offset)? )? ')'
 
-datetime_fromeuropeandate ::= 'fromEuropeanDate(' date ( ',' separator? (',' offset)? )? ')'
+datetime_fromeuropeandate ::= 'fromEuropeanDate(' date ( ',' ( $'"/"' | separator ) (',' offset)? )? ')'
 
-datetime_fromordereddate ::= 'fromOrderedDate(' date ( ',' separator? (',' offset)? )? ')'
+datetime_fromordereddate ::= 'fromOrderedDate(' date ( ',' ( $'"/"' | separator ) (',' offset)? )? ')'
 
-datetime_fromstandarddate ::= 'fromStandardDate(' date ( ',' separator? (',' offset)? )? ')'
+datetime_fromstandarddate ::= 'fromStandardDate(' date ( ',' ( $'""' | separator ) (',' offset)? )? ')'
 
-datetime_fromusadate ::= 'fromUsaDate(' date ( ',' separator? (',' offset)? )? ')'
+datetime_fromusadate ::= 'fromUsaDate(' date ( ',' ( $'"/"' | separator ) (',' offset)? )? ')'
 
 datetime_fromnormaltime ::= 'fromNormalTime(' time ( ',' offset )? ')'
 
@@ -114,7 +114,7 @@ datetime_yearday ::= 'yearDay'
 
 datetime_weekday ::= 'weekDay'
 
-datetime_europeandate ::= 'europeanDate(' ( separator )? ')'
+datetime_europeandate ::= 'europeanDate(' ( $'"/"' | separator ) ')'
 
 datetime_languagedate ::= 'languageDate'
 
@@ -122,13 +122,13 @@ datetime_monthname ::= 'monthName'
 
 datetime_dayname ::= 'dayName'
 
-datetime_normaldate ::= 'normalDate(' ( separator )? ')'
+datetime_normaldate ::= 'normalDate(' ( $'" "' | separator ) ')'
 
-datetime_ordereddate ::= 'orderedDate(' ( separator )? ')'
+datetime_ordereddate ::= 'orderedDate(' ( $'"/"' | separator ) ')'
 
-datetime_standarddate ::= 'standardDate(' ( separator )? ')'
+datetime_standarddate ::= 'standardDate(' ( $'""' | separator ) ')'
 
-datetime_usadate ::= 'usaDate(' ( separator )? ')'
+datetime_usadate ::= 'usaDate(' ( $'"/"' | separator ) ')'
 
 datetime_civiltime ::= 'civilTime'
 
@@ -297,13 +297,13 @@ rexxqueue_empty        ::= 'empty'
 rexxqueue_get          ::= 'get'
 rexxqueue_init         ::= 'init(' name? ')'
 rexxqueue_linein       ::= 'lineIn'
-rexxqueue_lineout      ::= 'lineOut(' line? ')'
+rexxqueue_lineout      ::= 'lineOut(' ( $'""' | line ) ')'
 rexxqueue_makearray    ::= 'makeArray'
 rexxqueue_pull         ::= 'pull'
-rexxqueue_push         ::= 'push(' line? ')'
-rexxqueue_queue        ::= 'queue(' line? ')'
+rexxqueue_push         ::= 'push(' ( $'""' | line ) ')'
+rexxqueue_queue        ::= 'queue(' ( $'""' | line ) ')'
 rexxqueue_queued       ::= 'queued'
-rexxqueue_say          ::= 'say(' line? ')'
+rexxqueue_say          ::= 'say(' ( $'""' | line ) ')'
 rexxqueue_set          ::= 'set(' name ')'
 
 supplier_new ::= 'new(' items ',' indexes ')'
@@ -472,16 +472,16 @@ rexxinfo_version            ::= 'version'
 validate_classtype              ::= 'classType(' name ',' object ',' class ')'
 validate_length                 ::= 'length(' name ',' number ( ',' digits )? ')'
 validate_logical                ::= 'logical(' name ',' number ')'
-validate_nonnegativenumber      ::= 'nonNegativeNumber(' name ',' number ( ',' digits )? ')'
-validate_nonnegativewholenumber ::= 'nonNegativeWholeNumber(' name ',' number ( ',' digits )? ')'
+validate_nonnegativenumber      ::= 'nonNegativeNumber(' name ',' number ( ',' ( $'9' | digits ) )? ')'
+validate_nonnegativewholenumber ::= 'nonNegativeWholeNumber(' name ',' number ( ',' ( $'9' | digits ) )? ')'
 validate_number                 ::= 'number(' name ',' number ')'
-validate_numberrange            ::= 'numberRange(' name ',' number ',' min ',' max ( ',' digits )? ')'
+validate_numberrange            ::= 'numberRange(' name ',' number ',' min ',' max ( ',' ( $'9' | digits ) )? ')'
 validate_position               ::= 'position(' name ',' number ( ',' digits )? ')'
-validate_positivenumber         ::= 'positiveNumber(' name ',' number ( ',' digits )? ')'
-validate_positivewholenumber    ::= 'positiveWholeNumber(' name ',' number ( ',' digits )? ')'
+validate_positivenumber         ::= 'positiveNumber(' name ',' number ( ',' ( $'9' | digits ) )? ')'
+validate_positivewholenumber    ::= 'positiveWholeNumber(' name ',' number ( ',' ( $'9' | digits ) )? ')'
 validate_requestclasstype       ::= 'requestClassType(' name ',' object ',' class ')'
-validate_wholenumber            ::= 'wholeNumber(' name ',' number ( ',' digits )? ')'
-validate_wholenumberrange       ::= 'wholeNumberRange(' name ',' number ',' min ',' max ( ',' digits )? ')'
+validate_wholenumber            ::= 'wholeNumber(' name ',' number ( ',' ( $'9' | digits ) )? ')'
+validate_wholenumberrange       ::= 'wholeNumberRange(' name ',' number ',' min ',' max ( ',' ( $'9' | digits ) )? ')'
 
 variablereference_name      ::= 'name'
 variablereference_request   ::= 'request(' classid ')'

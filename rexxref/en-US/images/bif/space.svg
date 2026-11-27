@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="573" height="101">
+<svg xmlns="http://www.w3.org/2000/svg" width="573" height="129">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -37,30 +37,42 @@
             <rect x="123" y="3" width="56" height="32"/>
             <rect x="121" y="1" width="56" height="32" class="nonterminal"/>
             <text class="nonterminal" x="131" y="21">string</text></a>
-         <rect x="219" y="35" width="24" height="32" rx="10"/>
-         <rect x="217" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="227" y="53">,</text>
+         <rect x="219" y="63" width="24" height="32" rx="10"/>
+         <rect x="217" y="61" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="227" y="81">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#n" xlink:title="n">
-            <rect x="283" y="67" width="28" height="32"/>
-            <rect x="281" y="65" width="28" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="291" y="85">n</text></a>
-         <rect x="371" y="67" width="24" height="32" rx="10"/>
-         <rect x="369" y="65" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="379" y="85">,</text>
+            <rect x="283" y="95" width="28" height="32"/>
+            <rect x="281" y="93" width="28" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="291" y="113">n</text></a>
+         <rect x="283" y="31" width="28" height="32" rx="10"/>
+         <rect x="281" y="29" width="28" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="291" y="49">1</text>
+         <rect x="371" y="95" width="24" height="32" rx="10"/>
+         <rect x="369" y="93" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="379" y="113">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pad" xlink:title="pad">
-            <rect x="415" y="67" width="44" height="32"/>
-            <rect x="413" y="65" width="44" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="423" y="85">pad</text></a>
+            <rect x="415" y="95" width="44" height="32"/>
+            <rect x="413" y="93" width="44" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="423" y="113">pad</text></a>
+         <rect x="371" y="31" width="24" height="32" rx="10"/>
+         <rect x="369" y="29" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="379" y="49">,</text>
+         <rect x="415" y="31" width="38" height="32" rx="10"/>
+         <rect x="413" y="29" width="38" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="423" y="49">&quot; &quot;</text>
          <rect x="519" y="3" width="26" height="32" rx="10"/>
          <rect x="517" y="1" width="26" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="527" y="21">)</text>
          <polygon points="563 17 571 13 571 21"/>
          <polygon points="563 17 555 13 555 21"/>
          <path class="line" d="M17 17 h2 M19 17 h10 M101 17 h10 M111 17 h10 M177 17 h10 M187 17 h20
-            M207 17 h300 M187 17 q10 0 10 10 v12 q0 10 10 10 M207 49 h10 M241 49 h10 M251 49 h20
-            M271 49 h68 M251 49 q10 0 10 10 v12 q0 10 10 10 M271 81 h10 M309 81 h10
-            M319 81 q10 0 10 -10 v-12 q0 -10 10 -10 M339 49 h20 M359 49 h128
-            M339 49 q10 0 10 10 v12 q0 10 10 10 M359 81 h10 M393 81 h10 M403 81 h10 M457 81 h10
-            M467 81 q10 0 10 -10 v-12 q0 -10 10 -10 M487 49 q10 0 10 -10 v-12 q0 -10 10 -10
-            M507 17 h10 M543 17 h10 M553 17 h3"/>
+            M207 17 h300 M187 17 q10 0 10 10 v40 q0 10 10 10 M207 77 h10 M241 77 h10 M251 77 h20
+            M271 77 h68 M251 77 q10 0 10 10 v12 q0 10 10 10 M271 109 h10 M309 109 h10
+            M319 109 q10 0 10 -10 v-12 q0 -10 10 -10 M251 77 q10 0 10 -10 v-12 q0 -10 10 -10
+            M271 45 h10 M309 45 h10 M319 45 q10 0 10 10 v12 q0 10 10 10 M339 77 h20 M359 77 h128
+            M339 77 q10 0 10 10 v12 q0 10 10 10 M359 109 h10 M393 109 h10 M403 109 h10 M457 109 h10
+            M467 109 q10 0 10 -10 v-12 q0 -10 10 -10 M339 77 q10 0 10 -10 v-12 q0 -10 10 -10
+            M359 45 h10 M393 45 h10 M403 45 h10 M451 45 h10 M461 45 h6
+            M467 45 q10 0 10 10 v12 q0 10 10 10 M487 77 q10 0 10 -10 v-40 q0 -10 10 -10 M507 17 h10
+            M543 17 h10 M553 17 h3"/>
 </svg>

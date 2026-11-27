@@ -13,7 +13,7 @@ attribute ::= '::ATTRIBUTE' name ( 'GET' | 'SET' )? ( 'CLASS' )?
                               'DELEGATE' delegatename |
                               'EXTERNAL' spec )?
 
-class ::= '::CLASS' classname ( 'METACLASS' metaclass )?
+class ::= '::CLASS' classname ( $( 'METACLASS' superclass_metaclass ) | 'METACLASS' metaclass )
                     ( $'PRIVATE' | 'PUBLIC' )
                     ( $( 'SUBCLASS' 'Object' ) | 'MIXINCLASS' mclass | 'SUBCLASS' sclass )
                     ( 'ABSTRACT' )?

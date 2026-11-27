@@ -132,7 +132,7 @@ string_logical_operator ::= 'logical_operator(' argument ')'
 
 string_concatenation_operator ::= 'concatenation_operator(' argument ')'
 
-string_atget                ::= '[' n ( ',' length )? ']'
+string_atget                ::= '[' n ( ',' ( $'1' | length ) )? ']'
 string_iif                  ::= '?(' first ',' second ')'
 string_append               ::= 'append(' string ')'
 
@@ -152,11 +152,11 @@ string_abs ::= 'abs'
 
 string_b2x ::= 'b2x'
 
-string_bitand ::= 'bitAnd(' string? (',' pad)? ')'
+string_bitand ::= 'bitAnd(' ( $'""' | string ) (',' pad)? ')'
 
-string_bitor ::= 'bitOr(' string? (',' pad)? ')'
+string_bitor ::= 'bitOr(' ( $'""' | string ) (',' pad)? ')'
 
-string_bitxor ::= 'bitXor(' string? (',' pad)? ')'
+string_bitxor ::= 'bitXor(' ( $'""' | string ) (',' pad)? ')'
 
 string_c2d ::= 'c2d(' n? ')'
 
@@ -166,9 +166,9 @@ string_caselessabbrev ::= 'caselessAbbrev(' info ( ',' length )? ')'
 
 string_caselesschangestr ::= 'caselessChangeStr(' needle ',' newneedle ( ',' count )? ')'
 
-string_caselesscompare ::= 'caselessCompare(' string ( ',' pad )? ')'
+string_caselesscompare ::= 'caselessCompare(' string ( ',' ( $'" "' | pad ) )? ')'
 
-string_caselesscompareto ::= 'caselessCompareTo(' string ( ',' n? (',' length)? )? ')'
+string_caselesscompareto ::= 'caselessCompareTo(' string ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 string_caselesscountstr ::= 'caselessCountStr(' needle ')'
 
@@ -176,9 +176,9 @@ string_caselessequals ::= 'caselessEquals(' other ')'
 
 string_caselesslastpos ::= 'caselessLastPos(' needle ( ',' start? (',' length)? )? ')'
 
-string_caselesspos ::= 'caselessPos(' needle ( ',' start? (',' length)? )? ')'
+string_caselesspos ::= 'caselessPos(' needle ( ',' ( $'1' | start ) (',' length)? )? ')'
 
-string_caselessmatch ::= 'caselessMatch(' start ',' other ( ',' n? (',' length)? )? ')'
+string_caselessmatch ::= 'caselessMatch(' start ',' other ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 string_caselessmatchchar ::= 'caselessMatchChar(' n ',' chars ')'
 
@@ -186,13 +186,13 @@ string_caselesswordpos ::= 'caselessWordPos(' phrase ( ',' start )? ')'
 
 string_ceiling ::= 'ceiling'
 
-string_center ::= ( 'center(' | 'centre(' ) length ( ',' pad )? ')'
+string_center ::= ( 'center(' | 'centre(' ) length ( ',' ( $'" "' | pad ) )? ')'
 
 string_changestr ::= 'changeStr(' needle ',' newneedle ( ',' count )? ')'
 
-string_compare ::= 'compare(' string ( ',' pad )? ')'
+string_compare ::= 'compare(' string ( ',' ( $'" "' | pad ) )? ')'
 
-string_compareto ::= 'compareTo(' string ( ',' n? (',' length)? )? ')'
+string_compareto ::= 'compareTo(' string ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 string_copies ::= 'copies(' n ')'
 
@@ -206,7 +206,7 @@ string_datatype ::= 'dataType(' type? ')'
 
 string_decodebase64 ::= 'decodeBase64'
 
-string_delstr ::= 'delStr(' n? ( ',' length )? ')'
+string_delstr ::= 'delStr(' ( $'1' | n ) ( ',' length )? ')'
 
 string_delword ::= 'delWord(' n ( ',' length )? ')'
 
@@ -220,21 +220,21 @@ string_format ::= 'format(' before? ( ',' after? ( ',' expp? (',' expt)? )? )? '
 
 string_hashcode ::= 'hashCode'
 
-string_insert ::= 'insert(' new ( ',' n? ( ',' length? (',' pad)? )? )? ')'
+string_insert ::= 'insert(' new ( ',' ( $'0' | n ) ( ',' length? ( ',' ( $'" "' | pad ) )? )? )? ')'
 
 string_lastpos ::= 'lastPos(' needle ( ',' start? (',' length)? )? ')'
 
-string_left ::= 'left(' length ( ',' pad )? ')'
+string_left ::= 'left(' length ( ',' ( $'" "' | pad ) )? ')'
 
 string_length ::= 'length'
 
-string_lower ::= 'lower(' n? (',' length)? ')'
+string_lower ::= 'lower(' ( $'1' | n ) (',' length)? ')'
 
 string_makearray ::= 'makeArray(' ( separator )? ')'
 
 string_makestring ::= 'makeString'
 
-string_match ::= 'match(' start ',' other ( ',' n? (',' length)? )? ')'
+string_match ::= 'match(' start ',' other ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 string_matchchar ::= 'matchChar(' n ',' chars ')'
 
@@ -244,39 +244,39 @@ string_min ::= 'min(' (number ( ',' number )*)? ')'
 
 string_modulo ::= 'modulo(' n ')'
 
-string_overlay ::= 'overlay(' new ( ',' n? ( ',' length? (',' pad)? )? )? ')'
+string_overlay ::= 'overlay(' new ( ',' ( $'1' | n ) ( ',' length? ( ',' ( $'" "' | pad ) )? )? )? ')'
 
-string_pos ::= 'pos(' needle ( ',' start? (',' length)? )? ')'
+string_pos ::= 'pos(' needle ( ',' ( $'1' | start ) (',' length)? )? ')'
 
-string_replaceat ::= 'replaceAt(' new ',' n ( ',' length? (',' pad)? )? ')'
+string_replaceat ::= 'replaceAt(' new ',' n ( ',' length? ( ',' ( $'" "' | pad ) )? )? ')'
 
 string_reverse ::= 'reverse'
 
-string_right ::= 'right(' length ( ',' pad )? ')'
+string_right ::= 'right(' length ( ',' ( $'" "' | pad ) )? ')'
 
 string_round ::= 'round'
 
 string_sign ::= 'sign'
 
-string_space ::= 'space(' n? (',' pad)? ')'
+string_space ::= 'space(' ( $'1' | n ) ( ',' ( $'" "' | pad ) )? ')'
 
 string_strip ::= 'strip(' option? (',' chars)? ')'
 
 string_subchar ::= 'subChar(' n ')'
 
-string_substr ::= 'substr(' n ( ',' length? (',' pad)? )? ')'
+string_substr ::= 'substr(' n ( ',' length? ( ',' ( $'" "' | pad ) )? )? ')'
 
 string_subword ::= 'subWord(' n ( ',' length )? ')'
 
-string_subwords ::= 'subWords(' n? (',' length)? ')'
+string_subwords ::= 'subWords(' ( $'1' | n ) (',' length)? ')'
 
 string_translate ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' n? (',' length)? )? )? )? ')'
 
-string_trunc ::= 'trunc(' n? ')'
+string_trunc ::= 'trunc(' ( $'0' | n ) ')'
 
-string_upper ::= 'upper(' ( n )? ( ',' length )? ')'
+string_upper ::= 'upper(' ( $'1' | n ) ( ',' length )? ')'
 
-string_verify ::= 'verify(' reference ( ',' ( $'"N"' | option ) ( ',' start? ( ',' length )? )? )? ')'
+string_verify ::= 'verify(' reference ( ',' ( $'"N"' | option ) ( ',' ( $'1' | start ) ( ',' length )? )? )? ')'
 
 string_word ::= 'word(' n ')'
 
@@ -302,7 +302,7 @@ string_x2d ::= 'x2d(' n? ')'
 */
 mutablebuffer_append        ::= 'append(' string (',' string)* ')'
 
-mutablebuffer_delstr        ::= ( 'delete(' | 'delStr(' ) n? (',' length)? ')'
+mutablebuffer_delstr        ::= ( 'delete(' | 'delStr(' ) ( $'1' | n ) (',' length)? ')'
 
 mutablebuffer_getbuffersize ::= 'getBufferSize'
 
