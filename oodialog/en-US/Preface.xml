@@ -90,117 +90,9 @@
 
 <xi:include href="Common_Content/Conventions.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 
-<section id="syndia"><title>How to Read the Syntax Diagrams</title>
-<para>
-  Throughout this book, syntax is described using the structure defined below. This is similar to, but slightly
-  different than, the IBM syntax diagrams used in other ooRexx reference documentation.  The author is calling these
-  diagrams <emphasis role="italic">simplified railroad tracks</emphasis>. It primarily strives to limit all diagrams to
-  2 lines, and does away with much of the complexity of true IBM railroad tracks. The body of text following the
-  syntax diagrams, along with this clarifying text, will resolve any ambiguities in the diagrams.
-</para>
-<para>
-  <emphasis role="bold">Note:</emphasis> Not all syntax diagrams may be converted to the simplified railroad tracks at
-  this time.
-</para>
-<para>
-  In this reference, the syntax diagrams being presented are the diagrams of the syntax for method, attribute, and routine
-  invocations. The diagrams show the method, attribute, or routine name and the arguments for the invocation. For method or
-  attribute invocations, the section the method or attribute is included in, and / or the text itself, make it clear as to
-  which class the method belongs to. The following defines how the syntax diagrams are to be read:
-</para>
-<itemizedlist>
-<listitem>
-<para>
-  Each syntax diagram is for a single method, attribute, or routine invocation,
-</para>
-</listitem>
-<listitem>
-<para>
-  Read the syntax diagrams from left to right, from top to bottom, following the path of the line.
-</para>
-<para>
-  The <computeroutput>&gt;&gt;--</computeroutput> symbol indicates the beginning of an invocation or call.
-</para>
-<para>
-  The <computeroutput>--&gt;</computeroutput> symbol indicates that the invocation syntax is continued on the next line. In
-  most cases continuation is avoided.
-</para>
-<para>
-  The <computeroutput>&gt;---</computeroutput> symbol indicates that a statement is continued from the previous line.
-</para>
-<para>
-  The <computeroutput>-&gt;&lt;</computeroutput> symbol indicates the end of a statement.
-</para>
-</listitem>
-<listitem>
-<para>
-  The method, attribute, or routine name is the first token, (first word,) on the horizontal line (the main path).
-  Parentheses enclose the arguments, if there are any arguments.
+<xi:include href="Common_Content/diagrams.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 
-<programlisting>
-<![CDATA[
->>--methodName()---------------------------------><
-]]>
-</programlisting>
-</para>
-</listitem>
-<listitem>
-<para>
-  Methods, attributes, or routines that do not accept arguments, stand alone on the main line.
-
-<programlisting>
-<![CDATA[
->>--attributeName--------------------------------><
-]]>
-</programlisting>
-</para>
-</listitem>
-<listitem>
-<para>
-  Required arguments appear on the horizontal line, (the main path,) within the parentheses.
-
-<programlisting>
-<![CDATA[
->>--methodName(--requiredArgument--)-------------><
-]]>
-</programlisting>
-</para>
-</listitem>
-<listitem>
-<para>
-  Optional arguments appear on a line directly below the main path.
-
-<programlisting>
-<![CDATA[
->>--methodName(--+--------------------+--)-------><
-                 +--optionalArgument--+
-]]>
-</programlisting>
-</para>
-</listitem>
-<listitem>
-<para>
-  Commas are placed on the same line and immediately before the argument whose position relies on the comma.
-
-<programlisting>
-<![CDATA[
->>--methodName(--arg1--+-----------+--,--arg3--+-----------+--)----------------><
-                       +--,--arg2--+           +--,--arg4--+
-]]>
-</programlisting>
-</para>
-</listitem>
-</itemizedlist>
-<important><title>Important</title>
-  <para>
-    In ooRexx, the arguments to methods or functions are enclosed in parenthesis and each argument is separated by a comma.
-    The arguments are <emphasis role="italic">positional</emphasis> and the commas are always required to properly place an
-    argument in its correct position. Required arguments can not be omitted. Optional arguments can be omitted, however, any
-    argument that follows an omitted argument <emphasis role="italic">must</emphasis> be in its proper position as delineated
-    by the commas. If there are no arguments following an omitted argument, there is no need to include any following commas.
-    But, it is not incorrect to include the following commas.
-  </para>
-</important>
+<section id="syndia"><title>Arguments in the Syntax Diagrams</title>
 <para>
   In the syntax diagrams in this document, arguments are represented by appropriate variable names and these variable names
   are then described in the text for the method. When arguments are optional, the default value and or behavior if the
@@ -209,33 +101,14 @@
 <para>
   In <emphasis role="bold">all</emphasis> cases, the text rather than the syntax diagram should be considered definitive.
 </para>
-<para>
-  The following example shows the described syntax:
-</para>
-<programlisting>
-<![CDATA[
->>--createFontEx(--fontName--+----------------+--+-----------------+--)--------><
-                             +--,--pointSize--+  +--,--additional--+
-]]>
-</programlisting>
-<para>
-  In the above example, the syntax diagram indicates that the name of the method or routine is <emphasis
-  role="italic">createFontEx</emphasis>. The <link linkend="mthCreateFontEx">location</link> of the syntax diagram in the
-  body of this document would clearly indicate that it is a method of the <xref linkend="clsWindowExtensions"/> class, that
-  has been inherited by the <xref linkend="chpDialogObject"/> object. The diagram indicates that the argument in the first
-  position, <emphasis role="italic">fontName</emphasis> is required. The argument in the second postion, <emphasis
-  role="italic">pointSize</emphasis> is optional, and the argument in the third position, <emphasis
-  role="italic">additional</emphasis> is also optional.
-</para>
-<para>
-  <emphasis role="bold">In addition</emphasis>, the syntax diagram indicates that <emphasis role="italic">if</emphasis> the
-  second positional argument is omitted but the third positional arugment is used, there <emphasis
-  role="bold">must</emphasis> be 2 commas preceding the <emphasis role="italic">additional</emphasis> argument.
-</para>
 <important><title>Important</title>
   <para>
-    Although the reader may prefer to interpret the syntax diagrams in some other way than that just explained, any other
-    interpretation is not correct.
+    In ooRexx, the arguments to methods or functions are enclosed in parenthesis and each argument is separated by a comma.
+    The arguments are <emphasis role="italic">positional</emphasis> and the commas are always required to properly place an
+    argument in its correct position. Required arguments can not be omitted. Optional arguments can be omitted, however, any
+    argument that follows an omitted argument <emphasis role="italic">must</emphasis> be in its proper position as delineated
+    by the commas. If there are no arguments following an omitted argument, there is no need to include any following commas.
+    But, it is not incorrect to include the following commas.
   </para>
 </important>
 </section>
