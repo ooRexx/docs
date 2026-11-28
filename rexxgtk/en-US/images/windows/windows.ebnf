@@ -2,7 +2,7 @@ windows_gtkdialoginit ::= 'new(' title ',' parent ',' flags ( ',' btext ',' bid 
 
 windows_gtkdialogaddbutton ::= 'add_button(' btext ',' bid ')'
 
-windows_gtkdialoghasseparator ::= 'has_separator(' ')'
+windows_gtkdialoghasseparator ::= 'has_separator'
 
 windows_gtkdialogsethasseparator ::= 'set_has_separator(' flag ')'
 
@@ -12,11 +12,11 @@ windows_gtkdialogsetdefaultresponse ::= 'set_default_response(' rid ')'
 
 windows_gtkdialogsetdefaultresponse_eq ::= 'default_response' '=' rid
 
-windows_gtkdialogdefaultresponse ::= 'default_response(' ')'
+windows_gtkdialogdefaultresponse ::= 'default_response'
 
-windows_gtkdialogdialogrun ::= 'dialog_run(' ')'
+windows_gtkdialogdialogrun ::= 'dialog_run'
 
-windows_gtkdialogdialogvbox ::= 'vbox(' ')'
+windows_gtkdialogdialogvbox ::= 'vbox'
 
 windows_gtkdialogsignalconnect ::= 'signal_connect(' name ')'
 
@@ -36,7 +36,7 @@ windows_gtkwindowaddaccelgroup ::= 'add_accelgroup(' group ')'
 
 windows_gtkwindowsignalconnect ::= 'signal_connect(' name ')'
 
-windows_gtkaboutdialoginit ::= 'new(' ')'
+windows_gtkaboutdialoginit ::= 'new'
 
 windows_gtkaboutdialogsetname ::= 'set_name(' text ')'
 
@@ -80,15 +80,15 @@ windows_gtkaboutdialogsetlogo ::= 'set_logo(' logo ')'
 
 windows_gtkaboutdialogsetlogo_eq ::= 'logo' '=' logo
 
-windows_gtkassistantinit ::= 'new(' ')'
+windows_gtkassistantinit ::= 'new'
 
 windows_gtkassistantsetcurrentpage ::= 'set_currentpage(' pagenum ')'
 
 windows_gtkassistantsetcurrentpage_eq ::= 'currentpage' '=' pagenum
 
-windows_gtkassistantgetcurrentpage ::= 'get_currentpage(' ')'
+windows_gtkassistantgetcurrentpage ::= 'get_currentpage'
 
-windows_gtkassistantgetcurrentpage2 ::= 'currentpage(' ')'
+windows_gtkassistantgetcurrentpage2 ::= 'currentpage'
 
 windows_gtkassistantgetnthpage ::= 'get_nth_page(' pagenum ')'
 

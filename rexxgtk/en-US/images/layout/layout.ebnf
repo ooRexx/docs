@@ -4,17 +4,17 @@ layout_gtkhboxinit ::= 'new(' homog ',' spacing ')'
 
 layout_gtlvboxinit ::= 'new(' homog ',' spacing ')'
 
-layout_gtkfixedinit ::= 'new(' ')'
+layout_gtkfixedinit ::= 'new'
 
 layout_gtkfixedput ::= 'put(' widget ',' xpos ',' ypos ')'
 
 layout_gtkfixedmove ::= 'move(' widget ',' xpos ',' ypos ')'
 
-layout_gtkhpanedinit ::= 'new(' ')'
+layout_gtkhpanedinit ::= 'new'
 
-layout_gtkvpanedinit ::= 'new(' ')'
+layout_gtkvpanedinit ::= 'new'
 
-layout_gtknotebookinit ::= 'new(' ')'
+layout_gtknotebookinit ::= 'new'
 
 layout_gtknotebookappendpage ::= 'append_page(' page ',' label ')'
 
@@ -54,13 +54,13 @@ layout_gtknotebooksetscrollable ::= 'set_tab_scrollable(' toggle ')'
 
 layout_gtknotebooksetscrollable_eq ::= 'tab_scrollable' '=' toggle
 
-layout_gtknotebookpopupenable ::= 'popup_enable(' ')'
+layout_gtknotebookpopupenable ::= 'popup_enable'
 
-layout_gtknotebookpopupdisable ::= 'popup_disable(' ')'
+layout_gtknotebookpopupdisable ::= 'popup_disable'
 
-layout_gtknotebookgetcurrentpage ::= 'get_current_page(' ')'
+layout_gtknotebookgetcurrentpage ::= 'get_current_page'
 
-layout_gtknotebookgetcurrentpage2 ::= 'current_page(' ')'
+layout_gtknotebookgetcurrentpage2 ::= 'current_page'
 
 layout_gtknotebooksetcurrentpage ::= 'set_current_page(' page ')'
 
@@ -94,9 +94,9 @@ layout_gtkexpandersetlabel ::= 'set_label(' label ')'
 
 layout_gtkexpandersetlabel_eq ::= 'label' '=' label
 
-layout_gtkexpandergetlabel ::= 'get_label(' ')'
+layout_gtkexpandergetlabel ::= 'get_label'
 
-layout_gtkexpandergetlabel2 ::= 'label(' ')'
+layout_gtkexpandergetlabel2 ::= 'label'
 
 layout_gtkexpandersetuseunderline ::= 'set_use_underline(' flag ')'
 

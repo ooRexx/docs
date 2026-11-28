@@ -8,7 +8,7 @@ winreg_connect ::= 'connect(' key ',' computer ')'
 
 winreg_create ::= 'create(' ( parent )? ',' subkey ')'
 
-winreg_current_key ::= 'current_key()'
+winreg_current_key ::= 'current_key'
 
 winreg_current_key_equal ::= 'current_key' '=' key_handle
 

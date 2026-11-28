@@ -1,4 +1,4 @@
-multiline_gtktextbufferinit ::= 'new(' ')'
+multiline_gtktextbufferinit ::= 'new'
 
 multiline_gtktextbuffersettext ::= 'set_text(' text ')'
 
@@ -6,13 +6,13 @@ multiline_gtktextbuffersettext_eq ::= 'text' '=' text
 
 multiline_gtktextbufferinserttext ::= 'insert_text(' text ')'
 
-multiline_gtktextbuffergettext ::= 'get_text(' ')'
+multiline_gtktextbuffergettext ::= 'get_text'
 
-multiline_gtktextbuffergettext2 ::= 'text(' ')'
+multiline_gtktextbuffergettext2 ::= 'text'
 
 multiline_gtktextbuffercutclipboard ::= 'cut_clipboard(' flag ')'
 
-multiline_gtktextbuffercopyclipboard ::= 'copy_clipboard(' ')'
+multiline_gtktextbuffercopyclipboard ::= 'copy_clipboard'
 
 multiline_gtktextbufferpasteclipboard ::= 'paste_clipboard(' flag ')'
 
@@ -26,89 +26,89 @@ multiline_gtktextbuffercreatetagfloat ::= 'create_tag_float(' name ',' pname ','
 
 multiline_gtktextbufferapplytagbyname ::= 'apply_tag_by_name(' name ')'
 
-multiline_gtktextbufferremovealltags ::= 'remove_all_tags(' ')'
+multiline_gtktextbufferremovealltags ::= 'remove_all_tags'
 
 multiline_gtktextbufferinsertimage ::= 'insert_image(' image ',' linenum ')'
 
 multiline_gtktextbuffersignalconnect ::= 'signal_connect(' name ')'
 
-multiline_gtktextviewinit ::= 'new(' ')'
+multiline_gtktextviewinit ::= 'new'
 
-multiline_gtktextviewgetbuffer ::= 'get_buffer(' ')'
+multiline_gtktextviewgetbuffer ::= 'get_buffer'
 
-multiline_gtktextviewgetbuffer2 ::= 'buffer(' ')'
+multiline_gtktextviewgetbuffer2 ::= 'buffer'
 
 multiline_gtktextviewsetwrapmode ::= 'set_wrap_mode(' mode ')'
 
 multiline_gtktextviewsetwrapmode_eq ::= 'wrap_mode' '=' mode
 
-multiline_gtktextviewgetwrapmode ::= 'get_wrap_mode(' ')'
+multiline_gtktextviewgetwrapmode ::= 'get_wrap_mode'
 
-multiline_gtktextviewgetwrapmode2 ::= 'wrap_mode(' ')'
+multiline_gtktextviewgetwrapmode2 ::= 'wrap_mode'
 
 multiline_gtktextviewsetjustification ::= 'set_justification(' just ')'
 
 multiline_gtktextviewsetjustification_eq ::= 'justification' '=' just
 
-multiline_gtktextviewgetjustification ::= 'get_justification(' ')'
+multiline_gtktextviewgetjustification ::= 'get_justification'
 
-multiline_gtktextviewgetjustification2 ::= 'justification(' ')'
+multiline_gtktextviewgetjustification2 ::= 'justification'
 
 multiline_gtktextviewseteditable ::= 'set_editable(' flag ')'
 
 multiline_gtktextviewseteditable_eq ::= 'editable' '=' flag
 
-multiline_gtktextviewgeteditable ::= 'get_editable(' ')'
+multiline_gtktextviewgeteditable ::= 'get_editable'
 
-multiline_gtktextviewgeteditable2 ::= 'editable(' ')'
+multiline_gtktextviewgeteditable2 ::= 'editable'
 
 multiline_gtktextviewsetcursorvisible ::= 'set_cursor_visible(' flag ')'
 
 multiline_gtktextviewsetcursorvisible_eq ::= 'cursor_visible' '=' flag
 
-multiline_gtktextviewgetcursorvisible ::= 'get_cursor_visible(' ')'
+multiline_gtktextviewgetcursorvisible ::= 'get_cursor_visible'
 
-multiline_gtktextviewgetcursorvisible2 ::= 'cursor_visible(' ')'
+multiline_gtktextviewgetcursorvisible2 ::= 'cursor_visible'
 
 multiline_gtktextviewsetpixelsabovelines ::= 'set_pixels_above_lines(' pixels ')'
 
 multiline_gtktextviewsetpixelsabovelines_eq ::= 'pixels_above_lines' '=' pixels
 
-multiline_gtktextviewgetpixelsabovelines ::= 'get_pixels_above_lines(' ')'
+multiline_gtktextviewgetpixelsabovelines ::= 'get_pixels_above_lines'
 
-multiline_gtktextviewgetpixelsabovelines2 ::= 'pixels_above_lines(' ')'
+multiline_gtktextviewgetpixelsabovelines2 ::= 'pixels_above_lines'
 
 multiline_gtktextviewsetpixelsbelowlines ::= 'set_pixels_below_lines(' pixels ')'
 
 multiline_gtktextviewsetpixelsbelowlines_eq ::= 'pixels_below_lines' '=' pixels
 
-multiline_gtktextviewgetpixelsbelowlines ::= 'get_pixels_below_lines(' ')'
+multiline_gtktextviewgetpixelsbelowlines ::= 'get_pixels_below_lines'
 
-multiline_gtktextviewgetpixelsbelowlines2 ::= 'pixels_below_lines(' ')'
+multiline_gtktextviewgetpixelsbelowlines2 ::= 'pixels_below_lines'
 
 multiline_gtktextviewsetpixelsinsidewrap ::= 'set_pixels_inside_wrap(' pixels ')'
 
 multiline_gtktextviewsetpixelsinsidewrap_eq ::= 'pixels_inside_wrap' '=' pixels
 
-multiline_gtktextviewgetpixelsinsidewrap ::= 'get_pixels_inside_wrap(' ')'
+multiline_gtktextviewgetpixelsinsidewrap ::= 'get_pixels_inside_wrap'
 
-multiline_gtktextviewgetpixelsinsidewrap2 ::= 'pixels_inside_wrap(' ')'
+multiline_gtktextviewgetpixelsinsidewrap2 ::= 'pixels_inside_wrap'
 
 multiline_gtktextviewsetleftmargin ::= 'set_left_margin(' pixels ')'
 
 multiline_gtktextviewsetleftmargin_eq ::= 'left_margin' '=' pixels
 
-multiline_gtktextviewgetleftmargin ::= 'get_left_margin(' ')'
+multiline_gtktextviewgetleftmargin ::= 'get_left_margin'
 
-multiline_gtktextviewgetleftmargin2 ::= 'left_margin(' ')'
+multiline_gtktextviewgetleftmargin2 ::= 'left_margin'
 
 multiline_gtktextviewsetrightmargin ::= 'set_right_margin(' pixels ')'
 
 multiline_gtktextviewsetrightmargin_eq ::= 'right_margin' '=' pixels
 
-multiline_gtktextviewgetrightmargin ::= 'get_right_margin(' ')'
+multiline_gtktextviewgetrightmargin ::= 'get_right_margin'
 
-multiline_gtktextviewgetrightmargin2 ::= 'right_margin(' ')'
+multiline_gtktextviewgetrightmargin2 ::= 'right_margin'
 
 multiline_gtktextviewaddchildatoffset ::= 'add_child_at_offset(' rxchild ',' offset ')'
 

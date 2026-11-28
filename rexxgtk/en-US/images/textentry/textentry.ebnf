@@ -1,36 +1,36 @@
-textentry_gtkentryinit ::= 'new(' ')'
+textentry_gtkentryinit ::= 'new'
 
 textentry_gtkentrysetmaxlength ::= 'set_max_length(' maxlen ')'
 
 textentry_gtkentrysetmaxlength_eq ::= 'max_length' '=' maxlen
 
-textentry_gtkentrygetmaxlength ::= 'get_max_length(' ')'
+textentry_gtkentrygetmaxlength ::= 'get_max_length'
 
-textentry_gtkentrygetmaxlength2 ::= 'max_length(' ')'
+textentry_gtkentrygetmaxlength2 ::= 'max_length'
 
 textentry_gtkentrysettext ::= 'set_text(' text ')'
 
 textentry_gtkentrysettext_eq ::= 'text' '=' text
 
-textentry_gtkentrygettext ::= 'get_text(' ')'
+textentry_gtkentrygettext ::= 'get_text'
 
-textentry_gtkentrygettext2 ::= 'text(' ')'
+textentry_gtkentrygettext2 ::= 'text'
 
 textentry_gtkentrysetwidthchars ::= 'set_width_chars(' width ')'
 
 textentry_gtkentrysetwidthchars_eq ::= 'width_chars' '=' width
 
-textentry_gtkentrygetvisibility ::= 'get_visibility(' ')'
+textentry_gtkentrygetvisibility ::= 'get_visibility'
 
-textentry_gtkentrygetvisibility2 ::= 'visibility(' ')'
+textentry_gtkentrygetvisibility2 ::= 'visibility'
 
 textentry_gtkentrysetvisibility ::= 'set_visibility(' flag ')'
 
 textentry_gtkentrysetvisibility_eq ::= 'visibility' '=' flag
 
-textentry_gtkentrygetinvisiblechar ::= 'get_visibility_char(' ')'
+textentry_gtkentrygetinvisiblechar ::= 'get_visibility_char'
 
-textentry_gtkentrygetinvisiblechar2 ::= 'visibility_char(' ')'
+textentry_gtkentrygetinvisiblechar2 ::= 'visibility_char'
 
 textentry_gtkentrysetinvisibilechar ::= 'set_visibility_char(' ichar ')'
 

@@ -4,7 +4,7 @@ dispwidgets_gtkimagenewfromstock ::= 'newfromstock(' stockname ',' size ')'
 
 dispwidgets_gtkimagenewfromiconname ::= 'newfromiconname(' iconname ',' size ')'
 
-dispwidgets_gtkimageinit ::= 'new(' ')'
+dispwidgets_gtkimageinit ::= 'new'
 
 dispwidgets_gtkimagesetfromfile ::= 'set_from_file(' filename ')'
 
@@ -14,9 +14,9 @@ dispwidgets_gtkimagesetfromiconname ::= 'set_from_icon_name(' iconname ',' size 
 
 dispwidgets_gtklabelinit ::= 'new(' text? ')'
 
-dispwidgets_gtklabelgetlabel ::= 'get_label(' ')'
+dispwidgets_gtklabelgetlabel ::= 'get_label'
 
-dispwidgets_gtklabelgetlabel2 ::= 'label(' ')'
+dispwidgets_gtklabelgetlabel2 ::= 'label'
 
 dispwidgets_gtklabelsetlabel ::= 'set_label(' test ')'
 
@@ -26,9 +26,9 @@ dispwidgets_gtklabelsetjustify ::= 'set_justify(' type ')'
 
 dispwidgets_gtklabelsetjustify_eq ::= 'justify' '=' type
 
-dispwidgets_gtklabelgetjustify ::= 'get_justify(' ')'
+dispwidgets_gtklabelgetjustify ::= 'get_justify'
 
-dispwidgets_gtklabelgetjustify2 ::= 'justify(' ')'
+dispwidgets_gtklabelgetjustify2 ::= 'justify'
 
 dispwidgets_gtklabelsetselectable ::= 'set_selectable(' flag ')'
 
@@ -36,7 +36,7 @@ dispwidgets_gtklabelsetselectable_eq ::= 'selectable' '=' flag
 
 dispwidgets_gtklabelsignalconnect ::= 'signal_connect(' name ')'
 
-dispwidgets_gtkprogressbarinit ::= 'new(' ')'
+dispwidgets_gtkprogressbarinit ::= 'new'
 
 dispwidgets_gtkprogressbarsetfraction ::= 'set_fraction(' fraction ')'
 
@@ -44,13 +44,13 @@ dispwidgets_gtkprogressbarsetfraction_eq ::= 'fraction' '=' fraction
 
 dispwidgets_gtkprogressbarsetpulsestep ::= 'set_pulse_step(' fraction ')'
 
-dispwidgets_gtkprogressbarpulse ::= 'pulse(' ')'
+dispwidgets_gtkprogressbarpulse ::= 'pulse'
 
 dispwidgets_gtkprogressbarsettext ::= 'set_text(' text ')'
 
 dispwidgets_gtkprogressbarsettext_eq ::= 'text' '=' text
 
-dispwidgets_gtkstatusbarinit ::= 'new(' ')'
+dispwidgets_gtkstatusbarinit ::= 'new'
 
 dispwidgets_gtkstatusbargetcontextid ::= 'get_context_id(' desc ')'
 
@@ -64,8 +64,8 @@ dispwidgets_gtkstatusbarsethasresizegrip ::= 'set_has_resize_grip(' flag ')'
 
 dispwidgets_gtkstatusbarsethasresizegrip_eq ::= 'has_resize_grip' '=' flag
 
-dispwidgets_gtkstatusbargethasresizegrip ::= 'get_has_resize_grip(' ')'
+dispwidgets_gtkstatusbargethasresizegrip ::= 'get_has_resize_grip'
 
-dispwidgets_gtkstatusbargethasresizegrip2 ::= 'has_resize_grip(' ')'
+dispwidgets_gtkstatusbargethasresizegrip2 ::= 'has_resize_grip'
 
 dispwidgets_gtkstatusbarsignalconnect ::= 'signal_connect(' name ')'

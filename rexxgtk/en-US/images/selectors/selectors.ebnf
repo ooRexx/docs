@@ -1,14 +1,14 @@
 selectors_gtkcolorbuttonnewwithcolor ::= 'newwithcolor(' colorstr ')'
 
-selectors_gtkcolorbuttoninit ::= 'new(' ')'
+selectors_gtkcolorbuttoninit ::= 'new'
 
 selectors_gtkcolorbuttonsettitle ::= 'set_title(' title ')'
 
 selectors_gtkcolorbuttonsettitle_eq ::= 'title' '=' title
 
-selectors_gtkcolorbuttongetcolor ::= 'get_color(' ')'
+selectors_gtkcolorbuttongetcolor ::= 'get_color'
 
-selectors_gtkcolorbuttongetcolor2 ::= 'color(' ')'
+selectors_gtkcolorbuttongetcolor2 ::= 'color'
 
 selectors_gtkcolorbuttonsetcolor ::= 'set_color(' colorstr ')'
 
@@ -18,9 +18,9 @@ selectors_gtkcolorbuttonsignalconnect ::= 'signal_connect(' name ')'
 
 selectors_gtkselectiondialoginit ::= 'new(' title ')'
 
-selectors_gtkselectiondialoggetcolor ::= 'get_color(' ')'
+selectors_gtkselectiondialoggetcolor ::= 'get_color'
 
-selectors_gtkselectiondialoggetcolor2 ::= 'color(' ')'
+selectors_gtkselectiondialoggetcolor2 ::= 'color'
 
 selectors_gtkfilechoosersetcurrentfolder ::= 'set_current_folder(' pagenum ')'
 
@@ -32,13 +32,13 @@ selectors_gtkfilechoosersetselectmultiple_eq ::= 'select_multiple' '=' flag
 
 selectors_gtkfilechooseraddfilter ::= 'add_filter(' filter ')'
 
-selectors_gtkfilechoosergetfilename ::= 'get_filename(' ')'
+selectors_gtkfilechoosergetfilename ::= 'get_filename'
 
-selectors_gtkfilechoosergetfilename2 ::= 'filename(' ')'
+selectors_gtkfilechoosergetfilename2 ::= 'filename'
 
-selectors_gtkfilechoosergetfilenames ::= 'get_filenames(' ')'
+selectors_gtkfilechoosergetfilenames ::= 'get_filenames'
 
-selectors_gtkfilechoosergetfilenames2 ::= 'filenames(' ')'
+selectors_gtkfilechoosergetfilenames2 ::= 'filenames'
 
 selectors_gtkfilechoosersignalconnect ::= 'signal_connect(' name ')'
 
@@ -48,7 +48,7 @@ selectors_gtkfilechooserbuttonsignalconnect ::= 'signal_connect(' name ')'
 
 selectors_gtkfilechooserdialoginit ::= 'new(' title ',' parent ',' type ',' bset ',' ( bset ',' rid ) ( ',' ( bset ',' rid ) )* ')'
 
-selectors_gtkfilefilterinit ::= 'new(' ')'
+selectors_gtkfilefilterinit ::= 'new'
 
 selectors_gtkfilefiltersetname ::= 'set_name(' name ')'
 
@@ -56,15 +56,15 @@ selectors_gtkfilefiltersetname_eq ::= 'name' '=' name
 
 selectors_gtkfilefilteraddpattern ::= 'add_pattern(' pattern ')'
 
-selectors_gtkfontbuttoninit ::= '.GTKFontButton(' ')'
+selectors_gtkfontbuttoninit ::= 'new'
 
 selectors_gtkfontbuttonsettitle ::= 'set_title(' title ')'
 
 selectors_gtkfontbuttonsettitle_eq ::= 'title' '=' title
 
-selectors_gtkfontbuttongetfontname ::= 'get_font_name(' ')'
+selectors_gtkfontbuttongetfontname ::= 'get_font_name'
 
-selectors_gtkfontbuttongetfontname2 ::= 'font_name(' ')'
+selectors_gtkfontbuttongetfontname2 ::= 'font_name'
 
 selectors_gtkfontbuttonsignalconnect ::= 'signal_connect(' name ')'
 
@@ -74,9 +74,9 @@ selectors_gtkfileselectiondialogsetfontname ::= 'set_font_name(' name ')'
 
 selectors_gtkfileselectiondialogsetfontname_eq ::= 'font_name' '=' name
 
-selectors_gtkfileselectiondialoggetfontname ::= 'get_font_name(' ')'
+selectors_gtkfileselectiondialoggetfontname ::= 'get_font_name'
 
-selectors_gtkfileselectiondialoggetfontname2 ::= 'font_name(' ')'
+selectors_gtkfileselectiondialoggetfontname2 ::= 'font_name'
 
 selectors_gtkfileselectiondialogsetpreviewtext ::= 'set_preview_text(' text ')'
 
