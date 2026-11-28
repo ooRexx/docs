@@ -1,0 +1,35 @@
+datetimepicker_tmthnewdatetimepicker ::= 'newDateTimePicker(' id ')'
+
+datetimepicker_tmthcreatedatetimepicker ::= 'createDateTimePicker(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )?
+
+datetimepicker_tmthconnectdatetimepickerevent ::= 'connectDateTimePickerEvent(' id ',' evt ( ',' mName )? ( ',' willReply )? ')'
+
+datetimepicker_mthclosemonthcal ::= 'closeMonthCal'
+
+datetimepicker_mthgetdatetime ::= 'getDateTime'
+
+datetimepicker_mthgetidealsizeclsdtp ::= 'getIdealSize(' size ')'
+
+datetimepicker_mthgetinfo ::= 'getInfo'
+
+datetimepicker_mthgetmonthcal ::= 'getMonthCal'
+
+datetimepicker_mthgetmonthcalcolor ::= 'getMonthCalColor(' calendarPart ')'
+
+datetimepicker_mthgetmonthcalfont ::= 'getMonthCalFont'
+
+datetimepicker_mthgetmonthcalstyle ::= 'getMonthCalStyle'
+
+datetimepicker_mthgetrangeclsdtp ::= 'getRange(' range ')'
+
+datetimepicker_mthsetdatetime ::= 'setDateTime(' dateTime ')'
+
+datetimepicker_mthsetformat ::= 'setFormat(' format ')'
+
+datetimepicker_mthsetmonthcalcolor ::= 'setMonthCalColor(' which ',' color ')'
+
+datetimepicker_mthsetmonthcalfont ::= 'setMonthCalFont(' newFont ( ',' redraw )? ')'
+
+datetimepicker_mthsetmonthcalstyle ::= 'setMonthCalStyle(' style ')'
+
+datetimepicker_mthsetrangeclsdtp ::= 'setRange(' dateTimes ')'

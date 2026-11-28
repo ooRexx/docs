@@ -88,12 +88,11 @@
 <section id="mthGetAsyncKeyState" xreflabel="getAsyncKeyState"><title>getAsyncKeyState (Class Method)</title>
 <indexterm><primary>getAsyncKeyState</primary></indexterm>
 <indexterm><primary>Keyboard class</primary><secondary>getAsyncKeyState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getAsyncKeyState(--vKey--+---------+--)------><
-                             +-,-info--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/keyboard/keyboard_mthgetasynckeystate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines whether a key is up or down at the time this method is invoked. Optionally, determines whether the key was

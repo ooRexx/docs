@@ -1,0 +1,37 @@
+statusbar_tmthnewstatusbar ::= 'newStatusBar(' id ')'
+
+statusbar_tmthcreatestatusbar ::= 'createStatusBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+statusbar_tmthconnectstatusbarevent ::= 'connectStatusBarEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+statusbar_tmthcreatestatusbarwindow ::= 'createStatusBarWindow(' id ( ',' style )? ')'
+
+statusbar_mthgetborders ::= 'getBorders'
+
+statusbar_mthgeticonclsstatusbar ::= 'getIcon(' index ')'
+
+statusbar_mthgetparts ::= 'getParts(' margins? ')'
+
+statusbar_mthgetrectclsstatusbar ::= 'getRect(' index ')'
+
+statusbar_mthgettextclsstatusbar ::= 'getText(' index ( ',' info )? ')'
+
+statusbar_mthgettextlength ::= 'getTextLength(' index ( ',' info )? ')'
+
+statusbar_mthgettiptext ::= 'getTipText(' index ')'
+
+statusbar_mthissimpleclsstatusbar ::= 'isSimple'
+
+statusbar_mthsetbkcolorclsstatusbar ::= 'setBkColor(' colorRef ')'
+
+statusbar_mthseticonclsstatusbar ::= 'setIcon(' icon ',' index ')'
+
+statusbar_mthsetminheight ::= 'setMinHeight(' minHeight ')'
+
+statusbar_mthsetparts ::= 'setParts(' rightEdges ')'
+
+statusbar_mthsettextclsstatusbar ::= 'setText(' text ',' index ( ',' drawType )? ')'
+
+statusbar_mthsettiptext ::= 'setTipText(' text ',' index ')'
+
+statusbar_mthsimple ::= 'simple(' onOff? ')'

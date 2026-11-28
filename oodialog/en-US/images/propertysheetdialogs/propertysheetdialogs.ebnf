@@ -1,0 +1,221 @@
+propertysheetdialogs_mthendexecution ::= 'endExecution(' endLikeOk? ')'
+
+propertysheetdialogs_mthexecuteclscontroldialog ::= 'execute'
+
+propertysheetdialogs_mthinitupdatelistview ::= 'initUpdateListView(' listViewID seconds? ')'
+
+propertysheetdialogs_atrwasactivatedclscontroldialog ::= 'wasActivated'
+
+propertysheetdialogs_atrwasactivatedclscontroldialog_eq ::= 'wasActivated' '=' trueFalse
+
+propertysheetdialogs_mthnewclsrccontroldialog ::= 'init(' scrpt ',' id ( ',' 'data.' )? ( ',' h )? ( ',' opts )? ( ',' xpect )? ( ',' oData )? ')'
+
+propertysheetdialogs_mthnewclsrescontroldialog ::= 'new(' module ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ( ',' ownerData )? ')'
+
+propertysheetdialogs_mthnewclsusercontroldialog ::= 'new(' 'dlgData.'? ( ',' headerFile )? ( ',' ownerData )? ')'
+
+propertysheetdialogs_mthnewclspropertysheetdialog ::= 'new(' pages ( ',' opts )? ( ',' title )? ( ',' hFile )? ')'
+
+propertysheetdialogs_atrappicon ::= 'appIcon'
+
+propertysheetdialogs_atrappicon_eq ::= 'appIcon' '=' icon
+
+propertysheetdialogs_atrcaption ::= 'caption'
+
+propertysheetdialogs_atrcaption_eq ::= 'caption' '=' varName
+
+propertysheetdialogs_atrheader ::= 'header'
+
+propertysheetdialogs_atrheader_eq ::= 'header' '=' varName
+
+propertysheetdialogs_atrimagelist ::= 'imageList'
+
+propertysheetdialogs_atrimagelist_eq ::= 'imageList' '=' varName
+
+propertysheetdialogs_atrpages ::= 'pages'
+
+propertysheetdialogs_atrpages_eq ::= 'pages' '=' varName
+
+propertysheetdialogs_atrresourcesclspsd ::= 'resources'
+
+propertysheetdialogs_atrresourcesclspsd_eq ::= 'resources' '=' image
+
+propertysheetdialogs_atrstartpage ::= 'startPage'
+
+propertysheetdialogs_atrstartpage_eq ::= 'startPage' '=' varName
+
+propertysheetdialogs_atrwatermark ::= 'watermark'
+
+propertysheetdialogs_atrwatermark_eq ::= 'watermark' '=' varName
+
+propertysheetdialogs_mthaddpage ::= 'addPage(' pageDlg ( ',' isExterior )? ')'
+
+propertysheetdialogs_mthapplyclspsd ::= 'apply'
+
+propertysheetdialogs_mthcanceltoclose ::= 'cancelToClose'
+
+propertysheetdialogs_mthchanged ::= 'changed(' pageDlg ')'
+
+propertysheetdialogs_mthenablewizbuttons ::= 'enableWizButtons(' opts? ( ',' optsButtons )? ')'
+
+propertysheetdialogs_mthexecuteclspsd ::= 'execute(' owner? ')'
+
+propertysheetdialogs_mthgetcurrentpagehwnd ::= 'getCurrentPageHwnd'
+
+propertysheetdialogs_mthgetpage ::= 'getPage(' index ')'
+
+propertysheetdialogs_mthgetresultclspsd ::= 'getResult'
+
+propertysheetdialogs_mthgettabcontrol ::= 'getTabControl'
+
+propertysheetdialogs_mthhwndtoindex ::= 'hwndToIndex(' hwnd ')'
+
+propertysheetdialogs_mthidtoindexclspsd ::= 'idToIndex(' id ')'
+
+propertysheetdialogs_mthindextohwnd ::= 'indexToHwnd(' index ')'
+
+propertysheetdialogs_mthindextoid ::= 'indexToID(' index ')'
+
+propertysheetdialogs_mthindextopage ::= 'indexToPage(' index ')'
+
+propertysheetdialogs_mthinitdialogclspsd ::= 'initDialog'
+
+propertysheetdialogs_mthinsertpage ::= 'insertPage(' pageDlg ',' index ( ',' isExterior )? ')'
+
+propertysheetdialogs_mthpagetoindex ::= 'pageToIndex(' hPage ')'
+
+propertysheetdialogs_mthpopupclspsd ::= 'popup'
+
+propertysheetdialogs_mthpopupaschildclspsd ::= 'popupAsChild(' parent ')'
+
+propertysheetdialogs_mthpressbutton ::= 'pressButton(' button ')'
+
+propertysheetdialogs_mthquerysiblings ::= 'querySiblings(' arg1 ',' arg2 ')'
+
+propertysheetdialogs_mthrebootsystem ::= 'rebootSystem'
+
+propertysheetdialogs_mthrecalcpagesizes ::= 'recalcPageSizes'
+
+propertysheetdialogs_mthrestartwindows ::= 'restartWindows'
+
+propertysheetdialogs_mthremovepage ::= 'removePage(' index? ')'
+
+propertysheetdialogs_mthsetbuttontextclspsd ::= 'setButtonText(' button ',' text ')'
+
+propertysheetdialogs_mthsetcursel ::= 'setCurSel(' ( ',' index )? hPropSheetPage? ')'
+
+propertysheetdialogs_mthsetcurselbyid ::= 'setCurSelByID(' id ')'
+
+propertysheetdialogs_mthsetfinishtext ::= 'setFinishText(' text ')'
+
+propertysheetdialogs_mthsetheadersubtitle ::= 'setHeaderSubTitle(' index ',' text ')'
+
+propertysheetdialogs_mthsetheadertitle ::= 'setHeaderTitle(' index ',' text ')'
+
+propertysheetdialogs_mthsetnexttext ::= 'setNextText(' text ')'
+
+propertysheetdialogs_mthsettitleclspsd ::= 'setTitle(' text ( ',' addPropertiesFor )? ')'
+
+propertysheetdialogs_mthsetwizbuttons ::= 'setWizButtons(' opts? ')'
+
+propertysheetdialogs_mthshowwizbuttons ::= 'showWizButtons(' opts? ( ',' optsButtons )? ')'
+
+propertysheetdialogs_mthunchanged ::= 'unchanged(' pspDlg ')'
+
+propertysheetdialogs_atrcx ::= 'cx'
+
+propertysheetdialogs_atrcx_eq ::= 'cx' '=' width
+
+propertysheetdialogs_atrcy ::= 'cy'
+
+propertysheetdialogs_atrcy_eq ::= 'cy' '=' height
+
+propertysheetdialogs_atrheadersubtitle ::= 'headerSubtitle'
+
+propertysheetdialogs_atrheadersubtitle_eq ::= 'headerSubtitle' '=' text
+
+propertysheetdialogs_atrheadertitle ::= 'headerTitle'
+
+propertysheetdialogs_atrheadertitle_eq ::= 'headerTitle' '=' text
+
+propertysheetdialogs_atrpageid ::= 'pageID'
+
+propertysheetdialogs_atrpageid_eq ::= 'pageID' '=' val
+
+propertysheetdialogs_atrpagenumber ::= 'pageNumber'
+
+propertysheetdialogs_atrpagenumber_eq ::= 'pageNumber' '=' val
+
+propertysheetdialogs_atrpagetitle ::= 'pageTitle'
+
+propertysheetdialogs_atrpagetitle_eq ::= 'pageTitle' '=' text
+
+propertysheetdialogs_atrpropsheet ::= 'propSheet'
+
+propertysheetdialogs_atrpropsheet_eq ::= 'propSheet' '=' propSheetObj
+
+propertysheetdialogs_atrresourcesclspsp ::= 'resources'
+
+propertysheetdialogs_atrresourcesclspsp_eq ::= 'resources' '=' image
+
+propertysheetdialogs_atrtabicon ::= 'tabIcon'
+
+propertysheetdialogs_atrtabicon_eq ::= 'tabIcon' '=' icon
+
+propertysheetdialogs_atrwasactivatedclspsp ::= 'wasActivated'
+
+propertysheetdialogs_atrwasactivatedclspsp_eq ::= 'wasActivated' '=' trueFalse
+
+propertysheetdialogs_atrwantaccelerators ::= 'wantAccelerators'
+
+propertysheetdialogs_atrwantaccelerators_eq ::= 'wantAccelerators' '=' trueFalse
+
+propertysheetdialogs_atrwantgetobject ::= 'wantGetObject'
+
+propertysheetdialogs_atrwantgetobject_eq ::= 'wantGetObject' '=' trueFalse
+
+propertysheetdialogs_mthapplyclspsp ::= 'apply(' isOkBtn ',' pageNum ',' rexxPage ',' propSheet ')'
+
+propertysheetdialogs_mthapplynoerror ::= 'applyNoError(' propSheet ')'
+
+propertysheetdialogs_mthgetobject ::= 'getObject(' propSheet ')'
+
+propertysheetdialogs_mthhelpclspsp ::= 'help(' propSheet ')'
+
+propertysheetdialogs_mthkillactive ::= 'killActive(' propSheet ')'
+
+propertysheetdialogs_mthpagecreate ::= 'pageCreate(' propSheet ')'
+
+propertysheetdialogs_mthquerycancel ::= 'queryCancel(' propSheet ')'
+
+propertysheetdialogs_mthqueryfromsibling ::= 'queryFromSibling(' arg1 ',' arg2 ',' propSheet ')'
+
+propertysheetdialogs_mthqueryinitialfocus ::= 'queryInitialFocus(' idDefault ',' propSheet ')'
+
+propertysheetdialogs_mthreset ::= 'reset(' isCancelButton ',' propSheet ')'
+
+propertysheetdialogs_mthsetactive ::= 'setActive(' propSheet ')'
+
+propertysheetdialogs_mthsetsizeclspsp ::= 'setSize(' sizeObj ')'
+
+propertysheetdialogs_mthsetsizeclspsp2 ::= 'setSize(' width ',' height ')'
+
+propertysheetdialogs_mthsetsizeclspsp3 ::= 'setSize(' sizeSpecifier ')'
+
+propertysheetdialogs_mthtranslateaccelerator ::= 'translateAccelerator(' wmMsg ',' keyCode ',' status ',' propSheet ')'
+
+propertysheetdialogs_mthwizback ::= 'wizBack(' propSheet ')'
+
+propertysheetdialogs_mthwizfinish ::= 'wizFinish(' propSheet ')'
+
+propertysheetdialogs_mthwiznext ::= 'wizNext(' propSheet ')'
+
+propertysheetdialogs_mthvalidateclspsp ::= 'validate(' isOkButton ',' propSheet ')'
+
+propertysheetdialogs_mthvalidatepage ::= 'validatePage(' propSheet ')'
+
+propertysheetdialogs_mthnewclsrcpspdialog ::= 'init(' rc ',' id ( ',' 'data.' )? ( ',' hFile )? ( ',' pOpts )? ( ',' cOpts )? ( ',' exptd )? ')'
+
+propertysheetdialogs_mthnewclsrespspdialog ::= 'new(' module ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ( ',' pageOpts )? ')'
+
+propertysheetdialogs_mthnewclsuserpspdialog ::= 'new(' 'dlgData.'? ( ',' headerFile )? ( ',' pageOpts )? ( ',' title )? ( ',' fontName )? ( ',' fontSize )? ( ',' expected )? ')'

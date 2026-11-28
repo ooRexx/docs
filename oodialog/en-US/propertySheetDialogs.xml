@@ -138,12 +138,11 @@
 <section id="mthEndExecution" xreflabel="endExecution"><title>endExecution</title>
 <indexterm><primary>endExecution</primary></indexterm>
 <indexterm><primary>ControlDialog class</primary><secondary>endExecution</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endExecution(--+-------------+--)------------><
-                   +--endLikeOk--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthendexecution.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">endExecution</emphasis> method must be used to finish the execution of all
@@ -220,12 +219,11 @@
 <section id="mthExecuteClsControlDialog" xreflabel="execute"><title>execute</title>
 <indexterm><primary>execute</primary><secondary>ControlDialog class</secondary></indexterm>
 <indexterm><primary>ControlDialog class</primary><secondary>execute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--execute--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthexecuteclscontroldialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   All <computeroutput>ControlDialog</computeroutput> objects must be started through the <emphasis
@@ -284,12 +282,11 @@
 <section id="mthInitUpdateListView" xreflabel="initUpdateListView"><title>initUpdateListView</title>
 <indexterm><primary>initUpdateListView</primary></indexterm>
 <indexterm><primary>ControlDialog class</primary><secondary>initUpdateListView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initUpdateListView(--listViewID--+-----------+--)-----------><
-                                     +--seconds--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthinitupdatelistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Causes the ooDialog framework to use an internal work around for a known Windows problem when a
@@ -372,14 +369,17 @@
 <section id="atrWasActivatedClsControlDialog" xreflabel="wasActivated"><title>wasActivated (Attribute)</title>
 <indexterm><primary>wasActivated</primary></indexterm>
 <indexterm><primary>ControlDialog class</primary><secondary>wasActivated</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wasActivated---------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwasactivatedclscontroldialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wasActivated-=-trueFalse---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwasactivatedclscontroldialog_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether the <xref linkend="ovvUnderlying"/> dialog for this control dialog was ever created.
@@ -480,12 +480,11 @@
 
 <section id="mthNewClsRcControlDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>RcControlDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--init(-scrpt-,-id-+---------+-+-----+-+--------+-+---------+-+---------+-)--><
-                     +-,-data.-+ +-,-h-+ +-,-opts-+ +-,-xpect-+ +-,-oData-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsrccontroldialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>RcControlDialog</computeroutput> object.
@@ -708,14 +707,11 @@
 
 <section id="mthNewClsResControlDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>ResControlDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--module--,--id--+-------------+--+----------+--+-------------+--)-----><
-                         +-,--dlgData.-+  +-,--hFile-+  +-,-ownerData-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsrescontroldialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ResControlDialog</computeroutput> object. The dialog template for the object is
@@ -899,13 +895,11 @@
 
 <section id="mthNewClsUserControlDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>UserControlDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+----------+--+---------------+--+-------------+--)---><
-          +-dlgData.-+  +-,--headerFile-+  +-,-ownerData-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsusercontroldialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>UserControlDialog</computeroutput> object.
@@ -1268,12 +1262,11 @@
 
 <section id="mthNewClsPropertySheetDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>ResDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--pages--+--------+--+---------+--+---------+--)-----------------------><
-                 +-,-opts-+  +-,-title-+  +-,-hFile-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclspropertysheetdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>PropertySheetDialog</computeroutput> object.
@@ -1484,14 +1477,17 @@
 <section id="atrAppIcon" xreflabel="appIcon"><title>appIcon (Attribute)</title>
 <indexterm><primary>appIcon</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>appIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--appIcon--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrappicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--appIcon=icon---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrappicon_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the value of the <xref linkend="defDialogIcon"/> for the property sheet dialog.
@@ -1556,14 +1552,17 @@
 <section id="atrCaption" xreflabel="caption"><title>caption (Attribute)</title>
 <indexterm><primary>caption</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>caption</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--caption--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcaption.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--caption=varName------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcaption_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the caption, or title, of the property sheet dialog.
@@ -1606,14 +1605,17 @@
 <section id="atrHeader" xreflabel="header"><title>header (Attribute)</title>
 <indexterm><primary>header</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>header</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--header---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheader.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--header=varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheader_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">header</emphasis> attribute specifies the bitmap that will be placed at the right side of
@@ -1677,14 +1679,17 @@
 <section id="atrImageList" xreflabel="imageList"><title>imageList (Attribute)</title>
 <indexterm><primary>imageList</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>imageList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--imageList------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--imageList=varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrimagelist_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">imagelist</emphasis> attribute is used to assign icons for the tabs of the tab control in
@@ -1731,14 +1736,17 @@
 <section id="atrPages" xreflabel="pages"><title>pages (Attribute)</title>
 <indexterm><primary>pages</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>pages</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pages----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpages.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pages=varName--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpages_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the dialog objects used as the pages of this property sheet dialog.
@@ -1774,14 +1782,17 @@
 <section id="atrResourcesClsPSD" xreflabel="resources"><title>resources (Attribute)</title>
 <indexterm><primary>resources</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>resources</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resources------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrresourcesclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--resources-=-image----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrresourcesclspsd_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">resources</emphasis> attribute can be set to a
@@ -1848,14 +1859,17 @@
 <section id="atrStartPage" xreflabel="startPage"><title>startPage (Attribute)</title>
 <indexterm><primary>startPage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>startPage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--startPage------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrstartpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--startPage=varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrstartpage_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index of the page that will be selected and visible when the property sheet dialog is first shown on the
@@ -1908,14 +1922,17 @@
 <section id="atrWatermark" xreflabel="watermark"><title>watermark (Attribute)</title>
 <indexterm><primary>watermark</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>watermark</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--watermark------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwatermark.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--watermark=varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwatermark_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the watermark bitmap image that will be used with a Wizard97 property sheet dialog.
@@ -1976,12 +1993,11 @@
 <section id="mthAddPage" xreflabel="addPage"><title>addPage</title>
 <indexterm><primary>addPage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>addPage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addPage(--pageDlg--+---------------+--)------><
-                       +-,-isExterior--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthaddpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a page to the property sheet at the end of the current pages.
@@ -2053,12 +2069,11 @@
 <section id="mthApplyClsPSD" xreflabel="apply"><title>apply</title>
 <indexterm><primary>apply</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>apply</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--apply----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthapplyclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Simulates the selection of the Apply button, indicating that one or more  pages have changed and the changes need to
@@ -2083,12 +2098,11 @@
 <section id="mthCancelToClose" xreflabel="cancelToClose"><title>cancelToClose</title>
 <indexterm><primary>cancelToClose</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>cancelToClose</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cancelToClose--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthcanceltoclose.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Used when changes made since the most recent APPLY notification cannot be canceled.
@@ -2119,12 +2133,11 @@
 <section id="mthChanged" xreflabel="changed"><title>changed</title>
 <indexterm><primary>changed</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>changed</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--changed(--pageDlg--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthchanged.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Informs the underlying property sheet dialog that information in a page has changed.
@@ -2168,12 +2181,11 @@
 <section id="mthEnableWizButtons" xreflabel="enableWizButtons"><title>enableWizButtons</title>
 <indexterm><primary>enableWizButtons</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>enableWizButtons</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enableWizButtons(--+--------+--+----------------+--)--------><
-                       +--opts--+  +-,-optsButtons--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthenablewizbuttons.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Enables or disables buttons in an Aero wizard. <emphasis role="italic">Vista</emphasis> or later only. This method
@@ -2297,12 +2309,11 @@
 <section id="mthExecuteClsPSD" xreflabel="execute"><title>execute</title>
 <indexterm><primary>execute</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>execute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--execute(--+---------+--)---------------------><
-              +--owner--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthexecuteclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Starts the execution of the underlying, <link linkend="defModalModeless">modal</link>, property sheet dialog. This method
@@ -2346,12 +2357,11 @@
 <section id="mthGetCurrentPageHwnd" xreflabel="getCurrentPageHwnd"><title>getCurrentPageHwnd</title>
 <indexterm><primary>getCurrentPageHwnd</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>getCurrentPageHwnd</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCurrentPageHwnd---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthgetcurrentpagehwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the window <xref linkend="defHandle"/> of the <xref linkend="ovvUnderlying"/>
@@ -2376,12 +2386,11 @@
 <section id="mthGetPage" xreflabel="getPage"><title>getPage</title>
 <indexterm><primary>getPage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>getPage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPage(--index--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthgetpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the Rexx dialog object for the page specified by <emphasis role="italic">index</emphasis>.
@@ -2419,12 +2428,11 @@
 <section id="mthGetResultClsPSD" xreflabel="getResult"><title>getResult</title>
 <indexterm><primary>getResult</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>getResult</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getResult------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthgetresultclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a keyword indicating the result of executing the <computeroutput>PropertySheetDialog</computeroutput>.
@@ -2494,12 +2502,11 @@
 <section id="mthGetTabControl" xreflabel="getTabControl"><title>getTabControl</title>
 <indexterm><primary>getTabControl</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>getTabControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTabControl--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthgettabcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the Rexx tab control object for the tab control of the property sheet dialog.
@@ -2524,12 +2531,11 @@
 <section id="mthHwndToIndex" xreflabel="hwndToIndex"><title>hwndToIndex</title>
 <indexterm><primary>hwndToIndex</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>hwndToIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hwndToIndex(--hwnd--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthhwndtoindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the one-based index of the property sheet page specified by <emphasis role="italic">hwnd</emphasis>, its
@@ -2562,12 +2568,11 @@
 <section id="mthIdToIndexClsPSD" xreflabel="idToIndex"><title>idToIndex</title>
 <indexterm><primary>idToIndex</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>idToIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--idToIndex(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthidtoindexclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Takes a property sheet page ID and returns its one-based page index.
@@ -2599,12 +2604,11 @@
 <section id="mthIndexToHwnd" xreflabel="indexToHwnd"><title>indexToHwnd</title>
 <indexterm><primary>indexToHwnd</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>indexToHwnd</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--indexToHwnd(--index--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthindextohwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Given the one-based index to a page, returns the window handle of the underlying page dialog.
@@ -2636,12 +2640,11 @@
 <section id="mthIndexToID" xreflabel="indexToID"><title>indexToID</title>
 <indexterm><primary>indexToID</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>indexToID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--indexToID(--index--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthindextoid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Given the index of a page, returns its ID.
@@ -2694,12 +2697,11 @@
 <section id="mthIndexToPage" xreflabel="indexToPage"><title>indexToPage</title>
 <indexterm><primary>indexToPage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>indexToPage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--indexToPage(--index--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthindextopage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the PROPSHEETPAGE <xref linkend="defHandle"/> for the specified page index.
@@ -2745,12 +2747,11 @@
 <section id="mthInitDialogClsPSD" xreflabel="initDialog"><title>initDialog</title>
 <indexterm><primary>initDialog</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>initDialog</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initDialog-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthinitdialogclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Invoked by the ooDialog framework when the underlying property sheet dialog has first been created. This is the same
@@ -2784,12 +2785,11 @@
 <section id="mthInsertPage" xreflabel="insertPage"><title>insertPage</title>
 <indexterm><primary>insertPage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>insertPage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertPage(--pageDlg--,--index--+---------------+--)--------><
-                                    +-,-isExterior--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthinsertpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new page into the property sheet dialog at the specified index.
@@ -2876,12 +2876,11 @@
 <section id="mthPageToIndex" xreflabel="pageToIndex"><title>pageToIndex</title>
 <indexterm><primary>pageToIndex</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>pageToIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pageToIndex(--hPage--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthpagetoindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Takes the handle of a <xref linkend="mthIndexToPage"/> and returns the one-based index of the page.
@@ -2927,12 +2926,11 @@
 <section id="mthPopupClsPSD" xreflabel="popup"><title>popup</title>
 <indexterm><primary>popup</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>popup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--popup----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthpopupclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Begins the execution of a modeless property sheet dialog and returns immediately.
@@ -2965,11 +2963,11 @@
 <section id="mthPopupAsChildClsPSD" xreflabel="popupAsChild"><title>popupAsChild</title>
 <indexterm><primary>popupAsChild</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>popupAsChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--popupAsChild(--parent--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthpopupaschildclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">popupAsChild</emphasis> method starts a <link linkend="defModalModeless">modeless</link>
@@ -3049,12 +3047,11 @@
 <section id="mthPressButton" xreflabel="pressButton"><title>pressButton</title>
 <indexterm><primary>pressButton</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>pressButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pressButton(--button--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthpressbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Pushes the specified property sheet button programmatically.
@@ -3139,12 +3136,11 @@
 <section id="mthQuerySiblings" xreflabel="querySiblings"><title>querySiblings</title>
 <indexterm><primary>querySiblings</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>querySiblings</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--querySiblings(--arg1--,--arg2--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthquerysiblings.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">querySiblings</emphasis> method causes the underlying property sheet dialog to send the
@@ -3200,12 +3196,11 @@
 <section id="mthRebootSystem" xreflabel="rebootSystem"><title>rebootSystem</title>
 <indexterm><primary>rebootSystem</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>rebootSystem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rebootSystem---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthrebootsystem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">rebootSystem</emphasis> method is invoked to notify the property sheet dialog that the
@@ -3240,12 +3235,11 @@
 <section id="mthRecalcPageSizes" xreflabel="recalcPageSizes"><title>recalcPageSizes</title>
 <indexterm><primary>recalcPageSizes</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>recalcPageSizes</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--recalcPageSizes------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthrecalcpagesizes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Causes a standard or wizard property sheet to recalculate the page size of all its pages. The <emphasis
@@ -3283,12 +3277,11 @@
 <section id="mthRestartWindows" xreflabel="restartWindows"><title>restartWindows</title>
 <indexterm><primary>restartWindows</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>restartWindows</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--restartWindows-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthrestartwindows.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">restartWindows</emphasis> method is invoked to notify the property sheet dialog that
@@ -3323,12 +3316,11 @@
 <section id="mthRemovePage" xreflabel="removePage"><title>removePage</title>
 <indexterm><primary>removePage</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>removePage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removePage(--+---------+--)------------------><
-                 +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthremovepage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes a page from this property sheet.
@@ -3377,12 +3369,11 @@
 <section id="mthSetButtonTextClsPSD" xreflabel="setButtonText"><title>setButtonText</title>
 <indexterm><primary>setButtonText</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setButtonText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setButtonText(--button--,--text--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetbuttontextclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text of the specified button in an Aero wizard. <emphasis role="italic">Vista</emphasis> or later only. This method does
@@ -3462,12 +3453,11 @@
 <section id="mthSetCurSel" xreflabel="setCurSel"><title>setCurSel</title>
 <indexterm><primary>setCurSel</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setCurSel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCurSel(--+----------+--+------------------+--)-----------><
-                +-,-index--+  +--hPropSheetPage--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetcursel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Activates the specified page in a property sheet.
@@ -3526,12 +3516,11 @@
 <section id="mthSetCurSelByID" xreflabel="setCurSelByID"><title>setCurSelByID</title>
 <indexterm><primary>setCurSelByID</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setCurSelByID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCurSelByID(--id--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetcurselbyid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Activates the page specified by <emphasis role="italic">id</emphasis> in this property sheet.
@@ -3577,12 +3566,11 @@
 <section id="mthSetFinishText" xreflabel="setFinishText"><title>setFinishText</title>
 <indexterm><primary>setFinishText</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setFinishText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFinishText(--text--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetfinishtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text of the Finish button in a wizard, shows and enables the button, and hides the Next and Back buttons.
@@ -3614,12 +3602,11 @@
 <section id="mthSetHeaderSubTitle" xreflabel="setHeaderSubTitle"><title>setHeaderSubTitle</title>
 <indexterm><primary>setHeaderSubTitle</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setHeaderSubTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setHeaderSubTitle(--index--,--text--)--------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetheadersubtitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets or resets the text for the header subtitle in a wizard property sheet dialog.
@@ -3670,12 +3657,11 @@
 <section id="mthSetHeaderTitle" xreflabel="setHeaderTitle"><title>setHeaderTitle</title>
 <indexterm><primary>setHeaderTitle</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setHeaderTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setHeaderTitle(--index--,--text--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetheadertitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets or resets the text for the header in a wizard property sheet dialog.
@@ -3726,12 +3712,11 @@
 <section id="mthSetNextText" xreflabel="setNextText"><title>setNextText</title>
 <indexterm><primary>setNextText</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setNextText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setNextText(--text--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetnexttext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text of the Next button in an Aero wizard. <emphasis role="italic">Vista</emphasis> or later only. This
@@ -3764,12 +3749,11 @@
 <section id="mthSetTitleClsPSD" xreflabel="setTitle"><title>setTitle</title>
 <indexterm><primary>setTitle</primary><secondary>PropertySheetDialog class</secondary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTitle(--text--+---------------------+--)-----------------><
-                     +-,-addPropertiesFor--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsettitleclspsd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the title for a property sheet dialog.  Testing has shown that this method does nothing for any property sheet
@@ -3822,12 +3806,11 @@
 <section id="mthSetWizButtons" xreflabel="setWizButtons"><title>setWizButtons</title>
 <indexterm><primary>setWizButtons</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>setWizButtons</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWizButtons(--+--------+--)----------------><
-                    +--opts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetwizbuttons.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Enables or disables the Back, Next, and Finish buttons in a wizard.
@@ -3926,12 +3909,11 @@
 <section id="mthShowWizButtons" xreflabel="showWizButtons"><title>showWizButtons</title>
 <indexterm><primary>showWizButtons</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>showWizButtons</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--showWizButtons(--+--------+--+----------------+--)----------><
-                     +--opts--+  +-,-optsButtons--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthshowwizbuttons.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Shows or hides buttons in an Aero wizard. <emphasis role="italic">Vista</emphasis> or later only. This method does
@@ -4086,12 +4068,11 @@
 <section id="mthUnchanged" xreflabel="unchanged"><title>unchanged</title>
 <indexterm><primary>unchanged</primary></indexterm>
 <indexterm><primary>PropertySheetDialog class</primary><secondary>unchanged</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--unchanged(--pspDlg--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthunchanged.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Informs this property sheet that information in a page has reverted to the previously saved state.
@@ -4449,14 +4430,17 @@
 <section id="atrCX" xreflabel="cx"><title>cx (Attribute)</title>
 <indexterm><primary>cx</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>cx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cx-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cx-=-width-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
  Reflects the initial width of the property page dialog in dialog units.
@@ -4521,14 +4505,17 @@
 <section id="atrCY" xreflabel="cy"><title>cy (Attribute)</title>
 <indexterm><primary>cy</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>cy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cy-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cy-=-height----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrcy_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the initial height of the property page dialog in dialog units.
@@ -4593,14 +4580,17 @@
 <section id="atrHeaderSubtitle" xreflabel="headerSubtitle"><title>headerSubtitle (Attribute)</title>
 <indexterm><primary>headerSubtitle</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>headerSubtitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--headerSubtitle-------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheadersubtitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--headerSubtitle-=-text------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheadersubtitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text for the subtitle of a non-Aero wizard.
@@ -4640,14 +4630,17 @@
 <section id="atrHeaderTitle" xreflabel="headerTitle"><title>headerTitle (Attribute)</title>
 <indexterm><primary>headerTitle</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>headerTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--headerTitle----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheadertitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--headerTitle-=-text---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrheadertitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text that will be displayed as the title in the header area of the page in a wizard.
@@ -4686,14 +4679,17 @@
 <section id="atrPageID" xreflabel="pageID"><title>pageID (Attribute)</title>
 <indexterm><primary>pageID</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>pageID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pageID---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpageid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pageID-=-val---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpageid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the value of the page ID, which identifies the page to the <xref linkend="ovvUnderlying"/>
@@ -4734,14 +4730,17 @@
 <section id="atrPageNumber" xreflabel="pageNumber"><title>pageNumber (Attribute)</title>
 <indexterm><primary>pageNumber</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>pageNumber</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pageNumber-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpagenumber.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pageNumber-=-val-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpagenumber_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the page number, or index, of this property sheet page.
@@ -4767,14 +4766,17 @@
 <section id="atrPageTitle" xreflabel="pageTitle"><title>pageTitle (Attribute)</title>
 <indexterm><primary>pageTitle</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>pageTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pageTitle------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpagetitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pageTitle-=-text-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpagetitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the title to use for this property sheet page.
@@ -4848,14 +4850,17 @@
 <section id="atrPropSheet" xreflabel="propSheet"><title>propSheet (Attribute)</title>
 <indexterm><primary>propSheet</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>propSheet</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--propSheet------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpropsheet.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--propSheet-=-propSheetObj---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrpropsheet_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the Rexx <xref linkend="clsPropertySheetDialog"/> object that this page belongs to.
@@ -4906,14 +4911,17 @@
 <section id="atrResourcesClsPSP" xreflabel="resources"><title>resources (Attribute)</title>
 <indexterm><primary>resources</primary><secondary>PropertySheetPage class</secondary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>resources</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resources------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrresourcesclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--resources-=-image----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrresourcesclspsp_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">resources</emphasis> attribute is set to a
@@ -4999,14 +5007,17 @@
 <section id="atrTabIcon" xreflabel="tabIcon"><title>tabIcon (Attribute)</title>
 <indexterm><primary>tabIcon</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>tabIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--tabIcon--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrtabicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tabIcon-=-icon-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrtabicon_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the icon to use as the icon in the tab of this property sheet page.
@@ -5084,14 +5095,17 @@
 <section id="atrWasActivatedClsPSP" xreflabel="wasActivated"><title>wasActivated (Attribute)</title>
 <indexterm><primary>wasActivated</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wasActivated</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wasActivated---------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwasactivatedclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wasActivated-=-trueFalse---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwasactivatedclspsp_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether the <xref linkend="ovvUnderlying"/> property sheet page was created.
@@ -5123,14 +5137,17 @@
 <section id="atrWantAccelerators" xreflabel="wantAccelerators"><title>wantAccelerators (Attribute)</title>
 <indexterm><primary>wantAccelerators</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wantAccelerators</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wantAccelerators-----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwantaccelerators.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wantAccelerators-=-trueFalse-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwantaccelerators_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The value of this attribute determines if this page should receive the TRANSLATEACCELERATOR event notification. The
@@ -5170,14 +5187,17 @@
 <section id="atrWantGetObject" xreflabel="wantGetObject"><title>wantGetObject (Attribute)</title>
 <indexterm><primary>wantGetObject</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wantGetObject</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wantGetObject--------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwantgetobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wantGetObject=trueFalse----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_atrwantgetobject_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The value of this attribute determines if this page should receive the GETOBJECT event notification message.
@@ -5212,12 +5232,11 @@
 <section id="mthApplyClsPSP" xreflabel="apply"><title>apply</title>
 <indexterm><primary>apply</primary><secondary>PropertySheetPage class</secondary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>apply</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--apply(--isOkBtn-,-pageNum-,-rexxPage-,-propSheet--)---------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthapplyclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies every page in the property sheet that the user has clicked the OK, Close, or Apply button and wants all
@@ -5324,12 +5343,11 @@
 </section>  <!-- End PropertySheetPage::apply() -->
 
 <section id="mthApplyNoError" xreflabel="applyNoError"><title>applyNoError</title>
-<programlisting>
-<![CDATA[
->>--applyNoError(--propSheet--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthapplynoerror.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">applyNoError</emphasis> method is a <emphasis role="bold">private</emphasis> method that
@@ -5374,12 +5392,11 @@
 <section id="mthGetObject" xreflabel="getObject"><title>getObject</title>
 <indexterm><primary>getObject</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>getObject</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getObject(--propSheet--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthgetobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sent by a property sheet dialog to request a drop target object when the cursor passes over one of the tab control's
@@ -5422,12 +5439,11 @@
 <section id="mthHelpClsPSP" xreflabel="help"><title>help</title>
 <indexterm><primary>help</primary><secondary>PropertySheetPage class</secondary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>help</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--help(--propSheet--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthhelpclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that the user has clicked the Help button.
@@ -5473,12 +5489,11 @@
 <section id="mthKillActive" xreflabel="killActive"><title>killActive</title>
 <indexterm><primary>killActive</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>killActive</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--killActive(--propSheet--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthkillactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that it is about to lose activation either because another page is being activated or the user has
@@ -5570,12 +5585,11 @@
 <section id="mthPageCreate" xreflabel="pageCreate"><title>pageCreate</title>
 <indexterm><primary>pageCreate</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>pageCreate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pageCreate(--propSheet--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthpagecreate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies the Rexx page dialog that the <xref linkend="ovvUnderlying"/> page dialog is about to be
@@ -5641,12 +5655,11 @@
 <section id="mthQueryCancel" xreflabel="queryCancel"><title>queryCancel</title>
 <indexterm><primary>queryCancel</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>queryCancel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--queryCancel(--propSheet--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthquerycancel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a property sheet page that the user has canceled the property sheet dialog.
@@ -5694,12 +5707,11 @@
 <section id="mthQueryFromSibling" xreflabel="queryFromSibling"><title>queryFromSibling</title>
 <indexterm><primary>queryFromSibling</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>queryFromSibling</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--queryFromSibling(--arg1--,--arg2--,--propSheet--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthqueryfromsibling.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies the page of a <xref linkend="mthQuerySiblings"/> message.
@@ -5810,12 +5822,11 @@
 <section id="mthQueryInitialFocus" xreflabel="queryInitialFocus"><title>queryInitialFocus</title>
 <indexterm><primary>queryInitialFocus</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>queryInitialFocus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--queryInitialFocus(--idDefault--,--propSheet--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthqueryinitialfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Provides a property sheet page an opportunity to specify which dialog box control should receive the initial focus.
@@ -5883,12 +5894,11 @@
 <section id="mthReset" xreflabel="reset"><title>reset</title>
 <indexterm><primary>reset</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>reset</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--reset(--isCancelButton--,--propSheet--)------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthreset.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that the property sheet is about to be destroyed.
@@ -5942,12 +5952,11 @@
 <section id="mthSetActive" xreflabel="setActive"><title>setActive</title>
 <indexterm><primary>setActive</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>setActive</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setActive(--propSheet--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that it is about to be activated.
@@ -6007,22 +6016,29 @@
 <section id="mthSetSizeClsPSP" xreflabel="setSize"><title>setSize</title>
 <indexterm><primary>setSize</primary><secondary>PropertySheetPage class</secondary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>setSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setSize(--sizeObj--)-------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetsizeclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setSize(--width--,--height--)----------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetsizeclspsp2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setSize(--sizeSpecifier--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthsetsizeclspsp3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setSize</emphasis> method can be used to set both the <xref linkend="atrCX"/> and
@@ -6086,12 +6102,11 @@ Generic form:
 <section id="mthTranslateAccelerator" xreflabel="translateAccelerator"><title>translateAccelerator</title>
 <indexterm><primary>translateAccelerator</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>translateAccelerator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--translateAccelerator(--wmMsg--,--keyCode--,--status--,--propSheet--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthtranslateaccelerator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a property sheet page that a keyboard message has been received. It provides the page an opportunity to do
@@ -6342,12 +6357,11 @@ Alt held: 0 shift held: 0 control held: 0
 <section id="mthWizBack" xreflabel="wizBack"><title>wizBack</title>
 <indexterm><primary>wizBack</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wizBack</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wizBack(--propSheet--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthwizback.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that the user has clicked the Back button in a wizard.
@@ -6414,12 +6428,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 <section id="mthWizFinish" xreflabel="wizFinish"><title>wizFinish</title>
 <indexterm><primary>wizFinish</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wizFinish</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wizFinish(--propSheet--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthwizfinish.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that the user has clicked the Finish button in a wizard.
@@ -6503,12 +6516,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 <section id="mthWizNext" xreflabel="wizNext"><title>wizNext</title>
 <indexterm><primary>wizNext</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>wizNext</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wizNext(--propSheet--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthwiznext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies a page that the user has clicked the Next button in a wizard.
@@ -6547,12 +6559,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 <section id="mthValidateClsPSP" xreflabel="validate"><title>validate</title>
 <indexterm><primary>validate</primary><secondary>PropertySheetPage class</secondary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>validate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--validate(--isOkButton--,--propSheet--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthvalidateclspsp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">validate</emphasis> method is invoked automatically by the ooDialog framework from the
@@ -6649,12 +6660,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 <section id="mthValidatePage" xreflabel="validatePage"><title>validatePage</title>
 <indexterm><primary>validatePage</primary></indexterm>
 <indexterm><primary>PropertySheetPage class</primary><secondary>validatePage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--validatePage(--propSheet--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthvalidatepage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">validatePage</emphasis> method is invoked automatically by the ooDialog framework from the
@@ -6754,13 +6764,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 
 <section id="mthNewClsRcPSPDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>RcPSPDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-init(--rc--,--id-+---------+-+---------+-+---------+-+---------+-+---------+-)--><
-                    +-,-data.-+ +-,-hFile-+ +-,-pOpts-+ +-,-cOpts-+ +-,-exptd-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsrcpspdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>RcPSPDialog</computeroutput> object. A <computeroutput>RcPSPDialog</computeroutput>
@@ -7056,12 +7064,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 
 <section id="mthNewClsResPSPDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>ResPSPDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--module--,--id--+-------------+--+----------+--+------------+--)------><
-                         +-,--dlgData.-+  +-,--hFile-+  +-,-pageOpts-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsrespspdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ResPSPDialog</computeroutput> object. A
@@ -7311,15 +7318,11 @@ Got return from indexToID() ret: 0x00000000004EAF60
 
 <section id="mthNewClsUserPSPDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>UserPSPDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+----------+--+---------------+--+------------+--+---------+--------->
-          +-dlgData.-+  +-,--headerFile-+  +-,-pageOpts-+  +-,-title-+
-
->----+------------+--+------------+--+------------+--)-------------------------><
-     +-,-fontName-+  +-,-fontSize-+  +-,-expected-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/propertysheetdialogs/propertysheetdialogs_mthnewclsuserpspdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>UserPSPDialog</computeroutput> object. This dialog can then be used as a page in a

@@ -314,14 +314,17 @@
 <indexterm><primary>WindowBase</primary><secondary>factorX</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>factorX</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>factorX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--factorX--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrfactorx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorX=ratio--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrfactorx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   <emphasis role="italic">factorX</emphasis> was intended to be the horizontal size of one dialog unit, in pixels.
@@ -340,14 +343,17 @@
 <indexterm><primary>WindowBase</primary><secondary>factorY</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>factorY</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>factorY</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--factorY--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrfactory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorY=ratio--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrfactory_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   <emphasis role="italic">factorY</emphasis> was intended to be the vertical size of one dialog unit, in pixels.
@@ -366,12 +372,11 @@
 <indexterm><primary>WindowBase</primary><secondary>hwnd</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hwnd</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hwnd</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hwnd-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrhwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The window <xref linkend="defHandle"/> of the underlying window.
@@ -422,14 +427,17 @@ Window handles:
 <indexterm><primary>WindowBase</primary><secondary>initCode</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>initCode</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>initCode</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initCode-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrinitcode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--initCode=code--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrinitcode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A whole number representing the success of initialization of a dialog object.
@@ -494,12 +502,11 @@ Window handles:
 <indexterm><primary>WindowBase</primary><secondary>pixelCX</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>pixelCX</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>pixelCX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pixelCX--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrpixelcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The value of the <emphasis role="italic">pixelCX</emphasis> is the width of the window in
@@ -589,12 +596,11 @@ The dialog unit height of the button is: 14
 <indexterm><primary>WindowBase</primary><secondary>pixelCY</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>pixelCY</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>pixelCY</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pixelCY--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrpixelcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The value of the <emphasis role="italic">pixelCY</emphasis> is the height of the window in
@@ -643,14 +649,17 @@ The dialog unit height of the button is: 14
 <section id="atrSizeX" xreflabel="sizeX"><title>sizeX (Attribute)</title>
 <indexterm><primary>sizeX</primary></indexterm>
 <indexterm><primary>WindowBase</primary><secondary>sizeX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sizeX----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrsizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeX=dialogUnits----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrsizex_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sizeX</emphasis> attribute was intended to be the width of the window and
@@ -725,14 +734,17 @@ The dialog unit height of the button is: 11
 <section id="atrSizeY" xreflabel="sizeY"><title>sizeY (Attribute)</title>
 <indexterm><primary>sizeY</primary></indexterm>
 <indexterm><primary>WindowBase</primary><secondary>sizeY</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sizeY----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrsizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeY=dialogUnits----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_atrsizey_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sizeY</emphasis> attribute is the counterpart to the <emphasis
@@ -745,12 +757,11 @@ The dialog unit height of the button is: 11
 <section id="mthChildWindowFromPoint" xreflabel="childWindowFromPoint"><title>childWindowFromPoint</title>
 <indexterm><primary>childWindowFromPoint</primary></indexterm>
 <indexterm><primary>WindowBase class</primary><secondary>childWindowFromPoint</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--childWindowFromPoint(--point--+----------+--)------------------------------><
-                                  +-,-flags--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthchildwindowfrompoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines which, if any, of the child windows belonging to this window contains the specified point.
@@ -868,12 +879,11 @@ The dialog unit height of the button is: 11
 <indexterm><primary>WindowBase</primary><secondary>clear</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>clear</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>clear</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clear----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclear.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Clear method draws the dialog or dialog control
 using the background brush.</para>
@@ -898,22 +908,29 @@ using the background brush.</para>
 <indexterm><primary>WindowBase</primary><secondary>client2screen</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>client2screen</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>client2screen</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--client2screen(--point--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclient2screen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--client2screen(--rect--)----------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclient2screen2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--client2screen(--obj--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclient2screen3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Converts the <xref linkend="defClientArea"/> coordinates of the specified point(s) in this window to
@@ -980,12 +997,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>clientRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>clientRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>clientRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clientRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the coordinates of a window's client area as a <xref linkend="clsRect"/> object. The coordinates
@@ -1063,12 +1079,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>clientToScreen</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>clientToScreen</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>clientToScreen</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clientToScreen(--x--,--y--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthclienttoscreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">clientToScreen</emphasis> method maps the specified
@@ -1117,12 +1132,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>disable</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>disable</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>disable</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disable--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthdisable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">disable</emphasis>() method disables the window. When a window is disabled it no longer
@@ -1166,13 +1180,11 @@ if self~isVisible then self~disable
 <indexterm><primary>WindowBase</primary><secondary>display</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>display</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>display</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--display(--+------------+--)------------------><
-              +--optString-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthdisplay.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">display</emphasis> method displays (shows, makes visible, or invisible) the window as
@@ -1298,12 +1310,11 @@ self~newTreeView(IDC_TREECONTROL_FILES)~display("NORMAL FAST")
 <indexterm><primary>WindowBase</primary><secondary>draw</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>draw</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>draw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--draw-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The draw method causes the entire <xref linkend="defClientArea"/> of the window to be immediately repainted. It is
@@ -1362,12 +1373,11 @@ self~newTreeView(IDC_TREECONTROL_FILES)~display("NORMAL FAST")
 <indexterm><primary>WindowBase</primary><secondary>enable</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>enable</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>enable</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enable---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthenable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">enable</emphasis>() method enables the window. When a window is enabled it receives all
@@ -1410,12 +1420,11 @@ if self~isValidLastName(lastName) then self~newEdit(IDC_EDIT_FIRSTNAME)~enable
 <indexterm><primary>WindowBase</primary><secondary>foregroundWindow</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>foregroundWindow</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>foregroundWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--foregroundWindow-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthforegroundwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the window <xref linkend="defHandle"/> of the current foreground window.
@@ -1441,13 +1450,11 @@ if self~isValidLastName(lastName) then self~newEdit(IDC_EDIT_FIRSTNAME)~enable
 <indexterm><primary>WindowBase</primary><secondary>getClientRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getClientRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getClientRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getClientRect(--+------+--)------------------><
-                    +-hwnd-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The getClientRect method returns the client rectangle
@@ -1478,12 +1485,11 @@ separated by blanks.
 <indexterm><primary>WindowBase</primary><secondary>getExStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getExStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getExStyleRaw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getExStyleRaw--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetexstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getExStyleRaw</emphasis> method retrieves the extended window style flags of the window.
@@ -1550,12 +1556,11 @@ List control extended style flags:
 <indexterm><primary>WindowBase</primary><secondary>getID</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getID</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getID----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the identification number of the window. For a dialog window this will almost certainly be zero. For a
@@ -1602,12 +1607,11 @@ List control extended style flags:
 <indexterm><primary>WindowBase</primary><secondary>getPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The getPos method returns the coordinates of the upper left corner a window, either a dialog or a dialog control, in
@@ -1646,12 +1650,11 @@ self~move(px - 10, py - 10)
 <indexterm><primary>WindowBase</primary><secondary>getRealPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getRealPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getRealPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRealPos-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetrealpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the position of the window in pixels.
@@ -1710,12 +1713,11 @@ self~move(px - 10, py - 10)
 <indexterm><primary>WindowBase</primary><secondary>getRealSize</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getRealSize</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getRealSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRealSize----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetrealsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrives the size of the window in pixels.
@@ -1767,12 +1769,11 @@ self~move(px - 10, py - 10)
 <indexterm><primary>WindowBase</primary><secondary>getRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRect(--+------+--)------------------------><
-              +-hwnd-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the dimensions of the rectangle surrounding the associated
@@ -1803,12 +1804,11 @@ height = bottom - top
 <indexterm><primary>WindowBase</primary><secondary>getSize</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getSize</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSize--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getSize</emphasis> method returns the width and height of the window in dialog units.
@@ -1851,12 +1851,11 @@ height = bottom - top
 <indexterm><primary>WindowBase</primary><secondary>getStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getStyleRaw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getStyleRaw----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getStyleRaw</emphasis> method retrieves the window style flags of the window. The flags
@@ -1939,12 +1938,11 @@ Tree-view Control styles
 <indexterm><primary>WindowBase class</primary><secondary>getText</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getText</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the text associated with the window.
@@ -2010,12 +2008,11 @@ Tree-view Control styles
 <indexterm><primary>WindowBase</primary><secondary>getTextSizePx</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextSizePx</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getTextSizePx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizePx(-text--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgettextsizepx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the size, width and height, in pixels, needed to display a string in this window. To calculate the size in dialog
@@ -2089,13 +2086,11 @@ stFont2~setRect(r)
 <indexterm><primary>WindowBase</primary><secondary>getTextSizePx</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextSizePx</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getTextSizePx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizeScreen(-text--+---------+--+------------+--+-------------+-)----><
-                             +-,-type--+  +-,-fontSrc--+  +-,-fontSize--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthgettextsizescreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the size, width and height, in pixels, needed to display a string in a specific font.
@@ -2195,12 +2190,11 @@ stFont2~setRect(r)
 <indexterm><primary>WindowBase</primary><secondary>hide</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hide</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hide</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hide-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthhide.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">hide</emphasis> method makes the window invisible and sets the focus to the next window in
@@ -2243,12 +2237,11 @@ stFont2~setRect(r)
 <indexterm><primary>WindowBase</primary><secondary>hideFast</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hideFast</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hideFast</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideFast-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthhidefast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">hideFast</emphasis> method marks the window as invisible but does not cause it to be
@@ -2317,12 +2310,11 @@ stFont2~setRect(r)
 <indexterm><primary>WindowBase</primary><secondary>isEnabled</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>isEnabled</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>isEnabled</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isEnabled------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthisenabled.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if the window is enabled
@@ -2367,12 +2359,11 @@ else
 <indexterm><primary>WindowBase</primary><secondary>isVisible</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>isVisible</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>isVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isVisible------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthisvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if the window is visible.
@@ -2408,11 +2399,11 @@ else
 <section id="mthMapWindowPoints" xreflabel="mapWindowPoints"><title>mapWindowPoints</title>
 <indexterm><primary>mapWindowPoints</primary></indexterm>
 <indexterm><primary>WindowBase class</primary><secondary>mapWindowPoints</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mapWindowPoints(--hwndTo--,--points--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmapwindowpoints.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Converts, or maps, a set of points from the coordinate space relative to this window to a coordinate space relative to the
@@ -2517,13 +2508,11 @@ else
 <indexterm><primary>WindowBase</primary><secondary>move</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>move</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>move</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--move(--xPos--,--yPos--+-------------+--)-----><
-                          +-,-showOpts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The move method moves the associated dialog or dialog control to the specified position. This method is <xref
@@ -2589,22 +2578,29 @@ say "New horizontal position of window is" x "and new vertical position is" y
 <indexterm><primary>WindowBase</primary><secondary>moveTo</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>moveTo</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>moveTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--moveTo(--point--+--------------+--)----------><
-                    +--,-showOpts--+
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmoveto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--moveTo(--x,--y--+--------------+--)----------><
-                    +--,-showOpts--+
-Generic form:
+<para>Form 2:</para>
 
->>--moveTo(--newPos--+--------------+--)---------><
-                     +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmoveto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Generic form:</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmoveto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Moves, (repositions,) the window to the point specified. The new position is specified in pixels and is relative to
@@ -2718,22 +2714,29 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>moveWindow</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>moveWindow</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>moveWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--moveWindow(--hwndBehind--,--point--+--------------+--)---------------------><
-                                       +--,-showOpts--+
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmovewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--moveWindow(--hwndBehind--,--x,--y--+--------------+--)---------------------><
-                                       +--,-showOpts--+
-Generic form:
+<para>Form 2:</para>
 
->>--moveWindow(--hwndBehind--,--newPos--+--------------+--)--------------------><
-                                        +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmovewindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Generic form:</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthmovewindow3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Moves, (repositions,) the window to the point specified. The new position is specified in pixels and is relative to
@@ -2993,12 +2996,11 @@ Generic form:
 
 <section id="mthRedraw" xreflabel="redraw"><title>redraw</title>
 <indexterm><primary>redraw</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--redraw---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthredraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">redraw</emphasis> method immediately redraws the entire window and all its child windows,
@@ -3051,13 +3053,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>redrawClient</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>redrawClient</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>redrawClient</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--redrawClient(--+------------+--)-------------><
-                   +--eraseBkg--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthredrawclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">redrawClient</emphasis> method causes the entire <xref linkend="defClientArea"/> of the window
@@ -3128,13 +3128,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>resize</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>resize</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>resize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resize(--width--,--height--+-------------+--)---------------><
-                               +-,-showOpts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">resize</emphasis> method resizes a dialog or dialog control window. This old method is not
@@ -3250,24 +3248,29 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>resizeTo</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>resizeTo</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>resizeTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--resizeTo(--size--+--------------+--)---------><
-                     +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthresizeto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--resizeTo(--cx,--cy--+--------------+--)------><
-                        +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthresizeto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--resizeTo(--newSize--+--------------+--)------><
-                        +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthresizeto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Resizes the window to that specified. The new size is specified in pixels.
@@ -3381,22 +3384,29 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>screen2client</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>screen2client</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>screen2client</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--screen2client(--point--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthscreen2client.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--screen2client(--rect--)----------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthscreen2client2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--screen2client(--obj--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthscreen2client3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Converts the screen coordinates of the specified point(s) on the screen to
@@ -3470,12 +3480,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>screenToClient</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>screenToClient</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>screenToClient</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--screenToClient(--x--,--y--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthscreentoclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">screenToClient</emphasis> method maps the screen coordinates specified to the
@@ -3524,12 +3533,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>sendMessage</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sendMessage</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>sendMessage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessage(--id--,--msg--,--wParam--,--lParam--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsendmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sends a Windows message to the underlying window this object represents and returns the response as a whole number.
@@ -3610,12 +3618,11 @@ MovableDialog~sendMessage("0x0402", 0, 0)
 <indexterm><primary>WindowBase</primary><secondary>sendMessage</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sendMessage</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>sendMessage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessageHandle(--id--,--msg--,--wParam--,--lParam--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsendmessagehandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sends a Windows message to the underlying window this object represents and
@@ -3720,30 +3727,37 @@ MovableDialog~sendMessage("0x0402", 0, 0)
 <indexterm><primary>WindowBase</primary><secondary>setRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setRect(--rectangle--+------------+--)-------><
-                         +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setRect(--point--,--size--+------------+--)--><
-                              +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setRect(--x-,--y-,--cx-,--cy--+------------+--)-------------><
-                                  +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setRect(--ptSizeRectangle--+------------+--)-><
-                               +-,-showOpts-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the new <link linkend="ovvRectangleCoordinates">point / size</link> rectangle for the window. A point / size rectangle
@@ -3905,12 +3919,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>setStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setStyleRaw</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setStyleRaw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setStyleRaw(--value--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setStyleRaw</emphasis> method sets the window style flags of the window. The value specified is
@@ -3998,12 +4011,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>setText</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setText</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setText(--newText--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text associated with the window.
@@ -4083,12 +4095,11 @@ Generic form:
 <indexterm><primary>WindowBase class</primary><secondary>setTitle</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setTitle</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTitle(--newText--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsettitleclswindowbase.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setTitle</emphasis> method is an alias for <xref linkend="mthSetText"/>().
@@ -4100,30 +4111,37 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>setWindowPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setWindowPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setWindowPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setWindowPos(--hwndBehind--,--rectangle--+------------+--)-----------------><
-                                             +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetwindowpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setWindowPos(--hwndBehind--,--point--,--size--+------------+--)------------><
-                                                  +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetwindowpos2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setWindowPos(--hwndBehind--,--x-,--y-,--cx-,--cy--+------------+--)--------><
-                                                      +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetwindowpos3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setWindowPos(--hwndBehind--,--ptSizeRectangle--+------------+--)-----------><
-                                                   +-,-showOpts-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsetwindowpos4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setWindowPos</emphasis> method is used to change the size, position, visibility, and Z
@@ -4414,12 +4432,11 @@ Generic form:
 <indexterm><primary>show</primary><secondary>dialog control</secondary></indexterm>
 <indexterm><primary>WindowBase</primary><secondary>show</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>show</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--show-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthshowclswindowbase.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Makes the window visible in its normal size and position. For a dialog control window, this simply makes it visible,
@@ -4468,12 +4485,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>showFast</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>showFast</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>showFast</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--showFast-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthshowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Marks the window as visible but does not cause it to be redrawn.
@@ -4531,24 +4547,29 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>sizeWindow</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sizeWindow</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>sizeWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--sizeWindow(--hwndBehind--,--size--+--------------+--)-------><
-                                      +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsizewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--sizeWindow(--hwndBehind--,--cx,--cy--+--------------+--)----><
-                                         +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsizewindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--sizeWindow(--hwndBehind--,--newSize--+--------------+--)----><
-                                         +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthsizewindow3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Resizes the window to the size specified. The new size is specified in pixels.
@@ -4799,12 +4820,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>title</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>title</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>title</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--title----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthtitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">title</emphasis> method is an alias for <xref linkend="mthGetText"/>().
@@ -4816,12 +4836,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>title=</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>title=</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>title=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--title=newText--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthtitleequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">title=</emphasis> method is an alias for <xref linkend="mthSetText"/>().
@@ -4833,12 +4852,11 @@ Generic form:
 <indexterm><primary>WindowBase class</primary><secondary>update</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>update</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>update</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--update---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthupdateclswindowbase.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">update</emphasis> method causes the entire <xref linkend="defClientArea"/> of the window to be
@@ -4905,11 +4923,11 @@ Generic form:
 <indexterm><primary>WindowBase class</primary><secondary>updateWindow</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>updateWindow</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>updateWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateWindow---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthupdatewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Updates the client area of this window by sending a paint message to the window, if the window's update region is not
@@ -4975,12 +4993,11 @@ Generic form:
 <indexterm><primary>WindowBase</primary><secondary>windowRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>windowRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>windowRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--windowRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbase/windowbase_mthwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the coordinates of the bounding <xref linkend="ovvRectangleCoordinates"/> of this window. The dimensions are in

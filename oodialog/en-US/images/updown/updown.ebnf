@@ -1,0 +1,31 @@
+updown_tmthnewupdown ::= 'newUpDown(' id ')'
+
+updown_tmthcreateupdown ::= 'createUpDown(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+updown_tmthconnectupdownevent ::= 'connectUpDownEvent(' id ',' event ( ',' methodName )? ')'
+
+updown_mthdeltaposreply ::= 'deltaPosReply(' change? ( ',' cancel )? ( ',' newDelta )? ')'
+
+updown_mthgetacceleration ::= 'getAcceleration'
+
+updown_mthgetbase ::= 'getBase'
+
+updown_mthgetbuddy ::= 'getBuddy'
+
+updown_mthgetposition ::= 'getPosition'
+
+updown_mthgetrange ::= 'getRange'
+
+updown_mthsetacceleration ::= 'setAcceleration(' accelerations ')'
+
+updown_mthsetbase ::= 'setBase(' radixBase ')'
+
+updown_mthsetbuddy ::= 'setBuddy(' dlgControlObj ')'
+
+updown_mthsetposition ::= 'setPosition(' newPosition ')'
+
+updown_mthsetrangeclsupdown ::= 'setRange(' directoryObj? ')'
+
+updown_mthsetrangeclsupdown2 ::= 'setRange(' min? ( ',' max )? ')'
+
+updown_mthsetrangeclsupdown3 ::= 'setRange(' range? ')'

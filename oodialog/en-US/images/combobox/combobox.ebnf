@@ -1,0 +1,79 @@
+combobox_tmthnewcombobox ::= 'newComboBox(' id ')'
+
+combobox_tmthcreatecombobox ::= 'createComboBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+combobox_tmthconnectcomboboxevent ::= 'connectComboBoxEvent(' id ',' event ( ',' methodName )? ')'
+
+combobox_mthaddclscombobox ::= 'add(' listEntry ')'
+
+combobox_mthadddirectoryclscombobox ::= 'addDirectory(' filePattern ( ',' fileAttributes )? ')'
+
+combobox_mthclosedropdown ::= 'closeDropDown'
+
+combobox_mthdeleteclscombobox ::= 'delete(' index? ')'
+
+combobox_mthdeleteallclscombobox ::= 'deleteAll'
+
+combobox_mthfindclscombobox ::= 'find(' textOrPrefix ( ',' startIndex )? ( ',' exact )? ')'
+
+combobox_mthgetcueclscombobox ::= 'getCue'
+
+combobox_mthgetcomboboxinfo ::= 'getCombBoxInfo'
+
+combobox_mthgeteditcontrol ::= 'getEditControl'
+
+combobox_mthgetfirstvisibleclscombobox ::= 'getFirstVisible'
+
+combobox_mthgethorizontalextentclscombobox ::= 'getHorizontalExtent'
+
+combobox_mthgetitemdataclscombobox ::= 'getItemData(' index? ')'
+
+combobox_mthgetitemheightclscombobox ::= 'getItemHeight(' getSelectionField? ')'
+
+combobox_mthgetminvisible ::= 'getMinVisible'
+
+combobox_mthgettextclscombobox ::= 'getText(' index ')'
+
+combobox_mthinsertclscombobox ::= 'insert(' index? ',' item ')'
+
+combobox_mthisdropdown ::= 'isDropDown'
+
+combobox_mthisdropdownlist ::= 'isDropDownList'
+
+combobox_mthisdropdownopen ::= 'isDropDownOpen'
+
+combobox_mthisgrandchildclscombobox ::= 'isGrandchild(' ( ',' mthName )? ( ',' wantTab )? ')'
+
+combobox_mthissimpleclscombobox ::= 'isSimple'
+
+combobox_mthitemsclscombobox ::= 'items'
+
+combobox_mthmodifyclscombobox ::= 'modify(' index? ',' newText ')'
+
+combobox_mthopendropdown ::= 'openDropDown'
+
+combobox_mthremovefullcolor ::= 'removeFullColor'
+
+combobox_mthremoveitemdataclscombobox ::= 'removeItemData(' index? ')'
+
+combobox_mthselectclscombobox ::= 'select(' itemText ')'
+
+combobox_mthselectedclscombobox ::= 'selected'
+
+combobox_mthselectedindexclscombobox ::= 'selectedIndex'
+
+combobox_mthselectindexclscombobox ::= 'selectIndex(' index? ')'
+
+combobox_mthsetcueclscombobox ::= 'setCue(' banner ')'
+
+combobox_mthseteditselection ::= 'setEditSelection(' startIndex? ( ',' endIndex )? ')'
+
+combobox_mthsetfullcolor ::= 'setFullColor(' bkColor? ( ',' fgColor )? ( ',' isSysColor )? ')'
+
+combobox_mthsethorizontalextentclscombobox ::= 'setHorizontalExtent(' pixels ')'
+
+combobox_mthsetitemdataclscombobox ::= 'setItemData(' index? ')'
+
+combobox_mthsetitemheightclscombobox ::= 'setItemHeight(' height ( ',' setSelectionField )? ')'
+
+combobox_mthsetminvisible ::= 'setMinVisible(' number ')'

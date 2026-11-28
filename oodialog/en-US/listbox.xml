@@ -259,12 +259,11 @@ associated multiselection list box.</entry>
   role="italic">new</emphasis>() method. Rather, a list box object is obtained by using the
  <xref linkend="mthNewListBox"/>() method of the <xref linkend="chpDialogObject"/>
   object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newListBox(--id--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_tmthnewlistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newListBox() (dialog object method) -->
 
@@ -274,13 +273,11 @@ associated multiselection list box.</entry>
   A list box control can be created in the dialog template of a <xref linkend="clsUserDialog"/>
   through the <xref linkend="mthCreateListBox"/> method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createListBox(-id-,--x-,--y-,--cx-,--cy-+----------+-+-------------+--)----><
-                                            +-,--style-+ +-,--attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_tmthcreatelistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createListBox() (UserDialog method) -->
 
@@ -292,12 +289,11 @@ associated multiselection list box.</entry>
  <xref linkend="mthConnectListBoxEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>--connectListBoxEvent(--id--,--event--+----------------+--)------------------><
-                                        +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_tmthconnectlistboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End EventNotification::connectListBoxEvent() (dialog object method) -->
 
@@ -305,13 +301,11 @@ associated multiselection list box.</entry>
 <section id="mthAddClsListBox" xreflabel="add"><title>add</title>
 <indexterm><primary>add</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>add</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--add(--listEntry--)---------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthaddclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The add method adds a new item to the list. If
 the list is not sorted, the new item is added to the end of the list.</para>
@@ -334,15 +328,11 @@ been added, or 0 or a value less than 0 to indicate an error.
 <section id="mthAddDirectoryClsListBox" xreflabel="addDirectory"><title>addDirectory</title>
 <indexterm><primary>addDirectory</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>addDirectory</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--addDirectory(--drvPath--+-------------------+--)---------------------------><
-                            +-,-fileAttributes--+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthadddirectoryclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The addDirectory method adds all or selected file names of a given directory to the list box.
@@ -439,13 +429,11 @@ been added, or 0 or a value less than 0 to indicate an error.
 <section id="mthColumnWidthEquals" xreflabel="columnWidth="><title>columnWidth=</title>
 <indexterm><primary>columnWidth=</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>columnWidth=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--columnWidth = width--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthcolumnwidthequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The columnWidth= method sets the width of the list
 box columns in a multicolumn list box control, in dialog units.</para>
@@ -464,13 +452,11 @@ box columns in a multicolumn list box control, in dialog units.</para>
 <section id="mthColumnWidthPxEquals" xreflabel="columnWidthPx="><title>columnWidthPx=</title>
 <indexterm><primary>columnWidthPx=</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>columnWidthPx=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--columnWidthPx = width------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthcolumnwidthpxequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The columnWidthPx= method sets the width of the list
 box columns in a multicolumn list box control, in pixels.</para>
@@ -489,14 +475,11 @@ box columns in a multicolumn list box control, in pixels.</para>
 <section id="mthDeleteClsListBox" xreflabel="delete"><title>delete</title>
 <indexterm><primary>delete</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>delete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delete(--+-------+--)------------------------><
-             +-index-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthdeleteclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The delete method removes a list item from the
 associated list box.</para>
@@ -519,13 +502,11 @@ list. If this argument is omitted, the currently selected item is deleted.
 <section id="mthDeleteAllClsListBox" xreflabel="deleteAll"><title>deleteAll</title>
 <indexterm><primary>deleteAll</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>deleteAll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteAll------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthdeleteallclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteAll method removes all list items from
 the associated list box.</para>
@@ -534,14 +515,11 @@ the associated list box.</para>
 <section id="mthDeSelectIndex" xreflabel="deSelectIndex"><title>deSelectIndex</title>
 <indexterm><primary>deSelectIndex</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>deSelectIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deSelectIndex(--+-------+--)-----------------><
-                    +-index-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthdeselectindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deSelectIndex method deselects the list entry
 at the specified position for multiple selection listboxes. The currently
@@ -565,13 +543,11 @@ specify no index or 0 for this argument, all items are deselected.
 <section id="mthDeSelectRange" xreflabel="deSelectRange"><title>deSelectRange</title>
 <indexterm><primary>deSelectRange</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>deSelectRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deSelectRange(--+-------------+--+-------------+--)------------------------><
-                    +-startIndex--+  +-,--endIndex-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthdeselectrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deSelectRange method removes the selection
 for one or more consecutive items of the associated multiselection list box.</para>
@@ -609,15 +585,11 @@ lb~deSelectRange(,6)
 <section id="mthFindClsListBox" xreflabel="find"><title>find</title>
 <indexterm><primary>find</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>find</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--find(--TextorPrefix--+---------------------------------+--)----------------><
-                         +-,--+------------+--+----------+-+
-                              +-startIndex-+  +-,--exact-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthfindclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The find method searches the list box for a list
 entry containing the specified text or prefix. The search is caseless.</para>
@@ -650,13 +622,11 @@ or 0 if not found.
 <section id="mthGetFirstVisibleClsListBox" xreflabel="getFirstVisible"><title>getFirstVisible</title>
 <indexterm><primary>getFirstVisible</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>getFirstVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFirstVisible------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthgetfirstvisibleclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getFirstVisible method retrieves the index
 of the first list item visible in the list box.</para>
@@ -670,13 +640,11 @@ of the first list item visible in the list box.</para>
 <section id="mthGetTextClsListBox" xreflabel="getText"><title>getText</title>
 <indexterm><primary>getText</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText(--index--)---------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthgettextclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getText method gets the text of the list item
 at the specified position in the list box.</para>
@@ -700,26 +668,29 @@ if the <emphasis role="italic">index</emphasis> does not refer to an item or an 
 <section id="mthHitTestInfoClsListBox" xreflabel="hitTestInfo"><title>hitTestInfo</title>
 <indexterm><primary>hitTestInfo</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>hitTestInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
+<para>Form 1:</para>
 
-Form 1:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthhittestinfoclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hitTestInfo(--pos--+---------+--)------------><
-                       +-,-info--+
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthhittestinfoclslistbox2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hitTestInfo(--x--,--y--+---------+--)--------><
-                           +-,-info--+
+<para>Generic Form:</para>
 
-Generic Form:
-
->>--hitTestInfo(--hitPoint--+---------+--)-------><
-                            +-,-info--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthhittestinfoclslistbox3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the one-based index of the item nearest the specified point in this list box.
@@ -826,14 +797,11 @@ Generic Form:
 <indexterm><primary>insert</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>insert</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>insert</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insert(--+-------+--,--listEntry--)----------><
-             +-index-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthinsertclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The insert method inserts a new item into the list
 after the specified item.</para>
@@ -861,12 +829,11 @@ been added, or 0 or a value less than 0 to indicate an error.
 <section id="mthIsSingleSelection" xreflabel="isSingleSelection"><title>isSingleSelection</title>
 <indexterm><primary>isSingleSelection</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>isSingleSelection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isSingleSelection----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthissingleselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determine if a list box is a single-selection list box. In a single-selection list box,
@@ -892,13 +859,11 @@ been added, or 0 or a value less than 0 to indicate an error.
 <section id="mthItemHeight" xreflabel="itemHeight"><title>itemHeight</title>
 <indexterm><primary>itemHeight</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>itemHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemHeight-----------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthitemheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemHeight method retrieves the height of the
 items in the list box, in dialog units.</para>
@@ -912,13 +877,11 @@ items in the list box, in dialog units.</para>
 <section id="mthItemHeightEquals" xreflabel="itemHeight="><title>itemHeight=</title>
 <indexterm><primary>itemHeight=</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>itemHeight=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemHeight = height--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthitemheightequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemHeight= method sets the height of the items
 in the list box, in dialog units.</para>
@@ -937,13 +900,11 @@ in the list box, in dialog units.</para>
 <section id="mthItemHeightPx" xreflabel="itemHeightPx"><title>itemHeightPx</title>
 <indexterm><primary>itemHeightPx</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>itemHeightPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemHeightPx---------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthitemheightpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemHeightPx method retrieves the height of the
 items in the list box, in pixels.</para>
@@ -957,13 +918,11 @@ items in the list box, in pixels.</para>
 <section id="mthItemHeightPxEquals" xreflabel="itemHeightPx="><title>itemHeightPx=</title>
 <indexterm><primary>itemHeightPx=</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>itemHeightPx=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemHeightPx = height------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthitemheightpxequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemHeightPx= method sets the height of the items
 in the list box, in pixels.</para>
@@ -982,13 +941,11 @@ in the list box, in pixels.</para>
 <section id="mthItemsClsListBox" xreflabel="items"><title>items</title>
 <indexterm><primary>items</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>items</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--items----------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthitemsclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The items method retrieves the number of items
 in the list box.</para>
@@ -1002,13 +959,11 @@ in the list box.</para>
 <section id="mthMakeFirstVisibleClsListBox" xreflabel="makeFirstVisible"><title>makeFirstVisible</title>
 <indexterm><primary>makeFirstVisible</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>makeFirstVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeFirstVisible(--index--)------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthmakefirstvisibleclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The makeFirstVisible method makes the list entry
 at the specified position the first visible list item when you scroll up or
@@ -1031,14 +986,11 @@ down.</para>
 <section id="mthModifyClsListBox" xreflabel="modify"><title>modify</title>
 <indexterm><primary>modify</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>modify</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modify(--+-------+--,--newText--)------------><
-             +-index-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthmodifyclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The modify method changes the text of the list
 item at the specified position in the list box.</para>
@@ -1066,12 +1018,11 @@ does not refer to an item.
 <section id="mthSelectClsListBox" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>select</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--select(--itemText--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The select method selects the list entry that matches
 the specified text.</para>
@@ -1093,13 +1044,11 @@ the specified text.</para>
 <section id="mthSelectedClsListBox" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selected</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selected-------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectedclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selected method retrieves the text of the currently
 selected list entry.</para>
@@ -1114,13 +1063,11 @@ none is selected.
 <section id="mthSelectedIndexClsListBox" xreflabel="selectedIndex"><title>selectedIndex</title>
 <indexterm><primary>selectedIndex</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selectedIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectedIndex--------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectedindexclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectedIndex method retrieves the
 index of the currently selected list entry. This entry is highlighted and
@@ -1137,12 +1084,11 @@ is selected.
 <section id="mthSelectedIndexes" xreflabel="selectedIndexes"><title>selectedIndexes</title>
 <indexterm><primary>selectedIndexes</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selectedIndexes</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectedIndexes------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectedindexes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectedIndexes method retrieves the indexes
 of all items that are currently selected in the associated multiselection
@@ -1175,13 +1121,11 @@ end
 <section id="mthSelectedItemsClsListBox" xreflabel="selectedItems"><title>selectedItems</title>
 <indexterm><primary>selectedItems</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selectedItems</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectedItems--------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselecteditemsclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectedItems method retrieves the number of
 items that are currently selected in the associated multiselection list box.</para>
@@ -1199,13 +1143,11 @@ example if the list box is no multiselection list box.
 <section id="mthSelectIndexClsListBox" xreflabel="selectIndex"><title>selectIndex</title>
 <indexterm><primary>selectIndex</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selectIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectIndex(--index--)-----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectindexclslistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectIndex method selects the list
 entry at the specified position. The currently selected list item is highlighted
@@ -1232,13 +1174,11 @@ the selection.
 <section id="mthSelectRange" xreflabel="selectRange"><title>selectRange</title>
 <indexterm><primary>selectRange</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>selectRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectRange(--+-------------+--+-------------+--)--------------------------><
-                  +-startIndex--+  +-,--endIndex-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthselectrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectRange method selects one or more consecutive
 items of the associated multiselection list box.</para>
@@ -1276,15 +1216,11 @@ lb~selectRange(5,9)
 <section id="mthSetTabulators" xreflabel="setTabulators"><title>setTabulators</title>
 <indexterm><primary>setTabulators</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>setTabulators</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                    +-,------+
-                    V        |
->>--setTabulators(----tabPos-+--)----------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthsettabulators.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setTabulators method sets the tabulators for
 the associated list box control. This enables you to use items containing
@@ -1320,13 +1256,11 @@ lb~add(textcol1 || "09"x || textcol2 || "09"x || textcol3 || "09"x ||,
 <section id="mthSetWidth" xreflabel="setWidth"><title>setWidth</title>
 <indexterm><primary>setWidth</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>setWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWidth(--width--)--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthsetwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setWidth method sets the internal width of
 the list box, in dialog units. If the internal width exceeds the width of
@@ -1356,11 +1290,11 @@ lb~setWidth(lb~SizeX*2)
 <section id="mthSetWidthPx" xreflabel="setWidthPx"><title>setWidthPx</title>
 <indexterm><primary>setWidthPx</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>setWidthPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWidthPx(--width--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthsetwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setWidthPx method sets the internal width of
 the list box, in pixels. If the internal width exceeds the width of
@@ -1381,11 +1315,11 @@ provides a horizontal scroll bar.</para>
 <section id="mthWidth" xreflabel="width"><title>width</title>
 <indexterm><primary>width</primary><secondary>ListBox class</secondary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>width</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--width----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The width method retrieves the internal width of
 the associated list box, in dialog units.</para>
@@ -1400,11 +1334,11 @@ occurred.
 <section id="mthWidthPx" xreflabel="widthPx"><title>widthPx</title>
 <indexterm><primary>widthPx</primary></indexterm>
 <indexterm><primary>ListBox class</primary><secondary>width</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--widthPx--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listbox/listbox_mthwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The widthPx method retrieves the internal width of
 the associated list box, in pixels.</para>

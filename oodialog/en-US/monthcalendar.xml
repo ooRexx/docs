@@ -296,13 +296,11 @@
   <computeroutput>MonthCalendar</computeroutput> objects can not be instantiated by the programmer from Rexx code using
   a <emphasis role="italic">new</emphasis>() method. Rather, a month calendar object is obtained by using the
   <xref linkend="mthNewMonthCalendar"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newMonthCalendar(--id--+-------------+--)-----><
-                          +-,--category-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_tmthnewmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newMonthCalendar() (dialog object method) -->
 
@@ -312,13 +310,11 @@
   A <computeroutput>MonthCalendar</computeroutput> object can be added to the dialog template in a <xref
   linkend="clsUserDialog"/> through the <xref linkend="mthCreateMonthCalendar"/> method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>-createMonthCalendar(-id-,--x-,--y-,--cx-,--cy-+----------+-+-------------+--><
-                                                 +-,--style-+ +-,--attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_tmthcreatemonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createMonthCalendar() (UserDialog method) -->
 
@@ -330,26 +326,28 @@
   <xref linkend="mthConnectMonthCalendarEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectMonthCalendarEvent(--id--,--event--+----------------+--)-------------><
-                                             +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_tmthconnectmonthcalendarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End EventNotification::ConnectMonthCalendarEvent() (dialog object method) -->
 
 <section id="atrDate" xreflabel="date"><title>date (Attribute)</title>
 <indexterm><primary>date</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>date</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--date-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_atrdate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--date=varName---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_atrdate_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">date</emphasis> attribute reflects the currently selected date in the month calendar
@@ -412,12 +410,11 @@
 <section id="mthAddStyleClsMC" xreflabel="addStyle"><title>addStyle</title>
 <indexterm><primary>addStyle</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>addStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addStyle(--styles--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthaddstyleclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds the specified month calendar style(s) to the control.
@@ -546,12 +543,11 @@
 <section id="mthGetCalendarBorder" xreflabel="getCalendarBorder"><title>getCalendarBorder</title>
 <indexterm><primary>getCalendarBorder</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getCalendarBorder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCalendarBorder----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetcalendarborder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the month calendar's border, in pixels.
@@ -585,12 +581,11 @@
 <section id="mthGetCalendarCount" xreflabel="getCalendarCount"><title>getCalendarCount</title>
 <indexterm><primary>getCalendarCount</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getCalendarCount</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCalendarCount-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetcalendarcount.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the number of calendars currently displayed in the month calendar control.
@@ -623,12 +618,11 @@
 <section id="mthGetCALID" xreflabel="getCALID"><title>getCALID</title>
 <indexterm><primary>getCalID</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getCalID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCalID-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetcalid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a keyword specifying the current calendar ID for the month calendar control.
@@ -735,12 +729,11 @@
 <section id="mthGetColor" xreflabel="getColor"><title>getColor</title>
 <indexterm><primary>getColor</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getColor(--calendarPart--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the color for a given portion of a month calendar control.
@@ -863,12 +856,11 @@
 <section id="mthGetCurrentView" xreflabel="getCurrentView"><title>getCurrentView</title>
 <indexterm><primary>getCurrentView</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getCurrentView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCurrentView-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetcurrentview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a keyword specifying the current view for the month calendar control.
@@ -904,12 +896,11 @@
 <section id="mthGetFirstDayOfWeek" xreflabel="getFirstDayOfWeek"><title>getFirstDayOfWeek</title>
 <indexterm><primary>getFirstDayOfWeek</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getFirstDayOfWeek</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFirstDayOfWeek(--+--------+--)------------><
-                        +--info--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetfirstdayofweek.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the first day of the week, as a whole number, for the month calendar control.
@@ -973,12 +964,11 @@
 <section id="mthGetGridInfo" xreflabel="getGridInfo"><title>getGridInfo</title>
 <indexterm><primary>getGridInfo</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getGridInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getGridInfo(--info--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetgridinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets information about a calendar grid in the month calendar control. A <computeroutput>Directory</computeroutput>
@@ -1255,12 +1245,11 @@
 <section id="mthGetMaxSelection" xreflabel="getMaxSelection"><title>getMaxSelection</title>
 <indexterm><primary>getMaxSelection</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getMaxSelection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMaxSelection------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetmaxselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the maximum date range that can be selected in the month calendar control.
@@ -1292,12 +1281,11 @@
 <section id="mthGetMaxTodayWidth" xreflabel="getMaxTodayWidth"><title>getMaxTodayWidth</title>
 <indexterm><primary>getMaxTodayWidth</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getMaxTodayWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMaxTodayWidth-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetmaxtodaywidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the maximum width of the <emphasis role="italic">today</emphasis> string in the month calendar control,
@@ -1323,12 +1311,11 @@
 <section id="mthGetMinRect" xreflabel="getMinRect"><title>getMinRect</title>
 <indexterm><primary>getMinRect</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getMinRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMinRect(--rect--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetminrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Fills in a <xref linkend="clsRect"/> object with the minimum size required to display a full month in the
@@ -1408,12 +1395,11 @@
 <section id="mthGetMonthDelta" xreflabel="getMonthDelta"><title>getMonthDelta</title>
 <indexterm><primary>getMonthDelta</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getMonthDelta</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthDelta--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetmonthdelta.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the scroll rate for the month calendar control. The scroll rate is the number of months that the control moves
@@ -1442,12 +1428,11 @@
 <section id="mthGetMonthRange" xreflabel="getMonthRange"><title>getMonthRange</title>
 <indexterm><primary>getMonthRange</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getMonthRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthRange(--range--+---------+--)--------><
-                           +-,-span--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetmonthrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves date information (using <computeroutput>DateTime</computeroutput> objects) that represents the high and low
@@ -1498,12 +1483,11 @@
 <section id="mthGetRangeClsMC" xreflabel="getRange"><title>getRange</title>
 <indexterm><primary>getRange</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRange(--range--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetrangeclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current minimum and maximum allowable dates for the month calendar control.
@@ -1621,12 +1605,11 @@
 <section id="mthGetSelectionRange" xreflabel="getSelectionRange"><title>getSelectionRange</title>
 <indexterm><primary>getSelectionRange</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getSelectionRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSelectionRange(--range--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetselectionrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves date information that represents the upper and lower limits of the date range currently selected by the
@@ -1683,12 +1666,11 @@
 <section id="mthGetStyleClsMC" xreflabel="getStyle"><title>getStyle</title>
 <indexterm><primary>getStyle</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getStyle-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetstyleclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the current style of the specified month calendar control as list of style keywords.
@@ -1798,12 +1780,11 @@
 <section id="mthGetToday" xreflabel="getToday"><title>getToday</title>
 <indexterm><primary>getToday</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>getToday</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getToday-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgettoday.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the date information for the date specified as <emphasis role="italic">today</emphasis> for a month calendar
@@ -1831,12 +1812,11 @@
 <section id="mthHitTestInfoClsMonthCalendar" xreflabel="hitTestInfo"><title>hitTestInfo</title>
 <indexterm><primary>hitTestInfo</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>hitTestInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hitTestInfo(--pt--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthhittestinfoclsmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines which portion of a month calendar control is at the given point. The point is specifed in client <link
@@ -2086,12 +2066,11 @@ Column: The NIL object
 <section id="mthRemoveStyleClsMC" xreflabel="removeStyle"><title>removeStyle</title>
 <indexterm><primary>removeStyle</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>removeStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeStyle(--styles-)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthremovestyleclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the specified month calendar style(s) from the control.
@@ -2204,12 +2183,11 @@ Column: The NIL object
 <section id="mthReplaceStyleClsMC" xreflabel="replaceStyle"><title>replaceStyle</title>
 <indexterm><primary>replaceStyle</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>replaceStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--replaceStyle(--oldStyles--,--newStyles--)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthreplacestyleclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">replaceStyle</emphasis> method removes some existing month calendar styles and adds some
@@ -2359,12 +2337,11 @@ Column: The NIL object
 <section id="mthSetCalendarBorder" xreflabel="setCalendarBorder"><title>setCalendarBorder</title>
 <indexterm><primary>setCalendarBorder</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setCalendarBorder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCalendarBorder(--+----------+--)----------><
-                        +--pixels--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetcalendarborder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the size, in pixels, of the month calendar's border.
@@ -2427,12 +2404,11 @@ Column: The NIL object
 <section id="mthSetCALID" xreflabel="setCALID"><title>setCALID</title>
 <indexterm><primary>setCALID</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setCALID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCALID(--calID--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetcalid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the calendar ID for the calendar.
@@ -2541,12 +2517,11 @@ Column: The NIL object
 <section id="mthSetColorClsMonthCalendar" xreflabel="setColor"><title>setColor</title>
 <indexterm><primary>setColor</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setColor(--which--,--color--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetcolorclsmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the color for a given part of a month calendar control.
@@ -2685,12 +2660,11 @@ Column: The NIL object
 <section id="mthSetCurrentView" xreflabel="setCurrentView"><title>setCurrentView</title>
 <indexterm><primary>setCurrentView</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setCurrentView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCurrentView(--view--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetcurrentview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the view for a month calendar control.
@@ -2767,12 +2741,11 @@ Column: The NIL object
 <section id="mthSetDayState" xreflabel="setDayState"><title>setDayState</title>
 <indexterm><primary>setDayState</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setDayState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDayState(--dayStates--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetdaystate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the day states for all months that are currently visible within a month calendar control.
@@ -2870,12 +2843,11 @@ Column: The NIL object
 <section id="mthSetDayStateQuick" xreflabel="setDayStateQuick"><title>setDayStateQuick</title>
 <indexterm><primary>setDayStateQuick</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setDayStateQuick</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDayStateQuick(--ds1-,-ds2-,-ds3--)--------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetdaystatequick.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the day states for 3 months that are currently visible (assumed) within a month calendar control. The <emphasis
@@ -2962,12 +2934,11 @@ Column: The NIL object
 <section id="mthSetFirstDayOfWeek" xreflabel="setFirstDayOfWeek"><title>setFirstDayOfWeek</title>
 <indexterm><primary>setFirstDayOfWeek</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setFirstDayOfWeek</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFirstDayOfWeek(--firstDay--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetfirstdayofweek.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the first day of the week for the month calendar control.
@@ -3044,12 +3015,11 @@ Column: The NIL object
 <section id="mthSetMaxSelection" xreflabel="setMaxSelection"><title>setMaxSelection</title>
 <indexterm><primary>setMaxSelection</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setMaxSelection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMaxSelection(--count--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetmaxselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the maximum number of days that can be selected in a month calendar control.
@@ -3094,12 +3064,11 @@ Column: The NIL object
 <section id="mthSetMonthDelta" xreflabel="setMonthDelta"><title>setMonthDelta</title>
 <indexterm><primary>setMonthDelta</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setMonthDelta</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMonthDelta(--amount--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetmonthdelta.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the number of months that the month calendar control moves its display when the user clicks a scroll button. This
@@ -3149,12 +3118,11 @@ Column: The NIL object
 <section id="mthSetRangeClsMC" xreflabel="setRange"><title>setRange</title>
 <indexterm><primary>setRange</primary><secondary>MonthCalendar class</secondary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setRange(--dates--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetrangeclsmc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the minimum and maximum allowable dates for the month calendar control.
@@ -3224,12 +3192,11 @@ Column: The NIL object
 <section id="mthSetSelectionRange" xreflabel="setSelectionRange"><title>setSelectionRange</title>
 <indexterm><primary>setSelectionRange</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setSelectionRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSelectionRange(--dates--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsetselectionrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the selection for a multi-selection month calendar control to a given date range.
@@ -3277,12 +3244,11 @@ Column: The NIL object
 <section id="mthSetToday" xreflabel="setToday"><title>setToday</title>
 <indexterm><primary>setToday</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>setToday</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setToday(--+--------+--)---------------------><
-               +--date--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsettoday.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the <emphasis role="italic">today</emphasis> selection for a month calendar control.
@@ -3360,12 +3326,11 @@ Column: The NIL object
 <section id="mthSizeRectToMin" xreflabel="sizeRectToMin"><title>sizeRectToMin</title>
 <indexterm><primary>sizeRectToMin</primary></indexterm>
 <indexterm><primary>MonthCalendar class</primary><secondary>sizeRectToMin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sizeRectToMin(--rect--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthsizerecttomin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Calculates how many calendars will fit in the given rectangle, and then returns the minimum size that a rectangle
@@ -3461,15 +3426,11 @@ Column: The NIL object
 <section id="mthNewClsDayState" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>DayState class</secondary></indexterm>
 <indexterm><primary>DayState class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
-          +--,-----+
-          V        |
->>--new(---dayNum--+--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthnewclsdaystate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>DayState</computeroutput> object and sets the state of each day.
@@ -3526,12 +3487,11 @@ Column: The NIL object
 <section id="mthValue" xreflabel="value"><title>value</title>
 <indexterm><primary>value</primary></indexterm>
 <indexterm><primary>DayState class</primary><secondary>value</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--value----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">value</emphasis> method returns the encoded value of the
@@ -3679,12 +3639,11 @@ Column: The NIL object
 <section id="mthMakeDayStateBuffer" xreflabel="makeDayStateBuffer"><title>makeDayStateBuffer (Class method)</title>
 <indexterm><primary>makeDayStateBuffer</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>makeDayStateBuffer</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeDayStateBuffer(--dayStates--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthmakedaystatebuffer.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a buffer of the specified day states. This buffer can be used for the return from the event handler for a
@@ -3785,12 +3744,11 @@ Column: The NIL object
 <section id="mthNewClsDayStates" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>DayStates class</secondary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+-------------+--+---------+--)--------><
-          +--startYear--+  +-,-count-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthnewclsdaystates.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>DayStates</computeroutput> object and initializes the cache of
@@ -3874,12 +3832,11 @@ Column: The NIL object
 <section id="mthQuickDayStateBuffer" xreflabel="quickDayStateBuffer"><title>quickDayStateBuffer (Class method)</title>
 <indexterm><primary>quickDayStateBuffer</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>quickDayStateBuffer</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--quickDayStateBuffer(--dayState1--,--dayState2--,--dayState3--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthquickdaystatebuffer.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a buffer for the 3 specified day states. This buffer can be used for the return from the event handler for a
@@ -3961,12 +3918,11 @@ Column: The NIL object
 <section id="atrEndMonth" xreflabel="endMonth"><title>endMonth (Attribute)</title>
 <indexterm><primary>endMonth</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>endMonth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endMonth-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_atrendmonth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">endMonth</emphasis> attribute reflects the last month in the cache of
@@ -4004,12 +3960,11 @@ Column: The NIL object
 <section id="atrStartMonth" xreflabel="startMonth"><title>startMonth (Attribute)</title>
 <indexterm><primary>startMonth</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>startMonth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--startMonth-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_atrstartmonth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">startMonth</emphasis> attribute reflects the first month in the cache of
@@ -4047,12 +4002,11 @@ Column: The NIL object
 <section id="mthGetDayState" xreflabel="getDayState"><title>getDayState</title>
 <indexterm><primary>getDayState</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>getDayState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDayState(--dateTime--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetdaystate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the cached <xref linkend="clsDayState"/> object for the date specified.
@@ -4135,12 +4089,11 @@ End month day state value:   1000000100000010000001000000
 <section id="mthGetDayStateBuffer" xreflabel="getDayStateBuffer"><title>getDayStateBuffer</title>
 <indexterm><primary>getDayStateBuffer</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>getDayStateBuffer</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDayStateBuffer(--dateTime--,--count--)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthgetdaystatebuffer.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a buffer from the cached <xref linkend="clsDayState"/> objects using the specified date and
@@ -4219,12 +4172,11 @@ End month day state value:   1000000100000010000001000000
 <section id="mthPutMonth" xreflabel="putMonth"><title>putMonth</title>
 <indexterm><primary>putMonth</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>putMonth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--putMonth(--dateTime--,--dayState--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthputmonth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Puts a single <xref linkend="clsDayState"/> object into the cache.
@@ -4313,12 +4265,11 @@ End month day state value:   1000000100000010000001000000
 <section id="mthPutYear" xreflabel="putYear"><title>putYear</title>
 <indexterm><primary>putYear</primary></indexterm>
 <indexterm><primary>DayStates class</primary><secondary>putYear</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--putYear(--dateTime--,--dayStates--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/monthcalendar/monthcalendar_mthputyear.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">putYear</emphasis> method adds a year of <xref linkend="clsDayState"/>

@@ -1,0 +1,97 @@
+monthcalendar_tmthnewmonthcalendar ::= 'newMonthCalendar(' id ( ',' category )? ')'
+
+monthcalendar_tmthcreatemonthcalendar ::= 'createMonthCalendar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )?
+
+monthcalendar_tmthconnectmonthcalendarevent ::= 'connectMonthCalendarEvent(' id ',' event ( ',' methodName )? ')'
+
+monthcalendar_atrdate ::= 'date'
+
+monthcalendar_atrdate_eq ::= 'date' '=' varName
+
+monthcalendar_mthaddstyleclsmc ::= 'addStyle(' styles ')'
+
+monthcalendar_mthgetcalendarborder ::= 'getCalendarBorder'
+
+monthcalendar_mthgetcalendarcount ::= 'getCalendarCount'
+
+monthcalendar_mthgetcalid ::= 'getCalID'
+
+monthcalendar_mthgetcolor ::= 'getColor(' calendarPart ')'
+
+monthcalendar_mthgetcurrentview ::= 'getCurrentView'
+
+monthcalendar_mthgetfirstdayofweek ::= 'getFirstDayOfWeek(' info? ')'
+
+monthcalendar_mthgetgridinfo ::= 'getGridInfo(' info ')'
+
+monthcalendar_mthgetmaxselection ::= 'getMaxSelection'
+
+monthcalendar_mthgetmaxtodaywidth ::= 'getMaxTodayWidth'
+
+monthcalendar_mthgetminrect ::= 'getMinRect(' rect ')'
+
+monthcalendar_mthgetmonthdelta ::= 'getMonthDelta'
+
+monthcalendar_mthgetmonthrange ::= 'getMonthRange(' range ( ',' span )? ')'
+
+monthcalendar_mthgetrangeclsmc ::= 'getRange(' range ')'
+
+monthcalendar_mthgetselectionrange ::= 'getSelectionRange(' range ')'
+
+monthcalendar_mthgetstyleclsmc ::= 'getStyle'
+
+monthcalendar_mthgettoday ::= 'getToday'
+
+monthcalendar_mthhittestinfoclsmonthcalendar ::= 'hitTestInfo(' pt ')'
+
+monthcalendar_mthremovestyleclsmc ::= 'removeStyle(' styles ')'
+
+monthcalendar_mthreplacestyleclsmc ::= 'replaceStyle(' oldStyles ',' newStyles ')'
+
+monthcalendar_mthsetcalendarborder ::= 'setCalendarBorder(' pixels? ')'
+
+monthcalendar_mthsetcalid ::= 'setCALID(' calID ')'
+
+monthcalendar_mthsetcolorclsmonthcalendar ::= 'setColor(' which ',' color ')'
+
+monthcalendar_mthsetcurrentview ::= 'setCurrentView(' view ')'
+
+monthcalendar_mthsetdaystate ::= 'setDayState(' dayStates ')'
+
+monthcalendar_mthsetdaystatequick ::= 'setDayStateQuick(' ds1 ',' ds2 ',' ds3 ')'
+
+monthcalendar_mthsetfirstdayofweek ::= 'setFirstDayOfWeek(' firstDay ')'
+
+monthcalendar_mthsetmaxselection ::= 'setMaxSelection(' count ')'
+
+monthcalendar_mthsetmonthdelta ::= 'setMonthDelta(' amount ')'
+
+monthcalendar_mthsetrangeclsmc ::= 'setRange(' dates ')'
+
+monthcalendar_mthsetselectionrange ::= 'setSelectionRange(' dates ')'
+
+monthcalendar_mthsettoday ::= 'setToday(' date? ')'
+
+monthcalendar_mthsizerecttomin ::= 'sizeRectToMin(' rect ')'
+
+monthcalendar_mthnewclsdaystate ::= 'new(' dayNum ( ',' dayNum )* ')'
+
+monthcalendar_mthvalue ::= 'value'
+
+monthcalendar_mthmakedaystatebuffer ::= 'makeDayStateBuffer(' dayStates ')'
+
+monthcalendar_mthnewclsdaystates ::= 'new(' startYear? ( ',' count )? ')'
+
+monthcalendar_mthquickdaystatebuffer ::= 'quickDayStateBuffer(' dayState1 ',' dayState2 ',' dayState3 ')'
+
+monthcalendar_atrendmonth ::= 'endMonth'
+
+monthcalendar_atrstartmonth ::= 'startMonth'
+
+monthcalendar_mthgetdaystate ::= 'getDayState(' dateTime ')'
+
+monthcalendar_mthgetdaystatebuffer ::= 'getDayStateBuffer(' dateTime ',' count ')'
+
+monthcalendar_mthputmonth ::= 'putMonth(' dateTime ',' dayState ')'
+
+monthcalendar_mthputyear ::= 'putYear(' dateTime ',' dayStates ')'

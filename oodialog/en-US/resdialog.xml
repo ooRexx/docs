@@ -80,13 +80,11 @@
 
 <section id="mthNewClsResDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>ResDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--module--,--id--+-------------+--+----------+--)----------------------><
-                         +-,--dlgData.-+  +-,--hFile-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resdialog/resdialog_mthnewclsresdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ResDialog</computeroutput> object. The dialog template for the object is taken from
@@ -228,13 +226,11 @@ end
 
 <section id="mthNewClsRcDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>RcDialog class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--init(--script--,--id--+------------+--+---------+--+--------+--+------------+--)--><
-                          +-,-dlgData.-+  +-,-hFile-+  +-,-opts-+  +-,-expected-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resdialog/resdialog_mthnewclsrcdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a <computeroutput>RcDialog</computeroutput> object.

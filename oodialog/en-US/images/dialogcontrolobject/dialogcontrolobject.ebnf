@@ -1,0 +1,93 @@
+dialogcontrolobject_wbdcofactorx ::= 'factorX'
+
+dialogcontrolobject_wbdcofactorx_eq ::= 'factorX' '=' ratio
+
+dialogcontrolobject_wbdcofactory ::= 'factorY'
+
+dialogcontrolobject_wbdcofactory_eq ::= 'factorY' '=' ratio
+
+dialogcontrolobject_atrhdlg ::= 'hDlg'
+
+dialogcontrolobject_atrhdlg_eq ::= 'hDlg' '=' varName
+
+dialogcontrolobject_wbdcohwnd ::= 'hwnd'
+
+dialogcontrolobject_atrid ::= 'id'
+
+dialogcontrolobject_atrid_eq ::= 'id' '=' varName
+
+dialogcontrolobject_wbdcoinitcode ::= 'initCode'
+
+dialogcontrolobject_wbdcoinitcode_eq ::= 'initCode' '=' code
+
+dialogcontrolobject_atrodlg ::= 'oDlg'
+
+dialogcontrolobject_atrodlg_eq ::= 'oDlg' '=' varName
+
+dialogcontrolobject_wbdcosizex ::= 'sizeX'
+
+dialogcontrolobject_wbdcosizex_eq ::= 'sizeX' '=' dialogUnits
+
+dialogcontrolobject_wbdcosizey ::= 'sizeY'
+
+dialogcontrolobject_wbdcosizey_eq ::= 'sizeY' '=' dialogUnits
+
+dialogcontrolobject_wbdcopixelcx ::= 'pixelCX'
+
+dialogcontrolobject_wbdcopixelcy ::= 'pixelCY'
+
+dialogcontrolobject_mthassignfocus ::= 'assignFocus'
+
+dialogcontrolobject_mthclearrectclsdialogcontrol ::= 'clearRect(' rectangle ')'
+
+dialogcontrolobject_mthclearrectclsdialogcontrol2 ::= 'clearRect(' pt1 ',' pt2 ')'
+
+dialogcontrolobject_mthclearrectclsdialogcontrol3 ::= 'clearRect(' x ',' y ',' cx ',' cy ')'
+
+dialogcontrolobject_mthclearrectclsdialogcontrol4 ::= 'clearRect(' rectCoordinates ')'
+
+dialogcontrolobject_mthconnectcharevent ::= 'connectCharEvent(' methodName? ')'
+
+dialogcontrolobject_mthconnectfkeypressdialogcontrolobject ::= 'connectFKeyPress(' methodName ')'
+
+dialogcontrolobject_mthconnectkeypressdialogcontrolobject ::= 'connectKeyPress(' methodName ',' keys ( ',' filter )? ')'
+
+dialogcontrolobject_mthdata ::= 'data'
+
+dialogcontrolobject_mthdataequals_eq ::= 'data' '=' newData
+
+dialogcontrolobject_mthdisconnectkeypressdialogcontrolobject ::= 'disconnectKeyPress(' methodName? ')'
+
+dialogcontrolobject_mthgettextsizedlgclsdialogcontrol ::= 'getTextSizeDlg(' text ( ',' fontname )? ( ',' fontSize )? ( ',' hwnd )? ')'
+
+dialogcontrolobject_mthgroup ::= 'group(' wantStyle? ')'
+
+dialogcontrolobject_mthhaskeypressconnectiondialogcontrolobject ::= 'hasKeyPressConnection(' methodName? ')'
+
+dialogcontrolobject_mthredrawrectclsdialogcontrol ::= 'redrawRect(' rectangle ( ',' erase )? ')'
+
+dialogcontrolobject_mthredrawrectclsdialogcontrol2 ::= 'redrawRect(' pt1 ',' pt2 ( ',' erase )? ')'
+
+dialogcontrolobject_mthredrawrectclsdialogcontrol3 ::= 'redrawRect(' x ',' y ',' x1 ',' y1 ( ',' erase )? ')'
+
+dialogcontrolobject_mthredrawrectclsdialogcontrol4 ::= 'redrawRect(' rectCoordinates ( ',' erase )? ')'
+
+dialogcontrolobject_mthsetcolor ::= 'setColor(' ( ',' bk )? ( ',' fg )? ( ',' isClr )? ')'
+
+dialogcontrolobject_mthsetparentclsdialogcontrol ::= 'setParent(' parent ')'
+
+dialogcontrolobject_mthsetsyscolor ::= 'setSysColor(' ( ',' bk )? ( ',' fg )? ')'
+
+dialogcontrolobject_mthsetwindowthemeclsdialogcontrol ::= 'setWindowTheme(' themeName ')'
+
+dialogcontrolobject_mthtabstop ::= 'tabStop(' wantStyle? ')'
+
+dialogcontrolobject_mthtextsize ::= 'textSize(' text ',' size ')'
+
+dialogcontrolobject_mthuseunicode ::= 'useUnicode(' use ')'
+
+dialogcontrolobject_mthuseversion ::= 'useVersion(' versionNumber ')'
+
+dialogcontrolobject_mthusingunicode ::= 'usingUnicode'
+
+dialogcontrolobject_mthusingversion ::= 'usingVersion'

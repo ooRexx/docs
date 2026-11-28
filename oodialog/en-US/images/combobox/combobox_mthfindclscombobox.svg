@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="617" height="69">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="52" height="32" rx="10"/>
+         <rect x="29" y="1" width="52" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">find(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#textOrPrefix" xlink:title="textOrPrefix">
+            <rect x="103" y="3" width="94" height="32"/>
+            <rect x="101" y="1" width="94" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="111" y="21">textOrPrefix</text></a>
+         <rect x="237" y="35" width="24" height="32" rx="10"/>
+         <rect x="235" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="245" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#startIndex" xlink:title="startIndex">
+            <rect x="281" y="35" width="84" height="32"/>
+            <rect x="279" y="33" width="84" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="289" y="53">startIndex</text></a>
+         <rect x="425" y="35" width="24" height="32" rx="10"/>
+         <rect x="423" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="433" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#exact" xlink:title="exact">
+            <rect x="469" y="35" width="54" height="32"/>
+            <rect x="467" y="33" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="477" y="53">exact</text></a>
+         <rect x="563" y="3" width="26" height="32" rx="10"/>
+         <rect x="561" y="1" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="571" y="21">)</text>
+         <polygon points="607 17 615 13 615 21"/>
+         <polygon points="607 17 599 13 599 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M81 17 h10 M91 17 h10 M195 17 h10 M205 17 h20
+            M225 17 h168 M205 17 q10 0 10 10 v12 q0 10 10 10 M225 49 h10 M259 49 h10 M269 49 h10
+            M363 49 h10 M373 49 q10 0 10 -10 v-12 q0 -10 10 -10 M393 17 h20 M413 17 h138
+            M393 17 q10 0 10 10 v12 q0 10 10 10 M413 49 h10 M447 49 h10 M457 49 h10 M521 49 h10
+            M531 49 q10 0 10 -10 v-12 q0 -10 10 -10 M551 17 h10 M587 17 h10 M597 17 h3"/>
+</svg>

@@ -296,12 +296,11 @@
 <para>
   Track bar objects can not be instantiated by the programmer from Rexx code. Rather a trackbar object is obtained by
   using the <xref linkend="mthNewTrackBar"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newTrackBar(--id--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_tmthnewtrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newTrackBar() [PlainBaseDialog method] -->
 
@@ -310,13 +309,11 @@
 <para>
   A trackbar control can be added to the dialog template for a <xref linkend="clsUserDialog"/> dialog
   through the <xref linkend="mthCreateTrackBar"/>() method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createTrackBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_tmthcreatetrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createTrackBar() [UserDialog method] -->
 
@@ -328,25 +325,22 @@
  <xref linkend="mthConnectTrackBarEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectTrackBarEvent(--id--,--event--+---------------+--)---><
-                                         +-,--methodName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_tmthconnecttrackbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectTrackBarEvent() [EventNotification method] -->
 
 
 <section id="mthClearSelRange" xreflabel="clearSelRange"><title>clearSelRange</title>
 <indexterm><primary>clearSelRange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--clearSelRange(--+----------+--)--------------><
-                    +--redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthclearselrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The clearSelRange method clears the current selection
 range in a slider.</para>
@@ -372,14 +366,11 @@ range in a slider.</para>
 
 <section id="mthClearTicks" xreflabel="clearTicks"><title>clearTicks</title>
 <indexterm><primary>clearTicks</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--clearTicks(--+----------+--)-----------------><
-                 +--redraw--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthclearticks.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The clearTicks method removes the current tick
 marks from a slider. It does not, however, remove the first and last tick
@@ -407,12 +398,11 @@ marks because they are created automatically by the slider.</para>
 
 <section id="mthCountTicks" xreflabel="countTicks"><title>countTicks</title>
 <indexterm><primary>countTicks</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--countTicks-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthcountticks.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The countTicks method retrieves the number of tick
 marks in a trackbar, including the first and last tick marks, which are created
@@ -426,12 +416,11 @@ automatically by the slider.</para>
 
 <section id="mthGetLineStep" xreflabel="getLineStep"><title>getLineStep</title>
 <indexterm><primary>getLineStep</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getLineStep----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthgetlinestep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getLineStep method retrieves the number of
 logical positions that the trackbar moves in response to keyboard input from
@@ -447,12 +436,11 @@ of the slider.</para>
 
 <section id="mthGetPageStep" xreflabel="getPageStep"><title>getPageStep</title>
 <indexterm><primary>getPageStep</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPageStep----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthgetpagestep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getPageStep method retrieves the number of
 logical positions that the trackbar moves in response to keyboard input, such
@@ -468,12 +456,11 @@ and maximum positions of the slider.</para>
 
 <section id="mthGetTick" xreflabel="getTick"><title>getTick</title>
 <indexterm><primary>getTick</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTick(--tic--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthgettick.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getTick method retrieves the logical position
 of a tick mark in a slider. A valid position is an integer value within the
@@ -498,14 +485,11 @@ did not specify a valid index for <emphasis role="italic">tic</emphasis>.
 
 <section id="mthInitRange" xreflabel="initRange"><title>initRange</title>
 <indexterm><primary>initRange</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--initRange(--+-----+--+-------+--+-----------+--)------------><
-                +-min-+  +-,-max-+  +-,-redraw--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthinitrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The initRange method sets the minimum and maximum
 positions of the trackbar and redraws the trackbar, if required.</para>
@@ -558,13 +542,11 @@ and the tick frequency of the slider:
 
 <section id="mthInitSelRange" xreflabel="initSelRange"><title>initSelRange</title>
 <indexterm><primary>initSelRange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--initSelRange(--+-----+--,--+-----+--,--+--------+--)--------><
-                   +-min-+     +-max-+     +-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthinitselrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The initSelRange method sets the starting and ending
 logical positions for the current selection range in a slider. It is ignored
@@ -606,12 +588,11 @@ trackbar is not redrawn. The default is <computeroutput>.false</computeroutput>.
 
 <section id="mthPos" xreflabel="pos"><title>pos</title>
 <indexterm><primary>pos</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--pos------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The pos method retrieves the current logical position
 of the slider.</para>
@@ -633,12 +614,11 @@ of the slider.</para>
 
 <section id="mthPosEquals" xreflabel="pos="><title>pos=</title>
 <indexterm><primary>pos=</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--pos=value------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthposequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The pos= method sets the new logical position of
 the trackbar and redraws the slider.</para>
@@ -660,12 +640,11 @@ position.
 <section id="mthRangeClsTrackBar" xreflabel="range"><title>range</title>
 <indexterm><primary>range</primary>
 <secondary>Trackbar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--range----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthrangeclstrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The range method retrieves the minimum and maximum
 positions of the slider.</para>
@@ -688,12 +667,11 @@ positions of the slider.</para>
 
 <section id="mthSelRange" xreflabel="selRange"><title>selRange</title>
 <indexterm><primary>selRange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--selRange-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthselrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selRange method retrieves the starting position
 of the current selection range in a slider.</para>
@@ -707,12 +685,11 @@ range, separated by a blank.
 
 <section id="mthSetLineStep" xreflabel="setLineStep"><title>setLineStep</title>
 <indexterm><primary>setLineStep</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setLineStep(--step--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetlinestep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setLineStep method sets the number of logical
 positions that the trackbar moves in response to keyboard input from the arrow
@@ -751,13 +728,11 @@ and the tick frequency of the slider:
 
 <section id="mthSetMax" xreflabel="setMax"><title>setMax</title>
 <indexterm><primary>setMax</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--setMax(--max--+-----------+--)---------------><
-                  +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetmax.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setMax method sets the maximum logical position
 for a trackbar and redraws the trackbar, if required.</para>
@@ -794,13 +769,11 @@ for a trackbar and redraws the trackbar, if required.</para>
 
 <section id="mthSetMin" xreflabel="setMin"><title>setMin</title>
 <indexterm><primary>setMin</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--setMin(--min--+-----------+--)---------------><
-                  +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetmin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setMin method sets the minimum logical position
 for a trackbar and redraws the trackbar, if required.</para>
@@ -838,12 +811,11 @@ for a trackbar and redraws the trackbar, if required.</para>
 
 <section id="mthSetPageStep" xreflabel="setPageStep"><title>setPageStep</title>
 <indexterm><primary>setPageStep</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setPageStep(--step--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetpagestep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setPageStep method sets the number of logical
 positions that the trackbar moves in response to keyboard input, such as the
@@ -882,14 +854,11 @@ and the tick frequency of the slider:
 <section id="mthSetPosClsTrackBar" xreflabel="setPos"><title>setPos</title>
 <indexterm><primary>setPos</primary>
 <secondary>Trackbar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--setPos(--pos--+-----------+--)---------------><
-                  +-,-redraw--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetposclstrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setPos method sets the new logical position
 of the trackbar and redraws the trackbar if required.</para>
@@ -929,13 +898,11 @@ the range of the trackbar already been set to 0 to 100 using the setRange method
 
 <section id="mthSetSelEnd" xreflabel="setSelEnd"><title>setSelEnd</title>
 <indexterm><primary>setSelEnd</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSelEnd(--max--+----------+--)-------------><
-                     +-,-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetselend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setSelEnd method sets the logical ending position
 for the current selection range in a slider. It is ignored if the trackbar does
@@ -973,14 +940,11 @@ not have a selection range.</para>
 
 <section id="mthSetSelStart" xreflabel="setSelStart"><title>setSelStart</title>
 <indexterm><primary>setSelStart</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--setSelStart(--min--+----------+--)-----------><
-                       +-,-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsetselstart.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setSelStart method sets the starting logical
 position for the current selection range in a slider. It is ignored if the
@@ -1018,12 +982,11 @@ trackbar does not have a selection range.</para>
 
 <section id="mthSetTickAt" xreflabel="setTickAt"><title>setTickAt</title>
 <indexterm><primary>setTickAt</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTickAt(--pos--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsettickat.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setTickAt method sets a tick mark at the specified
 logical position in the slider.</para>
@@ -1055,12 +1018,11 @@ logical position in the slider.</para>
 
 <section id="mthSetTickFrequency" xreflabel="setTickFrequency"><title>setTickFrequency</title>
 <indexterm><primary>setTickFrequency</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTickFrequency(--freq--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/trackbar/trackbar_mthsettickfrequency.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setTickFrequency</emphasis> method sets the interval frequency for tick marks in a

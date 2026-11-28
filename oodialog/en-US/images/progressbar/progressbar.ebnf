@@ -1,0 +1,23 @@
+progressbar_tmthnewprogressbar ::= 'newDateTimePicker(' id ')'
+
+progressbar_tmthcreateprogressbar ::= 'createProgressBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+progressbar_mthbackgroundcolorpbc ::= 'backgroundColor(' colorRef ')'
+
+progressbar_mthbarcolorpbc ::= 'barColor(' colorRef ')'
+
+progressbar_mthgetfullrangepbc ::= 'getFullRange'
+
+progressbar_mthgetpospbc ::= 'getPos'
+
+progressbar_mthsetfullrangepbc ::= 'setRange(' aDirectoryObject? ')'
+
+progressbar_mthsetfullrangepbc2 ::= 'setRange(' min? ',' max? ')'
+
+progressbar_mthsetmarqueepbc ::= 'setMarquee(' on? ( ',' pause )? ')'
+
+progressbar_mthsetpospbc ::= 'setPos(' newPos ')'
+
+progressbar_mthsetsteppbc ::= 'setStep(' newstep? ')'
+
+progressbar_mthsteppbc ::= 'step(' increment? ')'

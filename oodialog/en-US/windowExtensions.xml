@@ -246,13 +246,11 @@
 <indexterm><primary>createBrush</primary><secondary>WindowExtensions</secondary></indexterm>
 <indexterm><primary>WindowExtensions class</primary><secondary>createBrush</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>createBrush</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createBrush(--+---------+--+------------------+--)-------------------------><
-                  +--color--+  +-,-brushSpecifier-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthcreatebrush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createBrush</emphasis> method creates a logical brush that has the specified style, color,
@@ -370,12 +368,11 @@
 <indexterm><primary>WindowExtensions class</primary><secondary>createFont</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>createFont</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>createFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createFont(--+----------+-+------------+-+---------+-+-------------+--)----><
-                 +-fontName-+ +-,-fontSize-+ +-,-style-+ +-,-fontWidth-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthcreatefont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The createFont method creates a font and returns its handle.
@@ -443,13 +440,11 @@
 <indexterm><primary>WindowExtensions class</primary><secondary>createFontEx</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>createFontEx</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>createFontEx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createFontEx(--fontName-+--------------+--+---------------+--)-------------><
-                            +-,-pointSize--+  +-,-additional--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthcreatefontex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a logical font with the characteristics requested. This should be the preferred method to create fonts in ooDialog.
@@ -1124,13 +1119,11 @@
 <indexterm><primary>WindowExtensions class</primary><secondary>createPen</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>createPen</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>createPen</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createPen(--+-------+--+----------+--+----------+--)-----------------------><
-                +-width-+  +-,-style--+  +-,-color--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthcreatepen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a logical pen that has the specified style, width, and color.
@@ -1249,12 +1242,11 @@
 <indexterm><primary>WindowExtensions class</primary><secondary>deleteFont</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>deleteFont</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>deleteFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteFont(--hFont--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdeletefont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The deleteFont method deletes a font. This method is to be used to delete a font created with the
@@ -1278,12 +1270,11 @@
 <indexterm><primary>WindowExtensions class</primary><secondary>deleteObject</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>deleteObject</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>deleteObject</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteObject(--obj--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdeleteobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteObject method deletes a graphic object,
 namely a pen or a brush. See <xref linkend="mthCreatePen"/> and <xref linkend="mthCreateBrush"/> for
@@ -1306,12 +1297,11 @@ information on how to get the handle of a pen or brush. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>drawAngleArc</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawAngleArc</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>drawAngleArc</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawAngleArc(-dc-,-xs-,-ys-,-x-,-y-,-radius-,-startangle-,-sweepangle-)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdrawanglearc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawAngleArc method draws a partial circle
 (arc) and a line connecting the start drawing point with the start of the
@@ -1348,13 +1338,11 @@ is the x-axis).
 <indexterm><primary>WindowExtensions class</primary><secondary>drawArc</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawArc</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>drawArc</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawArc(--dc-,-x-,-y-,-x2-,-y2--+-------+--+-------+--+-------+--+-------+--)---><
-                                    +-,-r1x-+  +-,-r1y-+  +-,-r2x-+  +-,-r2y-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdrawarc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawArc method draws a circle or ellipse on
 the given device context using the active pen for the outline. The circle
@@ -1406,13 +1394,11 @@ self~objectToDC(dc,oldp); self~deleteObject(pen)
 <indexterm><primary>WindowExtensions class</primary><secondary>drawLine</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawLine</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>drawLine</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawLine(--dc--,--+-------+--,--+-------+--,--toX--,--toY--)-><
-                      +-fromX-+     +-fromY-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdrawline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawLine method draws a line within the device
 context using the active pen. </para>
@@ -1441,13 +1427,11 @@ of a line or arc is used.
 <indexterm><primary>WindowExtensions class</primary><secondary>drawPie</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawPie</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>drawPie</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawPie(--dc-,-x-,-y-,-x2-,-y2--+-------+--+-------+--+-------+--+-------+--)---><
-                                    +-,-r1x-+  +-,-r1y-+  +-,-r2x-+  +-,-r2y-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdrawpie.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawPie method draws a pie of a circle or ellipse
 on the given device context using the active pen for the outline and the active
@@ -1482,12 +1466,11 @@ pixels.
 <indexterm><primary>WindowExtensions class</primary><secondary>drawPixel</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawPixel</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>drawPixel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawPixel(--dc--,--x--,--y--,--color--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthdrawpixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawPixel method draws a pixel within the device
 context. </para>
@@ -1515,11 +1498,11 @@ context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>fillDrawing</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>fillDrawing</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>fillDrawing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fillDrawing(--dc--,--x--,--y--,--color--)----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthfilldrawing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Fills an area of the display surface with the current brush. The area to be filled is outlined by the color specified.
@@ -1614,11 +1597,11 @@ context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>fillRect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>fillRect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>fillRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fillRect(--dc--,--rect--,--brush--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthfillrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Fills a rectangle using the specified brush within the specified device context.
@@ -1715,12 +1698,11 @@ context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>fontColor</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>fontColor</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>fontColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fontColor(--color--,--dc--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthfontcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The fontColor method sets the font color for a
 device context. </para>
@@ -1745,12 +1727,11 @@ device context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>fontToDC</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>fontToDC</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>fontToDC</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fontToDC(--dc--,--hFont--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthfonttodc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The fontToDC method loads a font into a device
 context and returns the handle of the previous font. Use the <xref linkend="mthGetWindowDC"/>,
@@ -1795,11 +1776,11 @@ MyDialog~freeDC(dc)
 <indexterm><primary>WindowExtensions class</primary><secondary>freeDC</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>freeDC</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>freeDC</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--freeDC(--dc--)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthfreedc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">freeDC</emphasis> method releases the device context resources that were reserved by the <xref
@@ -1856,12 +1837,11 @@ MyDialog~freeDC(dc)
 <indexterm><primary>WindowExtensions class</primary><secondary>getArcDirection</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getArcDirection</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getArcDirection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getArcDirection(--dc--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgetarcdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The getArcDirection method returns the current drawing direction for the <xref linkend="mthDrawArc"/> method.
@@ -1883,12 +1863,11 @@ MyDialog~freeDC(dc)
 <indexterm><primary>WindowExtensions class</primary><secondary>getDC</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getDC</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getDC</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDC--------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgetdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getDC method reserves drawing resources and
 returns the handle to the display device context of a dialog or dialog control.</para>
@@ -1921,12 +1900,11 @@ When you have finished with the device context, call <xref linkend="mthFreeDC"/>
 <indexterm><primary>WindowExtensions class</primary><secondary>getFont</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getFont</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFont------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves a handle to the font currently being used by the dialog or dialog control.
@@ -1972,12 +1950,11 @@ When you have finished with the device context, call <xref linkend="mthFreeDC"/>
 <indexterm><primary>WindowExtensions class</primary><secondary>getPixel</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getPixel</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getPixel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPixel(--dc--,--x--,--y--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgetpixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getPixel method returns the color number of a pixel
 within the device context. </para>
@@ -2001,11 +1978,11 @@ within the device context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>getSysBrush</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getSysBrush</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getSysBrush</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSysBrush(--sysColor--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgetsysbrush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves a handle to a logical brush that corresponds to the specified system color index.
@@ -2074,11 +2051,11 @@ within the device context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>getTextAlign</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextAlign</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getTextAlign</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextAlign(--hDC--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgettextalign.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the text alignment setting for the specified device context.
@@ -2190,11 +2167,11 @@ within the device context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>getTextExtent</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextExtent</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getTextExtent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextExtent(--hDC--,--text--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthgettextextent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the bounding rectangle, as a <xref linkend="clsSize"/> object for the specified text, if it were to be drawn in the
@@ -2251,12 +2228,11 @@ within the device context. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>hScrollPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hScrollPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hScrollPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hScrollPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthhscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The HScrollPos method returns the position of the
 horizontal scroll bar in the associated dialog or dialog control.</para>
@@ -2273,13 +2249,11 @@ horizontal scroll bar in the associated dialog or dialog control.</para>
 <indexterm><primary>WindowExtensions class</primary><secondary>loadBitmap</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>loadBitmap</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>loadBitmap</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loadBitmap(--bmpFilename--+------------+--)------><
-                              +-,-loadOpt--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthloadbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">loadBitmap</emphasis> method loads a bitmap from a file into memory and returns the handle
@@ -2355,12 +2329,11 @@ horizontal scroll bar in the associated dialog or dialog control.</para>
 <indexterm><primary>WindowExtensions class</primary><secondary>objectToDC</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>objectToDC</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>objectToDC</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--objectToDC(--dc--,--obj--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthobjecttodc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The objectToDC method loads a graphic object, namely
 a pen or a brush, into a device context. Subsequent lines, rectangles, and
@@ -2401,12 +2374,11 @@ MyDialog~deleteObject(hpen)
 <indexterm><primary>WindowExtensions class</primary><secondary>opaqueText</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>opaqueText</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>opaqueText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--opaqueText(--dc--)-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthopaquetext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The opaqueText method restores the default text
 mode, that is, with a white background behind the text, which overlays whatever
@@ -2429,13 +2401,11 @@ transparent mode was set using <xref linkend="mthTransparentText"/>. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>rectangle</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>rectangle</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>rectangle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rectangle(--dc--,--x--,--y--,--x2--,--y2--+-----------+--)-----------------><
-                                              +-,-keyWord-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthrectangle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The rectangle method draws a rectangle to the given
 device context. The appearance is determined by the graphics objects currently
@@ -2488,12 +2458,11 @@ self~rectangle(dc, 40, 40, 210, 160) /* default */
 <indexterm><primary>WindowExtensions class</primary><secondary>removeBitmap</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>removeBitmap</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>removeBitmap</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeBitmap(--hBitmap--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthremovebitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Use this method to free an in-memory bitmap that was loaded through the
@@ -2538,12 +2507,11 @@ self~rectangle(dc, 40, 40, 210, 160) /* default */
 <indexterm><primary>WindowExtensions class</primary><secondary>scroll</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>scroll</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>scroll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--scroll(--cx--,--cy--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthscrollclswe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Scroll method scrolls the contents of the associated
 dialog or dialog control by the amount specified.</para>
@@ -2581,13 +2549,11 @@ is to be scrolled downward or upward, if negative.
 <indexterm><primary>WindowExtensions class</primary><secondary>setArcDirection</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setArcDirection</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setArcDirection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setArcDirection(--dc--+--------------+--)--------><
-                          +-,-direction--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthsetarcdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The setArcDirection method changes the drawing direction for the <xref linkend="mthDrawArc"/> and
@@ -2621,13 +2587,11 @@ is to be scrolled downward or upward, if negative.
 <indexterm><primary>WindowExtensions class</primary><secondary>setFont</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setFont</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFont(--fontHandle--+----------+--)------------><
-                          +-,-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthsetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The setFont method assigns another font to be used for the text in a dialog or dialog control.
@@ -2682,13 +2646,11 @@ dlg~newTreeView("FILES")~setFont(hfnt, .true)
 <indexterm><primary>WindowExtensions class</primary><secondary>setHScrollPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setHScrollPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setHScrollPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setHScrollPos(--position--+-----------+--)-------><
-                              +-,-redraw--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthsethscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The SetHScrollPos method sets the thumb position
 of the horizontal scroll bar contained in the associated dialog or dialog
@@ -2718,11 +2680,11 @@ failed.
 <indexterm><primary>WindowExtensions class</primary><secondary>setTextAlign</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setTextAlign</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setTextAlign</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTextAlign(--hDC--,--align--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthsettextalign.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text alignment option for the specified device context.
@@ -2845,13 +2807,11 @@ failed.
 <indexterm><primary>WindowExtensions class</primary><secondary>setVScrollPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setVScrollPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setVScrollPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setVScrollPos(--position--+-----------+--)-------><
-                              +-,-redraw--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthsetvscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The SetVScrollPos method sets the thumb position
 of the vertical scroll bar contained in the associated dialog or dialog control.</para>
@@ -2881,12 +2841,11 @@ failed.
 <indexterm><primary>WindowExtensions class</primary><secondary>transparentText</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>transparentText</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>transparentText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--transparentText(--dc--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthtransparenttext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The transparentText method enables you to write
 text to a device context using <xref linkend="mthWriteDirect"/> in transparent
@@ -2909,12 +2868,11 @@ mode using <xref linkend="mthOpaqueText"/>. </para>
 <indexterm><primary>WindowExtensions class</primary><secondary>vScrollPos</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>vScrollPos</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>vScrollPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--vScrollPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthvscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The VScrollPos method returns the position of the
 vertical scroll bar in the associated dialog or dialog control.</para>
@@ -2930,13 +2888,11 @@ vertical scroll bar in the associated dialog or dialog control.</para>
 <indexterm><primary>WindowExtensions class</primary><secondary>write</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>write</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>write</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--write(-x-,-y-,-text-+---------+-+---------+-+--------+-+------+-+------+-)---><
-                        +-,-fName-+ +-,-fSize-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthwrite.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">write</emphasis> method writes the specified text to the dialog or dialog control in the
@@ -3154,12 +3110,11 @@ vertical scroll bar in the associated dialog or dialog control.</para>
 <indexterm><primary>WindowExtensions class</primary><secondary>writeDirect</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>writeDirect</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>writeDirect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--writeDirect(--dc--,--xPos--,--yPos--,--text--)---><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensions/windowextensions_mthwritedirect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The writeDirect method enables you to write text
 to a device context at a given position. </para>

@@ -459,12 +459,11 @@ FONT 8, "MS Shell Dlg 2", 400, 0, 1
 <section id="mthAutoDetection" xreflabel="autoDetection"><title>autoDetection</title>
 <indexterm><primary>autoDetection</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>autoDetection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--autoDetection--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   When the <emphasis role="italic">autoDetection</emphasis> method is invoked, it switches on
@@ -499,13 +498,11 @@ FONT 8, "MS Shell Dlg 2", 400, 0, 1
 <section id="mthConnectCheckBox" xreflabel="connectCheckBox"><title>connectCheckBox</title>
 <indexterm><primary>connectCheckBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectCheckBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectCheckBox(--id--+-------------------+--)---------------><
-                          +-,--attributeName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectcheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectCheckBox</emphasis> method connects a check box in the underlying dialog, through
@@ -593,13 +590,11 @@ FONT 8, "MS Shell Dlg 2", 400, 0, 1
 <section id="mthConnectComboBox" xreflabel="connectComboBox"><title>connectComboBox</title>
 <indexterm><primary>connectComboBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectComboBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectComboBox(--id--+------------------+--)---------------><
-                          +-,-attributeName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectComboBox</emphasis> method creates a data <link
@@ -683,12 +678,11 @@ FONT 8, "MS Shell Dlg 2", 400, 0, 1
 <section id="mthConnectDateTimePicker" xreflabel="connectDateTimePicker"><title>connectDateTimePicker</title>
 <indexterm><primary>connectDateTimePicker</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectDateTimePicker</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectDateTimePicker(--id--+------------------+--)---------><
-                                +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectdatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectDateTimePicker</emphasis> method connects a date time picker control in the
@@ -775,13 +769,11 @@ FONT 8, "MS Shell Dlg 2", 400, 0, 1
 <section id="mthConnectEdit" xreflabel="connectEdit"><title>connectEdit</title>
 <indexterm><primary>connectEdit</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectEdit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectEdit(--id--+------------------+--)----><
-                      +-,--attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectEdit</emphasis> method creates a new data
@@ -908,13 +900,11 @@ return 0
 <section id="mthConnectListBox" xreflabel="connectListBox"><title>connectListBox</title>
 <indexterm><primary>connectListBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectListBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectListBox(--id--+-------------------+--)---------------><
-                         +-,--attributeName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectlistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectListBox</emphasis> method uses the resource ID of the control to connect a list box
@@ -1291,13 +1281,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectListView" xreflabel="connectListView"><title>connectListView</title>
 <indexterm><primary>connectListView</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectListView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectListView(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectlistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectListView</emphasis> method connects a list view in the underlying dialog, through
@@ -1383,12 +1371,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectMonthCalendar" xreflabel="connectMonthCalendar"><title>connectMonthCalendar</title>
 <indexterm><primary>connectMonthCalendar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectMonthCalendar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectMonthCalendar(--id--+------------------+--)----------><
-                               +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectMonthCalendar</emphasis> method connects a month calendar control in the underlying
@@ -1474,13 +1461,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectRadioButton" xreflabel="connectRadioButton"><title>connectRadioButton</title>
 <indexterm><primary>connectRadioButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectRadioButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectRadioButton(--id--+-------------------+--)-----------><
-                             +-,--attributeName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectRadioButton</emphasis> method uses the resource id of a radio button control to
@@ -1567,13 +1552,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectTab" xreflabel="connectTab"><title>connectTab</title>
 <indexterm><primary>connectTab</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectTab</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectTab(--id--+------------------+--)-----><
-                     +-,--attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnecttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTab</emphasis> method uses the resource id of a tab control to connect the control
@@ -1659,13 +1642,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectTrackBar" xreflabel="connectTrackBar"><title>connectTrackBar</title>
 <indexterm><primary>connectTrackBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectTrackBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectTrackBar(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnecttrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTrackBar</emphasis> method uses the resource id of a trackbar control to connect
@@ -1750,13 +1731,11 @@ FONT 8, "Ms Shell Dlg 2"
 
 <section id="mthConnectTreeView" xreflabel="connectTreeView"><title>connectTreeView</title>
 <indexterm><primary>connectTreeView</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectTreeView(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnecttreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTreeView</emphasis> method creates a data <xref
@@ -1839,12 +1818,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthConnectUpDown" xreflabel="connectUpDown"><title>connectUpDown</title>
 <indexterm><primary>connectUpDown</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectUpDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectUpDown(--id--+------------------+--)--><
-                        +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthconnectupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectUpDown</emphasis> method connects an up down control in the underlying dialog,
@@ -1932,12 +1910,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthGetCheckBoxData" xreflabel="getCheckBoxData"><title>getCheckBoxData</title>
 <indexterm><primary>getCheckBoxData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getCheckBoxData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCheckBoxData(--id--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetcheckboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getCheckBoxData</emphasis> method gets the data <xref
@@ -1985,12 +1962,11 @@ FONT 8, "Ms Shell Dlg 2"
 
 <section id="mthGetComboBoxData" xreflabel="getComboBoxData"><title>getComboBoxData</title>
 <indexterm><primary>getComboBoxData</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getComboBoxData(--id--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetcomboboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getComboBoxData</emphasis> method gets the data <xref
@@ -2052,12 +2028,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthGetControlData" xreflabel="getControlData"><title>getControlData</title>
 <indexterm><primary>getControlData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getControlData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlData(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetcontroldata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getControlData</emphasis> method gets the data <xref
@@ -2122,12 +2097,11 @@ FONT 8, "Ms Shell Dlg 2"
 <section id="mthGetData" xreflabel="getData"><title>getData</title>
 <indexterm><primary>getData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getData--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getData</emphasis> method sets the Rexx dialog data <xref
@@ -2193,12 +2167,11 @@ say dialog~LISTBOX_DAYS
 <section id="mthGetDataAttribute" xreflabel="getDataAttribute"><title>getDataAttribute</title>
 <indexterm><primary>getDataAttribute</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getDataAttribute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDataAttribute(--attributeName--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetdataattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getDataAttribute</emphasis> method transfers the data of a dialog control to the
@@ -2256,12 +2229,11 @@ say dialog~LISTBOX_DAYS
 <section id="mthGetDataStem" xreflabel="getDataStem"><title>getDataStem</title>
 <indexterm><primary>getDataStem</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getDataStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDataStem(--dataStem.--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetdatastem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getDataStem</emphasis> method is the reverse of the <xref linkend="mthSetDataStem"/> method.
@@ -2306,12 +2278,11 @@ say dialog~LISTBOX_DAYS
 <section id="mthGetEditData" xreflabel="getEditData"><title>getEditData</title>
 <indexterm><primary>getEditData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getEditData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aBaseDialog~getEditData(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgeteditdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getEditData</emphasis> method gets the data <xref linkend="sctUnderstandingDataAttributes"/>
@@ -2361,12 +2332,11 @@ say dialog~LISTBOX_DAYS
 <section id="mthGetListBoxData" xreflabel="getListBoxData"><title>getListBoxData</title>
 <indexterm><primary>getListBoxData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getListBoxData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListBoxData(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetlistboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getListBoxData</emphasis> method gets the data <xref linkend="sctUnderstandingDataAttributes"/>
@@ -2438,12 +2408,11 @@ end
 <section id="mthGetRadioButtonData" xreflabel="getRadioButtonData"><title>getRadioButtonData</title>
 <indexterm><primary>getRadioButtonData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getRadioButtonData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRadioButtonData(--id--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthgetradiobuttondata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getRadioButtonData</emphasis> method gets the data <xref
@@ -2492,12 +2461,11 @@ end
 <section id="mthInitAutoDetection" xreflabel="initAutoDetection"><title>initAutoDetection</title>
 <indexterm><primary>initAutoDetection</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>initAutoDetection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-initAutoDetection---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthinitautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">initAutoDetection</emphasis> method is invoked automatically by the ooDialog framework
@@ -2545,12 +2513,11 @@ end
 <section id="mthNoAutoDetection" xreflabel="noAutoDetection"><title>noAutoDetection</title>
 <indexterm><primary>noAutoDetection</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>noAutoDetection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noAutoDetection------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthnoautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   When the <emphasis role="italic">noAutoDetection</emphasis> method is invoked, it switches off <link
@@ -2576,12 +2543,11 @@ end
 <section id="mthSetCheckBoxData" xreflabel="setCheckBoxData"><title>setCheckBoxData</title>
 <indexterm><primary>setCheckBoxData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setCheckBoxData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCheckBoxData(--id--,--data--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetcheckboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setCheckBoxData</emphasis> method sets the data <xref
@@ -2660,12 +2626,11 @@ end
 <section id="mthSetComboBoxData" xreflabel="setComboBoxData"><title>setComboBoxData</title>
 <indexterm><primary>setComboBoxData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setComboBoxData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setComboBoxData(--id--,--data--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetcomboboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setComboBoxData</emphasis> method sets the data <xref
@@ -2743,12 +2708,11 @@ end
 <section id="mthSetControlData" xreflabel="setControlData"><title>setControlData</title>
 <indexterm><primary>setControlData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setControlData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlData(--id--,--dataValue--)---------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetcontroldata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setControlData</emphasis> method sets the data <xref linkend="sctUnderstandingDataAttributes"/>
@@ -2851,12 +2815,11 @@ MyDialog~setControlData(123, "1 2 3")
 <section id="mthSetData" xreflabel="setData"><title>setData</title>
 <indexterm><primary>setData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setData--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setData</emphasis> method sets the state of all underlying, connected, dialog controls to
@@ -2925,12 +2888,11 @@ dialog~setData
 <section id="mthSetDataAttribute" xreflabel="setDataAttribute"><title>setDataAttribute</title>
 <indexterm><primary>setDataAttribute</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setDataAttribute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDataAttribute(--attributeName--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetdataattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setDataAttribute</emphasis> method transfers the value of a connected data <xref
@@ -3013,12 +2975,11 @@ dialog~setData
 <section id="mthSetDataStem" xreflabel="setDataStem"><title>setDataStem</title>
 <indexterm><primary>setDataStem</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setDataStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDataStem(--dataStem.--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetdatastem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the <emphasis role="italic">data</emphasis>, (the state,) of a number of Windows dialog controls to the values
@@ -3090,12 +3051,11 @@ self~setDataStem(dlgStem.)
 <section id="mthSetEditData" xreflabel="setEditData"><title>setEditData</title>
 <indexterm><primary>setEditData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setEditData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setEditData(--id--,--data--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthseteditdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setEditData</emphasis> method sets the data <xref linkend="sctUnderstandingDataAttributes"/>
@@ -3197,12 +3157,11 @@ self~setDataStem(dlgStem.)
 <section id="mthSetListBoxData" xreflabel="setListBoxData"><title>setListBoxData</title>
 <indexterm><primary>setListBoxData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListBoxData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListBoxData(--id--,--data--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetlistboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListBoxData</emphasis> method sets the data <xref linkend="sctUnderstandingDataAttributes"/>
@@ -3308,12 +3267,11 @@ self~setDataStem(dlgStem.)
 <section id="mthSetRadioButtonData" xreflabel="setRadioButtonData"><title>setRadioButtonData</title>
 <indexterm><primary>setRadioButtonData</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setRadioButtonData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setRadioButtonData(--id--,--data--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dataattributes/dataattributes_mthsetradiobuttondata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setRadioData</emphasis> method sets the data <xref linkend="sctUnderstandingDataAttributes"/>

@@ -1,0 +1,75 @@
+listbox_tmthnewlistbox ::= 'newListBox(' id ')'
+
+listbox_tmthcreatelistbox ::= 'createListBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+listbox_tmthconnectlistboxevent ::= 'connectListBoxEvent(' id ',' event ( ',' methodName )? ')'
+
+listbox_mthaddclslistbox ::= 'add(' listEntry ')'
+
+listbox_mthadddirectoryclslistbox ::= 'addDirectory(' drvPath ( ',' fileAttributes )? ')'
+
+listbox_mthcolumnwidthequals_eq ::= 'columnWidth' '=' width
+
+listbox_mthcolumnwidthpxequals_eq ::= 'columnWidthPx' '=' width
+
+listbox_mthdeleteclslistbox ::= 'delete(' index? ')'
+
+listbox_mthdeleteallclslistbox ::= 'deleteAll'
+
+listbox_mthdeselectindex ::= 'deSelectIndex(' index? ')'
+
+listbox_mthdeselectrange ::= 'deSelectRange(' startIndex? ( ',' endIndex )? ')'
+
+listbox_mthfindclslistbox ::= 'find(' TextorPrefix ( ',' startIndex? ( ',' exact )? )? ')'
+
+listbox_mthgetfirstvisibleclslistbox ::= 'getFirstVisible'
+
+listbox_mthgettextclslistbox ::= 'getText(' index ')'
+
+listbox_mthhittestinfoclslistbox ::= 'hitTestInfo(' pos ( ',' info )? ')'
+
+listbox_mthhittestinfoclslistbox2 ::= 'hitTestInfo(' x ',' y ( ',' info )? ')'
+
+listbox_mthhittestinfoclslistbox3 ::= 'hitTestInfo(' hitPoint ( ',' info )? ')'
+
+listbox_mthinsertclslistbox ::= 'insert(' index? ',' listEntry ')'
+
+listbox_mthissingleselection ::= 'isSingleSelection'
+
+listbox_mthitemheight ::= 'itemHeight'
+
+listbox_mthitemheightequals_eq ::= 'itemHeight' '=' height
+
+listbox_mthitemheightpx ::= 'itemHeightPx'
+
+listbox_mthitemheightpxequals_eq ::= 'itemHeightPx' '=' height
+
+listbox_mthitemsclslistbox ::= 'items'
+
+listbox_mthmakefirstvisibleclslistbox ::= 'makeFirstVisible(' index ')'
+
+listbox_mthmodifyclslistbox ::= 'modify(' index? ',' newText ')'
+
+listbox_mthselectclslistbox ::= 'select(' itemText ')'
+
+listbox_mthselectedclslistbox ::= 'selected'
+
+listbox_mthselectedindexclslistbox ::= 'selectedIndex'
+
+listbox_mthselectedindexes ::= 'selectedIndexes'
+
+listbox_mthselecteditemsclslistbox ::= 'selectedItems'
+
+listbox_mthselectindexclslistbox ::= 'selectIndex(' index ')'
+
+listbox_mthselectrange ::= 'selectRange(' startIndex? ( ',' endIndex )? ')'
+
+listbox_mthsettabulators ::= 'setTabulators(' tabPos ( ',' tabPos )* ')'
+
+listbox_mthsetwidth ::= 'setWidth(' width ')'
+
+listbox_mthsetwidthpx ::= 'setWidthPx(' width ')'
+
+listbox_mthwidth ::= 'width'
+
+listbox_mthwidthpx ::= 'widthPx'

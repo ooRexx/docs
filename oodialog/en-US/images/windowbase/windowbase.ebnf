@@ -1,0 +1,163 @@
+windowbase_atrfactorx ::= 'factorX'
+
+windowbase_atrfactorx_eq ::= 'factorX' '=' ratio
+
+windowbase_atrfactory ::= 'factorY'
+
+windowbase_atrfactory_eq ::= 'factorY' '=' ratio
+
+windowbase_atrhwnd ::= 'hwnd'
+
+windowbase_atrinitcode ::= 'initCode'
+
+windowbase_atrinitcode_eq ::= 'initCode' '=' code
+
+windowbase_atrpixelcx ::= 'pixelCX'
+
+windowbase_atrpixelcy ::= 'pixelCY'
+
+windowbase_atrsizex ::= 'sizeX'
+
+windowbase_atrsizex_eq ::= 'sizeX' '=' dialogUnits
+
+windowbase_atrsizey ::= 'sizeY'
+
+windowbase_atrsizey_eq ::= 'sizeY' '=' dialogUnits
+
+windowbase_mthchildwindowfrompoint ::= 'childWindowFromPoint(' point ( ',' flags )? ')'
+
+windowbase_mthclear ::= 'clear'
+
+windowbase_mthclient2screen ::= 'client2screen(' point ')'
+
+windowbase_mthclient2screen2 ::= 'client2screen(' rect ')'
+
+windowbase_mthclient2screen3 ::= 'client2screen(' obj ')'
+
+windowbase_mthclientrect ::= 'clientRect(' hwnd? ')'
+
+windowbase_mthclienttoscreen ::= 'clientToScreen(' x ',' y ')'
+
+windowbase_mthdisable ::= 'disable'
+
+windowbase_mthdisplay ::= 'display(' optString? ')'
+
+windowbase_mthdraw ::= 'draw'
+
+windowbase_mthenable ::= 'enable'
+
+windowbase_mthforegroundwindow ::= 'foregroundWindow'
+
+windowbase_mthgetclientrect ::= 'getClientRect(' hwnd? ')'
+
+windowbase_mthgetexstyleraw ::= 'getExStyleRaw'
+
+windowbase_mthgetid ::= 'getID'
+
+windowbase_mthgetpos ::= 'getPos'
+
+windowbase_mthgetrealpos ::= 'getRealPos'
+
+windowbase_mthgetrealsize ::= 'getRealSize'
+
+windowbase_mthgetrect ::= 'getRect(' hwnd? ')'
+
+windowbase_mthgetsize ::= 'getSize'
+
+windowbase_mthgetstyleraw ::= 'getStyleRaw'
+
+windowbase_mthgettext ::= 'getText'
+
+windowbase_mthgettextsizepx ::= 'getTextSizePx(' text ')'
+
+windowbase_mthgettextsizescreen ::= 'getTextSizeScreen(' text ( ',' type )? ( ',' fontSrc )? ( ',' fontSize )? ')'
+
+windowbase_mthhide ::= 'hide'
+
+windowbase_mthhidefast ::= 'hideFast'
+
+windowbase_mthisenabled ::= 'isEnabled'
+
+windowbase_mthisvisible ::= 'isVisible'
+
+windowbase_mthmapwindowpoints ::= 'mapWindowPoints(' hwndTo ',' points ')'
+
+windowbase_mthmove ::= 'move(' xPos ',' yPos ( ',' showOpts )? ')'
+
+windowbase_mthmoveto ::= 'moveTo(' point ( ',' showOpts )? ')'
+
+windowbase_mthmoveto2 ::= 'moveTo(' x ',' y ( ',' showOpts )? ')'
+
+windowbase_mthmoveto3 ::= 'moveTo(' newPos ( ',' showOpts )? ')'
+
+windowbase_mthmovewindow ::= 'moveWindow(' hwndBehind ',' point ( ',' showOpts )? ')'
+
+windowbase_mthmovewindow2 ::= 'moveWindow(' hwndBehind ',' x ',' y ( ',' showOpts )? ')'
+
+windowbase_mthmovewindow3 ::= 'moveWindow(' hwndBehind ',' newPos ( ',' showOpts )? ')'
+
+windowbase_mthredraw ::= 'redraw'
+
+windowbase_mthredrawclient ::= 'redrawClient(' eraseBkg? ')'
+
+windowbase_mthresize ::= 'resize(' width ',' height ( ',' showOpts )? ')'
+
+windowbase_mthresizeto ::= 'resizeTo(' size ( ',' showOpts )? ')'
+
+windowbase_mthresizeto2 ::= 'resizeTo(' cx ',' cy ( ',' showOpts )? ')'
+
+windowbase_mthresizeto3 ::= 'resizeTo(' newSize ( ',' showOpts )? ')'
+
+windowbase_mthscreen2client ::= 'screen2client(' point ')'
+
+windowbase_mthscreen2client2 ::= 'screen2client(' rect ')'
+
+windowbase_mthscreen2client3 ::= 'screen2client(' obj ')'
+
+windowbase_mthscreentoclient ::= 'screenToClient(' x ',' y ')'
+
+windowbase_mthsendmessage ::= 'sendMessage(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbase_mthsendmessagehandle ::= 'sendMessageHandle(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbase_mthsetrect ::= 'setRect(' rectangle ( ',' showOpts )? ')'
+
+windowbase_mthsetrect2 ::= 'setRect(' point ',' size ( ',' showOpts )? ')'
+
+windowbase_mthsetrect3 ::= 'setRect(' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbase_mthsetrect4 ::= 'setRect(' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbase_mthsetstyleraw ::= 'setStyleRaw(' value ')'
+
+windowbase_mthsettext ::= 'setText(' newText ')'
+
+windowbase_mthsettitleclswindowbase ::= 'setTitle(' newText ')'
+
+windowbase_mthsetwindowpos ::= 'setWindowPos(' hwndBehind ',' rectangle ( ',' showOpts )? ')'
+
+windowbase_mthsetwindowpos2 ::= 'setWindowPos(' hwndBehind ',' point ',' size ( ',' showOpts )? ')'
+
+windowbase_mthsetwindowpos3 ::= 'setWindowPos(' hwndBehind ',' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbase_mthsetwindowpos4 ::= 'setWindowPos(' hwndBehind ',' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbase_mthshowclswindowbase ::= 'show'
+
+windowbase_mthshowfast ::= 'showFast'
+
+windowbase_mthsizewindow ::= 'sizeWindow(' hwndBehind ',' size ( ',' showOpts )? ')'
+
+windowbase_mthsizewindow2 ::= 'sizeWindow(' hwndBehind ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbase_mthsizewindow3 ::= 'sizeWindow(' hwndBehind ',' newSize ( ',' showOpts )? ')'
+
+windowbase_mthtitle ::= 'title'
+
+windowbase_mthtitleequals_eq ::= 'title' '=' newText
+
+windowbase_mthupdateclswindowbase ::= 'update'
+
+windowbase_mthupdatewindow ::= 'updateWindow'
+
+windowbase_mthwindowrect ::= 'windowRect(' hwnd? ')'

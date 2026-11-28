@@ -1,0 +1,67 @@
+resources_mthcolorref ::= 'colorRef(' 'R'? ( ',' 'G' )? ( ',' 'B' )? ')'
+
+resources_mthfromfilesclsimage ::= 'fromFiles(' files ( ',' type )? ( ',' size )? ( ',' flags )? ')'
+
+resources_mthfromidsclsimage ::= 'fromIDs(' ids ',' ( ',' type )? ( ',' size )? ( ',' flags )? ')'
+
+resources_mthgetbvalue ::= 'getBValue(' colorRef ')'
+
+resources_mthgetgvalue ::= 'getGValue(' colorRef ')'
+
+resources_mthgetimageclsimage ::= 'getImage(' id ( ',' type )? ( ',' size )? ( ',' flags )? ')'
+
+resources_mthgetrvalue ::= 'getRValue(' colorRef ')'
+
+resources_mthtoidclsimage ::= 'toID(' symbolicName ')'
+
+resources_mthusericon ::= 'userIcon(' dlg ',' id ( ',' size )? ( ',' opts )? ')'
+
+resources_mthhandleclsimage ::= 'handle'
+
+resources_mthreleaseclsimage ::= 'release'
+
+resources_mthisnullclsimage ::= 'isNull'
+
+resources_mthsystemerrorcodeclsimage ::= 'systemErrorCode'
+
+resources_mthcreateclsimagelist ::= 'create(' size? ( ',' flags )? ( ',' count )? ( ',' grow )? ')'
+
+resources_mthaddclsimagelist ::= 'add(' image ( ',' mask )? ')'
+
+resources_mthaddicon ::= 'addIcon(' image ')'
+
+resources_mthaddimagesclsimagelist ::= 'addImages(' images ( ',' cRef )? ')'
+
+resources_mthaddmaskedclsimagelist ::= 'addMasked(' image ',' cRef ')'
+
+resources_mthduplicateclsimagelist ::= 'duplicate'
+
+resources_mthgetcountclsimagelist ::= 'getCount'
+
+resources_mthgeticonclsimagelist ::= 'getIcon(' index ( ',' drawStyle )? ( ',' ovrLay )? ')'
+
+resources_mthgetimagesizeclsimagelist ::= 'getImageSize'
+
+resources_mthhandleclsimagelist ::= 'handle'
+
+resources_mthisnullclsimagelist ::= 'isNull'
+
+resources_mthreleaseclsimagelist ::= 'release'
+
+resources_mthremoveclsimagelist ::= 'remove(' index ')'
+
+resources_mthremoveallclsimagelist ::= 'removeAll'
+
+resources_mthnewclsresourceimage ::= 'new(' fileOrDlg ')'
+
+resources_mthgetimageclsresourceimage ::= 'getImage(' id ( ',' type )? ( ',' size )? ( ',' flags )? ')'
+
+resources_mthgetimagesclsresourceimage ::= 'getImages(' ids ',' ( ',' type )? ( ',' size )? ( ',' flags )? ')'
+
+resources_mthhandleclsresourceimage ::= 'handle'
+
+resources_mthisnullclsresourceimage ::= 'isNull'
+
+resources_mthreleaseclsresourceimage ::= 'release'
+
+resources_mthsystemerrorcodeclsresourceimage ::= 'systemErrorCode'

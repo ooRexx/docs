@@ -59,407 +59,393 @@
 </para>
 
 <section id="wedcoCreateBrush" xreflabel="createBrush"><title>createBrush</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthCreateBrush"/>
+<para>WindowExtensions::<xref linkend="mthCreateBrush"/></para>
 
-<![CDATA[
->>--createBrush(--+---------+--+------------------+--)-------------------------><
-                  +--color--+  +-,-brushSpecifier-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcocreatebrush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoCreateFont" xreflabel="createFont"><title>createFont</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthCreateFont"/>
+<para>WindowExtensions::<xref linkend="mthCreateFont"/></para>
 
-<![CDATA[
->>--createFont(--+----------+-+------------+-+---------+-+-------------+--)----><
-                 +-fontName-+ +-,-fontSize-+ +-,-style-+ +-,-fontWidth-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcocreatefont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoCreateFontEx" xreflabel="createFontEx"><title>createFontEx</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthCreateFontEx"/>
+<para>WindowExtensions::<xref linkend="mthCreateFontEx"/></para>
 
-<![CDATA[
->>--createFontEx(--fontName-+--------------+--+---------------+--)-------------><
-                            +-,-pointSize--+  +-,-additional--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcocreatefontex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoCreatePen" xreflabel="createPen"><title>createPen</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthCreatePen"/>
+<para>WindowExtensions::<xref linkend="mthCreatePen"/></para>
 
-<![CDATA[
->>--createPen(--+-------+--+----------+--+----------+--)-----------------------><
-                +-width-+  +-,-style--+  +-,-color--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcocreatepen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDeleteFont" xreflabel="deleteFont"><title>deleteFont</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDeleteFont"/>
+<para>WindowExtensions::<xref linkend="mthDeleteFont"/></para>
 
-<![CDATA[
->>--deleteFont(--hFont--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodeletefont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDeleteObject" xreflabel="deleteObject"><title>deleteObject</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDeleteObject"/>
+<para>WindowExtensions::<xref linkend="mthDeleteObject"/></para>
 
-<![CDATA[
->>--deleteObject(--obj--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodeleteobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDrawAngleArc" xreflabel="drawAngleArc"><title>drawAngleArc</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDrawAngleArc"/>
+<para>WindowExtensions::<xref linkend="mthDrawAngleArc"/></para>
 
-<![CDATA[
->>--drawAngleArc(-dc-,-xs-,-ys-,-x-,-y-,-radius-,-startangle-,-sweepangle-)----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodrawanglearc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDrawArc" xreflabel="drawArc"><title>drawArc</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDrawArc"/>
+<para>WindowExtensions::<xref linkend="mthDrawArc"/></para>
 
-<![CDATA[
->>--drawArc(--dc-,-x-,-y-,-x2-,-y2--+-------+--+-------+--+-------+--+-------+--)---><
-                                    +-,-r1x-+  +-,-r1y-+  +-,-r2x-+  +-,-r2y-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodrawarc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDrawLine" xreflabel="drawLine"><title>drawLine</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDrawLine"/>
+<para>WindowExtensions::<xref linkend="mthDrawLine"/></para>
 
-<![CDATA[
->>--drawLine(--dc--,--+-------+--,--+-------+--,--toX--,--toY--)-><
-                      +-fromX-+     +-fromY-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodrawline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDrawPie" xreflabel="drawPie"><title>drawPie</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDrawPie"/>
+<para>WindowExtensions::<xref linkend="mthDrawPie"/></para>
 
-<![CDATA[
->>--drawPie(--dc-,-x-,-y-,-x2-,-y2--+-------+--+-------+--+-------+--+-------+--)---><
-                                    +-,-r1x-+  +-,-r1y-+  +-,-r2x-+  +-,-r2y-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodrawpie.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoDrawPixel" xreflabel="drawPixel"><title>drawPixel</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthDrawPixel"/>
+<para>WindowExtensions::<xref linkend="mthDrawPixel"/></para>
 
-<![CDATA[
->>--drawPixel(--dc--,--x--,--y--,--color--)------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcodrawpixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoFillDrawing" xreflabel="fillDrawing"><title>fillDrawing</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthFillDrawing"/>
+<para>WindowExtensions::<xref linkend="mthFillDrawing"/></para>
 
-<![CDATA[
->>--fillDrawing(--dc--,--x--,--y--,--color--)----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcofilldrawing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoFillRect" xreflabel="fillRect"><title>fillRect</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthFillRect"/>
+<para>WindowExtensions::<xref linkend="mthFillRect"/></para>
 
-<![CDATA[
->>--fillRect(--dc--,--rect--,--brush--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcofillrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoFreeDC" xreflabel="freeDC"><title>freeDC</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthFreeDC"/>
+<para>WindowExtensions::<xref linkend="mthFreeDC"/></para>
 
-<![CDATA[
->>--freeDC(--dc--)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcofreedc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoFontColor" xreflabel="fontColor"><title>fontColor</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthFontColor"/>
+<para>WindowExtensions::<xref linkend="mthFontColor"/></para>
 
-<![CDATA[
->>--fontColor(--color--,--dc--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcofontcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoFontToDC" xreflabel="fontToDC"><title>fontToDC</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthFontToDC"/>
+<para>WindowExtensions::<xref linkend="mthFontToDC"/></para>
 
-<![CDATA[
->>--fontToDC(--dc--,--hFont--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcofonttodc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetArcDirection" xreflabel="getArcDirection"><title>getArcDirection</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetArcDirection"/>
+<para>WindowExtensions::<xref linkend="mthGetArcDirection"/></para>
 
-<![CDATA[
->>--getArcDirection(--dc--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogetarcdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetDC" xreflabel="getDC"><title>getDC</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetDC"/>
+<para>WindowExtensions::<xref linkend="mthGetDC"/></para>
 
-<![CDATA[
->>--getDC----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogetdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetFont" xreflabel="getFont"><title>getFont</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetFont"/>
+<para>WindowExtensions::<xref linkend="mthGetFont"/></para>
 
-<![CDATA[
->>--getFont--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetPixel" xreflabel="getPixel"><title>getPixel</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetPixel"/>
+<para>WindowExtensions::<xref linkend="mthGetPixel"/></para>
 
-<![CDATA[
->>--getPixel(--dc--,--x--,--y--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogetpixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetSysBrush" xreflabel="getSysBrush"><title>getSysBrush</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetSysBrush"/>
+<para>WindowExtensions::<xref linkend="mthGetSysBrush"/></para>
 
-<![CDATA[
->>--getSysBrush(--sysColor--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogetsysbrush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetTextAlign" xreflabel="getTextAlign"><title>getTextAlign</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetTextAlign"/>
+<para>WindowExtensions::<xref linkend="mthGetTextAlign"/></para>
 
-<![CDATA[
->>--getTextAlign(--hDC--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogettextalign.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoGetTextExtent" xreflabel="getTextExtent"><title>getTextExtent</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthGetTextExtent"/>
+<para>WindowExtensions::<xref linkend="mthGetTextExtent"/></para>
 
-<![CDATA[
->>--getTextExtent(--hDC--,--text--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcogettextextent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoHScrollPos" xreflabel="hScrollPos"><title>hScrollPos</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthHScrollPos"/>
+<para>WindowExtensions::<xref linkend="mthHScrollPos"/></para>
 
-<![CDATA[
->>--hScrollPos-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcohscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoLoadBitmap" xreflabel="loadBitmap"><title>loadBitmap</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthLoadBitmap"/>
+<para>WindowExtensions::<xref linkend="mthLoadBitmap"/></para>
 
-<![CDATA[
->>--loadBitmap(--bmpFilename--+------------+--)--><
-                              +-,-loadOpt--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcoloadbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoObjectToDC" xreflabel="objectToDC"><title>objectToDC</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthObjectToDC"/>
+<para>WindowExtensions::<xref linkend="mthObjectToDC"/></para>
 
-<![CDATA[
->>--objectToDC(--dc--,--obj--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcoobjecttodc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoOpaqueText" xreflabel="opaqueText"><title>opaqueText</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthOpaqueText"/>
+<para>WindowExtensions::<xref linkend="mthOpaqueText"/></para>
 
-<![CDATA[
->>--opaqueText(--dc--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcoopaquetext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoRectangle" xreflabel="rectangle"><title>rectangle</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthRectangle"/>
+<para>WindowExtensions::<xref linkend="mthRectangle"/></para>
 
-<![CDATA[
->>--rectangle(--dc--,--x--,--y--,--x2--,--y2--+-----------+--)--><
-                                              +-,-keyWord-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcorectangle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoRemoveBitmap" xreflabel="removeBitmap"><title>removeBitmap</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthRemoveBitmap"/>
+<para>WindowExtensions::<xref linkend="mthRemoveBitmap"/></para>
 
-<![CDATA[
->>--removeBitmap(--hBitmap--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcoremovebitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoScrollClsWE" xreflabel="scroll"><title>scroll</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthScrollClsWE"/>
+<para>WindowExtensions::<xref linkend="mthScrollClsWE"/></para>
 
-<![CDATA[
->>--scroll(--cx--,--cy--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcoscrollclswe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoSetArcDirection" xreflabel="setArcDirection"><title>setArcDirection</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthSetArcDirection"/>
+<para>WindowExtensions::<xref linkend="mthSetArcDirection"/></para>
 
-<![CDATA[
->>--setArcDirection(--dc--+--------------+--)----><
-                          +-,-direction--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcosetarcdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoSetFont" xreflabel="setFont"><title>setFont</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthSetFont"/>
+<para>WindowExtensions::<xref linkend="mthSetFont"/></para>
 
-<![CDATA[
->>--setFont(--fontHandle--+---------+--)----------><
-                          +-,redraw-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcosetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoSetHScrollPos" xreflabel="setHScrollPos"><title>setHScrollPos</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthSetHScrollPos"/>
+<para>WindowExtensions::<xref linkend="mthSetHScrollPos"/></para>
 
-<![CDATA[
->>--setHScrollPos(--position--+-----------+--)---><
-                              +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcosethscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoSetTextAlign" xreflabel="setTextAlign"><title>setTextAlign</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthSetTextAlign"/>
+<para>WindowExtensions::<xref linkend="mthSetTextAlign"/></para>
 
-<![CDATA[
->>--setTextAlign(--hDC--,--align--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcosettextalign.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoSetVScrollPos" xreflabel="setVScrollPos"><title>setVScrollPos</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthSetVScrollPos"/>
+<para>WindowExtensions::<xref linkend="mthSetVScrollPos"/></para>
 
-<![CDATA[
->>--setVScrollPos(--position--+-----------+--)---><
-                              +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcosetvscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoTransparentText" xreflabel="transparentText"><title>transparentText</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthTransparentText"/>
+<para>WindowExtensions::<xref linkend="mthTransparentText"/></para>
 
-<![CDATA[
->>--transparentText(--dc--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcotransparenttext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoVScrollPos" xreflabel="vScrollPos"><title>vScrollPos</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthVScrollPos"/>
+<para>WindowExtensions::<xref linkend="mthVScrollPos"/></para>
 
-<![CDATA[
->>--vScrollPos-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcovscrollpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoWrite" xreflabel="write"><title>write</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthWrite"/>
+<para>WindowExtensions::<xref linkend="mthWrite"/></para>
 
-<![CDATA[
->>--write(-x-,-y-,-text-+---------+-+---------+-+--------+-+------+-+------+-)-><
-                        +-,-fName-+ +-,-fSize-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcowrite.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wedcoWriteDirect" xreflabel="writeDirect"><title>writeDirect</title>
-<programlisting>
-WindowExtensions::<xref linkend="mthWriteDirect"/>
+<para>WindowExtensions::<xref linkend="mthWriteDirect"/></para>
 
-<![CDATA[
->>--writeDirect(--dc--,--xPos--,--yPos--,--text--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowextensionsdco/windowextensionsdco_wedcowritedirect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 

@@ -280,17 +280,11 @@ selected by the user are marked in a stem variable with the value 1.
 <section id="initCheckList" xreflabel="init"><title>init</title>
 <indexterm><primary>init</primary>
 <secondary>CheckList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aCheckList~init(--message--,--title--,--labels.--,--datas.-->
-
->---+------------------------+--)----------------><
-    +-,--+-----+--+--------+-+
-         +-len-+  +-,--max-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_initchecklist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -369,13 +363,11 @@ a title, a message, one entry line, an OK, and a Cancel push button. </para>
 <section id="initInputBox" xreflabel="init"><title>init</title>
 <indexterm><primary>init</primary>
 <secondary>InputBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aInputBox~init(--message--,--title--,--prevalue--,--len--)----><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_initinputbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The init method prepares the input dialog. </para>
 <variablelist>
@@ -414,13 +406,11 @@ drop dlg
 <section id="h002128"><title>defineDialog</title>
 <indexterm><primary>defineDialog</primary>
 <secondary>InputBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aInputBox~DefineDialog--------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002128.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The defineDialog method is called by the create method of the parent
 class, which in turn is called at the very beginning of
@@ -433,13 +423,11 @@ have to forward the message to the parent class by using the keyword super.
 <section id="h002138"><title>AddLine</title>
 <indexterm><primary>AddLine</primary>
 <secondary>InputBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aInputBox~AddLine(--x--,--y--,--l--)------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002138.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The AddLine method is used internally to add one
 entry line to the dialog.</para>
@@ -448,13 +436,11 @@ entry line to the dialog.</para>
 <section id="h002148"><title>execute</title>
 <indexterm><primary>execute</primary>
 <secondary>InputBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aInputBox~Execute-------------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002148.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The execute method creates and shows the dialog. After termination, the
 value of the entry line is returned if the user clicks the OK button; a null
@@ -483,13 +469,11 @@ class, with the exception of Validate.</para>
 <section id="h002189"><title>validate</title>
 <indexterm><primary>validate</primary>
 <secondary>IntegerBox function</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aIntegerBox~validate----------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002189.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The only method this subclass overrides is validate, which is one of the
 automatically called methods of PlainUserDialog. It is invoked by the OK method,
@@ -519,18 +503,11 @@ is used to terminate the dialog. </para>
 <section id="initListChoice" xreflabel="init"><title>init</title>
 <indexterm><primary>init</primary>
 <secondary>ListChoice class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListChoice~init(--message--,--title--,--input.-------------->
-
->--+---------------------------------------------------+-------><
-   +-,--+------+--+-------------------------------+--)-+
-        +-lenx-+  +-,--+------+--+--------------+-+
-                       +-leny-+  +-,--preselect-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_initlistchoice.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The init method is used to initialize a newly created
 instance of this class. </para>
@@ -591,16 +568,11 @@ class, with the exception of Init.</para>
 <section id="initMultiInputBox" xreflabel="init"><title>init</title>
 <indexterm><primary>init</primary>
 <secondary>MultiInputBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aMultiInputBox~init(--message--,--title--,--labels.--,--datas.-->
-
->--+--------+--)---------------------------------><
-   +-,--len-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_initmultiinputbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The init method is called automatically whenever
 a new instance of this class is created.  It prepares the dialog. </para>
@@ -722,12 +694,11 @@ with the exception of AddLine.</para>
 <section id="h002166"><title>AddLine</title>
 <indexterm><primary>AddLine</primary>
 <secondary>PasswordBox class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aPasswordBox~AddLine(--x--,--y--,--l--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002166.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The AddLine overrides the same method of the parent
 class, InputBox, by using a password entry line instead
@@ -962,12 +933,11 @@ of a simple entry line.</para>
 <section id="mthNewClsProgressDialog" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>ProgressDialog class</secondary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+--------+--+-------+--+-------+--+-------+--+--------+--)-----------><
-          +-capt-,-+  +-,-msg-+  +-,-min-+  +-,-max-+  +-,-step-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthnewclsprogressdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ProgressDialog</computeroutput> object and sets its configuration attributes as
@@ -1066,14 +1036,17 @@ of a simple entry line.</para>
 <section id="atrAbsoluteWidth" xreflabel="absoluteWidth"><title>absoluteWidth (Attribute)</title>
 <indexterm><primary>absoluteWidth</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>absoluteWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--absoluteWidth--------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrabsolutewidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--absoluteWidth = trueOrFalse------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrabsolutewidth_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether the width of the dialog is calculated based on the width of the message text, or if the width is set to
@@ -1123,14 +1096,17 @@ of a simple entry line.</para>
 <section id="atrCanCancel" xreflabel="canCancel"><title>canCancel (Attribute)</title>
 <indexterm><primary>CanCancel</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>canCancel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--canCancel------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrcancancel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--canCancel = trueOrFalse----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrcancancel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">canCancel</emphasis> attribute specifies whether the user is allowed to cancel the progress
@@ -1158,13 +1134,17 @@ of a simple entry line.</para>
 <section id="atrCaptionText" xreflabel="captionText"><title>captionText (Attribute)</title>
 <indexterm><primary>captionText</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>captionText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--captionText----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrcaptiontext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--captionText = title--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrcaptiontext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text that will be used for the title of the progress dialog. By default this attribute is set to <emphasis
@@ -1201,14 +1181,17 @@ of a simple entry line.</para>
 <section id="atrIncrStep" xreflabel="incrStep"><title>incrStep (Attribute)</title>
 <indexterm><primary>incrStep</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>incrStep</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--incrStep-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrincrstep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--incrStep = increment-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrincrstep_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the value of the step increment for the progress bar in the dilaog. The step increment is the amount by which the
@@ -1248,14 +1231,17 @@ of a simple entry line.</para>
 <section id="atrInitialStatusText" xreflabel="initialStatusText"><title>initialStatusText (Attribute)</title>
 <indexterm><primary>initialStatusText</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>initialStatusText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initialStatusText----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrinitialstatustext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--initialStatusText = text---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrinitialstatustext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text that will be displayed on the status line in the progress dialog when the dialog is first shown. The
@@ -1290,14 +1276,17 @@ of a simple entry line.</para>
 <section id="atrMarqueeMode" xreflabel="marqueeMode"><title>marqueeMode (Attribute)</title>
 <indexterm><primary>MarqueeMode</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>marqueeMode</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--marqueeMode----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmarqueemode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--marqueeMode = onOrOff------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmarqueemode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the status of the marquee mode of the progress bar. By default, the attribute is false, the progress bar will not
@@ -1352,14 +1341,17 @@ of a simple entry line.</para>
 <section id="atrMarqueePause" xreflabel="marqueePause"><title>marqueePause (Attribute)</title>
 <indexterm><primary>MarqueePause</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>marqueePause</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--marqueePause---------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmarqueepause.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--marqueePause = milliseconds------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmarqueepause_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the time in milliseconds between updates in the animation when in marquee mode. The default for this attriubte is
@@ -1387,14 +1379,17 @@ of a simple entry line.</para>
 <section id="atrMsgHeight" xreflabel="msgHeight"><title>msgHeight (Attribute)</title>
 <indexterm><primary>msgHeight</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>msgHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--msgHeight------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmsgheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--msgHeight = lines----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmsgheight_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the number of lines that the area for the message text will take up. By default, <emphasis
@@ -1453,14 +1448,17 @@ of a simple entry line.</para>
 <section id="atrMsgText" xreflabel="msgText"><title>msgText (Attribute)</title>
 <indexterm><primary>msgText</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>msgText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--msgText--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmsgtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--msgText = text-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrmsgtext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text to be displayed in the message area of the progress dialog.
@@ -1494,14 +1492,17 @@ of a simple entry line.</para>
 <section id="atrNoMsg" xreflabel="noMsg"><title>noMsg (Attribute)</title>
 <indexterm><primary>noMsg</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>noMsg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noMsg----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrnomsg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--noMsg = trueOrFalse--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrnomsg_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether the progress dialog will contain a message area or not. The default is false, the dialog will contain a
@@ -1536,14 +1537,17 @@ of a simple entry line.</para>
 <section id="atrNoStatus" xreflabel="noStatus"><title>noStatus (Attribute)</title>
 <indexterm><primary>noStatus</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>noStatus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noStatus-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrnostatus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--noStatus = trueOrFalse-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrnostatus_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether the progress dialog will have a status line or not. If <emphasis role="italic">noStatus</emphasis> is
@@ -1577,14 +1581,17 @@ of a simple entry line.</para>
 <section id="atrRangeMax" xreflabel="rangeMax"><title>rangeMax (Attribute)</title>
 <indexterm><primary>rangeMax</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>rangeMax</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rangeMax-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrrangemax.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--rangeMax = max-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrrangemax_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the highest position the progress bar can be moved to.
@@ -1603,13 +1610,17 @@ of a simple entry line.</para>
 <section id="atrRangeMin" xreflabel="rangeMin"><title>rangeMin (Attribute)</title>
 <indexterm><primary>rangeMin</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>rangeMin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rangeMin-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrrangemin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--rangeMin = min-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrrangemin_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the lowest position the progress bar can be moved to.
@@ -1628,14 +1639,17 @@ of a simple entry line.</para>
 <section id="atrWidthClsProgressDialog" xreflabel="width"><title>width (Attribute)</title>
 <indexterm><primary>width</primary><secondary>ProgressDialog class</secondary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>width</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--width----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrwidthclsprogressdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--width = dlgUnits-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atrwidthclsprogressdialog_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the, possible, width of the progress dialog. The <emphasis role="italic">width</emphasis> attribute is ignored
@@ -1678,11 +1692,11 @@ of a simple entry line.</para>
 <section id="mthBegin" xreflabel="begin"><title>begin</title>
 <indexterm><primary>begin</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>begin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--begin----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthbegin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Begins the execution of the underlying Windows dialog. The <emphasis role="italic">begin</emphasis> method is similar in
@@ -1733,11 +1747,11 @@ of a simple entry line.</para>
 <section id="mthCompleteClsProgressDialog" xreflabel="complete"><title>complete</title>
 <indexterm><primary>complete</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>complete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--complete-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthcompleteclsprogressdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Moves the position of the progress bar to the end of the bar.
@@ -1790,11 +1804,11 @@ of a simple entry line.</para>
 <section id="mthEndNow" xreflabel="endNow"><title>endNow</title>
 <indexterm><primary>endNow</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>endNow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endNow---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthendnow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Ends the execution of the underlying progress dialog.
@@ -1846,12 +1860,11 @@ of a simple entry line.</para>
 <section id="mthIncrease" xreflabel="increase"><title>increase</title>
 <indexterm><primary>increase</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>increase</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--increase(--+--------+--)---------------------><
-               +--step--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthincrease.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">increase</emphasis> method moves the position of the progress bar by the value of the <xref
@@ -1917,11 +1930,11 @@ of a simple entry line.</para>
 <section id="mthSetInterruptible" xreflabel="setInterruptible"><title>setInterruptible</title>
 <indexterm><primary>setInterruptible</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>setInterruptible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setInterruptible(--interruptibleObject--)----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthsetinterruptible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Passes an instantiated <xref linkend="clsInterruptible"/> object to the Rexx progress dialog object.
@@ -2014,11 +2027,11 @@ of a simple entry line.</para>
 <section id="mthUpdateStatus" xreflabel="updateStatus"><title>updateStatus</title>
 <indexterm><primary>updateStatus</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>updateStatus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateStatus(--text--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthupdatestatus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Updates the status line with the supplied text. The status line will always begin with the string: <emphasis
@@ -2090,11 +2103,11 @@ of a simple entry line.</para>
 <section id="mthUpdateStatusText" xreflabel="updateStatusText"><title>updateStatusText</title>
 <indexterm><primary>updateStatusText</primary></indexterm>
 <indexterm><primary>ProgressDialog class</primary><secondary>updateStatusText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateStatusText(--text--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthupdatestatustext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Updates the status line using the exact text specified.
@@ -2232,11 +2245,11 @@ of a simple entry line.</para>
 <section id="mthNewClsAlerter" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>Alerter class</secondary></indexterm>
 <indexterm><primary>Alerter class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthnewclsalerter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>Alerter</computeroutput> object.
@@ -2303,11 +2316,11 @@ of a simple entry line.</para>
 <section id="atrIsCanceled" xreflabel="isCanceled"><title>isCanceled (Attribute)</title>
 <indexterm><primary>isCanceled</primary></indexterm>
 <indexterm><primary>Alerter class</primary><secondary>isCanceled</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isCanceled-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_atriscanceled.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the state of the internal canceled flag. The flag is false if the <xref linkend="mthInterruptClsAlerter"/> method
@@ -2327,11 +2340,11 @@ of a simple entry line.</para>
 <section id="mthInterruptClsAlerter" xreflabel="interrupt"><title>interrupt</title>
 <indexterm><primary>interrupt</primary><secondary>Alerter class</secondary></indexterm>
 <indexterm><primary>Alerter class</primary><secondary>interrupt</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--interrupt------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthinterruptclsalerter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Signals this object that it is being interrupted.
@@ -2370,11 +2383,11 @@ of a simple entry line.</para>
 <section id="mthInterruptibleClsAlerter" xreflabel="interruptible"><title>interruptible</title>
 <indexterm><primary>interruptible</primary><secondary>Alerter class</secondary></indexterm>
 <indexterm><primary>Alerter class</primary><secondary>interruptible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--interruptible--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthinterruptibleclsalerter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this object is interruptible at this point in time. By definition an <computeroutput>Alerter</computeroutput>
@@ -2460,11 +2473,11 @@ of a simple entry line.</para>
 <section id="mthInterruptClsInterruptible" xreflabel="interrupt"><title>interrupt (abstract)</title>
 <indexterm><primary>interrupt</primary><secondary>Interruptible class</secondary></indexterm>
 <indexterm><primary>Interruptible class</primary><secondary>interrupt</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--interrupt------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthinterruptclsinterruptible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Signals this object that it is being interrupted.
@@ -2494,11 +2507,11 @@ of a simple entry line.</para>
 <section id="mthInterruptibleClsInterruptible" xreflabel="interruptible"><title>interruptible (abstract)</title>
 <indexterm><primary>interruptible</primary><secondary>Interruptible class</secondary></indexterm>
 <indexterm><primary>Interruptible class</primary><secondary>interruptible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--interruptible--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthinterruptibleclsinterruptible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this object is interruptible at this point in time.
@@ -2551,12 +2564,11 @@ of a simple entry line.</para>
 <section id="mthNewClsSingleSelection" xreflabel="new"><title>new</title>
 <indexterm><primary>new</primary><secondary>SingleSelection class</secondary></indexterm>
 <indexterm><primary>SingleSelection class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-new(--msg--,--title--,--labels.--,--+----------+--+-----------+--+-------+--)--><
-                                       +-,-preSel-+  +-,-rbWidth-+  +-,-max-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthnewclssingleselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Instantiates a new <computeroutput>SingleSelection</computeroutput> object.
 </para>
@@ -2640,11 +2652,11 @@ say  "You Selected the month:" mon.s
 <section id="mthExecuteClsSingleSelection" xreflabel="execute"><title>execute</title>
 <indexterm><primary>execute</primary><secondary>SingleSelection class</secondary></indexterm>
 <indexterm><primary>SingleSelection class</primary><secondary>execute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--execute--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_mthexecuteclssingleselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Executes the dialog and returns the user's selection or the empty string if the user cancels the dialog.
@@ -2719,13 +2731,11 @@ a defined duration. </para>
 <section id="initTimedMessage" xreflabel="init"><title>init</title>
 <indexterm><primary>init</primary>
 <secondary>TimedMessage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aTimedMessage~init(--msg-,-title-,-sleeping--+--------------+-+-----+--)----><
-                                                +-,-earlyReply-+ +-,-p-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_inittimedmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The init method prepares the dialog. </para>
 <variablelist>
@@ -2825,12 +2835,11 @@ end
 <section id="defDlgTimedMessage"><title>defineDialog</title>
 <indexterm><primary>Define</primary>
 <secondary>TimedMessage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aTimedMessage~DefineDialog----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_defdlgtimedmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The defineDialog method is called by the create method of the parent
 class, PlainUserDialog, which in turn is called at the very beginning of
@@ -2856,11 +2865,11 @@ class and how to add a background bitmap to the dialog window:
 <section id="h002097"><title>execute</title>
 <indexterm><primary>execute</primary>
 <secondary>TimedMessage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aTimedMessage~Execute---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_h002097.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The execute method creates and shows the message window. If the specified <link linkend="initTimedMessage">duration</link>
@@ -2892,13 +2901,11 @@ class and how to add a background bitmap to the dialog window:
 <secondary>AskDialog</secondary></indexterm>
 <para>Pops up a message box containing the specified text, a Yes button, and
 a No Button.</para>
-<programlisting>
-<![CDATA[
->>-AskDialog(--question--+-------------------+--)-------------><
-                         +--, defaultbutton--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnaskdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -2938,18 +2945,11 @@ Only the first letter of the option is needed and case is not significant.
 <para>A shortcut function to invoke the <xref linkend="clsCheckList"/>
 dialog: </para>
 
-<programlisting>
-<![CDATA[
->>--CheckList(--message--,--title--,--labels--,-+-----------+---->
-                                                +-,--checks-+
-
->---+------------------------+--)-------------------------------><
-    +-,--+-----+--+--------+-+
-         +-len-+  +-,--max-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnchecklist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <variablelist>
 <varlistentry><term><emphasis role="bold">Arguments:</emphasis></term>
@@ -3039,11 +3039,11 @@ box was checked by the user or will contain <computeroutput>.false
 <secondary>ErrorDialog</secondary></indexterm>
 <para>Pops up a message box containing the specified text, an OK button, and
 an error symbol.</para>
-<programlisting>
-<![CDATA[
->>-ErrorDialog(--error_text--)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnerrordialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -3061,17 +3061,11 @@ an error symbol.</para>
 <section id="rtnFileNameDialog" xreflabel="FileNameDialog"><title>FileNameDialog Routine</title>
 <indexterm><primary>FilenameDialog</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>FileNameDialog</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-FileNameDialog(-+-----+-+----------+-+-------+-+--------+-+---------+-->
-                   +-sel-+ +-,-parent-+ +-,-msk-+ +-,-type-+ +-,-title-+
-
->-----------------+----------+-+---------+-+-----------+--)---------------><
-                  +-,-defExt-+ +-,-multi-+ +-,-sepChar-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnfilenamedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Causes a file selection dialog box to appear. File selection dialogs are used to allow the user to pick a file or set
@@ -3280,13 +3274,11 @@ call directory curdir
 <indexterm><primary>public routines</primary>
 <secondary>InfoDialog</secondary></indexterm>
 <para>Pops up a message box containing the specified text and an OK button.</para>
-<programlisting>
-<![CDATA[
->>-InfoDialog(--info_text--)----------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtninfodialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -3361,12 +3353,11 @@ returned rather than the empty string.
 <section id="rtnMessageDialog" xreflabel="MessageDialog"><title>MessageDialog Routine</title>
 <indexterm><primary>MessageDialog</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>MessageDialog</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--MessageDialog(--msg-+--------+-+-------+-+------+-+--------+-+--------+-)---><
-                        +-,-hwnd-+ +-,-cap-+ +-,-pb-+ +-,-icon-+ +-,-misc-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnmessagedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Displays a message box on the screen with the options specified.
@@ -3962,12 +3953,11 @@ pwd = PasswordBox("Please enter your password","Security")
 <section id="rtnSingleSelection" xreflabel="SingleSelection"><title>SingleSelection Routine</title>
 <indexterm><primary>SingleSelection</primary><secondary>function</secondary></indexterm>
 <indexterm><primary>public routines</primary><secondary>SingleSelection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-SingleSelection(--msg-,-title-,-labels-+----------+-+-----------+-+-------+--)--><
-                                          +-,-preSel-+ +-,-rbWidth-+ +-,-max-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userinput/userinput_rtnsingleselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   The SingleSelection function provides a shortcut to invoke a <xref linkend="clsSingleSelection"/> dialog. However, the
   <emphasis role="italic">labels</emphasis> argument is an array, rather than a stem as it is in the

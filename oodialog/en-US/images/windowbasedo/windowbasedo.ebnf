@@ -1,0 +1,125 @@
+windowbasedo_wbdochildwindowfrompoint ::= 'childWindowFromPoint(' point ( ',' flags )? ')'
+
+windowbasedo_wbdoclear ::= 'clear'
+
+windowbasedo_wbdoclient2screen ::= 'client2screen(' pointOrRect ')'
+
+windowbasedo_wbdoclientrect ::= 'clientRect(' hwnd? ')'
+
+windowbasedo_wbdoclienttoscreen ::= 'clientToScreen(' x ',' y ')'
+
+windowbasedo_wbdodisable ::= 'disable'
+
+windowbasedo_wbdodraw ::= 'draw'
+
+windowbasedo_wbdoenable ::= 'enable'
+
+windowbasedo_wbdoforegroundwindow ::= 'foregroundWindow'
+
+windowbasedo_wbdogetclientrect ::= 'getClientRect(' hwnd? ')'
+
+windowbasedo_wbdogetexstyleraw ::= 'getExStyleRaw'
+
+windowbasedo_wbdogetid ::= 'getID'
+
+windowbasedo_wbdogetpos ::= 'getPos'
+
+windowbasedo_wbdogetrealpos ::= 'getRealPos'
+
+windowbasedo_wbdogetrealsize ::= 'getRealSize'
+
+windowbasedo_wbdogetrect ::= 'getRect'
+
+windowbasedo_wbdogetsize ::= 'getSize'
+
+windowbasedo_wbdogetstyleraw ::= 'getStyleRaw'
+
+windowbasedo_wbdogettext ::= 'getText'
+
+windowbasedo_wbdogettextsizepx ::= 'getTextSizePx(' text ')'
+
+windowbasedo_wbdogettextsizescreen ::= 'getTextSizeScreen(' text ( ',' type )? ( ',' fontSrc )? ( ',' fontSize )? ')'
+
+windowbasedo_wbdohide ::= 'hide'
+
+windowbasedo_wbdohidefast ::= 'hideFast'
+
+windowbasedo_wbdoisenabled ::= 'isEnabled'
+
+windowbasedo_wbdoisvisible ::= 'isVisible'
+
+windowbasedo_wbdomapwindowpoints ::= 'mapWindowPoints(' hwndTo ',' points ')'
+
+windowbasedo_wbdomove ::= 'move(' xPos ',' yPos ( ',' showOpts )? ')'
+
+windowbasedo_wbdomoveto ::= 'moveTo(' point ( ',' showOpts )? ')'
+
+windowbasedo_wbdomoveto2 ::= 'moveTo(' x ',' y ( ',' showOpts )? ')'
+
+windowbasedo_wbdomoveto3 ::= 'moveTo(' newPos ( ',' showOpts )? ')'
+
+windowbasedo_wbdomovewindow ::= 'moveWindow(' hwndBehind ',' point ( ',' showOpts )? ')'
+
+windowbasedo_wbdomovewindow2 ::= 'moveWindow(' hwndBehind ',' x ',' y ( ',' showOpts )? ')'
+
+windowbasedo_wbdomovewindow3 ::= 'moveWindow(' hwndBehind ',' newPos ( ',' showOpts )? ')'
+
+windowbasedo_wbdoredraw ::= 'redraw'
+
+windowbasedo_wbdoredrawclient ::= 'redrawClient(' eraseBkg? ')'
+
+windowbasedo_wbdoresize ::= 'resize(' width ',' height ( ',' showOpts )? ')'
+
+windowbasedo_wbdoresizeto ::= 'resizeTo(' size ')'
+
+windowbasedo_wbdoresizeto2 ::= 'resizeTo(' cx ',' cy ')'
+
+windowbasedo_wbdoresizeto3 ::= 'resizeTo(' newSize ')'
+
+windowbasedo_wbdoscreen2client ::= 'screen2client(' pointOrRect ')'
+
+windowbasedo_wbdoscreentoclient ::= 'screenToClient(' x ',' y ')'
+
+windowbasedo_wbdosendmessage ::= 'sendMessage(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbasedo_wbdosendmessagehandle ::= 'sendMessageHandle(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbasedo_wbdosetrect ::= 'setRect(' rectangle ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetrect2 ::= 'setRect(' point ',' size ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetrect3 ::= 'setRect(' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetrect4 ::= 'setRect(' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetstyleraw ::= 'setStyleRaw(' value ')'
+
+windowbasedo_wbdosettext ::= 'setText(' newText ')'
+
+windowbasedo_wbdosettitle ::= 'setTitle(' newText ')'
+
+windowbasedo_wbdosetwindowpos ::= 'setWindowPos(' hwndBehind ',' rectangle ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetwindowpos2 ::= 'setWindowPos(' hwndBehind ',' point ',' size ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetwindowpos3 ::= 'setWindowPos(' hwndBehind ',' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedo_wbdosetwindowpos4 ::= 'setWindowPos(' hwndBehind ',' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbasedo_wbdoshowfast ::= 'showFast'
+
+windowbasedo_wbdosizewindow ::= 'sizeWindow(' hwndBehind ',' size ( ',' showOpts )? ')'
+
+windowbasedo_wbdosizewindow2 ::= 'sizeWindow(' hwndBehind ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedo_wbdosizewindow3 ::= 'sizeWindow(' hwndBehind ',' newSize ( ',' showOpts )? ')'
+
+windowbasedo_wbdotitle ::= 'title'
+
+windowbasedo_wbdotitleequals_eq ::= 'title' '=' newText
+
+windowbasedo_wbdoupdate ::= 'update'
+
+windowbasedo_wbdoupdatewindow ::= 'updateWindow'
+
+windowbasedo_wbdowindowrect ::= 'windowRect(' hwnd? ')'

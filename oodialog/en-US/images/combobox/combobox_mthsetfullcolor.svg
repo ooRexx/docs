@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="699" height="69">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="108" height="32" rx="10"/>
+         <rect x="29" y="1" width="108" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">setFullColor(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bkColor" xlink:title="bkColor">
+            <rect x="179" y="35" width="68" height="32"/>
+            <rect x="177" y="33" width="68" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="187" y="53">bkColor</text></a>
+         <rect x="307" y="35" width="24" height="32" rx="10"/>
+         <rect x="305" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="315" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#fgColor" xlink:title="fgColor">
+            <rect x="351" y="35" width="64" height="32"/>
+            <rect x="349" y="33" width="64" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="359" y="53">fgColor</text></a>
+         <rect x="475" y="35" width="24" height="32" rx="10"/>
+         <rect x="473" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="483" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#isSysColor" xlink:title="isSysColor">
+            <rect x="519" y="35" width="86" height="32"/>
+            <rect x="517" y="33" width="86" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="527" y="53">isSysColor</text></a>
+         <rect x="645" y="3" width="26" height="32" rx="10"/>
+         <rect x="643" y="1" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="653" y="21">)</text>
+         <polygon points="689 17 697 13 697 21"/>
+         <polygon points="689 17 681 13 681 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M137 17 h10 M147 17 h20 M167 17 h108
+            M147 17 q10 0 10 10 v12 q0 10 10 10 M167 49 h10 M245 49 h10
+            M255 49 q10 0 10 -10 v-12 q0 -10 10 -10 M275 17 h20 M295 17 h148
+            M275 17 q10 0 10 10 v12 q0 10 10 10 M295 49 h10 M329 49 h10 M339 49 h10 M413 49 h10
+            M423 49 q10 0 10 -10 v-12 q0 -10 10 -10 M443 17 h20 M463 17 h170
+            M443 17 q10 0 10 10 v12 q0 10 10 10 M463 49 h10 M497 49 h10 M507 49 h10 M603 49 h10
+            M613 49 q10 0 10 -10 v-12 q0 -10 10 -10 M633 17 h10 M669 17 h10 M679 17 h3"/>
+</svg>

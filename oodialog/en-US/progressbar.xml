@@ -175,12 +175,11 @@
   <emphasis role="italic">new</emphasis>() method. Rather, a date and time picker object is obtained by using the
  <xref linkend="mthNewProgressBar"/>() method of the <xref linkend="chpDialogObject"/>
   object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newDateTimePicker(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_tmthnewprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newProgressBar() (dialog object method) -->
 
@@ -191,24 +190,22 @@
   <xref linkend="clsUserDialog"/> through the
  <xref linkend="mthCreateProgressBar"/>() method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createProgressBar(--id--,--x--,--y--,--cx--,--cy-+-----------+--)----------><
-                                                     +--,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_tmthcreateprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createProgressBar() (UserDialog method) -->
 
 <section id="mthBackgroundColorPBC" xreflabel="backgroundColor"><title>backgroundColor</title>
 <indexterm><primary>backgroundColor</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--backgroundColor(--colorRef--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthbackgroundcolorpbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color in the progress bar.
@@ -276,12 +273,11 @@ Old background color was: 4278190080 (0xFF000000)
 <section id="mthBarColorPBC" xreflabel="barColor"><title>barColor</title>
 <indexterm><primary>barColor</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--barColor(--colorRef--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthbarcolorpbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the color of the progress indicator bar in the progress bar control.
@@ -349,12 +345,11 @@ Old bar color was:        4278190080 (0xFF000000)
 <section id="mthGetFullRangePBC" xreflabel="getFullRange"><title>getFullRange</title>
 <indexterm><primary>getFullRange</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFullRange---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthgetfullrangepbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrives the current high and low limits of the range of the progress bar.
@@ -427,12 +422,11 @@ Current minimum: -200 current maximum: 200
 <section id="mthGetPosPBC" xreflabel="getPos"><title>getPos</title>
 <indexterm><primary>getPos</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthgetpospbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method returns the current position of the progress bar.
@@ -495,21 +489,21 @@ Now at position -160
 <section id="mthSetFullRangePBC" xreflabel="setFullRange"><title>setFullRange</title>
 <indexterm><primary>setFullRange</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setRange(--+------------------+--)-----------><
-               +-aDirectoryObject-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsetfullrangepbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setRange(--+-----+--,--+-----+--)------------><
-               +-min-+     +-max-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsetfullrangepbc2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setFullRange</emphasis>() method sets the minimum and maximum values
@@ -578,12 +572,11 @@ Form 2:
 <section id="mthSetMarqueePBC" xreflabel="setMarquee"><title>setMarquee</title>
 <indexterm><primary>setMarquee</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMarquee(--+------+--+-----------+--)------><
-                 +--on--+  +--,-pause--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsetmarqueepbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the progress bar to marquee mode. This causes the progress bar to move in a scrolling manner. Use
@@ -655,12 +648,11 @@ Form 2:
 <section id="mthSetPosPBC" xreflabel="setPos"><title>setPos</title>
 <indexterm><primary>setPos</primary>
 <secondary>ProgressBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setPos(--newPos--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsetpospbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The setPos method sets the new position for a progress bar and redraws the bar to reflect the new
@@ -691,13 +683,11 @@ Form 2:
 
 <section id="mthSetStepPBC" xreflabel="setStep"><title>setStep</title>
 <indexterm><primary>setStep</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setStep(--+---------+--)---------------------><
-              +-newstep-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsetsteppbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method specifies the step increment for the progress bar. The step increment is the amount by
@@ -732,13 +722,11 @@ Form 2:
 
 <section id="mthStepPBC" xreflabel="step"><title>step</title>
 <indexterm><primary>step</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--step(--+-----------+--)----------------------><
-           +-increment-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/progressbar/progressbar_mthsteppbc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The step method advances the current position of the progress bar. If <emphasis

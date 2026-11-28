@@ -1,0 +1,59 @@
+button_tmthnewcheckbox ::= 'newCheckBox(' id ')'
+
+button_tmthcreatecheckbox ::= 'createCheckBox(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' label )? ( ',' attributeName )? ( ',' connectOpt )? ')'
+
+button_mthgetcheckstateclscheckbox ::= 'getCheckState'
+
+button_mthisindeterminate ::= 'isIndeterminate'
+
+button_mthsetindeterminate ::= 'setIndeterminate'
+
+button_tmthnewgroupbox ::= 'newGroupBox(' id ')'
+
+button_tmthcreategroupbox ::= 'createGroupbox(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+button_mthgbstyleequals_eq ::= 'style' '=' styleKeyword
+
+button_tmthnewradiobutton ::= 'newRadioButton(' id ')'
+
+button_tmthcreateradiobutton ::= 'createRadioButton(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ( ',' attr )? ')'
+
+button_mthcheckingroupcls ::= 'checkInGroup(' dlg ',' idFirst ',' idLast ( ',' idCheck )? ')'
+
+button_mthcheckclsrb ::= 'check'
+
+button_mthchecked ::= 'checked'
+
+button_mthgetcheckstateclsradiobutton ::= 'getCheckState'
+
+button_mthuncheck ::= 'uncheck'
+
+button_tmthnewpushbutton ::= 'newPushButton(' id ')'
+
+button_tmthcreatepushbutton ::= 'createPushButton(' id ',' x ',' y ',' cx ',' cy ',' ( ',' style )? ( ',' txt )? ( ',' mth )? ')'
+
+button_tmthconnectbuttonevent ::= 'connectButtonEvent(' id ',' event ( ',' methodName )? ')'
+
+button_mthclick ::= 'click'
+
+button_mthgetidealsize ::= 'getIdealSize(' wantWidth? ')'
+
+button_mthgetimage ::= 'getImage'
+
+button_mthgetimagelistclsbutton ::= 'getImageList'
+
+button_mthgettextmargin ::= 'getTextMargin'
+
+button_mthpush ::= 'push'
+
+button_mthsetimage ::= 'setImage(' newImage ')'
+
+button_mthsetimagelist ::= 'setImageList(' imageList ',' margin? ',' align? ')'
+
+button_mthsettextmargin ::= 'setTextMargin(' margins ')'
+
+button_mthstateclsbutton ::= 'state'
+
+button_mthstateequals_eq ::= 'state' '=' newState
+
+button_mthstyleequals_eq ::= 'style' '=' newStyle

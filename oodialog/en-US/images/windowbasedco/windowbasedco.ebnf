@@ -1,0 +1,127 @@
+windowbasedco_wbdcochildwindowfrompoint ::= 'childWindowFromPoint(' point ( ',' flags )? ')'
+
+windowbasedco_wbdcoclear ::= 'clear'
+
+windowbasedco_wbdcoclient2screen ::= 'client2screen(' pointOrRect ')'
+
+windowbasedco_wbdcoclientrect ::= 'clientRect(' hwnd? ')'
+
+windowbasedco_wbdcoclienttoscreen ::= 'clientToScreen(' x ',' y ')'
+
+windowbasedco_wbdcodisable ::= 'disable'
+
+windowbasedco_wbdcodraw ::= 'draw'
+
+windowbasedco_wbdcoenable ::= 'enable'
+
+windowbasedco_wbdcoforegroundwindow ::= 'foregroundWindow'
+
+windowbasedco_wbdcogetclientrect ::= 'getClientRect(' hwnd? ')'
+
+windowbasedco_wbdcogetexstyleraw ::= 'getExStyleRaw'
+
+windowbasedco_wbdcogetid ::= 'getID'
+
+windowbasedco_wbdcogetpos ::= 'getPos'
+
+windowbasedco_wbdcogetrealpos ::= 'getRealPos'
+
+windowbasedco_wbdcogetrealsize ::= 'getRealSize'
+
+windowbasedco_wbdcogetrect ::= 'getRect'
+
+windowbasedco_wbdcogetsize ::= 'getSize'
+
+windowbasedco_wbdcogetstyleraw ::= 'getStyleRaw'
+
+windowbasedco_wbdcogettext ::= 'getText'
+
+windowbasedco_wbdcogettextsizepx ::= 'getTextSizePx(' text ')'
+
+windowbasedco_wbdcogettextsizescreen ::= 'getTextSizeScreen(' text ( ',' type )? ( ',' fontSrc )? ( ',' fontSize )? ')'
+
+windowbasedco_wbdcohide ::= 'hide'
+
+windowbasedco_wbdcohidefast ::= 'hideFast'
+
+windowbasedco_wbdcoisenabled ::= 'isEnabled'
+
+windowbasedco_wbdcoisvisible ::= 'isVisible'
+
+windowbasedco_wbdcomapwindowpoints ::= 'mapWindowPoints(' hwndTo ',' points ')'
+
+windowbasedco_wbdcomove ::= 'move(' xPos ',' yPos ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomoveto ::= 'moveTo(' point ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomoveto2 ::= 'moveTo(' x ',' y ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomoveto3 ::= 'moveTo(' newPos ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomovewindow ::= 'moveWindow(' hwndBehind ',' point ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomovewindow2 ::= 'moveWindow(' hwndBehind ',' x ',' y ( ',' showOpts )? ')'
+
+windowbasedco_wbdcomovewindow3 ::= 'moveWindow(' hwndBehind ',' newPos ( ',' showOpts )? ')'
+
+windowbasedco_wbdcoredraw ::= 'redraw'
+
+windowbasedco_wbdcoredrawclient ::= 'redrawClient(' eraseBkg? ')'
+
+windowbasedco_wbdcoresize ::= 'resize(' width ',' height ( ',' showOpts )? ')'
+
+windowbasedco_wbdcoresizeto ::= 'resizeTo(' size ')'
+
+windowbasedco_wbdcoresizeto2 ::= 'resizeTo(' cx ',' cy ')'
+
+windowbasedco_wbdcoresizeto3 ::= 'resizeTo(' newSize ')'
+
+windowbasedco_wbdcoscreen2client ::= 'screen2client(' pointOrRect ')'
+
+windowbasedco_wbdcoscreentoclient ::= 'screenToClient(' x ',' y ')'
+
+windowbasedco_wbdcosendmessage ::= 'sendMessage(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbasedco_wbdcosendmessagehandle ::= 'sendMessageHandle(' id ',' msg ',' wParam ',' lParam ')'
+
+windowbasedco_wbdcosetrect ::= 'setRect(' rectangle ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetrect2 ::= 'setRect(' point ',' size ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetrect3 ::= 'setRect(' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetrect4 ::= 'setRect(' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetstyleraw ::= 'setStyleRaw(' value ')'
+
+windowbasedco_wbdcosettext ::= 'setText(' newText ')'
+
+windowbasedco_wbdcosettitle ::= 'setTitle(' newText ')'
+
+windowbasedco_wbdcosetwindowpos ::= 'setWindowPos(' hwndBehind ',' rectangle ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetwindowpos2 ::= 'setWindowPos(' hwndBehind ',' point ',' size ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetwindowpos3 ::= 'setWindowPos(' hwndBehind ',' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosetwindowpos4 ::= 'setWindowPos(' hwndBehind ',' ptSizeRectangle ( ',' showOpts )? ')'
+
+windowbasedco_wbdcoshow ::= 'show'
+
+windowbasedco_wbdcoshowfast ::= 'showFast'
+
+windowbasedco_wbdcosizewindow ::= 'sizeWindow(' hwndBehind ',' size ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosizewindow2 ::= 'sizeWindow(' hwndBehind ',' cx ',' cy ( ',' showOpts )? ')'
+
+windowbasedco_wbdcosizewindow3 ::= 'sizeWindow(' hwndBehind ',' newSize ( ',' showOpts )? ')'
+
+windowbasedco_wbdcotitle ::= 'title'
+
+windowbasedco_wbdcotitleequals_eq ::= 'title' '=' newText
+
+windowbasedco_wbdcoupdate ::= 'update'
+
+windowbasedco_wbdcoupdatewindow ::= 'updateWindow'
+
+windowbasedco_wbdcowindowrect ::= 'windowRect(' hwnd? ')'

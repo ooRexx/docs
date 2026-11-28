@@ -1,0 +1,125 @@
+userinput_initchecklist ::= 'init(' message ',' title ',' 'labels.' ',' 'datas.' ( ',' len? ( ',' max )? )? ')'
+
+userinput_initinputbox ::= 'init(' message ',' title ',' prevalue ',' len ')'
+
+userinput_h002128 ::= 'DefineDialog'
+
+userinput_h002138 ::= 'AddLine(' x ',' y ',' l ')'
+
+userinput_h002148 ::= 'Execute'
+
+userinput_h002189 ::= 'validate'
+
+userinput_initlistchoice ::= 'init(' message ',' title ',' 'input.' ( ',' lenx? ( ',' leny? ( ',' preselect )? )? ')' )?
+
+userinput_initmultiinputbox ::= 'init(' message ',' title ',' 'labels.' ',' 'datas.' ( ',' len )? ')'
+
+userinput_h002166 ::= 'AddLine(' x ',' y ',' l ')'
+
+userinput_mthnewclsprogressdialog ::= 'new(' ( capt ',' )? ( ',' msg )? ( ',' min )? ( ',' max )? ( ',' step )? ')'
+
+userinput_atrabsolutewidth ::= 'absoluteWidth'
+
+userinput_atrabsolutewidth_eq ::= 'absoluteWidth' '=' trueOrFalse
+
+userinput_atrcancancel ::= 'canCancel'
+
+userinput_atrcancancel_eq ::= 'canCancel' '=' trueOrFalse
+
+userinput_atrcaptiontext ::= 'captionText'
+
+userinput_atrcaptiontext_eq ::= 'captionText' '=' title
+
+userinput_atrincrstep ::= 'incrStep'
+
+userinput_atrincrstep_eq ::= 'incrStep' '=' increment
+
+userinput_atrinitialstatustext ::= 'initialStatusText'
+
+userinput_atrinitialstatustext_eq ::= 'initialStatusText' '=' text
+
+userinput_atrmarqueemode ::= 'marqueeMode'
+
+userinput_atrmarqueemode_eq ::= 'marqueeMode' '=' onOrOff
+
+userinput_atrmarqueepause ::= 'marqueePause'
+
+userinput_atrmarqueepause_eq ::= 'marqueePause' '=' milliseconds
+
+userinput_atrmsgheight ::= 'msgHeight'
+
+userinput_atrmsgheight_eq ::= 'msgHeight' '=' lines
+
+userinput_atrmsgtext ::= 'msgText'
+
+userinput_atrmsgtext_eq ::= 'msgText' '=' text
+
+userinput_atrnomsg ::= 'noMsg'
+
+userinput_atrnomsg_eq ::= 'noMsg' '=' trueOrFalse
+
+userinput_atrnostatus ::= 'noStatus'
+
+userinput_atrnostatus_eq ::= 'noStatus' '=' trueOrFalse
+
+userinput_atrrangemax ::= 'rangeMax'
+
+userinput_atrrangemax_eq ::= 'rangeMax' '=' max
+
+userinput_atrrangemin ::= 'rangeMin'
+
+userinput_atrrangemin_eq ::= 'rangeMin' '=' min
+
+userinput_atrwidthclsprogressdialog ::= 'width'
+
+userinput_atrwidthclsprogressdialog_eq ::= 'width' '=' dlgUnits
+
+userinput_mthbegin ::= 'begin'
+
+userinput_mthcompleteclsprogressdialog ::= 'complete'
+
+userinput_mthendnow ::= 'endNow'
+
+userinput_mthincrease ::= 'increase(' step? ')'
+
+userinput_mthsetinterruptible ::= 'setInterruptible(' interruptibleObject ')'
+
+userinput_mthupdatestatus ::= 'updateStatus(' text ')'
+
+userinput_mthupdatestatustext ::= 'updateStatusText(' text ')'
+
+userinput_mthnewclsalerter ::= 'new'
+
+userinput_atriscanceled ::= 'isCanceled'
+
+userinput_mthinterruptclsalerter ::= 'interrupt'
+
+userinput_mthinterruptibleclsalerter ::= 'interruptible'
+
+userinput_mthinterruptclsinterruptible ::= 'interrupt'
+
+userinput_mthinterruptibleclsinterruptible ::= 'interruptible'
+
+userinput_mthnewclssingleselection ::= 'new(' msg ',' title ',' 'labels.' ',' ( ',' preSel )? ( ',' rbWidth )? ( ',' max )? ')'
+
+userinput_mthexecuteclssingleselection ::= 'execute'
+
+userinput_inittimedmessage ::= 'init(' msg ',' title ',' sleeping ( ',' earlyReply )? ( ',' p )? ')'
+
+userinput_defdlgtimedmessage ::= 'DefineDialog'
+
+userinput_h002097 ::= 'Execute'
+
+userinput_rtnaskdialog ::= 'AskDialog(' question ( ',' defaultbutton )? ')'
+
+userinput_rtnchecklist ::= 'CheckList(' message ',' title ',' labels ',' ( ',' checks )? ( ',' len? ( ',' max )? )? ')'
+
+userinput_rtnerrordialog ::= 'ErrorDialog(' error_text ')'
+
+userinput_rtnfilenamedialog ::= 'FileNameDialog(' sel? ( ',' parent )? ( ',' msk )? ( ',' type )? ( ',' title )? ( ',' defExt )? ( ',' multi )? ( ',' sepChar )? ')'
+
+userinput_rtninfodialog ::= 'InfoDialog(' info_text ')'
+
+userinput_rtnmessagedialog ::= 'MessageDialog(' msg ( ',' hwnd )? ( ',' cap )? ( ',' pb )? ( ',' icon )? ( ',' misc )? ')'
+
+userinput_rtnsingleselection ::= 'SingleSelection(' msg ',' title ',' labels ( ',' preSel )? ( ',' rbWidth )? ( ',' max )? ')'

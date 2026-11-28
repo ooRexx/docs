@@ -289,11 +289,11 @@
   <computeroutput>ComboBox</computeroutput> objects can not be instantiated by the programmer from Rexx code using a <emphasis
   role="italic">new</emphasis> method. Rather, a combo box object is obtained by using the <xref
   linkend="mthNewComboBox" /> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newComboBox(--id--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_tmthnewcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newComboBox() (dialog object method) -->
 
@@ -303,12 +303,11 @@
   A combo box control can be created in the dialog template of a <xref linkend="clsUserDialog"/> through the
   <xref linkend="mthCreateComboBox"/> method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>-createComboBox(-id-,--x-,--y-,--cx-,--cy-+----------+-+-------------+--)----><
-                                            +-,--style-+ +-,--attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_tmthcreatecombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createComboBox() (UserDialog method) -->
 
@@ -319,12 +318,11 @@
   To connect event notifications from a combo box  control use the <xref linkend="mthConnectComboBoxEvent" /> method of
   the <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>-connectComboBoxEvent(--id--,--event--+----------------+--)------------------><
-                                        +--,-methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_tmthconnectcomboboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End EventNotification::connectComboBoxEvent() (dialog object method) -->
 
@@ -332,11 +330,11 @@
 <section id="mthAddClsComboBox" xreflabel="add"><title>add</title>
 <indexterm><primary>add</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>add</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--add(--listEntry--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthaddclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">add</emphasis> method adds a new item to the combo box list.
@@ -389,12 +387,11 @@
 <section id="mthAddDirectoryClsComboBox" xreflabel="addDirectory"><title>addDirectory</title>
 <indexterm><primary>addDirectory</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>addDirectory</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addDirectory(--filePattern--+-------------------+--)--------><
-                                +-,-fileAttributes--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthadddirectoryclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds the names of all files matching <emphasis role="italic">filePattern</emphasis> that have the optionally specified
@@ -533,11 +530,11 @@
 <section id="mthCloseDropDown" xreflabel="closeDropDown"><title>closeDropDown</title>
 <indexterm><primary>closeDropDown</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>closeDropDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--closeDropDown--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthclosedropdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Closes the drop-down list box of a drop-down combo box or a drop-down list combo box. This method has no effect on
@@ -562,12 +559,11 @@
 <section id="mthDeleteClsComboBox" xreflabel="delete"><title>delete</title>
 <indexterm><primary>delete</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>delete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delete(--+---------+--)----------------------><
-             +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthdeleteclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes an item from the list in the combo box.
@@ -607,11 +603,11 @@
 <section id="mthDeleteAllClsComboBox" xreflabel="deleteAll"><title>deleteAll</title>
 <indexterm><primary>deleteAll</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>deleteAll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteAll------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthdeleteallclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes all items from the list in a combo box.
@@ -636,12 +632,11 @@
 <section id="mthFindClsComboBox" xreflabel="find"><title>find</title>
 <indexterm><primary>find</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>find</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--find(--textOrPrefix--+--------------+--+---------+--)-------><
-                         +-,-startIndex-+  +-,-exact-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthfindclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Finds the index of the combo box item that matches the specified text.
@@ -750,11 +745,11 @@ new orleans
 <section id="mthGetCueClsComboBox" xreflabel="getCue"><title>getCue</title>
 <indexterm><primary>getCue</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getCue</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCue---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetcueclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the cue banner text for this combo box, or the empty string if there is no cue set.
@@ -814,11 +809,11 @@ new orleans
 <section id="mthGetComboBoxInfo" xreflabel="getCombBoxInfo"><title>getCombBoxInfo</title>
 <indexterm><primary>getCombBoxInfo</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getCombBoxInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCombBoxInfo-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetcomboboxinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <computeroutput>Directory</computeroutput> object containing information about this combo box.
@@ -944,11 +939,11 @@ Simple Combo Box
 <section id="mthGetEditControl" xreflabel="getEditControl"><title>getEditControl</title>
 <indexterm><primary>getEditControl</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getEditControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getEditControl-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgeteditcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a Rexx <computeroutput>Edit</computeroutput> object that represents the child edit control used by this combo box.
@@ -1012,11 +1007,11 @@ Simple Combo Box
 <section id="mthGetFirstVisibleClsComboBox" xreflabel="getFirstVisible"><title>getFirstVisible</title>
 <indexterm><primary>getFirstVisible</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getFirstVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFirstVisible------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetfirstvisibleclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the one-based index of the top item in the drop-down list.
@@ -1070,11 +1065,11 @@ Simple Combo Box
 <section id="mthGetHorizontalExtentClsComboBox" xreflabel="getHorizontalExtent"><title>getHorizontalExtent</title>
 <indexterm><primary>getHorizontalExtent</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getHorizontalExtent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getHorizontalExtent--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgethorizontalextentclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the width that the list box of the combo box can be scrolled horizontally.
@@ -1116,12 +1111,11 @@ Simple Combo Box
 <section id="mthGetItemDataClsComboBox" xreflabel="getItemData"><title>getItemData</title>
 <indexterm><primary>getItemData</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemData(--+--------+--)------------------><
-                  +--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetitemdataclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Gets the item data associated with the specified comboBox item.
 </para>
@@ -1188,12 +1182,11 @@ Simple Combo Box
 <section id="mthGetItemHeightClsComboBox" xreflabel="getItemHeight"><title>getItemHeight</title>
 <indexterm><primary>getItemHeight</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getItemHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemHeight(--+--------------------+--)----><
-                    +--getSelectionField-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetitemheightclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the height of the list items or the height of the selection field in this combo box.
@@ -1244,11 +1237,11 @@ Simple Combo Box
 <section id="mthGetMinVisible" xreflabel="getMinVisible"><title>getMinVisible</title>
 <indexterm><primary>getMinVisible</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getMinVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMinVisible--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgetminvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the minimum number of visible items that must be displayed in the drop-down list of this combo box.
@@ -1309,11 +1302,11 @@ New minimum visible setting is:  10
 <section id="mthGetTextClsComboBox" xreflabel="getText"><title>getText</title>
 <indexterm><primary>getText</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText(--index--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthgettextclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the text of the item at the specified index in the combo box list.
@@ -1354,12 +1347,11 @@ New minimum visible setting is:  10
 <section id="mthInsertClsComboBox" xreflabel="insert"><title>insert</title>
 <indexterm><primary>insert</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>insert</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insert(--+-------+--,--item--)---------------><
-             +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthinsertclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new item into the list of the combo box.
@@ -1415,11 +1407,11 @@ New minimum visible setting is:  10
 <section id="mthIsDropDown" xreflabel="isDropDown"><title>isDropDown</title>
 <indexterm><primary>isDropDown</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>isDropDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isDropDown-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthisdropdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this combo box is a drop-down combo box.
@@ -1452,11 +1444,11 @@ New minimum visible setting is:  10
 <section id="mthIsDropDownList" xreflabel="isDropDownList"><title>isDropDownList</title>
 <indexterm><primary>isDropDownList</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>isDropDownList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isDropDownList-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthisdropdownlist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this combo box is a drop-down list combo box.
@@ -1489,11 +1481,11 @@ New minimum visible setting is:  10
 <section id="mthIsDropDownOpen" xreflabel="isDropDownOpen"><title>isDropDownOpen</title>
 <indexterm><primary>isDropDownOpen</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>isDropDownOpen</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isDropDownOpen-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthisdropdownopen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines whether the list box of the combo box is dropped down.
@@ -1519,12 +1511,11 @@ New minimum visible setting is:  10
 <section id="mthIsGrandchildClsComboBox" xreflabel="isGrandchild"><title>isGrandchild</title>
 <indexterm><primary>isGrandchild</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>isGrandchild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isGrandchild(--+------------+--+------------+--)------------><
-                   +-,-mthName--+  +-,-wantTab--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthisgrandchildclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies the ooDialog framework that this combo box control is a grandchild of the dialog and configures the underlying
@@ -1629,11 +1620,11 @@ New minimum visible setting is:  10
 <section id="mthIsSimpleClsComboBox" xreflabel="isSimple"><title>isSimple</title>
 <indexterm><primary>isSimple</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>isSimple</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isSimple-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthissimpleclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this combo box is a simple combo box.
@@ -1666,11 +1657,11 @@ New minimum visible setting is:  10
 <section id="mthItemsClsComboBox" xreflabel="items"><title>items</title>
 <indexterm><primary>items</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>items</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--items----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthitemsclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the number of items in the combo box list.
@@ -1695,12 +1686,11 @@ New minimum visible setting is:  10
 <section id="mthModifyClsComboBox" xreflabel="modify"><title>modify</title>
 <indexterm><primary>modify</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>modify</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modify(--+--------+--,--newText--)-----------><
-             +--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthmodifyclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Replaces the text for the item at the specified index with <emphasis role="italic">newText</emphasis>.
@@ -1751,11 +1741,11 @@ New minimum visible setting is:  10
 <section id="mthOpenDropDown" xreflabel="openDropDown"><title>openDropDown</title>
 <indexterm><primary>openDropDown</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>openDropDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--openDropDown---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthopendropdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Shows the drop-down list box of a drop-down combo box or a drop-down list combo box. This method has no effect on
@@ -1780,11 +1770,11 @@ New minimum visible setting is:  10
 <section id="mthRemoveFullColor" xreflabel="removeFullColor"><title>removeFullColor</title>
 <indexterm><primary>removeFullColor</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>removeFullColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeFullColor------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthremovefullcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reverts the color for this combo box to its default, if the <xref linkend="mthSetFullColor"/> method has previously been
@@ -1849,12 +1839,11 @@ New minimum visible setting is:  10
 <section id="mthRemoveItemDataClsComboBox" xreflabel="RemoveItemData"><title>removeItemData</title>
 <indexterm><primary>removeItemData</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>removeItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeItemData(--+--------+--)---------------><
-                     +--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthremoveitemdataclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Removes and returns the item data associated with the specified comboBox item.
 </para>
@@ -1903,11 +1892,11 @@ New minimum visible setting is:  10
 <section id="mthSelectClsComboBox" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>select</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--select(--itemText--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthselectclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the selected item in the list of the combo box to the first item whose text matches <emphasis
@@ -1986,11 +1975,11 @@ New minimum visible setting is:  10
 <section id="mthSelectedClsComboBox" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>selected</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selected-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthselectedclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the text of the currently selected item in the list of the combo box.
@@ -2015,11 +2004,11 @@ New minimum visible setting is:  10
 <section id="mthSelectedIndexClsComboBox" xreflabel="selectedIndex"><title>selectedIndex</title>
 <indexterm><primary>selectedIndex</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>selectedIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectedIndex--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthselectedindexclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the index of the currently selected item in the list of the combo box.
@@ -2043,12 +2032,11 @@ New minimum visible setting is:  10
 <section id="mthSelectIndexClsComboBox" xreflabel="selectIndex"><title>selectIndex</title>
 <indexterm><primary>selectIndex</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>selectIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectIndex(--+---------+--)-----------------><
-                  +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthselectindexclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the currently selected item in the list of the comboBox to the index specified.
@@ -2097,11 +2085,11 @@ New minimum visible setting is:  10
 <section id="mthSetCueClsComboBox" xreflabel="setCue"><title>setCue</title>
 <indexterm><primary>setCue</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setCue</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCue(--banner--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsetcueclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the cue banner text for this combo box.
@@ -2170,12 +2158,11 @@ New minimum visible setting is:  10
 <section id="mthSetEditSelection" xreflabel="setEditSelection"><title>setEditSelection</title>
 <indexterm><primary>setEditSelection</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setEditSelection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setEditSelection(--+--------------+--+-------------+--)-----><
-                       +--startIndex--+  +-,-endIndex--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthseteditselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the selection in the edit control portion of a <link linkend="listComboBoxTypes">simple</link> or drop-down combo box.
@@ -2252,12 +2239,11 @@ New minimum visible setting is:  10
 <section id="mthSetFullColor" xreflabel="setFullColor"><title>setFullColor</title>
 <indexterm><primary>setFullColor</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setFullColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFullColor(--+-----------+--+------------+--+---------------+--)---------><
-                   +--bkColor--+  +-,-fgColor--+  +-,-isSysColor--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsetfullcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the complete color of this combo box, this includes both the selection field and the list parts of the comb box.
@@ -2360,11 +2346,11 @@ New minimum visible setting is:  10
 <section id="mthSetHorizontalExtentClsComboBox" xreflabel="setHorizontalExtent"><title>setHorizontalExtent</title>
 <indexterm><primary>setHorizontalExtent</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setHorizontalExtent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setHorizontalExtent(--pixels--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsethorizontalextentclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the width, in pixels, that the combo box's list box can be scrolled horizontally.
@@ -2455,12 +2441,11 @@ New minimum visible setting is:  10
 <section id="mthSetItemDataClsComboBox" xreflabel="setItemData"><title>setItemData</title>
 <indexterm><primary>setItemData</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemData(--+--------+--)------------------><
-                  +--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsetitemdataclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Sets the item data associated with the specified comboBox item.
 </para>
@@ -2514,12 +2499,11 @@ New minimum visible setting is:  10
 <section id="mthSetItemHeightClsComboBox" xreflabel="setItemHeight"><title>setItemHeight</title>
 <indexterm><primary>setItemHeight</primary><secondary>ComboBox class</secondary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setItemHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemHeight(--height--+----------------------+--)---------><
-                            +-,-setSelectionField--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsetitemheightclscombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the height of the list items or the selection field in this combo box.
@@ -2587,11 +2571,11 @@ New minimum visible setting is:  10
 <section id="mthSetMinVisible" xreflabel="setMinVisible"><title>setMinVisible</title>
 <indexterm><primary>setMinVisible</primary></indexterm>
 <indexterm><primary>ComboBox class</primary><secondary>setMinVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMinVisible(--number--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/combobox/combobox_mthsetminvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the minimum number of visible items in the drop-down list of a combo box.

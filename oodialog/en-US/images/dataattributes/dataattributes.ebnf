@@ -1,0 +1,65 @@
+dataattributes_mthautodetection ::= 'autoDetection'
+
+dataattributes_mthconnectcheckbox ::= 'connectCheckBox(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectcombobox ::= 'connectComboBox(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectdatetimepicker ::= 'connectDateTimePicker(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectedit ::= 'connectEdit(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectlistbox ::= 'connectListBox(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectlistview ::= 'connectListView(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectmonthcalendar ::= 'connectMonthCalendar(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectradiobutton ::= 'connectRadioButton(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnecttab ::= 'connectTab(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnecttrackbar ::= 'connectTrackBar(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnecttreeview ::= 'connectTreeView(' id ( ',' attributeName )? ')'
+
+dataattributes_mthconnectupdown ::= 'connectUpDown(' id ( ',' attributeName )? ')'
+
+dataattributes_mthgetcheckboxdata ::= 'getCheckBoxData(' id ')'
+
+dataattributes_mthgetcomboboxdata ::= 'getComboBoxData(' id ')'
+
+dataattributes_mthgetcontroldata ::= 'getControlData(' id ')'
+
+dataattributes_mthgetdata ::= 'getData'
+
+dataattributes_mthgetdataattribute ::= 'getDataAttribute(' attributeName ')'
+
+dataattributes_mthgetdatastem ::= 'getDataStem(' 'dataStem.' ')'
+
+dataattributes_mthgeteditdata ::= 'getEditData(' id ')'
+
+dataattributes_mthgetlistboxdata ::= 'getListBoxData(' id ')'
+
+dataattributes_mthgetradiobuttondata ::= 'getRadioButtonData(' id ')'
+
+dataattributes_mthinitautodetection ::= 'initAutoDetection'
+
+dataattributes_mthnoautodetection ::= 'noAutoDetection'
+
+dataattributes_mthsetcheckboxdata ::= 'setCheckBoxData(' id ',' data ')'
+
+dataattributes_mthsetcomboboxdata ::= 'setComboBoxData(' id ',' data ')'
+
+dataattributes_mthsetcontroldata ::= 'setControlData(' id ',' dataValue ')'
+
+dataattributes_mthsetdata ::= 'setData'
+
+dataattributes_mthsetdataattribute ::= 'setDataAttribute(' attributeName ')'
+
+dataattributes_mthsetdatastem ::= 'setDataStem(' 'dataStem.' ')'
+
+dataattributes_mthseteditdata ::= 'setEditData(' id ',' data ')'
+
+dataattributes_mthsetlistboxdata ::= 'setListBoxData(' id ',' data ')'
+
+dataattributes_mthsetradiobuttondata ::= 'setRadioButtonData(' id ',' data ')'

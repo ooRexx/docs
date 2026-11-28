@@ -119,7 +119,7 @@
     edits = .array~new                -- for --apply: blocks to replace
     do blk over extractBlocks(f)
       parser = .DiagramBlock~new(blk["text"])
-      allGood = parser~textLines~isEmpty
+      allGood = .true
       images = .array~new
       do d over parser~diagrams
         total += 1
@@ -136,7 +136,7 @@
             say
           end
           productions~append(name "::=" d~ebnfText)
-          images~append(name)
+          images~append(.array~of(d~startRow, "D", name))
         end
         else do
           allGood = .false
@@ -154,6 +154,12 @@
       -- holds nothing else
       if allGood, \images~isEmpty then do
         e = .stringTable~new
+        -- Lines of text in the block (a "Class::<xref .../>" heading, a
+        -- "Form 1:") become paragraphs, in their place among the images
+        do r over parser~textLines
+          images~append(.array~of(r, "T", parser~textOf(r)))
+        end
+        images = images~sortWith(.RowComparator~new)
         e["start"] = blk["start"]; e["stop"] = blk["stop"]; e["images"] = images
         edits~append(e)
       end
@@ -184,11 +190,28 @@
   do i = edits~items to 1 by -1
     e = edits[i]
     mb = .mutableBuffer~new
-    do n over e["images"]
+    items = e["images"]
+    i2 = 1
+    do while i2 <= items~items
+      it = items[i2]
       if mb~length > 0 then mb~append(nl, nl)
-      mb~append("<mediaobject>", nl, "<imageobject>", nl)
-      mb~append('<imagedata fileref="images/'base"/"n'.svg" scale="55" />', nl)
-      mb~append("</imageobject>", nl, "</mediaobject>")
+      if it[2] == "T" then do
+        -- A run of text lines on consecutive rows is one paragraph
+        para = .array~of(xmlText(it[3]))
+        do while i2 < items~items
+          nxt = items[i2 + 1]
+          if nxt[2] \== "T" | nxt[1] \= it[1] + 1 then leave
+          i2 += 1; it = nxt
+          para~append(xmlText(it[3]))
+        end
+        mb~append("<para>", para~makeString("L", nl), "</para>")
+      end
+      else do
+        mb~append("<mediaobject>", nl, "<imageobject>", nl)
+        mb~append('<imagedata fileref="images/'base"/"it[3]'.svg" scale="55" />', nl)
+        mb~append("</imageobject>", nl, "</mediaobject>")
+      end
+      i2 += 1
     end
     text = text~left(e["start"] - 1) || mb~string || text~substr(e["stop"])
   end
@@ -198,6 +221,20 @@
   call sysMkDir dir
   call writeFile dir"/"base".ebnf", productions~makeString("L", nl || nl) || nl
   return
+
+-- A line of text from a block, as XML: a line with an <xref> was markup
+-- outside the CDATA section and is kept as it is; any other was text
+::routine xmlText
+  use arg line
+  line = line~strip
+  if line~pos("<xref") > 0 then return line
+  return line~changeStr("&", "&amp;")~changeStr("<", "&lt;")~changeStr(">", "&gt;")
+
+-- Orders [row, kind, value] arrays by row
+::class RowComparator
+::method compare
+  use arg a, b
+  return a[1] - b[1]
 
 ::routine writeFile
   use arg name, text
@@ -371,8 +408,14 @@ syntax:
 ::attribute diagrams get
 ::attribute textLines get
 
+-- The text of a row of the block
+::method textOf
+  expose g
+  use arg r
+  return g~row(r)~substr(2)
+
 ::method init
-  expose diagrams textLines
+  expose diagrams textLines g
   use arg text
   lines = text~makeArray("0a"x)
   g = .Grid~new(lines)
@@ -438,9 +481,12 @@ syntax:
   items = .array~new
   first = .true
 
+::attribute startRow get
+
 ::method addSegment
-  expose g error items
+  expose g error items startRow
   use arg r, s, markerLength
+  if var("startRow") = 0 then startRow = r
   if error \== "" then return
   do i = 0 to markerLength - 1
     g~mark(r, s + i)

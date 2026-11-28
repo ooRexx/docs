@@ -1,0 +1,47 @@
+trackbar_tmthnewtrackbar ::= 'newTrackBar(' id ')'
+
+trackbar_tmthcreatetrackbar ::= 'createTrackBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+trackbar_tmthconnecttrackbarevent ::= 'connectTrackBarEvent(' id ',' event ( ',' methodName )? ')'
+
+trackbar_mthclearselrange ::= 'clearSelRange(' redraw? ')'
+
+trackbar_mthclearticks ::= 'clearTicks(' redraw? ')'
+
+trackbar_mthcountticks ::= 'countTicks'
+
+trackbar_mthgetlinestep ::= 'getLineStep'
+
+trackbar_mthgetpagestep ::= 'getPageStep'
+
+trackbar_mthgettick ::= 'getTick(' tic ')'
+
+trackbar_mthinitrange ::= 'initRange(' min? ( ',' max )? ( ',' redraw )? ')'
+
+trackbar_mthinitselrange ::= 'initSelRange(' min? ',' max? ',' redraw? ')'
+
+trackbar_mthpos ::= 'pos'
+
+trackbar_mthposequals_eq ::= 'pos' '=' value
+
+trackbar_mthrangeclstrackbar ::= 'range'
+
+trackbar_mthselrange ::= 'selRange'
+
+trackbar_mthsetlinestep ::= 'setLineStep(' step ')'
+
+trackbar_mthsetmax ::= 'setMax(' max ( ',' redraw )? ')'
+
+trackbar_mthsetmin ::= 'setMin(' min ( ',' redraw )? ')'
+
+trackbar_mthsetpagestep ::= 'setPageStep(' step ')'
+
+trackbar_mthsetposclstrackbar ::= 'setPos(' pos ( ',' redraw )? ')'
+
+trackbar_mthsetselend ::= 'setSelEnd(' max ( ',' redraw )? ')'
+
+trackbar_mthsetselstart ::= 'setSelStart(' min ( ',' redraw )? ')'
+
+trackbar_mthsettickat ::= 'setTickAt(' pos ')'
+
+trackbar_mthsettickfrequency ::= 'setTickFrequency(' freq ')'

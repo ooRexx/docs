@@ -254,11 +254,11 @@ FONT 8, "Ms Shell Dlg", 400, 0, 1
 <para>
   StatusBar objects can not be instantiated by the programmer from Rexx code. Rather a StatusBar object is obtained by using
   the <xref linkend="mthNewStatusBar"/>() method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newStatusBar(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_tmthnewstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newStatusBar() [PlainBaseDialog method] -->
 
@@ -267,12 +267,11 @@ FONT 8, "Ms Shell Dlg", 400, 0, 1
 <para>
   A status bar control can be added to the dialog template for a <xref linkend="clsUserDialog"/> dialog through the <xref
   linkend="mthCreateStatusBar"/>() method. The basic syntax is:
-<programlisting> <![CDATA[
->>--createStatusBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)--><
-                                              +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_tmthcreatestatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createStatusBar() [UserDialog method] -->
 
@@ -283,12 +282,11 @@ FONT 8, "Ms Shell Dlg", 400, 0, 1
  <xref linkend="mthConnectStatusBarEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectStatusBarEvent(--id--,--event--+----------------+--+--------------+--)---><
-                                         +--,-methodName--+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_tmthconnectstatusbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectStatusBarEvent() [EventNotification method] -->
 
@@ -297,11 +295,11 @@ FONT 8, "Ms Shell Dlg", 400, 0, 1
 <para>
   A status bar control window can be created and added to any dialog through the <xref linkend="mthCreateStatusBarWindow"/>()
   method. The basic syntax is:
-<programlisting> <![CDATA[
->>--createStatusBarWindow(--id--+----------+--)--><
-                                +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_tmthcreatestatusbarwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End CreateWindows::CreateStatusBarWindow() [CreateWindows method] -->
 
@@ -309,11 +307,11 @@ FONT 8, "Ms Shell Dlg", 400, 0, 1
 <section id="mthGetBorders" xreflabel="getBorders"><title>getBorders</title>
 <indexterm><primary>getBorders</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getBorders</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBorders-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgetborders.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns an array of three integers containing the borders of the status bar. The meaning of the three integers is explained
@@ -377,11 +375,11 @@ Spacing Border         : 2
 <section id="mthGetIconClsStatusBar" xreflabel="getIcon"><title>getIcon</title>
 <indexterm><primary>getIcon</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getIcon(--index--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgeticonclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the icon image for the specified part.
@@ -436,12 +434,11 @@ Spacing Border         : 2
 <section id="mthGetParts" xreflabel="getParts"><title>getParts</title>
 <indexterm><primary>getParts</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getParts</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getParts(--+-----------+--)------------------><
-               +--margins--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgetparts.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the number of parts in the status bar, and optionally, the coordinate of the right edge of each part.
@@ -511,11 +508,11 @@ Status bar has 4 parts.
 <section id="mthGetRectClsStatusBar" xreflabel="getRect"><title>getRect</title>
 <indexterm><primary>getRect</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRect(--index--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgetrectclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <xref linkend="clsRect"/>  object that contains the bounding rectangle of the specified part in this status bar.
@@ -587,12 +584,11 @@ Rect for part 2: a Rect (52, 2, 100, 23)
 <section id="mthGetTextClsStatusBar" xreflabel="getText"><title>getText</title>
 <indexterm><primary>getText</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText(--index--+---------+--)--------------><
-                     +-,-info--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgettextclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text of the specified part and optionally some extra information related to the part.
@@ -750,12 +746,11 @@ Text for part 4: Viking Victory
 <section id="mthGetTextLength" xreflabel="getTextLength"><title>getTextLength</title>
 <indexterm><primary>getTextLength</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getTextLength</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextLength(--index--+---------+--)--------><
-                           +-,-info--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgettextlength.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the length of the text for the specified part of the status bar, and optionally the drawing technique of the text.
@@ -854,11 +849,11 @@ Text for part 4: Viking Victory
 <section id="mthGetTipText" xreflabel="getTipText"><title>getTipText</title>
 <indexterm><primary>getTipText</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>getTipText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTipText(--index--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthgettiptext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the ToolTip text for the specified part in this status bar.
@@ -902,11 +897,11 @@ Text for part 4: Viking Victory
 <section id="mthIsSimpleClsStatusBar" xreflabel="isSimple"><title>isSimple</title>
 <indexterm><primary>isSimple</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>isSimple</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isSimple-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthissimpleclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this status bar is in <emphasis role="italic">simple</emphasis> mode.
@@ -966,11 +961,11 @@ Text for part 4: Viking Victory
 <section id="mthSetBkColorClsStatusBar" xreflabel="setBkColor"><title>setBkColor</title>
 <indexterm><primary>setBkColor</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setBkColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setBkColor(--colorRef--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsetbkcolorclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color in this status bar.
@@ -1019,11 +1014,11 @@ Text for part 4: Viking Victory
 <section id="mthSetIconClsStatusBar" xreflabel="setIcon"><title>setIcon</title>
 <indexterm><primary>setIcon</primary><secondary>StatusBar class</secondary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setIcon(--icon--,--index--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthseticonclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the icon for the specified part in this status bar.
@@ -1098,11 +1093,11 @@ Text for part 4: Viking Victory
 <section id="mthSetMinHeight" xreflabel="setMinHeight"><title>setMinHeight</title>
 <indexterm><primary>setMinHeight</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setMinHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMinHeight(--minHeight--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsetminheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the minimum height of a status bar's drawing area.
@@ -1172,11 +1167,11 @@ Text for part 4: Viking Victory
 <section id="mthSetParts" xreflabel="setParts"><title>setParts</title>
 <indexterm><primary>setParts</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setParts</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setParts(--rightEdges--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsetparts.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the number of parts in a status window and the width of each part.
@@ -1237,12 +1232,11 @@ Text for part 4: Viking Victory
 <section id="mthSetTextClsStatusBar" xreflabel="setText"><title>setText</title>
 <indexterm><primary>setText</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setText(--text--,--index--+-------------+--)----------------><
-                              +-,-drawType--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsettextclsstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text for the specified part.
@@ -1355,11 +1349,11 @@ Text for part 4: Viking Victory
 <section id="mthSetTipText" xreflabel="setTipText"><title>setTipText</title>
 <indexterm><primary>setTipText</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>setTipText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTipText(--text--,--index--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsettiptext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the ToolTip text for a part in this status bar.
@@ -1449,12 +1443,11 @@ Text for part 4: Viking Victory
 <section id="mthSimple" xreflabel="simple"><title>simple</title>
 <indexterm><primary>simple</primary></indexterm>
 <indexterm><primary>StatusBar class</primary><secondary>simple</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--simple(--+---------+--)----------------------><
-             +--onOff--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/statusbar/statusbar_mthsimple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Specifies whether a status window displays simple text or displays all window parts set by a previous <xref

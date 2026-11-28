@@ -55,67 +55,65 @@
 </para>
 
 <section id="wbdcoChildWindowFromPoint" xreflabel="childWindowFromPoint"><title>childWindowFromPoint</title>
-<programlisting>
-WindowBase::<xref linkend="mthChildWindowFromPoint"/>
+<para>WindowBase::<xref linkend="mthChildWindowFromPoint"/></para>
 
-<![CDATA[
->>--childWindowFromPoint(--point--+----------+--)------------------------------><
-                                  +-,-flags--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcochildwindowfrompoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoClear" xreflabel="clear"><title>clear</title>
-<programlisting>
-WindowBase::<xref linkend="mthClear"/>
+<para>WindowBase::<xref linkend="mthClear"/></para>
 
-<![CDATA[
->>--clear----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoclear.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoClient2screen" xreflabel="client2screen"><title>client2screen</title>
-<programlisting>
-WindowBase::<xref linkend="mthClient2screen"/>
+<para>WindowBase::<xref linkend="mthClient2screen"/></para>
 
-<![CDATA[
->>--client2screen(--pointOrRect--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoclient2screen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoClientRect" xreflabel="clientRect"><title>clientRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthClientRect"/>
+<para>WindowBase::<xref linkend="mthClientRect"/></para>
 
-<![CDATA[
->>--clientRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoClientToScreen" xreflabel="clientToScreen"><title>clientToScreen</title>
-<programlisting>
-WindowBase::<xref linkend="mthClientToScreen"/>
+<para>WindowBase::<xref linkend="mthClientToScreen"/></para>
 
-<![CDATA[
->>--clientToScreen(--x--,--y--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoclienttoscreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoDisable" xreflabel="disable"><title>disable</title>
-<programlisting>
-WindowBase::<xref linkend="mthDisable"/>
+<para>WindowBase::<xref linkend="mthDisable"/></para>
 
-<![CDATA[
->>--disable--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcodisable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoDisplay" xreflabel="display"><title>display</title>
@@ -128,535 +126,569 @@ WindowBase::<xref linkend="mthDisplay"/>
 </section>
 
 <section id="wbdcoDraw" xreflabel="draw"><title>draw</title>
-<programlisting>
-WindowBase::<xref linkend="mthDraw"/>
+<para>WindowBase::<xref linkend="mthDraw"/></para>
 
-<![CDATA[
->>--draw-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcodraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoEnable" xreflabel="enable"><title>enable</title>
-<programlisting>
-WindowBase::<xref linkend="mthEnable"/>
+<para>WindowBase::<xref linkend="mthEnable"/></para>
 
-<![CDATA[
->>--enable---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoenable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoForegroundWindow" xreflabel="foregroundWindow"><title>foregroundWindow</title>
-<programlisting>
-WindowBase::<xref linkend="mthForegroundWindow"/>
+<para>WindowBase::<xref linkend="mthForegroundWindow"/></para>
 
-<![CDATA[
->>--foregroundWindow-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoforegroundwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoGetClientRect" xreflabel="getClientRect"><title>getClientRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetClientRect"/>
+<para>WindowBase::<xref linkend="mthGetClientRect"/></para>
 
-<![CDATA[
->>--getClientRect(--+------+--)------------------><
-                    +-hwnd-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetExStyleRaw" xreflabel="getExStyleRaw"><title>getExStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetExStyleRaw"/>
+<para>WindowBase::<xref linkend="mthGetExStyleRaw"/></para>
 
-<![CDATA[
->>--getExStyleRaw--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetexstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetID" xreflabel="getID"><title>getID</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetID"/>
+<para>WindowBase::<xref linkend="mthGetID"/></para>
 
-<![CDATA[
->>--getID----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetPos" xreflabel="getPos"><title>getPos</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetPos"/>
+<para>WindowBase::<xref linkend="mthGetPos"/></para>
 
-<![CDATA[
->>--getPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetRealPos" xreflabel="getRealPos"><title>getRealPos</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetSize"/>
+<para>WindowBase::<xref linkend="mthGetSize"/></para>
 
-<![CDATA[
->>--getRealPos-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetrealpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetRealSize" xreflabel="getRealSize"><title>getRealSize</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetRealSize"/>
+<para>WindowBase::<xref linkend="mthGetRealSize"/></para>
 
-<![CDATA[
->>--getRealSize----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetrealsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetRect" xreflabel="getRect"><title>getRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetRect"/>
+<para>WindowBase::<xref linkend="mthGetRect"/></para>
 
-<![CDATA[
->>--getRect--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetSize" xreflabel="getSize"><title>getSize</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetSize"/>
+<para>WindowBase::<xref linkend="mthGetSize"/></para>
 
-<![CDATA[
->>--getSize--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetStyleRaw" xreflabel="getStyleRaw"><title>getStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetStyleRaw"/>
+<para>WindowBase::<xref linkend="mthGetStyleRaw"/></para>
 
-<![CDATA[
->>--getStyleRaw----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetText" xreflabel="getText"><title>getText</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetText"/>
+<para>WindowBase::<xref linkend="mthGetText"/></para>
 
-<![CDATA[
->>--getText--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetTextSizePx" xreflabel="getTextSizePx"><title>getTextSizePx</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetTextSizePx"/>
+<para>WindowBase::<xref linkend="mthGetTextSizePx"/></para>
 
-<![CDATA[
->>--getTextSizePx(-text--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogettextsizepx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoGetTextSizeScreen" xreflabel="getTextSizeScreen"><title>getTextSizeScreen</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetTextSizeScreen"/>
+<para>WindowBase::<xref linkend="mthGetTextSizeScreen"/></para>
 
-<![CDATA[
->>--getTextSizeScreen(-text--+---------+--+------------+--+-------------+-)----><
-                             +-,-type--+  +-,-fontSrc--+  +-,-fontSize--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcogettextsizescreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoHide" xreflabel="hide"><title>hide</title>
-<programlisting>
-WindowBase::<xref linkend="mthHide"/>
+<para>WindowBase::<xref linkend="mthHide"/></para>
 
-<![CDATA[
->>--hide-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcohide.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoHideFast" xreflabel="hideFast"><title>hideFast</title>
-<programlisting>
-WindowBase::<xref linkend="mthHideFast"/>
+<para>WindowBase::<xref linkend="mthHideFast"/></para>
 
-<![CDATA[
->>--hideFast-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcohidefast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 <section id="wbdcoIsEnabled" xreflabel="isEnabled"><title>isEnabled</title>
-<programlisting>
-WindowBase::<xref linkend="mthIsEnabled"/>
+<para>WindowBase::<xref linkend="mthIsEnabled"/></para>
 
-<![CDATA[
->>--isEnabled------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoisenabled.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoIsVisible" xreflabel="isVisible"><title>isVisible</title>
-<programlisting>
-WindowBase::<xref linkend="mthIsVisible"/>
+<para>WindowBase::<xref linkend="mthIsVisible"/></para>
 
-<![CDATA[
->>--isVisible------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoisvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoMapWindowPoints" xreflabel="mapWindowPoints"><title>mapWindowPoints</title>
-<programlisting>
-WindowBase::<xref linkend="mthMapWindowPoints"/>
+<para>WindowBase::<xref linkend="mthMapWindowPoints"/></para>
 
-<![CDATA[
->>--mapWindowPoints(--hwndTo--,--points--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomapwindowpoints.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoMove" xreflabel="move"><title>move</title>
-<programlisting>
-WindowBase::<xref linkend="mthMove"/>
+<para>WindowBase::<xref linkend="mthMove"/></para>
 
-<![CDATA[
->>--move(--xPos--,--yPos--+-------------+--)-----><
-                          +-,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoMoveTo" xreflabel="moveTo"><title>moveTo</title>
-<programlisting>
-WindowBase::<xref linkend="mthMoveTo"/>
+<para>WindowBase::<xref linkend="mthMoveTo"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--moveTo(--point--+--------------+--)----------><
-                    +--,-showOpts--+
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomoveto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--moveTo(--x,--y--+--------------+--)----------><
-                    +--,-showOpts--+
-Generic form:
+<para>Form 2:</para>
 
->>--moveTo(--newPos--+--------------+--)---------><
-                     +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomoveto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Generic form:</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomoveto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoMoveWindow" xreflabel="moveWindow"><title>moveWindow</title>
-<programlisting>
-WindowBase::<xref linkend="mthMoveWindow"/>
+<para>WindowBase::<xref linkend="mthMoveWindow"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--moveWindow(--hwndBehind--,--point--+--------------+--)------><
-                                       +--,-showOpts--+
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomovewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--moveWindow(--hwndBehind--,--x,--y--+--------------+--)------><
-                                       +--,-showOpts--+
-Generic form:
+<para>Form 2:</para>
 
->>--moveWindow(--hwndBehind--,--newPos--+--------------+--)-----><
-                                        +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomovewindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Generic form:</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcomovewindow3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoRedraw" xreflabel="redraw"><title>redraw</title>
-<programlisting>
-WindowBase::<xref linkend="mthRedraw"/>
+<para>WindowBase::<xref linkend="mthRedraw"/></para>
 
-<![CDATA[
->>--redraw---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoredraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoRedrawClient" xreflabel="redrawClient"><title>redrawClient</title>
-<programlisting>
-WindowBase::<xref linkend="mthRedrawClient"/>
+<para>WindowBase::<xref linkend="mthRedrawClient"/></para>
 
-<![CDATA[
->>--redrawClient(--+------------+--)-------------><
-                   +--eraseBkg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoredrawclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoResize" xreflabel="resize"><title>resize</title>
-<programlisting>
-WindowBase::<xref linkend="mthResize"/>
+<para>WindowBase::<xref linkend="mthResize"/></para>
 
-<![CDATA[
->>--resize(--width--,--height--+-------------+--)---------------><
-                               +-,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoResizeTo" xreflabel="resizeTo"><title>resizeTo</title>
-<programlisting>
-WindowBase::<xref linkend="mthResizeTo"/>
+<para>WindowBase::<xref linkend="mthResizeTo"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--resizeTo(--size--)---------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoresizeto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--resizeTo(--cx,--cy--)------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoresizeto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--resizeTo(--newSize--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoresizeto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoScreen2client" xreflabel="screen2client"><title>screen2client</title>
-<programlisting>
-WindowBase::<xref linkend="mthScreen2client"/>
+<para>WindowBase::<xref linkend="mthScreen2client"/></para>
 
-<![CDATA[
->>--screen2client(--pointOrRect--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoscreen2client.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoScreenToClient" xreflabel="screenToClient"><title>screenToClient</title>
-<programlisting>
-WindowBase::<xref linkend="mthScreenToClient"/>
+<para>WindowBase::<xref linkend="mthScreenToClient"/></para>
 
-<![CDATA[
->>--screenToClient(--x--,--y--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoscreentoclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoSendMessage" xreflabel="sendMessage"><title>sendMessage</title>
-<programlisting>
-WindowBase::<xref linkend="mthSendMessage"/>
+<para>WindowBase::<xref linkend="mthSendMessage"/></para>
 
-<![CDATA[
->>--sendMessage(--id--,--msg--,--wParam--,--lParam--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosendmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSendMessageHandle" xreflabel="sendMessageHandle"><title>sendMessageHandle</title>
-<programlisting>
-<xref linkend="mthSendMessageHandle"/>
+<para><xref linkend="mthSendMessageHandle"/></para>
 
-<![CDATA[
->>--sendMessageHandle(--id--,--msg--,--wParam--,--lParam--)-----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosendmessagehandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSetRect" xreflabel="setRect"><title>setRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetRect"/>
+<para>WindowBase::<xref linkend="mthSetRect"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setRect(--rectangle--+------------+--)-------><
-                         +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setRect(--point--,--size--+------------+--)-----------------><
-                              +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setRect(--x-,--y-,--cx-,--cy--+------------+--)-------------><
-                                  +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setRect(--ptSizeRectangle--+------------+--)----------------><
-                               +-,-showOpts-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSetStyleRaw" xreflabel="setStyleRaw"><title>setStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetStyleRaw"/>
+<para>WindowBase::<xref linkend="mthSetStyleRaw"/></para>
 
-<![CDATA[
->>--setStyleRaw(--value--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSetText" xreflabel="setText"><title>setText</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetText"/>
+<para>WindowBase::<xref linkend="mthSetText"/></para>
 
-<![CDATA[
->>--setText(--newText--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSetTitle" xreflabel="setTitle"><title>setTitle</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetTitleClsWindowBase"/>
+<para>WindowBase::<xref linkend="mthSetTitleClsWindowBase"/></para>
 
-<![CDATA[
->>--setTitle(--newText--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSetWindowPos" xreflabel="setWindowPos"><title>setWindowPos</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetWindowPos"/>
+<para>WindowBase::<xref linkend="mthSetWindowPos"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setWindowPos(--hwndBehind--,--rectangle--+------------+--)-----------------><
-                                             +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetwindowpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setWindowPos(--hwndBehind--,--point--,--size--+------------+--)------------><
-                                                  +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetwindowpos2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setWindowPos(--hwndBehind--,--x-,--y-,--cx-,--cy--+------------+--)--------><
-                                                      +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetwindowpos3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setWindowPos(--hwndBehind--,--ptSizeRectangle--+------------+--)-----------><
-                                                   +-,-showOpts-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosetwindowpos4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoShow" xreflabel="show"><title>show</title>
-<programlisting>
-WindowBase::<xref linkend="mthShowClsWindowBase"/>
+<para>WindowBase::<xref linkend="mthShowClsWindowBase"/></para>
 
-<![CDATA[
->>--show-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoshow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoShowFast" xreflabel="showFast"><title>showFast</title>
-<programlisting>
-WindowBase::<xref linkend="mthShowFast"/>
+<para>WindowBase::<xref linkend="mthShowFast"/></para>
 
-<![CDATA[
->>--showFast-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoshowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoSizeWindow" xreflabel="sizeWindow"><title>sizeWindow</title>
-<programlisting>
-WindowBase::<xref linkend="mthSizeWindow"/>
+<para>WindowBase::<xref linkend="mthSizeWindow"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--sizeWindow(--hwndBehind--,--size--+--------------+--)-------><
-                                      +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosizewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--sizeWindow(--hwndBehind--,--cx,--cy--+--------------+--)----><
-                                         +--,-showOpts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosizewindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--sizeWindow(--hwndBehind--,--newSize--+--------------+--)----><
-                                         +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcosizewindow3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoTitle" xreflabel="title"><title>title</title>
-<programlisting>
-WindowBase::<xref linkend="mthTitle"/>
+<para>WindowBase::<xref linkend="mthTitle"/></para>
 
-<![CDATA[
->>--title----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcotitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoTitleEquals" xreflabel="title ="><title>title=</title>
-<programlisting>
-WindowBase::<xref linkend="mthTitleEquals"/>
+<para>WindowBase::<xref linkend="mthTitleEquals"/></para>
 
-<![CDATA[
->>--title=newText--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcotitleequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoUpdate" xreflabel="update"><title>update</title>
-<programlisting>
-WindowBase::<xref linkend="mthUpdateClsWindowBase"/>
+<para>WindowBase::<xref linkend="mthUpdateClsWindowBase"/></para>
 
-<![CDATA[
->>--update---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoupdate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoUpdateWindow" xreflabel="updateWindow"><title>updateWindow</title>
-<programlisting>
-WindowBase::<xref linkend="mthUpdateWindow"/>
+<para>WindowBase::<xref linkend="mthUpdateWindow"/></para>
 
-<![CDATA[
->>--updateWindow---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcoupdatewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoWindowRect" xreflabel="windowRect"><title>windowRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthWindowRect"/>
+<para>WindowBase::<xref linkend="mthWindowRect"/></para>
 
-<![CDATA[
->>--windowRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windowbasedco/windowbasedco_wbdcowindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section> <!-- END Section Basic Window Methods  -->

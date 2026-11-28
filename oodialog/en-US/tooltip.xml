@@ -389,11 +389,11 @@
   linkend="mthConnectToolTipEvent">connectToolTipEvent</link>() method of the <link
   linkend="chpDialogObject">dialog</link> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>--connectToolTipEvent(--id--,--event--+-----------+--+-------------+--)------><
-                                        +-,-mthName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_tmthconnecttooltipevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectToolTipEvent() [EventNotification method] -->
 
@@ -404,12 +404,11 @@
   the <link linkend="chpDialogObject">dialog</link> object. This method also returns the instantiated Rexx object that
   represents the created tool tip control. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createToolTip(--id--+----------+--)-------------><
-                        +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_tmthcreatetooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End createToolTipt() [PlainBaseDialog method] -->
 
@@ -420,12 +419,11 @@
   role="italic">new</emphasis> method. Rather a ToolTip object is obtained either by using the <xref
   linkend="mthCreateToolTip"/> method or the <link linkend="mthNewToolTip">newToolTip</link> method of the dialog <link
   linkend="chpDialogObject">object</link>. The syntax for the <emphasis role="italic">newToolTip</emphasis> is:
-<programlisting>
-<![CDATA[
->>-newToolTip(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_tmthnewtooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newToolTip() [PlainBaseDialog method] -->
 
@@ -433,13 +431,11 @@
 <section id="mthActivate" xreflabel="activate"><title>activate</title>
 <indexterm><primary>activate</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>activate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--activate(--+------------+--)-----------------><
-               +--activate--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Activates or deactivates this ToolTip.
@@ -485,12 +481,11 @@
 <section id="mthAddTool" xreflabel="addTool"><title>addTool</title>
 <indexterm><primary>addTool</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>addTool</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addTool(--tool--+---------+--+---------+--+------------+--)----------------><
-                    +-,-text--+  +-,-flags-+  +-,-userData-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthaddtool.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a tool to this ToolTip.
@@ -657,11 +652,11 @@
 <section id="mthAddToolEx" xreflabel="addToolEx"><title>addToolEx</title>
 <indexterm><primary>addToolEx</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>addToolEx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addToolEx(--tool--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthaddtoolex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds the specified tool to this ToolTip.
@@ -731,12 +726,11 @@
 <section id="mthAddToolRect" xreflabel="addToolRect"><title>addToolRect</title>
 <indexterm><primary>addToolRect</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>addToolRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addToolRect(--dlg-,-id-,-rect--+--------+-+---------+-+------------+--)----><
-                                   +-,-txt--+ +-,-flags-+ +-,-userData-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthaddtoolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a tool that uses a rectangular area in the dialog as its trigger point.
@@ -923,12 +917,11 @@
 <section id="mthAdjustRect" xreflabel="adjustRect"><title>adjustRect</title>
 <indexterm><primary>adjustRect</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>adjustRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--adjustRect(--rect--+-----------+--)----------><
-                       +-,-larger--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthadjustrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Calculates a ToolTip control's text display rectangle from its window rectangle, or the ToolTip window rectangle needed to
@@ -1003,12 +996,11 @@
 <section id="mthDelTool" xreflabel="delTool"><title>delTool</title>
 <indexterm><primary>delTool</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>delTool</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delTool(--toolHwnd--+----------+--)----------><
-                        +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthdeltool.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the specified tool from this ToolTip.
@@ -1083,12 +1075,11 @@
 <section id="mthEnumTools" xreflabel="enumTools"><title>enumTools</title>
 <indexterm><primary>enumTools</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>enumTools</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enumTools(--+---------+--)-------------------><
-                +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthenumtools.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves a <xref linkend="clsToolInfo"/> object for the tool at the specified index.
@@ -1154,12 +1145,11 @@
 <section id="mthGetBubbleSize" xreflabel="getBubbleSize"><title>getBubbleSize</title>
 <indexterm><primary>getBubbleSize</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getBubbleSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBubbleSize(--toolHwnd--+----------+--)----><
-                              +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgetbubblesize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the width and height, as a <xref linkend="clsSize"/> object, of this ToolTip control.
@@ -1213,11 +1203,11 @@
 <section id="mthGetCurrentToolInfo" xreflabel="getCurrentToolInfo"><title>getCurrentToolInfo</title>
 <indexterm><primary>getCurrentToolInfo</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getCurrentToolInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCurrentToolInfo---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgetcurrenttoolinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves a <xref linkend="clsToolInfo"/> object whose attributes represent the current tool in this tool tip.
@@ -1252,12 +1242,11 @@
 <section id="mthGetDelayTime" xreflabel="getDelayTime"><title>getDelayTime</title>
 <indexterm><primary>getDelayTime</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getDelayTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDelayTime(--+---------+--)----------------><
-                   +--which--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgetdelaytime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves one of the 3 delay times currently set for this ToolTip.
@@ -1327,11 +1316,11 @@
 <section id="mthGetMargin" xreflabel="getMargin"><title>getMargin</title>
 <indexterm><primary>getMargin</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getMargin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMargin------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgetmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a rectangle that describes the margins of the ToolTip
@@ -1390,11 +1379,11 @@
 <section id="mthGetMaxTipWidth" xreflabel="getMaxTipWidth"><title>getMaxTipWidth</title>
 <indexterm><primary>getMaxTipWidth</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getMaxTipWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMaxTipWidth-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgetmaxtipwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the maximum width for this ToolTip window.
@@ -1429,12 +1418,11 @@
 <section id="mthGetTextClsToolTip" xreflabel="getText"><title>getText</title>
 <indexterm><primary>getText</primary><secondary>ToolTip class</secondary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText(--toolHwnd--+----------+--)----------><
-                        +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettextclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text information this ToolTip control maintains about the specified tool.
@@ -1504,11 +1492,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthGetTipBkColor" xreflabel="getTipBkColor"><title>getTipBkColor</title>
 <indexterm><primary>getTipBkColor</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getTipBkColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTipBkColor--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettipbkcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the background color for this ToolTip window.
@@ -1533,11 +1521,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthGetTipTextColor" xreflabel="getTipTextColor"><title>getTipTextColor</title>
 <indexterm><primary>getTipTextColor</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getTipTextColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTipTextColor------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettiptextcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text color fot this ToolTip window.
@@ -1562,11 +1550,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthGetTitle" xreflabel="getTitle"><title>getTitle</title>
 <indexterm><primary>getTitle</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTitle-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves information concerning the title and icon of this ToolTip control.
@@ -1710,11 +1698,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthGetToolCount" xreflabel="getToolCount"><title>getToolCount</title>
 <indexterm><primary>getToolCount</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getToolCount</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getToolCount---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettoolcount.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the number of tools this ToolTip contains.
@@ -1766,12 +1754,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthGetToolInfo" xreflabel="getToolInfo"><title>getToolInfo</title>
 <indexterm><primary>getToolInfo</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>getToolInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getToolInfo(--toolHwnd--+----------+--)------><
-                            +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthgettoolinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the information, as a <xref linkend="clsToolInfo"/> object, that this tool tip control maintains about the
@@ -1827,11 +1814,11 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthHasCurrentTool" xreflabel="hasCurrentTool"><title>hasCurrentTool</title>
 <indexterm><primary>hasCurrentTool</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>hasCurrentTool</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hasCurrentTool-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthhascurrenttool.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if this ToolTip has a current tool.
@@ -1862,21 +1849,29 @@ Text for the tool tip: Over main dialog, top left quadrant
 <section id="mthHitTestInfoClsToolTip" xreflabel="hitTestInfo"><title>hitTestInfo</title>
 <indexterm><primary>hitTestInfo</primary><secondary>ToolTip class</secondary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>hitTest</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--hitTestInfo(--toolInfo--,--point--)----------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthhittestinfoclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--hitTestInfo(--toolInfo--,--x,--y--)----------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthhittestinfoclstooltip2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--hitTestInfo(--toolInfo--,--ptToTest--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthhittestinfoclstooltip3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests a point to determine whether it is within the bounding rectangle of a tool within the window specified and, if it
@@ -1977,12 +1972,11 @@ Tool info  resource: The NIL object
 <section id="mthManageAtypicalTool" xreflabel="manageAtypicalTool"><title>manageAtypicalTool</title>
 <indexterm><primary>manageAtypicalTool</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>manageAtypicalTool</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--manageAtypicalTool(--toolObj--+-----------+--+-----------+--)--------------><
-                                  +-,-events--+  +-,-methods-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthmanageatypicaltool.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Initiates the management of a ToolTip tool that is a dialog control. This is for a tool that is not the typical tool used
@@ -2191,12 +2185,11 @@ Tool info  resource: The NIL object
 <section id="mthNewToolRect" xreflabel="newToolRect"><title>newToolRect</title>
 <indexterm><primary>newToolRect</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>newToolRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newToolRect(--rect-,-toolHwnd--+----------+--)--------------><
-                                   +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthnewtoolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets a new bounding rectangle for a tool.
@@ -2256,11 +2249,11 @@ Tool info  resource: The NIL object
 <section id="mthPop" xreflabel="pop"><title>pop</title>
 <indexterm><primary>pop</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>pop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pop------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthpop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes, hides, this ToolTip's display window.
@@ -2285,11 +2278,11 @@ Tool info  resource: The NIL object
 <section id="mthPopUpClsToolTip" xreflabel="popUp"><title>popUp</title>
 <indexterm><primary>popUp</primary><secondary>ToolTip class</secondary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>popUp</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--popUp----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthpopupclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Causes this ToolTip to display at the coordinates of the last mouse message.
@@ -2323,12 +2316,11 @@ Tool info  resource: The NIL object
 <section id="mthSetDelayTime" xreflabel="setDelayTime"><title>setDelayTime</title>
 <indexterm><primary>setDelayTime</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setDelayTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDelayTime(--+---------+--+---------+--)---><
-                   +--which--+  +-,-time--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsetdelaytime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the initial, pop-up, and reshow durations for this ToolTip control.
@@ -2416,11 +2408,11 @@ Tool info  resource: The NIL object
 <section id="mthSetMargin" xreflabel="setMargin"><title>setMargin</title>
 <indexterm><primary>setMargin</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setMargin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMargin(--margins--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsetmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the top, left, bottom, and right margins for a ToolTip window. A margin is the distance, in pixels, between the
@@ -2506,11 +2498,11 @@ Tool info  resource: The NIL object
 <section id="mthSetMaxTipWidth" xreflabel="setMaxTipWidth"><title>setMaxTipWidth</title>
 <indexterm><primary>setMaxTipWidth</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setMaxTipWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMaxTipWidth(--max--)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsetmaxtipwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the maximum width, in pixels, for this ToolTip window.
@@ -2583,11 +2575,11 @@ Tool info  resource: The NIL object
 <section id="mthSetTipBkColor" xreflabel="setTipBkColor"><title>setTipBkColor</title>
 <indexterm><primary>setTipBkColor</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setTipBkColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTipBkColor(--color--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsettipbkcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color for this ToolTip window.
@@ -2635,11 +2627,11 @@ Tool info  resource: The NIL object
 <section id="mthSetTipTextColor" xreflabel="setTipTextColor"><title>setTipTextColor</title>
 <indexterm><primary>setTipTextColor</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setTipTextColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTipTextColor(--color--)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsettiptextcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text color for this ToolTip window.
@@ -2686,12 +2678,11 @@ Tool info  resource: The NIL object
 <section id="mthSetTitleClsToolTip" xreflabel="setTitle"><title>setTitle</title>
 <indexterm><primary>setTitle</primary><secondary>ToolTip class</secondary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTitle(--title--+---------+--)-------------><
-                      +-,-icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsettitleclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a title string and optionally an icon image to this ToolTip.
@@ -2814,11 +2805,11 @@ Tool info  resource: The NIL object
 <section id="mthSetToolInfo" xreflabel="setToolInfo"><title>setToolInfo</title>
 <indexterm><primary>setToolInfo</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setToolInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setToolInfo(--toolInfo--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsettoolinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the information that this ToolTip control maintains for a tool.
@@ -2889,11 +2880,11 @@ Tool info  resource: The NIL object
 <section id="mthSetWindowThemeClsToolTip" xreflabel="setWindowTheme"><title>setWindowTheme</title>
 <indexterm><primary>setWindowTheme</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>setWindowTheme</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWindowTheme(--style--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthsetwindowthemeclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the visual style of a ToolTip control.
@@ -2948,12 +2939,11 @@ Tool info  resource: The NIL object
 <section id="mthTrackActivate" xreflabel="trackActivate"><title>trackActivate</title>
 <indexterm><primary>trackActivate</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>trackActivate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--trackActivate(--toolHwnd--+----------+--+-------------+--)--><
-                              +-,-toolID-+  +-,-activate--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthtrackactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Activates or deactivates a tracking ToolTip.
@@ -3021,21 +3011,29 @@ Tool info  resource: The NIL object
 <section id="mthTrackPosition" xreflabel="trackPosition"><title>trackPosition</title>
 <indexterm><primary>trackPosition</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>trackPosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--trackPosition(--point--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthtrackposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--trackPosition(--x,--y--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthtrackposition2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--trackPosition(--pt--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthtrackposition3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the position of a tracking ToolTip.
@@ -3089,11 +3087,11 @@ Generic form:
 <section id="mthUpdateClsToolTip" xreflabel="update"><title>update</title>
 <indexterm><primary>update</primary><secondary>ToolTip class</secondary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>update</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--update---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthupdateclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Forces the current tool to be redrawn.
@@ -3118,11 +3116,11 @@ Generic form:
 <section id="mthUpdateTipText" xreflabel="updateTipText"><title>updateTipText</title>
 <indexterm><primary>updateTipText</primary></indexterm>
 <indexterm><primary>ToolTip class</primary><secondary>updateTipText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateTipText(--toolInfo--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthupdatetiptext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the ToolTip text for a tool.
@@ -3264,11 +3262,11 @@ Generic form:
 <section id="mthForHitTest" xreflabel="forHitTest"><title>forHitTest (Class Method)</title>
 <indexterm><primary>forHitTest</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>forHitTest</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--forHitTest(--hwndObj--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthforhittest.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a new <computeroutput>ToolInfo</computeroutput> object to be used in the <xref linkend="mthHitTestInfoClsToolTip"/>
@@ -3372,12 +3370,11 @@ NO hit
 <section id="mthForID" xreflabel="forID"><title>forID (Class Method)</title>
 <indexterm><primary>forID</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>forID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--forID(--toolHwnd--+----------+--)------------><
-                      +-,-toolID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthforid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a new <computeroutput>ToolInfo</computeroutput> object to be used for tool <link
@@ -3451,12 +3448,11 @@ NO hit
 <section id="mthNewClsToolInfo"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>ToolInfo class</secondary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(-toolHwnd-+----------+-+-------+-+--------+-+-----+-+---------+-+-------+-)--><
-                  +-,-toolID-+ +-,-txt-+ +-,-flgs-+ +-,-r-+ +-,-uData-+ +-,-rsv-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_mthnewclstoolinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ToolInfo</computeroutput> object.
@@ -3650,14 +3646,17 @@ NO hit
 <section id="atrFlags" xreflabel="flags"><title>flags (Attribute)</title>
 <indexterm><primary>flags</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>flags</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--flags-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrflags.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--flags = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrflags_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the flags that define the style and options of the tool.
@@ -3771,14 +3770,17 @@ NO hit
 <section id="atrRect" xreflabel="rect"><title>rect (Attribute)</title>
 <indexterm><primary>rect</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>rect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rect-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--rect = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the bounding rectangle coordinates of the tool when the tool is an application-defined rectangular area within a
@@ -3820,14 +3822,17 @@ NO hit
 <section id="atrResource" xreflabel="resource"><title>resource (Attribute)</title>
 <indexterm><primary>resource</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>resource</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resource-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrresource.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--resource = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrresource_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reserved for future enhancement.
@@ -3866,14 +3871,17 @@ NO hit
 <section id="atrRexxHwnd" xreflabel="rexxHwnd"><title>rexxHwnd (Attribute)</title>
 <indexterm><primary>rexxHwnd</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>rexxHwnd</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rexxHwnd-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrexxhwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--rexxHwnd = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrexxhwnd_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the Rexx object from which the first part of the 2-part system <link
@@ -3907,14 +3915,17 @@ NO hit
 <section id="atrRexxID" xreflabel="rexxID"><title>rexxID (Attribute)</title>
 <indexterm><primary>rexxID</primary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>rexxID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rexxID-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrexxid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--rexxID = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrrexxid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the Rexx object from which the second part of the 2-part system <link
@@ -3948,14 +3959,17 @@ NO hit
 <section id="atrTextClsToolTip" xreflabel="text"><title>text (Attribute)</title>
 <indexterm><primary>text</primary><secondary>ToolInfo class</secondary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>text</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--text-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrtextclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atrtextclstooltip_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text set for the tool.
@@ -4004,14 +4018,17 @@ NO hit
 <section id="atrUserDataClsToolTip" xreflabel="userData"><title>userData (Attribute)</title>
 <indexterm><primary>userData</primary><secondary>ToolInfo class</secondary></indexterm>
 <indexterm><primary>ToolInfo class</primary><secondary>userData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--userData-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atruserdataclstooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--userData = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tooltip/tooltip_atruserdataclstooltip_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the application-defined user data value for the tool.

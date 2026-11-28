@@ -416,12 +416,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
   Check box objects can not be instantiated by the programmer from Rexx code. Rather a check box object is
   obtained by using the <xref linkend="mthNewCheckBox"/> method of the <xref linkend="chpDialogObject"/> object. The
   syntax is:
-<programlisting>
-<![CDATA[
->>--newCheckBox(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthnewcheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newCheckBox() (dialog object method) -->
 
@@ -430,15 +429,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <para>
   A check box object can be created in the dialog template for a <xref linkend="clsUserDialog"/> dialog
   through the <xref linkend="mthCreateCheckBox"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createCheckBox(-id-,--x-,--y--+------+--+------+--+---------+--+---------+->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+  +-,-label-+
-
->----+-----------------+--+--------------+--)----------------------------------><
-     +-,-attributeName-+  +-,-connectOpt-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthcreatecheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createCheckBox() [UserDialog method] -->
 
@@ -446,12 +441,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <section id="mthGetCheckStateClsCheckBox" xreflabel="getCheckState"><title>getCheckState</title>
 <indexterm><primary>getCheckState</primary><secondary>CheckBox class</secondary></indexterm>
 <indexterm><primary>CheckBox class</primary><secondary>getCheckState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCheckState--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgetcheckstateclscheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method overrides the RadioButton <xref linkend="mthGetCheckStateClsRadioButton"/> method to return a keyword
@@ -507,12 +501,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <section id="mthIsIndeterminate" xreflabel="isIndeterminate"><title>isIndeterminate</title>
 <indexterm><primary>isIndeterminate</primary></indexterm>
 <indexterm><primary>CheckBox class</primary><secondary>isIndeterminate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isIndeterminate------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthisindeterminate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the check box is in indeterminate state, or not.
@@ -548,12 +541,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <section id="mthSetIndeterminate" xreflabel="setIndeterminate"><title>setIndeterminate</title>
 <indexterm><primary>setIndeterminate</primary></indexterm>
 <indexterm><primary>CheckBox class</primary><secondary>setIndeterminate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setIndeterminate------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthsetindeterminate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Puts the check box in the indeterminate state. The system will redraw the check box to indicate the indeterminate
@@ -665,11 +657,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
   Group box objects can not be instantiated by the programmer from Rexx code. Rather a group box object is
   obtained by using the <xref linkend="mthNewGroupBox"/> method of the <xref linkend="chpDialogObject" /> object. The syntax
   is:
-<programlisting>
-<![CDATA[
->>--newGroupBox(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthnewgroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newGroupBox() (dialog object method) -->
 
@@ -678,12 +670,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <para>
   A group box object can be create in the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateGroupBox"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createGroupbox(-+------+-,-x-,-y-,-cx-,-cy--+---------+-+--------+-)-------><
-                    +--id--+                    +-,-style-+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthcreategroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createGroupBox() [UserDialog method] -->
 
@@ -693,12 +684,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <section id="mthGBStyleEquals" xreflabel="style="><title>style=</title>
 <indexterm><primary>style=</primary><secondary>GroupBox class</secondary></indexterm>
 <indexterm><primary>GroupBox class</primary><secondary>style=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--style = styleKeyword-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgbstyleequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns a new text alignment to the group box.  By default the text of a group box is in the upper left
@@ -870,12 +860,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
   Radio button objects can not be instantiated by the programmer from Rexx code. Rather a radio button object is
   obtained by using the <xref linkend="mthNewRadioButton"/> method of the <xref linkend="chpDialogObject" /> object. The
   syntax is:
-<programlisting>
-<![CDATA[
->>--newRadioButton(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthnewradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newRadioButton() [PlainBaseDialog method] -->
 
@@ -884,16 +873,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <para>
   A radio button object can be created in the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateRadioButton"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createRadioButton(-id-,-x-,-y-+------+--+------+--+---------+-------------->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+
-
->--+--------+--+--------+--)---------------------------------------------------><
-   +-,-text-+  +-,-attr-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthcreateradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createPushButton() [UserDialog method] -->
 
@@ -901,12 +885,11 @@ size of a move, or the speed) and over-ride actions, such as hitting an edge.</p
 <section id="mthCheckInGroupCls" xreflabel="checkInGroup"><title>checkInGroup (Class)</title>
 <indexterm><primary>checkInGroup</primary></indexterm>
 <indexterm><primary>RadioButton class</primary><secondary>checkInGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--checkInGroup(--dlg--,--idFirst--,--idLast--+------------+--)---------------><
-                                               +-,-idCheck--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthcheckingroupcls.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a check mark to (checks) the specified radio button in a group and removes the check mark from (clears) all other
@@ -987,12 +970,11 @@ return 0
 <section id="mthCheckClsRB" xreflabel="check"><title>check</title>
 <indexterm><primary>check</primary><secondary>RadioButton class</secondary></indexterm>
 <indexterm><primary>RadioButton class</primary><secondary>check</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--check----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthcheckclsrb.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The check method puts the button in the checked state. The system will redraw the button with the check
@@ -1017,12 +999,11 @@ return 0
 <section id="mthChecked" xreflabel="checked"><title>checked</title>
 <indexterm><primary>checked</primary></indexterm>
 <indexterm><primary>RadioButton class</primary><secondary>checked</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--checked--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthchecked.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the button is checked, or not.
@@ -1065,12 +1046,11 @@ end
 <section id="mthGetCheckStateClsRadioButton" xreflabel="getCheckState"><title>getCheckState</title>
 <indexterm><primary>getCheckState</primary><secondary>RadioButton class</secondary></indexterm>
 <indexterm><primary>RadioButton class</primary><secondary>getCheckState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCheckState--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgetcheckstateclsradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a keyword indicating the check state of the radio button, checked or unchecked.
@@ -1117,12 +1097,11 @@ if rb~getCheckState == "CHECKED" then self~printInItalics()
 <section id="mthUncheck" xreflabel="uncheck"><title>uncheck</title>
 <indexterm><primary>uncheck</primary></indexterm>
 <indexterm><primary>RadioButton class</primary><secondary>uncheck</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--uncheck--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthuncheck.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The uncheck method puts the button in the unchecked state. The system will redraw the button without
@@ -1295,11 +1274,11 @@ if rb~getCheckState == "CHECKED" then self~printInItalics()
 <para>
   Push button objects can not be instantiated by the programmer from Rexx code. Rather a push button object is obtained
   by using the <xref linkend="mthNewPushButton"/> method of the <xref linkend="chpDialogObject"/>object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newPushButton(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthnewpushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newPushButton() [PlainBaseDialog method] -->
 
@@ -1308,13 +1287,11 @@ if rb~getCheckState == "CHECKED" then self~printInItalics()
 <para>
   A push button object can be created in the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreatePushButton"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createPushButton(-id-,-x-,-y-,-cx-,-cy-,-+---------+-+-------+-+-------+-)-><
-                                             +-,-style-+ +-,-txt-+ +-,-mth-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthcreatepushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createPushButton() [UserDialog method] -->
 
@@ -1324,13 +1301,11 @@ if rb~getCheckState == "CHECKED" then self~printInItalics()
   To connect event notifications from a button object use the <xref linkend="mthConnectButtonEvent"/> method of the <xref
   linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectButtonEvent(--id--,--event--+----------------+--)-------------------><
-                                       +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_tmthconnectbuttonevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectButtonEvent() [EventNotification method] -->
 
@@ -1338,11 +1313,11 @@ if rb~getCheckState == "CHECKED" then self~printInItalics()
 <section id="mthClick" xreflabel="click"><title>click</title>
 <indexterm><primary>click</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>click</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--click----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthclick.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">click</emphasis> method programmatically clicks the associated button control.  It
@@ -1379,12 +1354,11 @@ self~newPushButton(IDCANCEL)~click
 <section id="mthGetIdealSize" xreflabel="getIdealSize"><title>getIdealSize</title>
 <indexterm><primary>getIdealSize</primary><secondary>Button class</secondary></indexterm>
 <indexterm><primary>Button class</primary><secondary>getIdealSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getIdealSize(--+-------------+--)------------><
-                   +--wantWidth--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgetidealsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   This method queries the button control for its ideal size. The ideal size is the size that best fits its text and image.
   (If the button has an image.)
@@ -1457,11 +1431,11 @@ self~newPushButton(IDCANCEL)~click
 <section id="mthGetImage" xreflabel="getImage"><title>getImage</title>
 <indexterm><primary>getImage</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>getImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImage-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgetimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves a button's image if one is set, or <computeroutput>.nil</computeroutput> if the button does not have an
@@ -1509,12 +1483,11 @@ self~newPushButton(IDCANCEL)~click
 <section id="mthGetImageListClsButton" xreflabel="getImageList"><title>getImageList</title>
 <indexterm><primary>getImageList</primary><secondary>Button class</secondary></indexterm>
 <indexterm><primary>Button class</primary><secondary>getImageList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImageList---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgetimagelistclsbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method retrieves information describing the image list for the associated button, if there is one.
@@ -1624,11 +1597,11 @@ self~newPushButton(IDCANCEL)~click
 <section id="mthGetTextMargin" xreflabel="getTextMargin"><title>getTextMargin</title>
 <indexterm><primary>getTextMargin</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>getTextMargin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextMargin--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthgettextmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method retrieves the margins used to draw text within the button control.
@@ -1700,11 +1673,11 @@ self~newPushButton(IDCANCEL)~click
 <section id="mthPush" xreflabel="push"><title>push</title>
 <indexterm><primary>push</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>push</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--push-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthpush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">push</emphasis> method simulates the user pushing the associated button control.  It
@@ -1750,12 +1723,11 @@ return .true
 <section id="mthSetImage" xreflabel="setImage"><title>setImage</title>
 <indexterm><primary>setImage</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>setImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImage(-newImage-)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthsetimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets, or removes, the image associated with a button. The image can bet a bitmap, icon, or cursor. Note that the
@@ -1816,13 +1788,11 @@ return .true
 <section id="mthSetImageList" xreflabel="setImageList"><title>setImageList</title>
 <indexterm><primary>setImageList</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>setImageList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImageList(--imageList--,--+--------+--,--+-------+--)-------------------><
-                                 +-margin-+     +-align-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthsetimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets, or removes, the image list for the button. To remove an existing image list, the programmer passes in .nil for
@@ -2023,12 +1993,11 @@ return 0
 <section id="mthSetTextMargin" xreflabel="setTextMargin"><title>setTextMargin</title>
 <indexterm><primary>setTextMargin</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>setTextMargin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTextMargin(--margins--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthsettextmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method sets the margins for drawing text in the associated button control.
@@ -2097,11 +2066,11 @@ return 0
 <section id="mthStateClsButton" xreflabel="state"><title>state</title>
 <indexterm><primary>state</primary><secondary>Button class</secondary></indexterm>
 <indexterm><primary>Button class</primary><secondary>state</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--state----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthstateclsbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">state</emphasis> method retrieves the current state of the associated button control.
@@ -2180,12 +2149,11 @@ say button~State
 <section id="mthStateEquals" xreflabel="state="><title>state=</title>
 <indexterm><primary>state=</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>state=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--state = newState-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthstateequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">state=</emphasis> method sets the state for the associated button control.
@@ -2300,12 +2268,11 @@ button~state="FOCUS PUSHED"
 <section id="mthStyleEquals" xreflabel="style="><title>style=</title>
 <indexterm><primary>style=</primary></indexterm>
 <indexterm><primary>Button class</primary><secondary>style=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--style = newStyle-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/button/button_mthstyleequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method assigns a new style to the <xref linkend="ovvUnderlying"/> button control.

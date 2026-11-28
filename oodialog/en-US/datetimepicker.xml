@@ -410,12 +410,11 @@
   <computeroutput>DateTimePicker</computeroutput> objects can not be instantiated by the programmer from Rexx code using a <emphasis
   role="italic">new</emphasis>() method. Rather, a date and time picker object is obtained by using the <xref
   linkend="mthNewDateTimePicker"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newDateTimePicker(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_tmthnewdatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newDateTimePicker() (dialog object method) -->
 
@@ -426,13 +425,11 @@
   A date and time picker control can be added to the dialog template of a <xref linkend="clsUserDialog" />) through the
   <xref linkend="mthCreateDateTimePicker"/> method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>-createDateTimePicker(-id-,--x-,--y-,--cx-,--cy-+----------+-+-------------+--><
-                                                  +-,--style-+ +-,--attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_tmthcreatedatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createDateTimePicker() (UserDialog method) -->
 
@@ -443,13 +440,11 @@
   To connect event notifications from a DTP control use the <xref linkend="mthConnectDateTimePickerEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectDateTimePickerEvent(--id-,-evt--+----------+-+-------------+-)------><
-                                           +-,--mName-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_tmthconnectdatetimepickerevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End EventNotification::connectDateTimePickerEvent() (dialog object method) -->
 
@@ -457,12 +452,11 @@
 <section id="mthCloseMonthCal" xreflabel="closeMonthCal"><title>closeMonthCal</title>
 <indexterm><primary>closeMonthCal</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>closeMonthCal</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--closeMonthCal--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthclosemonthcal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Closes the drop down month calendar control of the date time picker.
@@ -499,12 +493,11 @@
 <section id="mthGetDateTime" xreflabel="getDateTime"><title>getDateTime</title>
 <indexterm><primary>getDateTime</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getDateTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getDateTime----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetdatetime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the currently selected date and time for the DTP and returns it as a <computeroutput>DateTime</computeroutput> object.
@@ -555,12 +548,11 @@
 <section id="mthGetIdealSizeClsDTP" xreflabel="getIdealSize"><title>getIdealSize</title>
 <indexterm><primary>getIdealSize</primary><secondary>DateTimePicker class</secondary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getIdealSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getIdealSize(--size--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetidealsizeclsdtp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the size needed to display the date time picker control without clipping.
@@ -627,12 +619,11 @@
 <section id="mthGetInfo" xreflabel="getInfo"><title>getInfo</title>
 <indexterm><primary>getInfo</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getInfo--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <computeroutput>Directory</computeroutput> object with information about the date time picker.
@@ -801,12 +792,11 @@ UpDown:      The NIL object
 <section id="mthGetMonthCal" xreflabel="getMonthCal"><title>getMonthCal</title>
 <indexterm><primary>getMonthCal</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getMonthCal</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthCal----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetmonthcal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the <xref linkend="clsMonthCalendar"/> object for a date and time picker's (DTP) child
@@ -876,12 +866,11 @@ UpDown:      The NIL object
 <section id="mthGetMonthCalColor" xreflabel="getMonthCalColor"><title>getMonthCalColor</title>
 <indexterm><primary>getMonthCalColor</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getMonthCalColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthCalColor(--calendarPart--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetmonthcalcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the color for the given portion of DTP control's child month calendar control.
@@ -991,12 +980,11 @@ UpDown:      The NIL object
 <section id="mthGetMonthCalFont" xreflabel="getMonthCalFont"><title>getMonthCalFont</title>
 <indexterm><primary>getMonthCalFont</primary></indexterm>
 <indexterm><primary>DateTimePicker</primary><secondary>getMonthCalFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthCalFont------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetmonthcalfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the font that the DTP control's child month calendar control is currently using.
@@ -1027,12 +1015,11 @@ UpDown:      The NIL object
 <section id="mthGetMonthCalStyle" xreflabel="getMonthCalStyle"><title>getMonthCalStyle</title>
 <indexterm><primary>getMonthCalStyle</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getMonthCalStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMonthCalStyle-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetmonthcalstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the style keywords of the date and time picker's child month calendar control.
@@ -1196,12 +1183,11 @@ return 0
 <section id="mthGetRangeClsDTP" xreflabel="getRange"><title>getRange</title>
 <indexterm><primary>getRange</primary><secondary>DateTimePicker class</secondary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>getRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRange(--range--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthgetrangeclsdtp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current minimum and maximum allowable times for a date and time picker (DTP) control.
@@ -1300,12 +1286,11 @@ The maximum time for the DTP control is: 2011-12-31T11:59:59.999000.
 <section id="mthSetDateTime" xreflabel="setDateTime"><title>setDateTime</title>
 <indexterm><primary>setDateTime</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>setDateTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDateTime(--dateTime--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetdatetime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the date and time for the DTP control to that specified.
@@ -1373,12 +1358,11 @@ The maximum time for the DTP control is: 2011-12-31T11:59:59.999000.
 <section id="mthSetFormat" xreflabel="setFormat"><title>setFormat</title>
 <indexterm><primary>setFormat</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>setFormat</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFormat(--format--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetformat.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the display of a date and time picker (DTP) control based the specified <link
@@ -1442,12 +1426,11 @@ Monday October 24, 2011 - 11:52 AM
 <section id="mthSetMonthCalColor" xreflabel="setMonthCalColor"><title>setMonthCalColor</title>
 <indexterm><primary>setMonthCalColor</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>setMonthCalColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMonthCalColor(--which--,--color--)--------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetmonthcalcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the color for the specified portion of the DTP control's child month calendar control.
@@ -1558,12 +1541,11 @@ Monday October 24, 2011 - 11:52 AM
 <section id="mthSetMonthCalFont" xreflabel="setMonthCalFont"><title>setMonthCalFont</title>
 <indexterm><primary>setMonthCalFont</primary></indexterm>
 <indexterm><primary>DateTimePicker</primary><secondary>setMonthCalFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMonthCalFont(--newFont--+-----------+--)--><
-                               +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetmonthcalfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the font to be used by the date and time picker control's child month calendar control.
@@ -1610,12 +1592,11 @@ Monday October 24, 2011 - 11:52 AM
 <section id="mthSetMonthCalStyle" xreflabel="setMonthCalStyle"><title>setMonthCalStyle</title>
 <indexterm><primary>setMonthCalStyle</primary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>setMonthCalStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMonthCalStyle(--style--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetmonthcalstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the style for the DTP control's child month calendar control.
@@ -1801,12 +1782,11 @@ Style (Windows 2000 or XP): NOCIRCLE NOTODAY
 <section id="mthSetRangeClsDTP" xreflabel="setRange"><title>setRange</title>
 <indexterm><primary>setRange</primary><secondary>DateTimePicker class</secondary></indexterm>
 <indexterm><primary>DateTimePicker class</primary><secondary>setRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setRange(--dateTimes--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/datetimepicker/datetimepicker_mthsetrangeclsdtp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the minimum and maximum allowable dates / times for the date time picker control.

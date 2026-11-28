@@ -601,29 +601,35 @@
 </para>
 
 <section id="wbdcoFactorX" xreflabel="factorX"><title>factorX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorX"/>
+<para>WindowBase::<xref linkend="atrFactorX"/></para>
 
-<![CDATA[
->>--factorX--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcofactorx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorX = ratio------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcofactorx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdcoFactorY" xreflabel="factorY"><title>factorY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorY"/>
+<para>WindowBase::<xref linkend="atrFactorY"/></para>
 
-<![CDATA[
->>--factorY--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcofactory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorY = ratio------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcofactory_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -631,14 +637,17 @@ WindowBase::<xref linkend="atrFactorY"/>
 <indexterm><primary>hDlg</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hDlg</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>hDlg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hDlg-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrhdlg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hDlg = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrhdlg_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">hDlg</emphasis> attribute reflects the window <xref linkend="defHandle"/> of
@@ -663,28 +672,30 @@ WindowBase::<xref linkend="atrFactorY"/>
 
 
 <section id="wbdcoHwnd" xreflabel="hwnd"><title>hwnd</title>
-<programlisting>
-WindowBase::<xref linkend="atrHwnd"/>
+<para>WindowBase::<xref linkend="atrHwnd"/></para>
 
-<![CDATA[
->>--hwnd-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcohwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="atrID" xreflabel="id"><title>id (Attribute)</title>
 <indexterm><primary>id</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>id</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>id</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--id-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--id = varName---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">id</emphasis> attribute reflects the numeric resource ID for this dialog control.
@@ -707,16 +718,19 @@ WindowBase::<xref linkend="atrHwnd"/>
 
 
 <section id="wbdcoInitCode" xreflabel="initCode"><title>initCode (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrInitCode"/>
+<para>WindowBase::<xref linkend="atrInitCode"/></para>
 
-<![CDATA[
->>--initCode-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcoinitcode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--initCode = code------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcoinitcode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -724,14 +738,17 @@ WindowBase::<xref linkend="atrInitCode"/>
 <indexterm><primary>oDlg</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>oDlg</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>oDlg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--oDlg-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrodlg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--oDlg = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_atrodlg_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">oDlg</emphasis> attribute reflects the Rexx dialog object that this dialog control belongs
@@ -756,50 +773,58 @@ WindowBase::<xref linkend="atrInitCode"/>
 
 
 <section id="wbdcoSizeX" xreflabel="sizeX"><title>sizeX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeX"/>
+<para>WindowBase::<xref linkend="atrSizeX"/></para>
 
-<![CDATA[
->>--sizeX----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcosizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeX = dialogUnits--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcosizex_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoSizeY" xreflabel="sizeY"><title>sizeY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeY"/>
+<para>WindowBase::<xref linkend="atrSizeY"/></para>
 
-<![CDATA[
->>--sizeY----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcosizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeY = dialogUnits--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcosizey_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoPixelCX" xreflabel="pixelCX"><title>pixelCX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCX"/>
+<para>WindowBase::<xref linkend="atrPixelCX"/></para>
 
-<![CDATA[
->>--pixelCX--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcopixelcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdcoPixelCY" xreflabel="pixelCY"><title>pixelCY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCY"/>
+<para>WindowBase::<xref linkend="atrPixelCY"/></para>
 
-<![CDATA[
->>--pixelCY--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_wbdcopixelcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Attributes Section -->
@@ -819,11 +844,11 @@ WindowBase::<xref linkend="atrPixelCY"/>
 <indexterm><primary>assignFocus</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>assignFocus</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>assignFocus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--assignFocus----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthassignfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns the input focus to this dialog control.
@@ -857,30 +882,37 @@ WindowBase::<xref linkend="atrPixelCY"/>
 <indexterm><primary>clearRect</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>clearRect</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>clearRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--clearRect(--rectangle--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthclearrectclsdialogcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthclearrectclsdialogcontrol2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clearRect(--pt1--,--pt2--)-------------------><
+<para>Form 3:</para>
 
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthclearrectclsdialogcontrol3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Generic form:</para>
 
->>--clearRect(--x-,--y-,--cx-,--cy--)------------><
-
-
-Generic form:
-
->>--clearRect(--rectCoordinates--)---------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthclearrectclsdialogcontrol4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">clearRect</emphasis> method clears the specified rectangular within the client area of
@@ -935,12 +967,11 @@ Generic form:
 <indexterm><primary>connectCharEvent</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>connectCharEvent</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>connectCharEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectCharEvent(--+--------------+--)-------><
-                       +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthconnectcharevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectCharEvent</emphasis> method connects a keyboard <emphasis role="italic">character</emphasis> event notification to
@@ -1305,12 +1336,11 @@ Generic form:
 <indexterm><primary>connectFKeyPress</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>connectFKeyPress</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>connectFKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectFKeyPress(--methodName--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthconnectfkeypressdialogcontrolobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectFKeyPress</emphasis> method connects all F Key key press events to a method in the
@@ -1437,13 +1467,11 @@ Generic form:
 <indexterm><primary>connectKeyPress</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>connectKeyPress</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>connectKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectKeyPress(--methodName--,--keys--+-----------+--)-----><
-                                           +-,-filter--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthconnectkeypressdialogcontrolobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectKeyPress</emphasis> method connects a key press <xref linkend="ovvEvents"/>
@@ -1838,12 +1866,11 @@ Generic form:
 <indexterm><primary>data method</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>data method</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>data method</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--data-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">data</emphasis> method retrieves the current
@@ -1932,12 +1959,11 @@ Generic form:
 <indexterm><primary>data=</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>data=</secondary></indexterm>
 <indexterm><primary>DialogCcontrol class</primary><secondary>data=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--data = newData-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthdataequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the <link linkend="sctUnderstandingDataAttributes">data</link> of the dialog control to the new value specified.
@@ -2003,12 +2029,11 @@ Generic form:
 <indexterm><primary>disconnectKeyPress</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>disconnectKeyPress</secondary></indexterm>
 <indexterm><primary>DialogControl object</primary><secondary>disconnectKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disconnectKeyPress(--+--------------+--)-----><
-                         +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthdisconnectkeypressdialogcontrolobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Disconnects a method in the Rexx dialog from a previously connected key press <xref linkend="ovvEvents"/>.
@@ -2108,12 +2133,11 @@ method onDisable
 <indexterm><primary>getTextSizeDlg</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>getTextSizeDlg</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>getTextSizeDlg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizeDlg(--text--+-------------+--+-------------+--+---------+--)----><
-                           +-,-fontname--+  +-,-fontSize--+  +-,-hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthgettextsizedlgclsdialogcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Calculates the size, (width and height,) in <xref linkend="defDialogUnit"/> for a given string.
@@ -2208,13 +2232,11 @@ method onDisable
 <indexterm><primary>group</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>group</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>group</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--group(--+-----------+--)---------------------><
-            +-wantStyle-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds or removes the <xref linkend="wsgroup"/> style for this control.
@@ -2287,12 +2309,11 @@ method onDisable
 <indexterm><primary>hasKeyPressConnection</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>hasKeyPressConnection</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>hasKeyPressConnection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hasKeyPressConnection(--+--------------+--)--><
-                            +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthhaskeypressconnectiondialogcontrolobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Queries if a specific method in the Rexx dialog has a connection to a key down event, or if any methods are connected
@@ -2373,30 +2394,37 @@ method onDisable
 <indexterm><primary>redrawRect</primary><secondary>dialog control object</secondary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>redrawRect</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>redrawRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--redrawRect(--rectangle--+---------+--)----------------------><
-                            +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthredrawrectclsdialogcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--redrawRect(--pt1--,--pt2--+---------+--)--------------------><
-                              +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthredrawrectclsdialogcontrol2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--redrawRect(--x-,--y-,--x1-,--y1--+---------+--)-------------><
-                                     +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthredrawrectclsdialogcontrol3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--redrawRect(--rectCoordinates--+---------+--)----------------><
-                                  +-,-erase-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthredrawrectclsdialogcontrol4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">redrawRect</emphasis> method redraws the specified
@@ -2461,12 +2489,11 @@ Generic form:
 <indexterm><primary>setColor</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setColor</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>setColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setColor(--+------+--+-------+--+---------+--)--------------><
-               +-,-bk-+  +-,-fg--+  +-,-isClr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthsetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color or foreground color, or both, for this dialog control.
@@ -2543,11 +2570,11 @@ Generic form:
 <section id="mthSetParentClsDialogControl" xreflabel="setParent"><title>setParent</title>
 <indexterm><primary>setParent</primary><secondary>DialogControl class</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>setParent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setParent(--parent--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthsetparentclsdialogcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets a new parent for this dialog control.
@@ -2665,12 +2692,11 @@ Generic form:
 <indexterm><primary>setSysColor</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setSysColor</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>setSysColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSysColor(--+------+--+-------+--)---------><
-                  +-,-bk-+  +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthsetsyscolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color or foreground color, or both, for this dialog control using the system <link
@@ -2741,11 +2767,11 @@ Generic form:
 <indexterm><primary>setWindowTheme</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>setWindowTheme</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>setWindowTheme</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWindowTheme(--themeName--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthsetwindowthemeclsdialogcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the visual theme for this dialog control window, causes the window to use a different set of visual style
@@ -2819,13 +2845,11 @@ Generic form:
 <indexterm><primary>tabStop</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>tabStop</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>tabStop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--tabStop(--+-----------+--)-------------------><
-              +-wantStyle-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthtabstop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Add or remove the <xref linkend="wstabstop"/> style for this control.
@@ -2913,12 +2937,11 @@ Generic form:
 <indexterm><primary>textSize</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>textSize</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>textSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--textSize(--text--,--size--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthtextsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Computes the width and height in pixels of the specified string of text when displayed by this control.
@@ -2983,12 +3006,11 @@ Generic form:
 <indexterm><primary>useUnicode</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>useUnicode</secondary></indexterm>
 <indexterm><primary>Dialog Control class</primary><secondary>useUnicode</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--useUnicode(--use--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthuseunicode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the Unicode character format flag that tells the dialog control to use, or not use, Unicode.
@@ -3035,12 +3057,11 @@ Generic form:
 <indexterm><primary>useVersion</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>useVersion</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>useVersion</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--useVersion(--versionNumber--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthuseversion.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method is used to inform the control that the programmer is expecting a behavior associated with a particular
@@ -3094,12 +3115,11 @@ Generic form:
 <indexterm><primary>usingUnicode</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>usingUnicode</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>usingUnicode</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--usingUnicode---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthusingunicode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the dialog control is using Unicode characters.
@@ -3138,12 +3158,11 @@ Generic form:
 <indexterm><primary>usingVersion</primary></indexterm>
 <indexterm><primary>dialog control object</primary><secondary>usingVersion</secondary></indexterm>
 <indexterm><primary>DialogControl class</primary><secondary>usingVersion</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--usingVersion---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogcontrolobject/dialogcontrolobject_mthusingversion.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the common control version number the control is using, if the <link linkend="mthUseVersion">useVersion</link>

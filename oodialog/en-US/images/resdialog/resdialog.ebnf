@@ -1,0 +1,3 @@
+resdialog_mthnewclsresdialog ::= 'new(' module ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ')'
+
+resdialog_mthnewclsrcdialog ::= 'init(' script ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ( ',' opts )? ( ',' expected )? ')'

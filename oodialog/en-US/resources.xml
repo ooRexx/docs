@@ -234,13 +234,11 @@
 
 <section id="mthColorRef" xreflabel="colorRef"><title>colorRef (Class Method)</title>
 <indexterm><primary>colorRef</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>-.Image~colorRef(--+---+--+-----+--+-----+--)-----------------><
-                     +-R-+  +-,-G-+  +-,-B-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthcolorref.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows API uses a COLORREF to specify a RGB color.  This is a 32-bit number with a
@@ -312,12 +310,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthFromFilesClsImage" xreflabel="fromFiles"><title>fromFiles (Class method)</title>
 <indexterm><primary>fromFiles</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fromFiles(--files--+--------+--+--------+--+---------+--)---><
-                       +-,-type-+  +-,-size-+  +-,-flags-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthfromfilesclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets an array of .Image objects, using an array of file names.  This method is useful to load more
@@ -424,12 +421,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthFromIDsClsImage" xreflabel="fromIDs"><title>fromIDs (Class method)</title>
 <indexterm><primary>fromIDs</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fromIDs(--ids,--+--------+--+--------+--+---------+--)------><
-                    +-,-type-+  +-,-size-+  +-,-flags-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthfromidsclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Uses an array of resource IDs to instantiate and return an array of .Image objects.  This method loads
@@ -536,12 +532,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 
 <section id="mthGetBValue" xreflabel="getBValue"><title>getBValue (Class Method)</title>
 <indexterm><primary>getRValue</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-.Image~getBValue(--colorRef--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetbvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the blue component of a RGB color.
@@ -579,12 +574,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 
 <section id="mthGetGValue" xreflabel="getGValue"><title>getGValue (Class Method)</title>
 <indexterm><primary>getRValue</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-.Image~getGValue(--colorRef--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetgvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the green component of a RGB color.
@@ -624,12 +618,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetImageClsImage" xreflabel="getImage"><title>getImage (Class method)</title>
 <indexterm><primary>getImage</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImage(--id--+--------+--+--------+--+---------+--)-------><
-                   +-,-type-+  +-,-size-+  +-,-flags-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetimageclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new .Image object from either an image file or from one of the system images.  When id
@@ -778,12 +771,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 
 <section id="mthGetRValue" xreflabel="getRValue"><title>getRValue (Class Method)</title>
 <indexterm><primary>getRValue</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-.Image~getRValue(--colorRef--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetrvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the red component of a RGB color.
@@ -866,12 +858,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthToIDClsImage" xreflabel="toID"><title>toID (Class method)</title>
 <indexterm><primary>id</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--toID(--symbolicName--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthtoidclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">toID</emphasis> method is used to translate a symbolic name to its
@@ -937,12 +928,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthUserIcon" xreflabel="userIcon"><title>userIcon (Class method)</title>
 <indexterm><primary>userIcon</primary></indexterm>
 <indexterm><primary>userIcon</primary><secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--userIcon(--dlg--,--id--+---------+--+---------+--)----------><
-                           +-,-size--+  +-,-opts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthusericon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a new <computeroutput>Image</computeroutput> object from an icon resource added to the dialog through the
@@ -1083,12 +1073,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthHandleClsImage" xreflabel="handle"><title>handle</title>
 <indexterm><primary>handle</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--handle---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthhandleclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the Windows system handle to the image this object represents.  It is an error to invoke this
@@ -1133,12 +1122,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthReleaseClsImage" xreflabel="release"><title>release</title>
 <indexterm><primary>release</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--release--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthreleaseclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the image.  This will free up operating system resources used for the image.  See the
@@ -1232,12 +1220,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthIsNullClsImage" xreflabel="isNull"><title>isNull</title>
 <indexterm><primary>isNull</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isNull---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthisnullclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The isNull() method tests if the image object is valid.  The image will be null if an error occurred
@@ -1288,12 +1275,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthSystemErrorCodeClsImage" xreflabel="systemErrorCode"><title>systemErrorCode</title>
 <indexterm><primary>systemErrorCode</primary>
 <secondary>Image class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--systemErrorCode------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthsystemerrorcodeclsimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The systemErrorCode attribute of the image object will reflect any system error codes that are detected
@@ -1484,12 +1470,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthCreateClsImageList" xreflabel="create"><title>create (Class method)</title>
 <indexterm><primary>create</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--create(--+--------+-+---------+-+---------+-+--------+--)---><
-             +--size--+ +-,-flags-+ +-,-count-+ +-,-grow-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthcreateclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a new empty image list of the type specified.
@@ -1679,12 +1664,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthAddClsImageList" xreflabel="add"><title>add</title>
 <indexterm><primary>add</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--add(--image-+---------+--)-------------------><
-                +-,-mask--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthaddclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a bitmap image or images to the image list.  The number of images is inferred from the width of
@@ -1761,12 +1745,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthAddIcon" xreflabel="addIcon"><title>addIcon</title>
 <indexterm><primary>addIcon</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addIcon(--image--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthaddicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds an icon or cursor image to the image list.  If the image list is masked, then both the image and
@@ -1848,12 +1831,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthAddImagesClsImageList" xreflabel="addImages"><title>addImages</title>
 <indexterm><primary>addImages</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addImages(--images--+---------+--)-----------><
-                        +-,-cRef--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthaddimagesclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a number of images to the image list.  The images are supplied in a non-sparse array and must all
@@ -1972,12 +1954,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthAddMaskedClsImageList" xreflabel="addMasked"><title>addMasked</title>
 <indexterm><primary>addMasked</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addMasked(--image-,-cRef--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthaddmaskedclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a bitmap image, or images, to the image list.  The COLORREF cRef is used to generate the mask.
@@ -2066,12 +2047,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthDuplicateClsImageList" xreflabel="duplicate"><title>duplicate</title>
 <indexterm><primary>duplicate</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--duplicate------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthduplicateclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a duplicate image list.  All information in the original image list is copied to the new image
@@ -2130,12 +2110,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetCountClsImageList" xreflabel="getCount"><title>getCount</title>
 <indexterm><primary>getCount</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCount-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetcountclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the number of images in the image list.
@@ -2184,12 +2163,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetIconClsImageList" xreflabel="getIcon"><title>getIcon</title>
 <indexterm><primary>getIcon</primary><secondary>ImageList class</secondary></indexterm>
 <indexterm><primary>ImageList class</primary><secondary>getIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getIcon(--index--+--------------+--+-----------+--)------------------------><
-                     +-,-drawStyle--+  +-,-ovrLay--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgeticonclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates and returns an icon image from an image and mask in this image list.
@@ -2344,12 +2322,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetImageSizeClsImageList" xreflabel="getImageSize"><title>getImageSize</title>
 <indexterm><primary>getImageSize</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImageSize---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetimagesizeclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the size of the images in the image list.  All images in any single image list have the same
@@ -2403,12 +2380,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthHandleClsImageList" xreflabel="handle"><title>handle</title>
 <indexterm><primary>handle</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--handle---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthhandleclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the Windows system handle to the image list this object represents.  It is an error to invoke
@@ -2452,12 +2428,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthIsNullClsImageList" xreflabel="isNull"><title>isNull</title>
 <indexterm><primary>isNull</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isNull---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthisnullclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Used to check if an image list is valid. This method can be invoked on any image list, even after it
@@ -2509,12 +2484,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthReleaseClsImageList" xreflabel="release"><title>release</title>
 <indexterm><primary>release</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--release--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthreleaseclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the image list allowing the operating system to reclaim the resources used by the image list.
@@ -2566,12 +2540,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthRemoveClsImageList" xreflabel="remove"><title>remove</title>
 <indexterm><primary>remove</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--remove(--index--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthremoveclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the image at <emphasis role="italic">index</emphasis> from the image list.  When the image is
@@ -2643,12 +2616,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthRemoveAllClsImageList" xreflabel="removeAll"><title>removeAll</title>
 <indexterm><primary>removeAll</primary>
 <secondary>ImageList class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeAll------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthremoveallclsimagelist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes all images from the image list.
@@ -2809,11 +2781,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 
 <section id="mthNewClsResourceImage" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--fileOrDlg--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthnewclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new resource image that represents the executable module specified by <emphasis
@@ -2911,12 +2883,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetImageClsResourceImage" xreflabel="getImage"><title>getImage</title>
 <indexterm><primary>getImage</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImage(--id--+--------+--+--------+--+---------+--)-------><
-                   +-,-type-+  +-,-size-+  +-,-flags-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetimageclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Loads the specified image resource in the module and returns a new
@@ -3040,12 +3011,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthGetImagesClsResourceImage" xreflabel="getImages"><title>getImages</title>
 <indexterm><primary>getImages</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImages(--ids,--+--------+--+--------+--+---------+--)----><
-                      +-,-type-+  +-,-size-+  +-,-flags-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthgetimagesclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Loads a number of image resources from the module. An array of resource IDs is used to specify which
@@ -3233,12 +3203,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthHandleClsResourceImage" xreflabel="handle"><title>handle</title>
 <indexterm><primary>handle</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--handle---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthhandleclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the Windows system handle for the resource module.  It is an error to invoke this method if the
@@ -3289,12 +3258,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthIsNullClsResourceImage" xreflabel="isNull"><title>isNull</title>
 <indexterm><primary>isNull</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isNull---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthisnullclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the resource image is valid.  <computeroutput>isNull()</computeroutput> will always
@@ -3341,12 +3309,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthReleaseClsResourceImage" xreflabel="release"><title>release</title>
 <indexterm><primary>release</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--release--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthreleaseclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the resource module so that the operating system can reclaim the system resources.  After the
@@ -3414,12 +3381,11 @@ A fancy purple: 16734709 (0x00FF59F5)
 <section id="mthSystemErrorCodeClsResourceImage" xreflabel="systemErrorCode"><title>systemErrorCode</title>
 <indexterm><primary>systemErrorCode</primary>
 <secondary>ResourceImage class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--systemErrorCode------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resources/resources_mthsystemerrorcodeclsresourceimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   When a method for a resource image is invoked that sets the

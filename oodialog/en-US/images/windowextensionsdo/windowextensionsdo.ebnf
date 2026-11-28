@@ -1,0 +1,77 @@
+windowextensionsdo_wedocreatebrush ::= 'createBrush(' color? ( ',' brushSpecifier )? ')'
+
+windowextensionsdo_wedocreatefont ::= 'createFont(' fontName? ( ',' fontSize )? ( ',' style )? ( ',' fontWidth )? ')'
+
+windowextensionsdo_wedocreatefontex ::= 'createFontEx(' fontName ( ',' pointSize )? ( ',' additional )? ')'
+
+windowextensionsdo_wedocreatepen ::= 'createPen(' width? ( ',' style )? ( ',' color )? ')'
+
+windowextensionsdo_wedodeletefont ::= 'deleteFont(' hFont ')'
+
+windowextensionsdo_wedodeleteobject ::= 'deleteObject(' obj ')'
+
+windowextensionsdo_wedodrawanglearc ::= 'drawAngleArc(' dc ',' xs ',' ys ',' x ',' y ',' radius ',' startangle ',' sweepangle ')'
+
+windowextensionsdo_wedodrawarc ::= 'drawArc(' dc ',' x ',' y ',' x2 ',' y2 ( ',' r1x )? ( ',' r1y )? ( ',' r2x )? ( ',' r2y )? ')'
+
+windowextensionsdo_wedodrawline ::= 'drawLine(' dc ',' fromX? ',' fromY? ',' toX ',' toY ')'
+
+windowextensionsdo_wedodrawpie ::= 'drawPie(' dc ',' x ',' y ',' x2 ',' y2 ( ',' r1x )? ( ',' r1y )? ( ',' r2x )? ( ',' r2y )? ')'
+
+windowextensionsdo_wedodrawpixel ::= 'drawPixel(' dc ',' x ',' y ',' color ')'
+
+windowextensionsdo_wedofilldrawing ::= 'fillDrawing(' dc ',' x ',' y ',' color ')'
+
+windowextensionsdo_wedofillrect ::= 'fillRect(' dc ',' rect ',' brush ')'
+
+windowextensionsdo_wedofontcolor ::= 'fontColor(' color ',' dc ')'
+
+windowextensionsdo_wedofonttodc ::= 'fontToDC(' dc ',' hFont ')'
+
+windowextensionsdo_wedofreedc ::= 'freeDC(' dc ')'
+
+windowextensionsdo_wedogetarcdirection ::= 'getArcDirection(' dc ')'
+
+windowextensionsdo_wedogetdc ::= 'getDC'
+
+windowextensionsdo_wedogetfont ::= 'getFont'
+
+windowextensionsdo_wedogetpixel ::= 'getPixel(' dc ',' x ',' y ')'
+
+windowextensionsdo_wedogetsysbrush ::= 'getSysBrush(' sysColor ')'
+
+windowextensionsdo_wedogettextalign ::= 'getTextAlign(' hDC ')'
+
+windowextensionsdo_wedogettextextent ::= 'getTextExtent(' hDC ',' text ')'
+
+windowextensionsdo_wedohscrollpos ::= 'hScrollPos'
+
+windowextensionsdo_wedoloadbitmap ::= 'loadBitmap(' bmpFilename ( ',' loadOpt )? ')'
+
+windowextensionsdo_wedoobjecttodc ::= 'objectToDC(' dc ',' obj ')'
+
+windowextensionsdo_wedoopaquetext ::= 'opaqueText(' dc ')'
+
+windowextensionsdo_wedorectangle ::= 'rectangle(' dc ',' x ',' y ',' x2 ',' y2 ( ',' keyWord )? ')'
+
+windowextensionsdo_wedoremovebitmap ::= 'removeBitmap(' hBitmap ')'
+
+windowextensionsdo_wedoscrollclswe ::= 'scroll(' cx ',' cy ')'
+
+windowextensionsdo_wedosetarcdirection ::= 'setArcDirection(' dc ( ',' direction )? ')'
+
+windowextensionsdo_wedosetfont ::= 'setFont(' fontHandle ( ',' redraw )? ')'
+
+windowextensionsdo_wedosethscrollpos ::= 'setHScrollPos(' position ( ',' redraw )? ')'
+
+windowextensionsdo_wedosettextalign ::= 'setTextAlign(' hDC ',' align ')'
+
+windowextensionsdo_wedosetvscrollpos ::= 'setVScrollPos(' position ( ',' redraw )? ')'
+
+windowextensionsdo_wedotransparenttext ::= 'transparentText(' dc ')'
+
+windowextensionsdo_wedovscrollpos ::= 'vScrollPos'
+
+windowextensionsdo_wedowrite ::= 'write(' x ',' y ',' text ( ',' fName )? ( ',' fSize )? ( ',' opts )? ( ',' fg )? ( ',' bk )? ')'
+
+windowextensionsdo_wedowritedirect ::= 'writeDirect(' dc ',' xPos ',' yPos ',' text ')'

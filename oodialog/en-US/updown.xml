@@ -204,12 +204,11 @@
 <para>
   UpDown objects can not be instantiated by the programmer from Rexx code. Rather an UpDown object is obtained by using
   the <xref linkend="mthNewUpDown"/> method of the <xref linkend="chpDialogControlObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newUpDown(--id--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_tmthnewupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newUpDown() [PlainBaseDialog method] -->
 
@@ -218,13 +217,11 @@
 <para>
   An UpDown object can be added to the dialog template for a <xref linkend="clsUserDialog"/> dialog
   through the <xref linkend="mthCreateUpDown"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createUpDown(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)---><
-                                           +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_tmthcreateupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createUpDown() [UserDialog method] -->
 
@@ -234,13 +231,11 @@
   To connect event notifications from an up-down object use the<xref linkend="mthConnectUpDownEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>-connectUpDownEvent(--id--,--event--+----------------+--)------------><
-                                      +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_tmthconnectupdownevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectUpDownEvent() [EventNotification method] -->
 
@@ -248,12 +243,11 @@
 <section id="mthDeltaPosReply" xreflabel="deltaPosReply"><title>deltaPosReply (Class method)</title>
 <indexterm><primary>deltaPosReply</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>deltaPosReply</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deltaPosReply(--+----------+--+----------+--+-------------+--)-------------><
-                    +--change--+  +-,-cancel-+  +-,-newDelta--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthdeltaposreply.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Constructs the (proper) reply object for a <xref linkend="evtUpDownDELTAPOS"/> up-down
@@ -318,12 +312,11 @@
 <section id="mthGetAcceleration" xreflabel="getAcceleration"><title>getAcceleration</title>
 <indexterm><primary>getAcceleration</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>getAcceleration</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getAcceleration------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthgetacceleration.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the acceleration information for the up-down control in an array of
@@ -378,12 +371,11 @@
 <section id="mthGetBase" xreflabel="getBase"><title>getBase</title>
 <indexterm><primary>getBase</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>getBase</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBase--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthgetbase.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Return the current base (the radix base, either base 10 or 16) for the up-down control.
@@ -407,12 +399,11 @@
 <section id="mthGetBuddy" xreflabel="getBuddy"><title>getBuddy</title>
 <indexterm><primary>getBuddy</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>getBuddy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBuddy-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthgetbuddy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current buddy window, as a dialog control object, of the up-down, or
@@ -460,12 +451,11 @@
 <section id="mthGetPosition" xreflabel="getPosition"><title>getPosition</title>
 <indexterm><primary>getPosition</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>getPosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPosition----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthgetposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the current position of the up-down control.
@@ -539,12 +529,11 @@
 <section id="mthGetRange" xreflabel="getRange"><title>getRange</title>
 <indexterm><primary>getRange</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>getRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRange-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthgetrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the current range of the up-down control in a <computeroutput>Directory</computeroutput> object.
@@ -591,12 +580,11 @@
 <section id="mthSetAcceleration" xreflabel="setAcceleration"><title>setAcceleration</title>
 <indexterm><primary>setAcceleration</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>setAcceleration</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setAcceleration(--accelerations--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetacceleration.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the acceleration for the up-down control.
@@ -691,12 +679,11 @@
 <section id="mthSetBase" xreflabel="setBase"><title>setBase</title>
 <indexterm><primary>setBase</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>setBase</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setBase(--radixBase--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetbase.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the radix base for an up-down control.
@@ -749,12 +736,11 @@
 <section id="mthSetBuddy" xreflabel="setBuddy"><title>setBuddy</title>
 <indexterm><primary>setBuddy</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>setBuddy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setBuddy(--dlgControlObj--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetbuddy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the buddy window for the up-down control.
@@ -819,12 +805,11 @@
 <section id="mthSetPosition" xreflabel="setPosition"><title>setPosition</title>
 <indexterm><primary>setPosition</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>setPosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setPosition(--newPosition--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the position of the up-down control.
@@ -886,25 +871,29 @@
 <section id="mthSetRangeClsUpDown" xreflabel="setRange"><title>setRange</title>
 <indexterm><primary>setRange</primary></indexterm>
 <indexterm><primary>UpDown class</primary><secondary>setRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setRange(--+----------------+--)-------------><
-               +--directoryObj--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetrangeclsupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setRange(--+-------+-+--------+--)-----------><
-               +--min--+ +-,-max--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetrangeclsupdown2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setRange(--+---------+--)--------------------><
-               +--range--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/updown/updown_mthsetrangeclsupdown3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the range of positions for the up-down control to that specified.

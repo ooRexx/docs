@@ -1,0 +1,119 @@
+tooltip_tmthconnecttooltipevent ::= 'connectToolTipEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+tooltip_tmthcreatetooltip ::= 'createToolTip(' id ( ',' style )? ')'
+
+tooltip_tmthnewtooltip ::= 'newToolTip(' id ')'
+
+tooltip_mthactivate ::= 'activate(' activate? ')'
+
+tooltip_mthaddtool ::= 'addTool(' tool ( ',' text )? ( ',' flags )? ( ',' userData )? ')'
+
+tooltip_mthaddtoolex ::= 'addToolEx(' tool ')'
+
+tooltip_mthaddtoolrect ::= 'addToolRect(' dlg ',' id ',' rect ( ',' txt )? ( ',' flags )? ( ',' userData )? ')'
+
+tooltip_mthadjustrect ::= 'adjustRect(' rect ( ',' larger )? ')'
+
+tooltip_mthdeltool ::= 'delTool(' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthenumtools ::= 'enumTools(' index? ')'
+
+tooltip_mthgetbubblesize ::= 'getBubbleSize(' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthgetcurrenttoolinfo ::= 'getCurrentToolInfo'
+
+tooltip_mthgetdelaytime ::= 'getDelayTime(' which? ')'
+
+tooltip_mthgetmargin ::= 'getMargin'
+
+tooltip_mthgetmaxtipwidth ::= 'getMaxTipWidth'
+
+tooltip_mthgettextclstooltip ::= 'getText(' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthgettipbkcolor ::= 'getTipBkColor'
+
+tooltip_mthgettiptextcolor ::= 'getTipTextColor'
+
+tooltip_mthgettitle ::= 'getTitle'
+
+tooltip_mthgettoolcount ::= 'getToolCount'
+
+tooltip_mthgettoolinfo ::= 'getToolInfo(' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthhascurrenttool ::= 'hasCurrentTool'
+
+tooltip_mthhittestinfoclstooltip ::= 'hitTestInfo(' toolInfo ',' point ')'
+
+tooltip_mthhittestinfoclstooltip2 ::= 'hitTestInfo(' toolInfo ',' x ',' y ')'
+
+tooltip_mthhittestinfoclstooltip3 ::= 'hitTestInfo(' toolInfo ',' ptToTest ')'
+
+tooltip_mthmanageatypicaltool ::= 'manageAtypicalTool(' toolObj ( ',' events )? ( ',' methods )? ')'
+
+tooltip_mthnewtoolrect ::= 'newToolRect(' rect ',' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthpop ::= 'pop'
+
+tooltip_mthpopupclstooltip ::= 'popUp'
+
+tooltip_mthsetdelaytime ::= 'setDelayTime(' which? ( ',' time )? ')'
+
+tooltip_mthsetmargin ::= 'setMargin(' margins ')'
+
+tooltip_mthsetmaxtipwidth ::= 'setMaxTipWidth(' max ')'
+
+tooltip_mthsettipbkcolor ::= 'setTipBkColor(' color ')'
+
+tooltip_mthsettiptextcolor ::= 'setTipTextColor(' color ')'
+
+tooltip_mthsettitleclstooltip ::= 'setTitle(' title ( ',' icon )? ')'
+
+tooltip_mthsettoolinfo ::= 'setToolInfo(' toolInfo ')'
+
+tooltip_mthsetwindowthemeclstooltip ::= 'setWindowTheme(' style ')'
+
+tooltip_mthtrackactivate ::= 'trackActivate(' toolHwnd ( ',' toolID )? ( ',' activate )? ')'
+
+tooltip_mthtrackposition ::= 'trackPosition(' point ')'
+
+tooltip_mthtrackposition2 ::= 'trackPosition(' x ',' y ')'
+
+tooltip_mthtrackposition3 ::= 'trackPosition(' pt ')'
+
+tooltip_mthupdateclstooltip ::= 'update'
+
+tooltip_mthupdatetiptext ::= 'updateTipText(' toolInfo ')'
+
+tooltip_mthforhittest ::= 'forHitTest(' hwndObj ')'
+
+tooltip_mthforid ::= 'forID(' toolHwnd ( ',' toolID )? ')'
+
+tooltip_mthnewclstoolinfo ::= 'new(' toolHwnd ( ',' toolID )? ( ',' txt )? ( ',' flgs )? ( ',' r )? ( ',' uData )? ( ',' rsv )? ')'
+
+tooltip_atrflags ::= 'flags'
+
+tooltip_atrflags_eq ::= 'flags' '=' varName
+
+tooltip_atrrect ::= 'rect'
+
+tooltip_atrrect_eq ::= 'rect' '=' varName
+
+tooltip_atrresource ::= 'resource'
+
+tooltip_atrresource_eq ::= 'resource' '=' varName
+
+tooltip_atrrexxhwnd ::= 'rexxHwnd'
+
+tooltip_atrrexxhwnd_eq ::= 'rexxHwnd' '=' varName
+
+tooltip_atrrexxid ::= 'rexxID'
+
+tooltip_atrrexxid_eq ::= 'rexxID' '=' varName
+
+tooltip_atrtextclstooltip ::= 'text'
+
+tooltip_atrtextclstooltip_eq ::= 'text' '=' varName
+
+tooltip_atruserdataclstooltip ::= 'userData'
+
+tooltip_atruserdataclstooltip_eq ::= 'userData' '=' varName
