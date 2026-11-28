@@ -1,0 +1,61 @@
+textentry_gtkentryinit ::= 'new(' ')'
+
+textentry_gtkentrysetmaxlength ::= 'set_max_length(' maxlen ')'
+
+textentry_gtkentrysetmaxlength_eq ::= 'max_length' '=' maxlen
+
+textentry_gtkentrygetmaxlength ::= 'get_max_length(' ')'
+
+textentry_gtkentrygetmaxlength2 ::= 'max_length(' ')'
+
+textentry_gtkentrysettext ::= 'set_text(' text ')'
+
+textentry_gtkentrysettext_eq ::= 'text' '=' text
+
+textentry_gtkentrygettext ::= 'get_text(' ')'
+
+textentry_gtkentrygettext2 ::= 'text(' ')'
+
+textentry_gtkentrysetwidthchars ::= 'set_width_chars(' width ')'
+
+textentry_gtkentrysetwidthchars_eq ::= 'width_chars' '=' width
+
+textentry_gtkentrygetvisibility ::= 'get_visibility(' ')'
+
+textentry_gtkentrygetvisibility2 ::= 'visibility(' ')'
+
+textentry_gtkentrysetvisibility ::= 'set_visibility(' flag ')'
+
+textentry_gtkentrysetvisibility_eq ::= 'visibility' '=' flag
+
+textentry_gtkentrygetinvisiblechar ::= 'get_visibility_char(' ')'
+
+textentry_gtkentrygetinvisiblechar2 ::= 'visibility_char(' ')'
+
+textentry_gtkentrysetinvisibilechar ::= 'set_visibility_char(' ichar ')'
+
+textentry_gtkentrysetinvisibilechar_eq ::= 'visibility_char' '=' ichar
+
+textentry_gtkentrysignalconnect ::= 'signal_connect(' name ')'
+
+textentry_gtkhscalenewwithrange ::= 'newwithrange(' min ',' max ',' step ')'
+
+textentry_gtkhscaleinit6 ::= 'new(' value ',' lower ',' upper ',' step ',' page ',' pagesz ')'
+
+textentry_gtkhscaleinit3 ::= 'new(' min ',' max ',' step ')'
+
+textentry_gtkvscalenewwithrange ::= 'newwithrange(' min ',' max ',' step ')'
+
+textentry_gtkvscaleinit6 ::= 'new(' value ',' lower ',' upper ',' step ',' page ',' pagesz ')'
+
+textentry_gtkvscaleinit3 ::= 'new(' min ',' max ',' step ')'
+
+textentry_gtkspinbuttonnewwithrange ::= 'newwithrange(' rxadj ',' crate ',' digits ')'
+
+textentry_gtkspinbuttoninit ::= 'new(' lower ',' upper ',' step ')'
+
+textentry_gtkspinbuttonsetdigits ::= 'set_digits(' digits ')'
+
+textentry_gtkspinbuttonsetdigits_eq ::= 'digits' '=' digits
+
+textentry_gtkspinbuttonsignalconnect ::= 'signal_connect(' name ')'

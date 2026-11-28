@@ -1,0 +1,29 @@
+functions_gtkinit ::= 'gtk_init(' ')'
+
+functions_gtkeventspending ::= 'gtk_events_pending(' ')'
+
+functions_gtkmain ::= 'gtk_main(' ')'
+
+functions_gtkmainquit ::= 'gtk_main_quit(' ')'
+
+functions_gtkmainiteration ::= 'gtk_main_iteration(' ')'
+
+functions_gtkmessage ::= 'gtk_message(' msg ')'
+
+functions_gtkwarning ::= 'gtk_warning(' msg ')'
+
+functions_gtkcritical ::= 'gtk_critical(' msg ')'
+
+functions_gtkerror ::= 'gtk_error(' msg ')'
+
+functions_gtkdebug ::= 'gtk_debug(' msg ')'
+
+functions_grxversion ::= 'GrxVersion(' ')'
+
+functions_grxgetusername ::= 'GrxGetUserName(' ')'
+
+functions_grxgetrealname ::= 'GrxGetRealName(' ')'
+
+functions_grxgethomedir ::= 'GrxGetHomeDir(' ')'
+
+functions_grxgethostname ::= 'GrxGetHostName(' ')'

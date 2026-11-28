@@ -66,11 +66,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an textbuffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTextBuffer~new()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -84,13 +84,17 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>set_text</secondary></indexterm>
 <para>Set the textbuffer text.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_text(text)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffersettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = text----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffersettext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -107,11 +111,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>insert_text</secondary></indexterm>
 <para>Insert the text in the textbuffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_text(text)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferinserttext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -130,13 +134,17 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>get_text</secondary></indexterm>
 <para>Get the text in the textbuffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_text()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffergettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffergettext2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -150,11 +158,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>cut_clipboard</secondary></indexterm>
 <para>Cut the marked text to the clipboard.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--cut_clipboard(flag)--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffercutclipboard.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -173,11 +181,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>copy_clipboard</secondary></indexterm>
 <para>Copy the marked text to the clipboard.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--copy_clipboard()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffercopyclipboard.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -191,11 +199,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>paste_clipboard</secondary></indexterm>
 <para>Paste the text in the clipboard to the buffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--paste_clipboard(flag)------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferpasteclipboard.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -214,11 +222,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>forward_search</secondary></indexterm>
 <para>Start a search in the forward direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--forward_search(text, pos)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferforwardsearch.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -241,11 +249,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>forward_search_next</secondary></indexterm>
 <para>Continue a search in the forward direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--forward_search_next(text, pos)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferforwardsearchnext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -268,11 +276,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>create_tag_int</secondary></indexterm>
 <para>Create an integer tag for the buffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--create_tag_int(name, pname, pvalue)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffercreatetagint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -299,11 +307,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>create_tag_float</secondary></indexterm>
 <para>Create a float tag for the buffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--create_tag_float(name, pname, pvalue)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffercreatetagfloat.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -330,11 +338,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>apply_tag_by_name</secondary></indexterm>
 <para>Apply a tag to the current selection.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--apply_tag_by_name(name)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferapplytagbyname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -353,11 +361,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>remove_all_tags</secondary></indexterm>
 <para>Remove all tags.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_all_tags()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferremovealltags.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -371,11 +379,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>insert_image</secondary></indexterm>
 <para>Insert an image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_image(image, linenum)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbufferinsertimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -398,11 +406,11 @@ methods for manipulating the text and clipboard functions.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextbuffersignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -489,11 +497,11 @@ amounts of textual data.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an textview.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTextView~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -507,13 +515,17 @@ amounts of textual data.</para>
 <secondary>get_buffer</secondary></indexterm>
 <para>Get the associated text buffer.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_buffer()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetbuffer.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--buffer()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetbuffer2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -527,13 +539,17 @@ amounts of textual data.</para>
 <secondary>set_wrap_mode</secondary></indexterm>
 <para>Set the wrap mode.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_wrap_mode(mode)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetwrapmode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wrap_mode = mode-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetwrapmode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -550,13 +566,17 @@ amounts of textual data.</para>
 <secondary>get_wrap_mode</secondary></indexterm>
 <para>Get the wrap mode.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_wrap_mode()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetwrapmode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wrap_mode()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetwrapmode2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -570,13 +590,17 @@ amounts of textual data.</para>
 <secondary>set_justification</secondary></indexterm>
 <para>Set the justification.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_justification(just)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetjustification.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--justification = just-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetjustification_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -593,13 +617,17 @@ amounts of textual data.</para>
 <secondary>get_justification</secondary></indexterm>
 <para>Get the justification mode.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_justification()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetjustification.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--justification()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetjustification2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -613,13 +641,17 @@ amounts of textual data.</para>
 <secondary>set_editable</secondary></indexterm>
 <para>Set editable.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_editable(flag)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewseteditable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--editable = flag------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewseteditable_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -636,13 +668,17 @@ amounts of textual data.</para>
 <secondary>get_editable</secondary></indexterm>
 <para>Get the editable boolean.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_editable()-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgeteditable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--editable()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgeteditable2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -656,13 +692,17 @@ amounts of textual data.</para>
 <secondary>set_cursor_visible</secondary></indexterm>
 <para>Set the visibility of the cursor.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_cursor_visible(flag)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetcursorvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cursor_visible =  flag-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetcursorvisible_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -679,13 +719,17 @@ amounts of textual data.</para>
 <secondary>get_cursor_visible</secondary></indexterm>
 <para>Get the cursor visibility boolean.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_cursor_visible()-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetcursorvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cursor_visible()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetcursorvisible2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -699,13 +743,17 @@ amounts of textual data.</para>
 <secondary>set_pixels_above_lines</secondary></indexterm>
 <para>Set the number of pixels above lines.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_pixels_above_lines(pixels)---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsabovelines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_above_lines = pixels------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsabovelines_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -722,13 +770,17 @@ amounts of textual data.</para>
 <secondary>get_pixels_above_lines</secondary></indexterm>
 <para>Get the number of pixels above lines.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_pixels_above_lines()---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsabovelines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_above_lines()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsabovelines2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -742,13 +794,17 @@ amounts of textual data.</para>
 <secondary>set_pixels_below_lines</secondary></indexterm>
 <para>Set the number of pixels below lines.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_pixels_below_lines(pixels)---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsbelowlines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_below_lines = pixels------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsbelowlines_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -765,13 +821,17 @@ amounts of textual data.</para>
 <secondary>get_pixels_below_lines</secondary></indexterm>
 <para>Get the number of pixels below lines.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_pixels_below_lines()---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsbelowlines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_below_lines()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsbelowlines2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -785,13 +845,17 @@ amounts of textual data.</para>
 <secondary>set_pixels_inside_wrap</secondary></indexterm>
 <para>Set the number of pixels inside wrap.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_pixels_inside_wrap(pixels)---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsinsidewrap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_inside_wrap = pixels------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetpixelsinsidewrap_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -808,13 +872,17 @@ amounts of textual data.</para>
 <secondary>get_pixels_inside_wrap</secondary></indexterm>
 <para>Get the number of pixels inside wrap.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_pixels_inside_wrap()---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsinsidewrap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pixels_inside_wrap()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetpixelsinsidewrap2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -828,13 +896,17 @@ amounts of textual data.</para>
 <secondary>set_left_margin</secondary></indexterm>
 <para>Set the number of pixels for the left margin.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_left_margin(pixels)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetleftmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--left_margin = pixels-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetleftmargin_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -851,13 +923,17 @@ amounts of textual data.</para>
 <secondary>get_left_margin</secondary></indexterm>
 <para>Get the number of pixels for the left margin.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_left_margin()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetleftmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--left_margin()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetleftmargin2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -871,13 +947,17 @@ amounts of textual data.</para>
 <secondary>set_right_margin</secondary></indexterm>
 <para>Set the number of pixels for the right margin.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_right_margin(pixels)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetrightmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--right_margin = pixels------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsetrightmargin_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -894,13 +974,17 @@ amounts of textual data.</para>
 <secondary>get_right_margin</secondary></indexterm>
 <para>Get the number of pixels for the right margin.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_right_margin()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetrightmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--right_margin()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewgetrightmargin2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -914,11 +998,11 @@ amounts of textual data.</para>
 <secondary>add_child_at_offset</secondary></indexterm>
 <para>Add a child widget at the specified offset.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_child_at_offset(rxchild, offset)---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewaddchildatoffset.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -941,11 +1025,11 @@ amounts of textual data.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/multiline/multiline_gtktextviewsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

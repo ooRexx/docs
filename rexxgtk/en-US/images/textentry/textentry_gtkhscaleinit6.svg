@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="777" height="101">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="56" height="32" rx="10"/>
+         <rect x="29" y="1" width="56" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">new(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#value" xlink:title="value">
+            <rect x="107" y="3" width="54" height="32"/>
+            <rect x="105" y="1" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="115" y="21">value</text></a>
+         <rect x="181" y="3" width="24" height="32" rx="10"/>
+         <rect x="179" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="189" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#lower" xlink:title="lower">
+            <rect x="225" y="3" width="54" height="32"/>
+            <rect x="223" y="1" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="233" y="21">lower</text></a>
+         <rect x="299" y="3" width="24" height="32" rx="10"/>
+         <rect x="297" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="307" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#upper" xlink:title="upper">
+            <rect x="343" y="3" width="56" height="32"/>
+            <rect x="341" y="1" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="351" y="21">upper</text></a>
+         <rect x="419" y="3" width="24" height="32" rx="10"/>
+         <rect x="417" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="427" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#step" xlink:title="step">
+            <rect x="463" y="3" width="48" height="32"/>
+            <rect x="461" y="1" width="48" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="471" y="21">step</text></a>
+         <rect x="531" y="3" width="24" height="32" rx="10"/>
+         <rect x="529" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="539" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#page" xlink:title="page">
+            <rect x="575" y="3" width="52" height="32"/>
+            <rect x="573" y="1" width="52" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="583" y="21">page</text></a>
+         <rect x="647" y="3" width="24" height="32" rx="10"/>
+         <rect x="645" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="655" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#pagesz" xlink:title="pagesz">
+            <rect x="691" y="3" width="66" height="32"/>
+            <rect x="689" y="1" width="66" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="699" y="21">pagesz</text></a>
+         <rect x="31" y="67" width="26" height="32" rx="10"/>
+         <rect x="29" y="65" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="85">)</text>
+         <polygon points="75 81 83 77 83 85"/>
+         <polygon points="75 81 67 77 67 85"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M85 17 h10 M95 17 h10 M159 17 h10 M169 17 h10
+            M203 17 h10 M213 17 h10 M277 17 h10 M287 17 h10 M321 17 h10 M331 17 h10 M397 17 h10
+            M407 17 h10 M441 17 h10 M451 17 h10 M509 17 h10 M519 17 h10 M553 17 h10 M563 17 h10
+            M625 17 h10 M635 17 h10 M669 17 h10 M679 17 h10 M755 17 h10 M765 17 h2 m2 0 h2 m2 0 h2
+            M7 81 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 81 h10 M55 81 h10 M65 81 h3"/>
+</svg>

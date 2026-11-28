@@ -73,11 +73,11 @@ GTKVBox (<xref linkend="gtkvbox" />) classes.</para>
 <secondary>pack_start</secondary></indexterm>
 <para>Pack a box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_start(widget, expand, fill, pad)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkboxpackstart.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -108,11 +108,11 @@ GTKVBox (<xref linkend="gtkvbox" />) classes.</para>
 <secondary>pack_end</secondary></indexterm>
 <para>Pack a box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_end(widget, expand, fill, pad)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkboxpackend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -143,11 +143,11 @@ GTKVBox (<xref linkend="gtkvbox" />) classes.</para>
 <secondary>pack_start_defaults</secondary></indexterm>
 <para>Pack a box with defaults.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_start_defaults(widget)------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkboxpackstartdefaults.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -166,11 +166,11 @@ GTKVBox (<xref linkend="gtkvbox" />) classes.</para>
 <secondary>pack_end_defaults</secondary></indexterm>
 <para>Pack a box with defaults.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_end_defaults(widget)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkboxpackenddefaults.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -200,11 +200,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>add</secondary></indexterm>
 <para>Add a widget to the container widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add(widget)----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkcontaineradd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -223,11 +223,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>remove</secondary></indexterm>
 <para>Remove a widget from the container widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove(widget)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkcontainerremove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -246,13 +246,17 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_border_width</secondary></indexterm>
 <para>Set the border width for the container.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_border_width(width)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkcontainersetborderwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--border_width = width-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkcontainersetborderwidth_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -269,11 +273,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkcontainersignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -351,11 +355,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>append</secondary></indexterm>
 <para>Append a widget to a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append(child)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -374,11 +378,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>prepend</secondary></indexterm>
 <para>Prepend a widget to a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend(child)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellprepend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -397,11 +401,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert</secondary></indexterm>
 <para>Insert a widget to a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert(child)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellinsert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -424,11 +428,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>deactivate</secondary></indexterm>
 <para>Deactivate the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--deactivate()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushelldeactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -442,11 +446,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>select_item</secondary></indexterm>
 <para>Select an item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--select_item(child)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellselectitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -465,11 +469,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>select_first</secondary></indexterm>
 <para>Select an item first.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--select_first(ss)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellselectfirst.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -488,11 +492,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>deselect</secondary></indexterm>
 <para>Deselect the item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--deselect()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushelldeselect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -506,11 +510,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>activate_item</secondary></indexterm>
 <para>Activate a menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--activate_item(child, force)------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellactivateitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -533,11 +537,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>cancel</secondary></indexterm>
 <para>Cancel the menu selection.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--cancel()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellcancel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -551,11 +555,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_take_focus</secondary></indexterm>
 <para>Set or take the focus.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_take_focus(take)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellsettakefocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -574,11 +578,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_take_focus</secondary></indexterm>
 <para>Get the focus..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_take_focus()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellgettakefocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -592,11 +596,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkmenushellsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -688,11 +692,11 @@ GTKVPaned (<xref linkend="gtkvpaned" />) classes.</para>
 <secondary>add1</secondary></indexterm>
 <para>Add a widget to a paned.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add1(widget)---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkpanedadd1.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -711,11 +715,11 @@ GTKVPaned (<xref linkend="gtkvpaned" />) classes.</para>
 <secondary>add2</secondary></indexterm>
 <para>Add a widget to a paned.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add2(widget)---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkpanedadd2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -734,11 +738,11 @@ GTKVPaned (<xref linkend="gtkvpaned" />) classes.</para>
 <secondary>pack1</secondary></indexterm>
 <para>Pack a widget to a paned.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack1(widget)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkpanedpack1.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -757,11 +761,11 @@ GTKVPaned (<xref linkend="gtkvpaned" />) classes.</para>
 <secondary>pack2</secondary></indexterm>
 <para>Pack a widget to a paned.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack2(widget)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkpanedpack2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -791,11 +795,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkrangesignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -869,13 +873,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_digits</secondary></indexterm>
 <para>Set the scale digits.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_digits(digits)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalesetdigits.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--digits = digits------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalesetdigits_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -892,13 +900,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_digits</secondary></indexterm>
 <para>Get the scale digits.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_digits()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalegetdigits.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--digits()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalegetdigits2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -912,13 +924,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_value_pos</secondary></indexterm>
 <para>Set the scale value position type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_scale_pos(value)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalesetvaluepos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--scale_pos = value----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalesetvaluepos_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -935,13 +951,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_value_pos</secondary></indexterm>
 <para>Get the scale value position type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_scale_pos()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalegetvaluepos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--scale_pos()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkscalegetvaluepos2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -965,11 +985,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Initialize the widget instance.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKWidget~new()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -983,11 +1003,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>show</secondary></indexterm>
 <para>Show the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--show()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetshow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1001,11 +1021,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>showall</secondary></indexterm>
 <para>Show the widget and all child widgets.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--showall()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetshowall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1019,11 +1039,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>hide</secondary></indexterm>
 <para>Hide the widget and all child widgets.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--hide()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgethide.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1035,11 +1055,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <indexterm><primary>hideall</primary></indexterm>
 <para>Hide the widget and all child widgets.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--hideall()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgethideall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1053,11 +1073,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_size_request</secondary></indexterm>
 <para>Resize the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_resize_request(width, height)------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetsizerequest.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1080,11 +1100,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>destroy</secondary></indexterm>
 <para>Destroy the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--destroy()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetdestroy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1098,11 +1118,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>grab_focus</secondary></indexterm>
 <para>Set the focus to the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--grab_focus()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgrabfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1116,15 +1136,23 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_font</secondary></indexterm>
 <para>Set the font of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_font(font)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font = font----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetfont_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--modify_font(font)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetfont2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1141,13 +1169,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>font</secondary></indexterm>
 <para>Get the font of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_font()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetfont2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1161,13 +1193,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_name</secondary></indexterm>
 <para>Get the name of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_name()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--name()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetname2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1181,13 +1217,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_name</secondary></indexterm>
 <para>Set the name of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_name(name)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--name = name----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1204,13 +1244,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_sensitive</secondary></indexterm>
 <para>Make the widget sensitive or insensitive.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_sensitive(flag)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetsensitive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sensitive = flag-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetsensitive_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1227,11 +1271,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>modifyBG</secondary></indexterm>
 <para>Modify the background color of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--modifyBG(type, color)------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetmodifybg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1254,11 +1298,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>modifyFG</secondary></indexterm>
 <para>Modify the forground color of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--modifyFG(type, color)------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetmodifyfg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1281,11 +1325,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_data</secondary></indexterm>
 <para>Set a name value pair attached to the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_data(name, value)------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1308,11 +1352,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_data</secondary></indexterm>
 <para>Return the value of a name value pair attached to the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_data(name)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1331,11 +1375,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>activate</secondary></indexterm>
 <para>Activate the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--activate()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1349,11 +1393,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>reparent</secondary></indexterm>
 <para>Reparent the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--reparent(parent)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetreparent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1372,11 +1416,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>isfocus</secondary></indexterm>
 <para>Determine if the widget has the focus.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--isfocus()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetisfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1390,11 +1434,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>grab_default</secondary></indexterm>
 <para>Cause the widget to become the default.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--grab_default()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgrabdefault.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1408,11 +1452,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_parent_window</secondary></indexterm>
 <para>Set the parent window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_parent_window(parent)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetparentwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1431,13 +1475,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_parent_window</secondary></indexterm>
 <para>Get the parent window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_parent_window()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetparentwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--parent_window()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetparentwindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1451,13 +1499,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_toplevel</secondary></indexterm>
 <para>Get the top level window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_toplevel()-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgettoplevel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--toplevel()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgettoplevel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1471,11 +1523,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>isancestor</secondary></indexterm>
 <para>Determine if the wiget is an ancestor of another widgety.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--isancestor(ancestor)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetisancestor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1494,13 +1546,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_ancestor</secondary></indexterm>
 <para>Get the first ancestor widget of the specified type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_ancestor(type)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetancestor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--ancestor(type)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetancestor2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1519,13 +1575,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_direction</secondary></indexterm>
 <para>Set the reading direction for the text of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_direction(dir)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--direction = dir------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetdirection_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1542,13 +1602,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_direction</secondary></indexterm>
 <para>Get the reading direction for the text of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_direction()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--direction()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetdirection2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1562,13 +1626,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_default_direction</secondary></indexterm>
 <para>Set the default reading direction for the text of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_default_direction(dir)-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetdefaultdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--default_direction = dir----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetdefaultdirection_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1585,13 +1653,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_default_direction</secondary></indexterm>
 <para>Get the default reading direction for the text of the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_default_direction()----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetdefaultdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--default_direction()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetdefaultdirection2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1605,11 +1677,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>queue_draw_area</secondary></indexterm>
 <para>Redraw an area.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--queue_draw_area(x, y, width, height)---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetqueuedrawarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1640,11 +1712,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>reset_shapes</secondary></indexterm>
 <para>Reset the widget shapes.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--reset_shapes()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetresetshapes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1658,11 +1730,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_scroll_adjustments</secondary></indexterm>
 <para>Set the adjustment settings if the widget supports  them.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_scroll_adjustments(hadj, vadj)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetscrolladjustments.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1685,11 +1757,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>mnemonic_activate</secondary></indexterm>
 <para>Activate a widget's mnemonic.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--mnemonic_activate(flag)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetmnemonicactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1708,11 +1780,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_accessible</secondary></indexterm>
 <para>Get the widget accessible object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_accessible()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetaccessible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1726,13 +1798,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_child_visible</secondary></indexterm>
 <para>Determine if a widgets children are visible.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_child_visible()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetchildvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--child_visible()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetchildvisible2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1746,13 +1822,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_parent</secondary></indexterm>
 <para>Return the parent widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_parent()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetparent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--parent()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetparent2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1766,11 +1846,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>get_menus</secondary></indexterm>
 <para>Get the list if menus attached to a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_menus()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetgetmenus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1784,13 +1864,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_events</secondary></indexterm>
 <para>Set the event mask.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_events(event)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--events = event-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetevents_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1807,11 +1891,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>add_accelerator</secondary></indexterm>
 <para>Add an accelerator to the widget</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_accelerator(signame, accelgrp, key, mods, flags)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetaddaccelerator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1846,11 +1930,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>remove_accelerator</secondary></indexterm>
 <para>Remove an accelerator from the widget</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_accelerator(accelgrp, key, mods)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetremoveaccelerator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1877,11 +1961,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>set_accel_path</secondary></indexterm>
 <para>Set the path for an accelerator.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_accel_path(accelgrp, key, mods)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsetaccelpath.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1908,11 +1992,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>realize</secondary></indexterm>
 <para>Realize the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--realize()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetrealize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1926,11 +2010,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>unrealize</secondary></indexterm>
 <para>Unrealize the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--unrealize()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetunrealize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1944,13 +2028,17 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>user_data</secondary></indexterm>
 <para>Assign some data to the widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--user_data = data-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetuserdata_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--user_data()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetuserdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1969,11 +2057,11 @@ GTKRange class (<xref linkend="gtkrange" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/abstract/abstract_gtkwidgetsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

@@ -59,11 +59,11 @@ functions.</para>
 <secondary>gtk_init</secondary></indexterm>
 <para>Initializes the library. You only need to call this routine one time.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_init()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -77,11 +77,11 @@ functions.</para>
 <secondary>gtk_events_pending</secondary></indexterm>
 <para>Return a boolean value of 1 if there are pending events, otherwise return 0.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_events_pending()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkeventspending.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -95,11 +95,11 @@ functions.</para>
 <secondary>gtk_main</secondary></indexterm>
 <para>Executes the GTK main loop.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_main()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkmain.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -113,11 +113,11 @@ functions.</para>
 <secondary>gtk_main_quit</secondary></indexterm>
 <para>Exits the GTK main loop.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_main_quit()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkmainquit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -131,11 +131,11 @@ functions.</para>
 <secondary>gtk_main_iteration</secondary></indexterm>
 <para>Executes one iteration of the GTK main loop.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_main_iteration()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkmainiteration.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -149,11 +149,11 @@ functions.</para>
 <secondary>gtk_message</secondary></indexterm>
 <para>Log a message.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_message(msg)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -172,11 +172,11 @@ functions.</para>
 <secondary>gtk_warning</secondary></indexterm>
 <para>Log a warning message.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_warning(msg)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkwarning.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -195,11 +195,11 @@ functions.</para>
 <secondary>gtk_critical</secondary></indexterm>
 <para>Log a critical message.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_critical(msg)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkcritical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -218,11 +218,11 @@ functions.</para>
 <secondary>gtk_error</secondary></indexterm>
 <para>Log an error message.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_error(msg)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkerror.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -241,11 +241,11 @@ functions.</para>
 <secondary>gtk_debug</secondary></indexterm>
 <para>Log a debug message.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--gtk_debug(msg)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_gtkdebug.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -264,11 +264,11 @@ functions.</para>
 <secondary>gtk_version</secondary></indexterm>
 <para>Return the version number of the RexxGTK library in the form n.n.n.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--GrxVersion()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_grxversion.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -282,11 +282,11 @@ functions.</para>
 <secondary>gtkgetusername</secondary></indexterm>
 <para>Get the current user name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--GrxGetUserName()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_grxgetusername.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -300,11 +300,11 @@ functions.</para>
 <secondary>gtkgetrealname</secondary></indexterm>
 <para>Get the current real name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--GrxGetRealName()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_grxgetrealname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -318,11 +318,11 @@ functions.</para>
 <secondary>gtkgethomedir</secondary></indexterm>
 <para>Get the user's home directory.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--GrxGetHomeDir()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_grxgethomedir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -336,11 +336,11 @@ functions.</para>
 <secondary>gtkgethostname</secondary></indexterm>
 <para>Get the machine host name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--GrxGetHostName()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/functions/functions_grxgethostname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>

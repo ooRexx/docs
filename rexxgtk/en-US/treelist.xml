@@ -62,11 +62,11 @@
 <secondary>newfromstring</secondary></indexterm>
 <para>Create a tree path.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreePath~newfromstring(spath)------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathinit1.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -85,11 +85,11 @@
 <secondary>init</secondary></indexterm>
 <para>Create a tree path.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreePath~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathinit0.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -103,11 +103,11 @@
 <secondary>to_string</secondary></indexterm>
 <para>Convert a path to a string.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--to_string()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathtostring.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -121,11 +121,11 @@
 <secondary>up</secondary></indexterm>
 <para>Move up the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--up()-----------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -139,11 +139,11 @@
 <secondary>down</secondary></indexterm>
 <para>Move down the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--down()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -157,11 +157,11 @@
 <secondary>prev</secondary></indexterm>
 <para>Move to the previous node.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prev()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathprev.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -175,11 +175,11 @@
 <secondary>next</secondary></indexterm>
 <para>Move to the next node.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--next()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathnext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -193,11 +193,11 @@
 <secondary>prepend_index</secondary></indexterm>
 <para>Prepend an index.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_index(idx)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathprependindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -216,11 +216,11 @@
 <secondary>append_index</secondary></indexterm>
 <para>Append an index.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_index(idx)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathappendindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -239,13 +239,17 @@
 <secondary>get_depth</secondary></indexterm>
 <para>Get the depth.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_depth()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathgetdepth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--depth()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathgetdepth2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -259,11 +263,11 @@
 <secondary>is_ancestor</secondary></indexterm>
 <para>Is a node an ancestor.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--is_ancestor(node)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathisancestor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -282,11 +286,11 @@
 <secondary>is_descendant</secondary></indexterm>
 <para>Is a node an descendant.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--is_descendant(node)--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreepathisdescendant.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -314,11 +318,11 @@
 <indexterm><primary>GTKTreeModel</primary>
 <secondary>init</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeModel(pointer)-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>Create a tree model.</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
@@ -338,13 +342,17 @@
 <secondary>get_n_columns</secondary></indexterm>
 <para>Get the number of columns.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_n_columns()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetncolumns.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--n_columns()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetncolumns2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -358,13 +366,17 @@
 <secondary>get_column_type</secondary></indexterm>
 <para>Get the column type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_column_type(idx)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetcolumntype.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--column_type(idx)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetcolumntype2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -383,11 +395,11 @@
 <secondary>get_iter</secondary></indexterm>
 <para>Get an iterator from a path.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_iter(path)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetiter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -406,11 +418,11 @@
 <secondary>get_iter_from_string</secondary></indexterm>
 <para>Get an iterator from a string.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_iter_from_string(str)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetiterfromstring.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -429,13 +441,17 @@
 <secondary>get_value</secondary></indexterm>
 <para>Get the value in a column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_value(iter, col)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--value(iter, col)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetvalue2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -458,11 +474,11 @@
 <secondary>iter_next</secondary></indexterm>
 <para>Move the iterator to the next entry.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--iter_next(iter)------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodeliternext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -481,13 +497,17 @@
 <secondary>get_path</secondary></indexterm>
 <para>Get the path from an iter.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_path(iter)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetpath.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--path(iter)-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetpath2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -506,11 +526,11 @@
 <secondary>has_parent</secondary></indexterm>
 <para>Return boolean true if the iter has a parent.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--has_parent(iter)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelhasparent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -529,11 +549,11 @@
 <secondary>get_parent</secondary></indexterm>
 <para>Return the parent.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_parent(iter)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreemodelgetparent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -559,11 +579,11 @@
 <secondary>init</secondary></indexterm>
 <para>Create a tree row reference.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeRowReference~new()-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreerowreferenceinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -577,11 +597,11 @@
 <secondary>valid</secondary></indexterm>
 <para>Is the row reference valid.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--valid()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreerowreferencevalid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -595,11 +615,11 @@
 <secondary>get_path</secondary></indexterm>
 <para>Get the path from an a row reference.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_path()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreerowreferencegetpath.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -622,11 +642,11 @@
 <secondary>init</secondary></indexterm>
 <para>Create a tree selection.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeSelection~new(ptr)-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreeselectioninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -644,11 +664,11 @@
 <indexterm><primary>GTKTreeSelection</primary>
 <secondary>get_selected_rows</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_selected_rows()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeselectiongetselectedrows.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>Return an array of selected rows (tree row references).</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
@@ -663,13 +683,17 @@
 <secondary>set_mode</secondary></indexterm>
 <para>Set the selection mode.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_mode(mode)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreeselectionsetmode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mode = mode----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreeselectionsetmode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -686,11 +710,11 @@
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreeselectionsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -754,14 +778,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>newwithattributes</secondary></indexterm>
 <para>Create an tree view column with attributes.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeViewColumn~newwithattributes(title, rend--+-----------------+--)--><
-                                                      | +-------------+ |
-                                                      | V             | |
-                                                      +--, attr, col--+-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnnewwithattributes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
     <varlistentry>
@@ -792,11 +813,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tree view column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeViewColumn()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -811,13 +832,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>set_title</secondary></indexterm>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title = title--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnsettitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <variablelist>
    <varlistentry>
       <term>title</term>
@@ -833,13 +858,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>get_title</secondary></indexterm>
 <para>Get the title of a tree view column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumngettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumngettitle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -853,11 +882,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>pack_start</secondary></indexterm>
 <para>Pack the tree view column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_start(flag)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnpackstart.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -876,11 +905,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>pack_end</secondary></indexterm>
 <para>Pack the tree view column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pack_end(flag)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnpackend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -899,11 +928,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>set_attribute</secondary></indexterm>
 <para>Set an attribute of a tree view column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_attribute(rend, attr, col)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnsetattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -930,11 +959,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewcolumnsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -998,11 +1027,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tree view.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTreeView~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1016,11 +1045,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>append_column</secondary></indexterm>
 <para>Append a column to the tree view.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_column(col)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewappendcolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1039,11 +1068,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>remove_column</secondary></indexterm>
 <para>Remove a column from the tree view.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_column(col)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewremovecolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1062,11 +1091,11 @@ method and provide the name of the signal to be connected.</para>
 <indexterm><primary>insert_column</primary></indexterm>
 <para>Insert a column to the tree view.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_column(col, pos)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewinsertcolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1089,13 +1118,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>set_model</secondary></indexterm>
 <para>Set the model for the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_model(model)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewsetmodel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--model = model--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewsetmodel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1112,13 +1145,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>get_model</secondary></indexterm>
 <para>Get the model for the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_model()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewgetmodel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--model()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewgetmodel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1132,11 +1169,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>get_selection</secondary></indexterm>
 <para>Get the selection for the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_selection()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewgetselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1150,11 +1187,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>expand_all</secondary></indexterm>
 <para>Expand all levels of the tree.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--expand_all()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewexpandall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1168,11 +1205,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtktreeviewsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1296,11 +1333,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Sets a fixed size for the renderer object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_fixed_size(width, height)----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderersetfixedsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1323,11 +1360,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderersignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1357,11 +1394,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderertext" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer accel object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererAccel~new()------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrendereraccelinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1375,11 +1412,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderertext" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrendereraccelsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1449,11 +1486,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderertext" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer combo object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererCombo~new()------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtlcellrenderercomboinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1467,11 +1504,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderertext" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtlcellrenderercombosignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1537,11 +1574,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer pixbuf object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererPixbuf~new()-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtlcellrendererpixbufinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1566,11 +1603,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer progress bar object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererPixbuf~new()-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtlcellrendererprogressinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1595,11 +1632,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer text object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererText~new()-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertextinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1613,11 +1650,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertextsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1687,11 +1724,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a cell renderer toggle object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCellRendererToggle~new()-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertoggleinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1705,13 +1742,17 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>set_radio</secondary></indexterm>
 <para>Make the toggle a radio button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_radio(flag)------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglesetradio.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--radio = flag---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglesetradio_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1728,13 +1769,17 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>get_radio</secondary></indexterm>
 <para>Get the toggle a radio button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_radio()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglegetradio.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--radio()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglegetradio2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1748,13 +1793,17 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>set_active</secondary></indexterm>
 <para>Make the toggle active.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_active(flag)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglesetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active = flag--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglesetactive_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1771,13 +1820,17 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>get_active</secondary></indexterm>
 <para>Get the toggle active boolean.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_active()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglegetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglegetactive2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1791,11 +1844,11 @@ GTKCellRenderer class (<xref linkend="gtkcellrenderer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkcellrenderertogglesignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1860,11 +1913,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a liststore.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKListStore~new(type)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkliststoreinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1883,11 +1936,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>append</secondary></indexterm>
 <para>Append a new row</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkliststoreappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1901,11 +1954,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>set_value</secondary></indexterm>
 <para>Set the value in a column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_value(iter, column, val)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtkliststoresetvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1942,13 +1995,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a tree store.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
-                        +----,-----+
-                        V          |
->>--.GTKTreeStore~new(----coltype--+--)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreestoreinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1967,12 +2018,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>append</secondary></indexterm>
 <para>Append a new row</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append(--+--------+--)-----------------------------------------------><
-             +--iter--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreestoreappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1992,14 +2042,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>set_value</secondary></indexterm>
 <para>Set the value in a column.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
-                    +--------------+
-                    V              |
->>--set_value(iter--+--------------+--)----------------------------------><
-                    +--, col, val--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreestoresetvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2026,11 +2073,11 @@ GTKTreeView widget (<xref linkend="gtktreeview" />).</para>
 <secondary>remove_value</secondary></indexterm>
 <para>Remove a row.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_value(iter)------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treelist/treelist_gtltreestoreremove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

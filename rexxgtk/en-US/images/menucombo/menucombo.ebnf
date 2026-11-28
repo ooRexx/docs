@@ -1,0 +1,395 @@
+menucombo_gtkcomboboxinit ::= 'new(' ')'
+
+menucombo_gtkcomboboxappendtext ::= 'append_text(' text ')'
+
+menucombo_gtkcomboboxgetactivetext ::= 'get_active_text(' ')'
+
+menucombo_gtkcomboboxgetactivetext2 ::= 'active_text(' ')'
+
+menucombo_gtkcomboboxsetactive ::= 'set_active(' active ')'
+
+menucombo_gtkcomboboxsetactive_eq ::= 'active' '=' active
+
+menucombo_gtkcomboboxgetactive ::= 'get_active(' ')'
+
+menucombo_gtkcomboboxgetactive2 ::= 'active(' ')'
+
+menucombo_gtkcomboboxsignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtkcomboboxtextinit ::= 'new(' ')'
+
+menucombo_gtkmenuinit ::= 'new(' ')'
+
+menucombo_gtkmenureorderchild ::= 'reorder_child(' child ',' pos ')'
+
+menucombo_gtkmenuattach ::= 'attach(' child ',' left ',' right ',' top ',' bottom ')'
+
+menucombo_gtkmenupopup ::= 'popup(' ')'
+
+menucombo_gtkmenusetaccelgroup ::= 'set_accel_group(' accel ')'
+
+menucombo_gtkmenugetaccelgroup ::= 'set_accel_group(' accel ')'
+
+menucombo_gtkmenugetaccelgroup_eq ::= 'accel_group' '=' accel
+
+menucombo_gtkmenusetaccelpath ::= 'set_accel_path(' path ')'
+
+menucombo_gtkmenusetaccelpath_eq ::= 'accel_path' '=' path
+
+menucombo_gtkmenusettitle ::= 'set_title(' title ')'
+
+menucombo_gtkmenusettitle_eq ::= 'title' '=' title
+
+menucombo_gtkmenugettitle ::= 'get_title(' ')'
+
+menucombo_gtkmenugettitle2 ::= 'title(' ')'
+
+menucombo_gtkmenusettearoffstate ::= 'set_tearoff_state(' state ')'
+
+menucombo_gtkmenusettearoffstate_eq ::= 'tearoff_state' '=' state
+
+menucombo_gtkmenugettearoffstate ::= 'get_tearoff_state(' ')'
+
+menucombo_gtkmenugettearoffstate2 ::= 'tearoff_state(' ')'
+
+menucombo_gtkmenupopdown ::= 'popdown(' ')'
+
+menucombo_gtkmenureposition ::= 'reposition(' ')'
+
+menucombo_gtkmenugetactive ::= 'get_active(' ')'
+
+menucombo_gtkmenugetactive2 ::= 'active(' ')'
+
+menucombo_gtkmenusetactive ::= 'set_active(' item ')'
+
+menucombo_gtkmenusetactive_eq ::= 'active' '=' item
+
+menucombo_gtkmenuattachtowidget ::= 'attach_to_widget(' target ')'
+
+menucombo_gtkmenudetach ::= 'detach(' ')'
+
+menucombo_gtkmenugetattachwidget ::= 'get_attach_widget(' ')'
+
+menucombo_gtkmenugetattachwidget2 ::= 'attach_widget(' ')'
+
+menucombo_gtkmenusignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtkmenubarinit ::= 'new(' ')'
+
+menucombo_gtkmenubarappend ::= 'append(' child ')'
+
+menucombo_gtkmenubarprepend ::= 'prepend(' child ')'
+
+menucombo_gtkmenubarinsert ::= 'insert(' child ',' pos ')'
+
+menucombo_gtkmenubarsetpackdirection ::= 'set_pack_direction(' dir ')'
+
+menucombo_gtkmenubarsetpackdirection_eq ::= 'pack_direction' '=' dir
+
+menucombo_gtkmenubargetpackdirection ::= 'get_pack_direction(' ')'
+
+menucombo_gtkmenubargetpackdirection2 ::= 'pack_direction(' ')'
+
+menucombo_gtkmenubarsetchildpackdirection ::= 'set_child_pack_direction(' dir ')'
+
+menucombo_gtkmenubarsetchildpackdirection_eq ::= 'child_pack_direction' '=' dir
+
+menucombo_gtkmenubargetchildpackdirection ::= 'get_child_pack_direction(' ')'
+
+menucombo_gtkmenubargetchildpackdirection2 ::= 'child_pack_direction(' ')'
+
+menucombo_gtkmenuitemnewwithlabel ::= 'newwithlabel(' label ')'
+
+menucombo_gtkmenuitemnewwithmnemonic ::= 'newwithmnemonic(' label ')'
+
+menucombo_gtkmenuiteminit ::= 'new(' ')'
+
+menucombo_gtkmenuitemsetrightjustified ::= 'set_right_justified(' state ')'
+
+menucombo_gtkmenuitemsetrightjustified_eq ::= 'right_justified' '=' state
+
+menucombo_gtkmenuitemgetrightjustified ::= 'get_right_justified(' ')'
+
+menucombo_gtkmenuitemgetrightjustified2 ::= 'right_justified(' ')'
+
+menucombo_gtkmenuitemsetsubmenu ::= 'set_submenu(' subm ')'
+
+menucombo_gtkmenuitemremovesubmenu ::= 'remove_submenu(' ')'
+
+menucombo_gtkmenuitemsetaccelpath ::= 'set_accel_path(' path ')'
+
+menucombo_gtkmenuitemsetaccelpath_eq ::= 'accel_path' '=' path
+
+menucombo_gtkmenuitemselect ::= 'select(' ')'
+
+menucombo_gtkmenuitemdeselect ::= 'deselect(' ')'
+
+menucombo_gtkmenuitemsignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtkimagemenuitemnewfromstock ::= 'newfromstock(' label ')'
+
+menucombo_gtkimagemenuitemnewwithmnemonic ::= 'newwithmnemonic(' label ')'
+
+menucombo_gtkimagemenuiteminit ::= 'new(' label ',' flag ')'
+
+menucombo_gtkseparatormenuiteminit ::= 'new(' ')'
+
+menucombo_gtktoolbarinit ::= 'new(' ')'
+
+menucombo_gtktoolbarinsert ::= 'insert(' child ',' pos ')'
+
+menucombo_gtktoolbargetitemindex ::= 'get_item_index(' child ')'
+
+menucombo_gtktoolbargetitemindex2 ::= 'item_index(' child ')'
+
+menucombo_gtktoolbargetnitems ::= 'get_n_items(' ')'
+
+menucombo_gtktoolbargetnitems2 ::= 'n_items(' ')'
+
+menucombo_gtktoolbargetnthitem ::= 'get_nth_item(' pos ')'
+
+menucombo_gtktoolbargetnthitem2 ::= 'nth_item(' pos ')'
+
+menucombo_gtktoolbargetdropindex ::= 'get_drop_index(' x ',' y ')'
+
+menucombo_gtktoolbargetdropindex2 ::= 'drop_index(' x ',' y ')'
+
+menucombo_gtktoolbarsetdrophighlightitem ::= 'set_drop_highlight_item(' child ',' idex ')'
+
+menucombo_gtktoolbarsetshowarrow ::= 'set_show_arrow(' flag ')'
+
+menucombo_gtktoolbarsetshowarrow_eq ::= 'show_arrow' '=' flag
+
+menucombo_gtktoolbarsetorientation ::= 'set_orientation(' orient ')'
+
+menucombo_gtktoolbarsetorientation_eq ::= 'orientation' '=' orient
+
+menucombo_gtktoolbarsettooltips ::= 'set_tooltips(' flag ')'
+
+menucombo_gtktoolbarunseticonsize ::= 'unset_icon_size(' ')'
+
+menucombo_gtktoolbargetshowarrow ::= 'get_show_arrow(' ')'
+
+menucombo_gtktoolbargetshowarrow2 ::= 'show_arrow(' ')'
+
+menucombo_gtktoolbargetorientation ::= 'get_orientation(' ')'
+
+menucombo_gtktoolbargetorientation2 ::= 'orientation(' ')'
+
+menucombo_gtktoolbargetstyle ::= 'get_style(' ')'
+
+menucombo_gtktoolbargetstyle2 ::= 'style(' ')'
+
+menucombo_gtktoolbargeticonsize ::= 'get_icon_size(' ')'
+
+menucombo_gtktoolbargeticonsize2 ::= 'icon_size(' ')'
+
+menucombo_gtktoolbargettooltips ::= 'get_tooltips(' ')'
+
+menucombo_gtktoolbargettooltips2 ::= 'tooltips(' ')'
+
+menucombo_gtktoolbargetreliefstyle ::= 'get_relief_stype(' ')'
+
+menucombo_gtktoolbargetreliefstyle2 ::= 'relief_style(' ')'
+
+menucombo_gtktoolbarappenditem ::= 'append_item(' text ',' ttext ',' tptext ',' icon ',' method ')'
+
+menucombo_gtktoolbarprependitem ::= 'prepend_item(' text ',' ttext ',' tptext ',' icon ',' method ')'
+
+menucombo_gtktoolbarinsertitem ::= 'insert_item(' text ',' ttext ',' tptext ',' icon ',' method ',' pos ')'
+
+menucombo_gtktoolbarappendspace ::= 'append_space(' ')'
+
+menucombo_gtktoolbarprependspace ::= 'prepend_space(' ')'
+
+menucombo_gtktoolbarinsertspace ::= 'insert_space(' pos ')'
+
+menucombo_gtktoolbarappendelement ::= 'append_element(' type ',' text ',' ttext ',' tptext ',' icon ',' method ')'
+
+menucombo_gtktoolbarprependelement ::= 'prepend_element(' type ',' text ',' ttext ',' tptext ',' icon ',' method ')'
+
+menucombo_gtktoolbarinsertelement ::= 'insert_element(' type ',' text ',' ttext ',' tptext ',' icon ',' method ',' pos ')'
+
+menucombo_gtktoolbarappendwidget ::= 'append_widget(' tool ',' ttext ',' tptext ')'
+
+menucombo_gtktoolbarprependwidget ::= 'prepend_widget(' tool ',' ttext ',' tptext ')'
+
+menucombo_gtktoolbarinsertwidget ::= 'insert_widget(' tool ',' ttext ',' tptext ',' pos ')'
+
+menucombo_gtktoolbarsetstyle ::= 'set_style(' style ')'
+
+menucombo_gtktoolbarsetstyle_eq ::= 'style' '=' style
+
+menucombo_gtktoolbarinsertstock ::= 'insert_stock(' id ',' ttext ',' tptext ',' method ',' pos ')'
+
+menucombo_gtktoolbarseticonsize ::= 'set_icon_size(' size ')'
+
+menucombo_gtktoolbarseticonsize_eq ::= 'icon_size' '=' size
+
+menucombo_gtktoolbarremovespace ::= 'remove_stock(' pos ')'
+
+menucombo_gtktoolbarunsetstyle ::= 'unset_style(' ')'
+
+menucombo_gtktoolbarsignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtktoolitemnewfromstock ::= 'newfromstock(' sid ')'
+
+menucombo_gtktooliteminit ::= 'new(' ')'
+
+menucombo_gtktoolitemsethomogeneous ::= 'set_homogeneous(' homo ')'
+
+menucombo_gtktoolitemsethomogeneous_eq ::= 'homogeneous' '=' homo
+
+menucombo_gtktoolitemgethomogeneous ::= 'get_homogeneous(' ')'
+
+menucombo_gtktoolitemgethomogeneous2 ::= 'homogeneous(' ')'
+
+menucombo_gtktoolitemsetexpand ::= 'set_expand(' expand ')'
+
+menucombo_gtktoolitemsetexpand_eq ::= 'expand' '=' expand
+
+menucombo_gtktoolitemgetexpand ::= 'get_expand(' ')'
+
+menucombo_gtktoolitemgetexpand2 ::= 'expand(' ')'
+
+menucombo_gtktoolitemsettooltip ::= 'set_tooltip(' tooltip ',' text ',' ptext ')'
+
+menucombo_gtktoolitemsetusedragwindow ::= 'set_use_drag_window(' drag ')'
+
+menucombo_gtktoolitemsetusedragwindow_eq ::= 'use_drag_window' '=' drag
+
+menucombo_gtktoolitemgetusedragwindow ::= 'get_use_drag_window(' ')'
+
+menucombo_gtktoolitemgetusedragwindow2 ::= 'use_drag_window(' ')'
+
+menucombo_gtktoolitemsetvisiblehorizontal ::= 'set_visible_horizontal(' visible ')'
+
+menucombo_gtktoolitemsetvisiblehorizontal_eq ::= 'visible_horizontal' '=' visible
+
+menucombo_gtktoolitemgetvisiblehorizontal ::= 'get_visible_horizontal(' ')'
+
+menucombo_gtktoolitemgetvisiblehorizontal2 ::= 'visible_horizontal(' ')'
+
+menucombo_gtktoolitemsetvisiblevertical ::= 'set_visible_vertical(' visible ')'
+
+menucombo_gtktoolitemsetvisiblevertical_eq ::= 'visible_vertical' '=' visible
+
+menucombo_gtktoolitemgetvisiblevertical ::= 'get_visible_vertical(' ')'
+
+menucombo_gtktoolitemgetvisiblevertical2 ::= 'visible_vertical(' ')'
+
+menucombo_gtktoolitemsetisimportant ::= 'set_is_important(' import ')'
+
+menucombo_gtktoolitemsetisimportant_eq ::= 'is_important' '=' import
+
+menucombo_gtktoolitemgetisimportant ::= 'get_is_important(' ')'
+
+menucombo_gtktoolitemgetisimportant2 ::= 'is_important(' ')'
+
+menucombo_gtktoolitemgeticonsize ::= 'get_icon_size(' ')'
+
+menucombo_gtktoolitemgeticonsize2 ::= 'icon_size(' ')'
+
+menucombo_gtktoolitemgetorientation ::= 'get_orientation(' ')'
+
+menucombo_gtktoolitemgetorientation2 ::= 'orientation(' ')'
+
+menucombo_gtktoolitemgettoolbarstyle ::= 'get_toolbar_style(' ')'
+
+menucombo_gtktoolitemgettoolbarstyle2 ::= 'toolbar_style(' ')'
+
+menucombo_gtktoolitemgetreliefstyle ::= 'get_relief_style(' ')'
+
+menucombo_gtktoolitemgetreliefstyle2 ::= 'relief_style(' ')'
+
+menucombo_gtktoolitemretrieveproxymenuitem ::= 'retrieve_proxy_menu_item(' ')'
+
+menucombo_gtktoolitemgetproxymenuitem ::= 'get_proxy_menu_item(' ')'
+
+menucombo_gtktoolitemgetproxymenuitem2 ::= 'proxy_menu_item(' ')'
+
+menucombo_gtktoolitemsetproxymenutem ::= 'set_proxy_menu_item(' id ',' menu ')' ')'
+
+menucombo_gtktoolitemrebuildmenu ::= 'rebuild_menu(' ')'
+
+menucombo_gtktoolitemsignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtkseparatortooliteminit ::= 'new(' ')'
+
+menucombo_gtkseparatortoolitemsetdraw ::= 'set_draw(' flag ')'
+
+menucombo_gtkseparatortoolitemsetdraw_eq ::= 'draw' '=' flag
+
+menucombo_gtkseparatortoolitemgetdraw ::= 'get_draw(' ')'
+
+menucombo_gtkseparatortoolitemgetdraw2 ::= 'draw(' ')'
+
+menucombo_gtktoolbuttonnewfromstock ::= 'newfromstock(' icon ',' label ')'
+
+menucombo_gtktoolbuttoninit2 ::= 'new(' icon ',' label ')'
+
+menucombo_gtktoolbuttoninit1 ::= 'new(' label ')'
+
+menucombo_gtktoolbuttonsetlabel ::= 'set_label(' label ')'
+
+menucombo_gtktoolbuttonsetlabel_eq ::= 'label' '=' label
+
+menucombo_gtktoolbuttongetlabel ::= 'get_label(' ')'
+
+menucombo_gtktoolbuttongetlabel2 ::= 'label(' ')'
+
+menucombo_gtktoolbuttonsetuseunderline ::= 'set_use_underline(' flag ')'
+
+menucombo_gtktoolbuttonsetuseunderline_eq ::= 'use_underline' '=' flag
+
+menucombo_gtktoolbuttongetuseunderline ::= 'get_use_underline(' ')'
+
+menucombo_gtktoolbuttongetuseunderline2 ::= 'use_underline(' ')'
+
+menucombo_gtktoolbuttonsetstockid ::= 'set_stock_id(' id ')'
+
+menucombo_gtktoolbuttonsetstockid_eq ::= 'stock_id' '=' id
+
+menucombo_gtktoolbuttongetstockid ::= 'get_stock_id(' ')'
+
+menucombo_gtktoolbuttongetstockid2 ::= 'stock_id(' ')'
+
+menucombo_gtktoolbuttonseticonname ::= 'set_icon_name(' name ')'
+
+menucombo_gtktoolbuttonseticonname_eq ::= 'icon_name' '=' name
+
+menucombo_gtktoolbuttongeticonname ::= 'get_icon_name(' ')'
+
+menucombo_gtktoolbuttongeticonname2 ::= 'icon_name(' ')'
+
+menucombo_gtktoolbuttonseticonwidget ::= 'set_icon_widget(' name ')'
+
+menucombo_gtktoolbuttonseticonwidget_eq ::= 'icon_widget' '=' name
+
+menucombo_gtktoolbuttongeticonwidget ::= 'get_icon_widget(' ')'
+
+menucombo_gtktoolbuttongeticonwidget2 ::= 'icon_widget(' ')'
+
+menucombo_gtktoolbuttonsetlabelwidget ::= 'set_label_widget(' name ')'
+
+menucombo_gtktoolbuttonsetlabelwidget_eq ::= 'label_widget' '=' name
+
+menucombo_gtktoolbuttongetlabelwidget ::= 'get_label_widget(' ')'
+
+menucombo_gtktoolbuttongetlabelwidget2 ::= 'label_widget(' ')'
+
+menucombo_gtktoolbuttonsignalconnect ::= 'signal_connect(' name ')'
+
+menucombo_gtkmenutoolbuttonnewfromstock ::= 'new_from_stock(' id ')'
+
+menucombo_gtkmenutoolbuttoninit ::= 'new(' label ')'
+
+menucombo_gtkmenutoolbuttonsetmenu ::= 'set_menu(' menu ')'
+
+menucombo_gtkmenutoolbuttonsetmenu_eq ::= 'menu' '=' menu
+
+menucombo_gtkmenutoolbuttongetmenu ::= 'get_menu(' ')'
+
+menucombo_gtkmenutoolbuttongetmenu2 ::= 'menu(' ')'
+
+menucombo_gtkmenutoolbuttonsignalconnect ::= 'signal_connect(' name ')'

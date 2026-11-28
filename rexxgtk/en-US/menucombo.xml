@@ -72,11 +72,11 @@ combo box displays that selection.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a combobox.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKComboBox~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -90,11 +90,11 @@ combo box displays that selection.</para>
 <secondary>append_text</secondary></indexterm>
 <para>Append text to a combobox.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_text(text)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxappendtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -113,13 +113,17 @@ combo box displays that selection.</para>
 <secondary>get_active_text</secondary></indexterm>
 <para>Get the active text.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_active_text()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxgetactivetext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active_text()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxgetactivetext2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -133,13 +137,17 @@ combo box displays that selection.</para>
 <secondary>set_active</secondary></indexterm>
 <para>Set the active entry.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_active(active)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxsetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active = active------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxsetactive_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -156,13 +164,17 @@ combo box displays that selection.</para>
 <secondary>get_active</secondary></indexterm>
 <para>Get the active entry.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_active()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxgetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxgetactive2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -176,11 +188,11 @@ combo box displays that selection.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -256,11 +268,11 @@ GTKComboBox class (<xref linkend="gtkcombobox" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a comboboxtext.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKComboBoxText~new()-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkcomboboxtextinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -285,11 +297,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenu~new()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -303,11 +315,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>reorder_child</secondary></indexterm>
 <para>Reorder a child menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--reorder_child(child, pos)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenureorderchild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -330,11 +342,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>attach</secondary></indexterm>
 <para>Attach a new menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--attach(child, left, right, top, bottom)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuattach.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -369,11 +381,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>popup</secondary></indexterm>
 <para>Popup a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--popup()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenupopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -387,11 +399,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_accel_group</secondary></indexterm>
 <para>Set the accelerator group.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_accel_group(accel)-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusetaccelgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -410,13 +422,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_accel_group</secondary></indexterm>
 <para>Get the accelerator group.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_accel_group(accel)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetaccelgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--accel_group = accel--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetaccelgroup_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 </section>
@@ -428,13 +444,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_accel_path</secondary></indexterm>
 <para>Set the accelerator path.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_accel_path(path)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusetaccelpath.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--accel_path = path----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusetaccelpath_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -451,13 +471,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_title</secondary></indexterm>
 <para>Set the title.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title = title--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusettitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -474,13 +498,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_title</secondary></indexterm>
 <para>Get the title.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_title()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugettitle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -494,13 +522,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_tearoff_state</secondary></indexterm>
 <para>Set the tearoff state.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tearoff_state(state)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusettearoffstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tearoff_state = state------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusettearoffstate_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -517,13 +549,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_tearoff_state</secondary></indexterm>
 <para>Get the tearoff state.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_tearoff_state()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugettearoffstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tearoff_state()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugettearoffstate2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -537,11 +573,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>popdown</secondary></indexterm>
 <para>Popdown the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--popdown()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenupopdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -555,11 +591,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>reposition</secondary></indexterm>
 <para>Reposition the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--reposition()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenureposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -573,13 +609,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_active</secondary></indexterm>
 <para>Get the active menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_active()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetactive2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -593,13 +633,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_active</secondary></indexterm>
 <para>Set a menu item active.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_active(item)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active = item--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusetactive_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -616,11 +660,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>attach_to_widget</secondary></indexterm>
 <para>Attach a menu to a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--attach_to_widget(target)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuattachtowidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -639,11 +683,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>detach</secondary></indexterm>
 <para>Detach a menu from a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--detach()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenudetach.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -657,13 +701,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_attach_widget</secondary></indexterm>
 <para>Get the attach widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_attach_widget()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetattachwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--attach_widget()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenugetattachwidget2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -677,11 +725,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenusignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -747,11 +795,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a menu bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuBar~new()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -765,11 +813,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>append</secondary></indexterm>
 <para>Append a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append(child)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -788,11 +836,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>prepend</secondary></indexterm>
 <para>Prepend a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend(child)-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarprepend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -811,11 +859,11 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>insert</secondary></indexterm>
 <para>Insert a menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert(child, pos)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarinsert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -838,13 +886,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_pack_direction</secondary></indexterm>
 <para>Set the packing direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_pack_direction(dir)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarsetpackdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pack_direction = dir-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarsetpackdirection_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -861,13 +913,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_pack_direction</secondary></indexterm>
 <para>Get the packing direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_pack_direction()-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubargetpackdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--pack_direction()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubargetpackdirection2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -881,13 +937,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>set_child_pack_direction</secondary></indexterm>
 <para>Set the child packing direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_child_pack_direction(dir)----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarsetchildpackdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--child_pack_direction = dir-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubarsetchildpackdirection_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -904,13 +964,17 @@ GTKMenuShell class (<xref linkend="gtkmenushell" />).</para>
 <secondary>get_child_pack_direction</secondary></indexterm>
 <para>Get the child packing direction.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_child_pack_direction()-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubargetchildpackdirection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--child_pack_direction()-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenubargetchildpackdirection2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -935,11 +999,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>newwithlabel</secondary></indexterm>
 <para>Create a menu item with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuItem~newwithlabel(label)-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemnewwithlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -958,11 +1022,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create a menu item with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuItem~newwithmnemonic(label)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -981,11 +1045,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuItem~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuiteminit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -999,13 +1063,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_right_justified</secondary></indexterm>
 <para>Set the right justification flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_right_justified(state)-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsetrightjustified.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--right_justified = state----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsetrightjustified_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1022,13 +1090,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_right_justified</secondary></indexterm>
 <para>Get the right justification flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_right_justified()------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemgetrightjustified.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--right_justified()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemgetrightjustified2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1042,11 +1114,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_submenu</secondary></indexterm>
 <para>Set a submenu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_submenu(subm)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsetsubmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1063,11 +1135,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>remove_submenu</secondary></indexterm>
 <para>Remove a submenu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_submenu()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemremovesubmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1081,13 +1153,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_accel_path</secondary></indexterm>
 <para>Set the accelerator path.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_accel_path(path)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsetaccelpath.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--accel_path = path----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsetaccelpath_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1104,11 +1180,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>select</secondary></indexterm>
 <para>Select the menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--select()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemselect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1122,11 +1198,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>deselect</secondary></indexterm>
 <para>Deselect the menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--deselect()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemdeselect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1140,11 +1216,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenuitemsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1222,11 +1298,11 @@ GTKMenuItem class (<xref linkend="gtkmenuitem" />).</para>
 <secondary>newfromstock</secondary></indexterm>
 <para>Create a menu item from stock.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImageMenuItem~newfromstock(label)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkimagemenuitemnewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1245,11 +1321,11 @@ GTKMenuItem class (<xref linkend="gtkmenuitem" />).</para>
 <secondary>newwithmnomic</secondary></indexterm>
 <para>Create a menu item with a mnemonic.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImageMenuItem~newwithmnemonic(label)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkimagemenuitemnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1268,11 +1344,11 @@ GTKMenuItem class (<xref linkend="gtkmenuitem" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImageMenuItem~new(label, flag)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkimagemenuiteminit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1306,11 +1382,11 @@ GTKMenuItem class (<xref linkend="gtkmenuitem" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a seperator menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKSeparatorMenuItem~new()------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatormenuiteminit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1335,11 +1411,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tool bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolBar~new()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1353,11 +1429,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert</secondary></indexterm>
 <para>Insert a tool item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert(child, pos)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1380,13 +1456,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_item_index</secondary></indexterm>
 <para>Get an item index.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_item_index(child)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetitemindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--item_index(child)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetitemindex2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1405,13 +1485,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_n_items</secondary></indexterm>
 <para>Get the number of items.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_n_items()--------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetnitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--n_items()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetnitems2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1424,13 +1508,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <indexterm><primary>GTKToolBar</primary>
 <secondary>get_nth_item</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_nth_item(pos)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetnthitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--nth_item(pos)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetnthitem2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>Get the nth item.</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
@@ -1450,13 +1538,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_drop_index</secondary></indexterm>
 <para>Get drop index..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_drop_index(x, y)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetdropindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--drop_index(x, y)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetdropindex2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1479,11 +1571,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_drop_highlight_item</secondary></indexterm>
 <para>Insert a tool item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_drop_highlight_item(child, idex)---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetdrophighlightitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1506,13 +1598,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_show_arrow</secondary></indexterm>
 <para>Set to show an overflow menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_show_arrow(flag)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetshowarrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--show_arrow = flag----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetshowarrow_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1529,13 +1625,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_orientation</secondary></indexterm>
 <para>Set the orientation.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_orientation(orient)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetorientation.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--orientation = orient-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetorientation_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1552,11 +1652,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_tooltips</secondary></indexterm>
 <para>Set to show tooltips.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tooltips(flag)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsettooltips.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1575,11 +1675,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>unset_icon_size</secondary></indexterm>
 <para>Unset the icon size.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--unset_icon_size()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarunseticonsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1593,13 +1693,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_show_arrow</secondary></indexterm>
 <para>Get to show an overflow menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_show_arrow()-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetshowarrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--show_arrow()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetshowarrow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1613,13 +1717,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_orientation</secondary></indexterm>
 <para>Get the orientation.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_orientation()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetorientation.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--orientation()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetorientation2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1633,13 +1741,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_style</secondary></indexterm>
 <para>Get the style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_style()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--style()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetstyle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1653,13 +1765,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_icon_size</secondary></indexterm>
 <para>Get the icon size.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_icon_size()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargeticonsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_size()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargeticonsize2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1673,13 +1789,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_tooltips</secondary></indexterm>
 <para>Get to show tooltips.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_tooltips()-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargettooltips.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tooltips()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargettooltips2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1693,13 +1813,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_releif_style</secondary></indexterm>
 <para>Get the relief style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_relief_stype()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetreliefstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--relief_style()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbargetreliefstyle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1713,11 +1837,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>append_item</secondary></indexterm>
 <para>Append a tool item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_item(text, ttext, tptext, icon, method)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarappenditem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1752,11 +1876,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>prepend_item</secondary></indexterm>
 <para>Prepend a tool item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_item(text, ttext, tptext, icon, method)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarprependitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1791,11 +1915,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert_item</secondary></indexterm>
 <para>Insert a tool item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_item(text, ttext, tptext, icon, method, pos)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsertitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1834,11 +1958,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>append_space</secondary></indexterm>
 <para>Append a space.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_space()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarappendspace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1852,11 +1976,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>prepend_space</secondary></indexterm>
 <para>Prepend a space.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_space()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarprependspace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1870,11 +1994,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert_space</secondary></indexterm>
 <para>Insert a space.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_space(pos)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsertspace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1893,11 +2017,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>append_element</secondary></indexterm>
 <para>Append an element.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_element(type, text, ttext, tptext, icon, method)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarappendelement.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1936,11 +2060,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>prepend_element</secondary></indexterm>
 <para>Prepend an element.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_element(type, text, ttext, tptext, icon, method)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarprependelement.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1979,11 +2103,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert_element</secondary></indexterm>
 <para>Insert an element.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_element(type, text, ttext, tptext, icon, method, pos)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsertelement.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2026,11 +2150,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>append_widget</secondary></indexterm>
 <para>Append a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_widget(tool, ttext, tptext)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarappendwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2057,11 +2181,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>prepend_widget</secondary></indexterm>
 <para>Prepend a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_widget(tool, ttext, tptext)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarprependwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2088,11 +2212,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert_widget</secondary></indexterm>
 <para>Insert a widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_widget(tool, ttext, tptext, pos)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsertwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2123,13 +2247,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_style</secondary></indexterm>
 <para>Set the toolbar style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_style(style)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--style = style--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsetstyle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2146,11 +2274,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>insert_stock</secondary></indexterm>
 <para>Insert a stock item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_stock(id, ttext, tptext, method, pos)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarinsertstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2185,13 +2313,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_icon_size</secondary></indexterm>
 <para>Set the toolbar icon size.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_icon_size(size)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarseticonsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_size = size-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarseticonsize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2208,11 +2340,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>remove_space</secondary></indexterm>
 <para>Remove a space.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_stock(pos)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarremovespace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2231,11 +2363,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>unset_style</secondary></indexterm>
 <para>Unset the toolbar style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--unset_style()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarunsetstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2249,11 +2381,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbarsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2328,11 +2460,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <indexterm><primary>GTKToolItem</primary>
 <secondary>newfromstock</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolItem~newfromstock(sid)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemnewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2352,11 +2484,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolItem~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktooliteminit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
 <para>Zero.</para>
@@ -2369,13 +2501,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_homogeneous</secondary></indexterm>
 <para>Set the item homogeneous.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_homogeneous(homo)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsethomogeneous.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--homogeneous = homo---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsethomogeneous_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2392,13 +2528,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_homogeneous</secondary></indexterm>
 <para>Get the item homogeneous.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_homogeneous()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgethomogeneous.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--homogeneous()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgethomogeneous2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2413,13 +2553,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_expand</secondary></indexterm>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_expand(expand)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetexpand.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--expand = expand------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetexpand_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <variablelist>
    <varlistentry>
       <term>expand</term>
@@ -2435,13 +2579,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_expand</secondary></indexterm>
 <para>Get the item expand.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_expand()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetexpand.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--expand()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetexpand2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2455,11 +2603,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_tooltip</secondary></indexterm>
 <para>Set an item tooltip.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tooltip(tooltip, text, ptext)------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsettooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2486,13 +2634,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_use_drag_window</secondary></indexterm>
 <para>Set the item use drag window flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_use_drag_window(drag)--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetusedragwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_drag_window = drag-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetusedragwindow_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2509,13 +2661,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_use_drag_window</secondary></indexterm>
 <para>Get the item use drag window flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_use_drag_window()------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetusedragwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_drag_window()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetusedragwindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2529,13 +2685,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_visible_horizontal</secondary></indexterm>
 <para>Set the item visible horizontal flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_visible_horizontal(visible)--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetvisiblehorizontal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_horizontal = visible-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetvisiblehorizontal_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2552,13 +2712,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_visible_horizontal</secondary></indexterm>
 <para>Get the item visible horizontal flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_visible_horizontal()---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetvisiblehorizontal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_horizontal()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetvisiblehorizontal2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2572,13 +2736,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_visible_vertical</secondary></indexterm>
 <para>Set the item visible vertical flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_visible_vertical(visible)----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetvisiblevertical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_vertical = visible-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetvisiblevertical_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2595,13 +2763,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_visible_vertical</secondary></indexterm>
 <para>Get the item visible vertical flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_visible_vertical()-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetvisiblevertical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_vertical()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetvisiblevertical2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2615,13 +2787,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_is_important</secondary></indexterm>
 <para>Set the item is important flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_is_important(import)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetisimportant.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--is_important = import------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetisimportant_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2638,13 +2814,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_is_important</secondary></indexterm>
 <para>Get the item is important flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_is_important()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetisimportant.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--is_important()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetisimportant2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2658,13 +2838,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_icon_size</secondary></indexterm>
 <para>Get the item icon size.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_icon_size()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgeticonsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_size()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgeticonsize2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2678,13 +2862,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_orientation</secondary></indexterm>
 <para>Get the item orientation.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_orientation()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetorientation.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--orientation()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetorientation2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2698,13 +2886,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_toolbar_style</secondary></indexterm>
 <para>Get the item toolbar style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_toolbar_style()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgettoolbarstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--toolbar_style()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgettoolbarstyle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2718,13 +2910,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_relief_style</secondary></indexterm>
 <para>Get the item relief style.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_relief_style()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetreliefstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--relief_style()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetreliefstyle2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2738,11 +2934,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>retrieve_proxy_menu_item</secondary></indexterm>
 <para>Get the item proxy menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--retrieve_proxy_menu_item()-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemretrieveproxymenuitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2756,13 +2952,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_proxy_menu_item</secondary></indexterm>
 <para>Get the item proxy menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_proxy_menu_item()------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetproxymenuitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--proxy_menu_item()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemgetproxymenuitem2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2776,11 +2976,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_proxy_menu_item</secondary></indexterm>
 <para>Set the item proxy menu item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_proxy_menu_item(id, menu))---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsetproxymenutem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2803,11 +3003,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>rebuild_menu</secondary></indexterm>
 <para>Rebuild the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--rebuild_menu()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemrebuildmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2821,11 +3021,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolitemsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2899,11 +3099,11 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tool button separator.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKSeparatorToolItem~new()------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatortooliteminit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -2917,13 +3117,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_draw</secondary></indexterm>
 <para>Sets the draw flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_draw(flag)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatortoolitemsetdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--draw = flag----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatortoolitemsetdraw_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2939,13 +3143,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <indexterm><primary>GTKSeparatorToolItem</primary>
 <secondary>get_draw</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_draw()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatortoolitemgetdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--draw()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkseparatortoolitemgetdraw2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>Gets the draw flag.</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
@@ -2971,11 +3179,11 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>newfromstock</secondary></indexterm>
 <para>Create an tool button from stock.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolButton~newfromstock(icon, label)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonnewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -2998,11 +3206,11 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tool button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolButton~new(icon, label)--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttoninit2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3025,11 +3233,11 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tool button from stock.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToolButton~new(label)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttoninit1.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3048,13 +3256,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_label</secondary></indexterm>
 <para>Sets the button label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_label(label)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label = label--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetlabel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3071,13 +3283,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_label</secondary></indexterm>
 <para>Gets the button label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_label()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetlabel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3091,13 +3307,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_use_underline</secondary></indexterm>
 <para>Sets the accelerator key..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_use_underline(flag)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetuseunderline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_underline = flag-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetuseunderline_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3114,13 +3334,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_use_underline</secondary></indexterm>
 <para>Gets the use underline boolean.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_use_underline()--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetuseunderline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_underline()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetuseunderline2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3134,13 +3358,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_stock_id</secondary></indexterm>
 <para>Sets the stock id.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_stock_id(id)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetstockid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--stock_id = id--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetstockid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3157,13 +3385,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_stock_id</secondary></indexterm>
 <para>Gets the stock_id</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_stock_id()-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetstockid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--stock_id()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetstockid2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3177,13 +3409,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_icon_name</secondary></indexterm>
 <para>Sets the icon name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_icon_name(name)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonseticonname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_name = name-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonseticonname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3200,13 +3436,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_icon_name</secondary></indexterm>
 <para>Gets the icon name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_icon_name()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongeticonname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_name()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongeticonname2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3220,13 +3460,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_icon_widget</secondary></indexterm>
 <para>Sets the icon widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_icon_widget(name)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonseticonwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_widget = name---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonseticonwidget_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3243,13 +3487,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_icon_widget</secondary></indexterm>
 <para>Gets the icon widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_icon_widget()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongeticonwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--icon_widget()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongeticonwidget2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3263,13 +3511,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>set_label_widget</secondary></indexterm>
 <para>Sets the label widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_label_widget(name)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetlabelwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label_widget = name--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsetlabelwidget_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3286,13 +3538,17 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>get_label_widget</secondary></indexterm>
 <para>Gets the label widget.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_label_widget()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetlabelwidget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label_widget()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttongetlabelwidget2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3306,11 +3562,11 @@ GTKToolItem class (<xref linkend="gtktoolitem" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtktoolbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3376,11 +3632,11 @@ GTKToolButton class (<xref linkend="gtktoolbutton" />).</para>
 <secondary>new_from_stock</secondary></indexterm>
 <para>Create an tool button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuToolButton~new_from_stock(id)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttonnewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3399,11 +3655,11 @@ GTKToolButton class (<xref linkend="gtktoolbutton" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an tool button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMenuToolButton~new(label)----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3422,13 +3678,17 @@ GTKToolButton class (<xref linkend="gtktoolbutton" />).</para>
 <secondary>set_menu</secondary></indexterm>
 <para>Sets the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_menu(menu)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttonsetmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--menu = menu----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttonsetmenu_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -3445,13 +3705,17 @@ GTKToolButton class (<xref linkend="gtktoolbutton" />).</para>
 <secondary>get_menu</secondary></indexterm>
 <para>Gets the menu.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_menu()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttongetmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--menu()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttongetmenu2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -3465,11 +3729,11 @@ GTKToolButton class (<xref linkend="gtktoolbutton" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menucombo/menucombo_gtkmenutoolbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

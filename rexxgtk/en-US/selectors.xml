@@ -72,11 +72,11 @@ dialog.</para>
 <secondary>newwithcolor</secondary></indexterm>
 <para>Create a color button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKColorButton~newwithcolor(colorstr)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonnewwithcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -95,11 +95,11 @@ dialog.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a color button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKColorButton~new()------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -113,13 +113,17 @@ dialog.</para>
 <secondary>set_title</secondary></indexterm>
 <para>Set the color button title.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title = title--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonsettitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -136,13 +140,17 @@ dialog.</para>
 <secondary>get_color</secondary></indexterm>
 <para>Get the color button color.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_color()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttongetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--color()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttongetcolor2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -161,13 +169,17 @@ dialog.</para>
 <secondary>set_color</secondary></indexterm>
 <para>Set the color button color.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_color(colorstr)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonsetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--color = colorstr-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonsetcolor_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -184,11 +196,11 @@ dialog.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkcolorbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -261,11 +273,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a color selection dialog</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKColorSelectionDialog~new(title)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkselectiondialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -284,13 +296,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>get_color</secondary></indexterm>
 <para>Get the selected color.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_color()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkselectiondialoggetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--color()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkselectiondialoggetcolor2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -315,13 +331,17 @@ file selection dialog.</para>
 <secondary>set_current_folder</secondary></indexterm>
 <para>Set the current folder.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_current_folder(pagenum)------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosersetcurrentfolder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--current_folder = pagenum---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosersetcurrentfolder_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -338,13 +358,17 @@ file selection dialog.</para>
 <secondary>set_select_multiple</secondary></indexterm>
 <para>Set the multiple selection flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_select_multiple(flag)--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosersetselectmultiple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--select_multiple = flag-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosersetselectmultiple_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -361,11 +385,11 @@ file selection dialog.</para>
 <secondary>add_filter</secondary></indexterm>
 <para>Add a file filter.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_filter(filter)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechooseraddfilter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -384,13 +408,17 @@ file selection dialog.</para>
 <secondary>get_filename</secondary></indexterm>
 <para>Get the filename.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_filename()-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosergetfilename.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--filename()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosergetfilename2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -404,13 +432,17 @@ file selection dialog.</para>
 <secondary>get_filenames</secondary></indexterm>
 <para>Get the filenames.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_filenames()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosergetfilenames.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--filenames()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosergetfilenames2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -424,11 +456,11 @@ file selection dialog.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechoosersignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -507,11 +539,11 @@ GTKFileChooser class (<xref linkend="gtkfilechooser" />).</para>
 <indexterm><primary>GTKFileChooserButton</primary>
 <secondary>init</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKFileChooserButton~new(title, action)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechooserbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -534,11 +566,11 @@ GTKFileChooser class (<xref linkend="gtkfilechooser" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechooserbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -605,13 +637,11 @@ GTKContainer class (<xref linkend="gtkfilechooser" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a file chooser dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
-                                                         +-----,-----+
-                                                         V           |
->>--.GTKFileChooserDialog~new(title, parent, type, bset,---bset, rid-+--)--><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilechooserdialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -655,11 +685,11 @@ GTKContainer class (<xref linkend="gtkfilechooser" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new file filter.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKFileFilter~new()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilefilterinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -673,13 +703,17 @@ GTKContainer class (<xref linkend="gtkfilechooser" />).</para>
 <secondary>set_name</secondary></indexterm>
 <para>Set the name of the filter.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_name(name)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilefiltersetname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--name = name----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilefiltersetname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -696,11 +730,11 @@ GTKContainer class (<xref linkend="gtkfilechooser" />).</para>
 <secondary>add_pattern</secondary></indexterm>
 <para>Add a pattern to the filter.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_pattern(pattern)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfilefilteraddpattern.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -730,11 +764,11 @@ dialog.</para>
 <indexterm><primary>GTKFontButton</primary>
 <secondary>init</secondary></indexterm>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKFontButton()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>Create a font button.</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
@@ -749,13 +783,17 @@ dialog.</para>
 <secondary>set_title</secondary></indexterm>
 <para>Set the font button title.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttonsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title = title--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttonsettitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -772,13 +810,17 @@ dialog.</para>
 <secondary>get_font_name</secondary></indexterm>
 <para>Get the font chosen by the user.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_font_name()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttongetfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font_name()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttongetfontname2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -792,11 +834,11 @@ dialog.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfontbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -862,11 +904,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a font selection dialog.  Create a font selection dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKFontSelectionDialog~new(title)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -885,13 +927,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_font_name</secondary></indexterm>
 <para>Set the font in the dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_font_name(name)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialogsetfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font_name = name-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialogsetfontname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -908,13 +954,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>get_font_name</secondary></indexterm>
 <para>Get the selected font name in the dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_font_name()------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialoggetfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font_name()----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialoggetfontname2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -928,13 +978,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_preview_text</secondary></indexterm>
 <para>Set the preview text in the dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_preview_text(text)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialogsetpreviewtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--preview_text = text--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/selectors/selectors_gtkfileselectiondialogsetpreviewtext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

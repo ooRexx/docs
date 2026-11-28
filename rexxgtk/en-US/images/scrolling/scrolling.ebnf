@@ -1,0 +1,15 @@
+scrolling_gtkscrolledwindowinit ::= 'new(' hadj ',' vadj ')'
+
+scrolling_gtkscrolledwindowgethadjustment ::= 'get_hadjustment(' ')'
+
+scrolling_gtkscrolledwindowgethadjustment2 ::= 'hadjustment(' ')'
+
+scrolling_gtkscrolledwindowgetvadjustment ::= 'get_vadjustment(' ')'
+
+scrolling_gtkscrolledwindowgetvadjustment2 ::= 'vadjustment(' ')'
+
+scrolling_gtkscrolledwindowsetpolicy ::= 'set_policy(' hpolicy ',' vpolicy ')'
+
+scrolling_gtkscrolledwindowaddwithviewport ::= 'add_with_viewport(' child ')'
+
+scrolling_gtkscrolledwindowsignalconnect ::= 'signal_connect(' name ')'

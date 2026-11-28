@@ -66,14 +66,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a dialog with buttons.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKDialog~new(title, parent, flags--+--------------------+--)-------><
-                                         | +---------------+  |
-                                         | V               |  |
-                                         +---, btext, bid--+--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -108,11 +105,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>add_button</secondary></indexterm>
 <para>Add buttons to a dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_button(btext, bid)-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogaddbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -135,11 +132,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>has_separator</secondary></indexterm>
 <para>Determine if a button separator is visible.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--has_separator()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialoghasseparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -153,13 +150,17 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_has_separator</secondary></indexterm>
 <para>Add/remove the button separator.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_has_separator(flag)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogsethasseparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--has_separator = flag-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogsethasseparator_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -176,13 +177,17 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_default_response</secondary></indexterm>
 <para>Set the default response id.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_default_response(rid)--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogsetdefaultresponse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--default_response = rid-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogsetdefaultresponse_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -199,11 +204,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>default_response</secondary></indexterm>
 <para>Return thedefault response id.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--default_response()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogdefaultresponse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -217,11 +222,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>dialog_run</secondary></indexterm>
 <para>Run a dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--dialog_run()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogdialogrun.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -235,11 +240,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>vbox</secondary></indexterm>
 <para>Get the dialog window vbox.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--vbox()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogdialogvbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -253,11 +258,11 @@ GTLWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkdialogsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -335,11 +340,11 @@ There are several modes available for this dialog.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a message dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKMessageDialog~new(parent, flags, type, bset, text)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkmessagedialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -393,11 +398,11 @@ can contain other widgets.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new Window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKWindow~new(type)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -416,13 +421,17 @@ can contain other widgets.</para>
 <secondary>set_title</secondary></indexterm>
 <para>Set the title for a window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_title(title)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--title = title--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowsettitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -439,13 +448,17 @@ can contain other widgets.</para>
 <secondary>set_modal</secondary></indexterm>
 <para>Set the modal flag for the window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_modal(flag)------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowsetmodal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--modal = flag---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowsetmodal_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -462,11 +475,11 @@ can contain other widgets.</para>
 <secondary>add_accel_group</secondary></indexterm>
 <para>Add an accelerator group to the window,</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_accelgroup(group)------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowaddaccelgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -485,11 +498,11 @@ can contain other widgets.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkwindowsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -570,11 +583,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an about dialog.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKAboutDialog~new()------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialoginit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -588,13 +601,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_name</secondary></indexterm>
 <para>Set the about program name.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_name(text)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--name = text----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -611,13 +628,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_version</secondary></indexterm>
 <para>Set the about program version.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_version(text)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetversion.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--version = text-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetversion_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -634,13 +655,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_copyright</secondary></indexterm>
 <para>Set the about program copyright notice.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_copyright(text)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetcopyright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--copyright= text------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetcopyright_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -657,13 +682,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_comments</secondary></indexterm>
 <para>Set the about program comments.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_comments(text)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetcomments.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--comments = text------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetcomments_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -680,13 +709,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_license</secondary></indexterm>
 <para>Set the about program comments.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_license(text)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetlicense.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--license = text-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetlicense_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -703,13 +736,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_wrap_license</secondary></indexterm>
 <para>Set the boolean license wrap flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_wrap_license(flag)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwraplicense.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wrap_license = flag--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwraplicense_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -726,13 +763,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_website</secondary></indexterm>
 <para>Set the about program website.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_website(text)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwebsite.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--website = text-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwebsite_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -749,13 +790,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_website_label</secondary></indexterm>
 <para>Set the about program website label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_website_label(text)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwebsitelabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--website_label = text-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetwebsitelabel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -772,11 +817,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_authors</secondary></indexterm>
 <para>Set the about program authors.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_authors(author_array)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetauthors.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -795,11 +840,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_artists</secondary></indexterm>
 <para>Set the about program artists.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_artists(artist_array)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetartists.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -818,11 +863,11 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_documentors</secondary></indexterm>
 <para>Set the about program documentors.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_documentors(doc_array)-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetdocumentors.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -841,13 +886,17 @@ GTKDialog class (<xref linkend="gtkdialog" />).</para>
 <secondary>set_logo</secondary></indexterm>
 <para>Set the about program logo.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_logo(logo)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetlogo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--logo - logo----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkaboutdialogsetlogo_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -883,11 +932,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an assistant.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKAssistant~new()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -901,13 +950,17 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_current_page</secondary></indexterm>
 <para>Set the assistant current page number.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_currentpage(pagenum)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetcurrentpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--currentpage = pagenum------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetcurrentpage_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -924,13 +977,17 @@ It is typically used by graphical installation programs.</para>
 <secondary>get_current_page</secondary></indexterm>
 <para>Get the assistant current page number.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_currentpage()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantgetcurrentpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--currentpage()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantgetcurrentpage2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -944,13 +1001,17 @@ It is typically used by graphical installation programs.</para>
 <secondary>get_nth_page</secondary></indexterm>
 <para>Get the assistant nth page.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_nth_page(pagenum)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantgetnthpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--nth_page(pagenum)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantgetnthpage2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -969,11 +1030,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>prepend_page</secondary></indexterm>
 <para>Prepend a page to the assistant.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_page(page)---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantprependpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -992,11 +1053,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>append_page</secondary></indexterm>
 <para>Append a page to the assistant.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_page(page)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantappendpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1015,11 +1076,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>insert_page</secondary></indexterm>
 <para>Insert a page to the assistant.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_page(page)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantinsertpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1042,11 +1103,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_page_type</secondary></indexterm>
 <para>Set the assistant page type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_page_type(page, pagenum)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetpagetype.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1069,11 +1130,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_page_title</secondary></indexterm>
 <para>Set the assistant page title.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_page_title(page, title)------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetpagetitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1096,11 +1157,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_page_complete</secondary></indexterm>
 <para>Set the assistant page complete.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_page_complete(page, flag)----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetpagecomplete.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1123,11 +1184,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_page_header_image</secondary></indexterm>
 <para>Set the assistant page header image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_page_header(page, title)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetpageheaderimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1150,11 +1211,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>set_page_side_image</secondary></indexterm>
 <para>Set the assistant page side image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_page_side_image(page, filename)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsetpagesideimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1177,11 +1238,11 @@ It is typically used by graphical installation programs.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connext(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/windows/windows_gtkassistantsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

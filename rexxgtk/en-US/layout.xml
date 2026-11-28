@@ -71,11 +71,11 @@ only have one child widget assigned to it.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new Alignment.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKAlignment~new(xalign, yalign, xscale, yscale)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkalignmentinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -118,11 +118,11 @@ layout containers. All of the child widgets will be aligned horizontally.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new HBox.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHBox~new(homog, spacing)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkhboxinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -157,11 +157,11 @@ layout containers. All of the child widgets will be aligned vertically.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new VBox.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKVBox~new(homog, spacing)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtlvboxinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -197,11 +197,11 @@ GTKFixed container.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new Fixed object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKFixed~new()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkfixedinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -215,11 +215,11 @@ GTKFixed container.</para>
 <secondary>put</secondary></indexterm>
 <para>Attach a widget to the fixed.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--put(widget, xpos, ypos)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkfixedput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -246,11 +246,11 @@ GTKFixed container.</para>
 <secondary>move</secondary></indexterm>
 <para>Move a widget in the fixed.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--move(widget, xpos, ypos)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkfixedmove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -288,11 +288,11 @@ GTKPaned class (<xref linkend="gtkpaned" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Initialize a HPaned object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHPaned~new()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkhpanedinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -317,11 +317,11 @@ GTKPaned class (<xref linkend="gtkpaned" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Initialize a VPaned object.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKVPaned~new()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkvpanedinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -348,11 +348,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKNotebook~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -366,11 +366,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>append_page</secondary></indexterm>
 <para>Append a page to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_page(page, label)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookappendpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -393,11 +393,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>prepend_page</secondary></indexterm>
 <para>Prepend a page to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_page(page, label)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookprependpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -420,11 +420,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>insert_page</secondary></indexterm>
 <para>Insert a page to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_page(page, label, pos)----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookinsertpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -451,11 +451,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>append_page_menu</secondary></indexterm>
 <para>Append a page with a popup menu to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append_page_menu(page, label, menu)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookappendpagemenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -482,11 +482,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>prepend_page_menu</secondary></indexterm>
 <para>Prepend a page with a popup menu to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend_page_menu(page, label, menu)---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookprependpagemenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -513,11 +513,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>insert_page_menu</secondary></indexterm>
 <para>Insert a page with a popup menu to the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert_page_menu(page, label, menu, pos)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookinsertpagemenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -548,11 +548,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>remove_page</secondary></indexterm>
 <para>Remove a page from the notebook.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove_page(pos)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookremovepage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -571,13 +571,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_show_border</secondary></indexterm>
 <para>Toggle the display of the border.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_show_border(toggle)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetshowborder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--show_border = toggle-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetshowborder_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -594,13 +598,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_show_tabs</secondary></indexterm>
 <para>Toggle the display of the tabs.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_show_tabs(toggle)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetshowtabs.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--show_tabs = toggle---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetshowtabs_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -617,13 +625,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_tab_pos</secondary></indexterm>
 <para>Toggle the display position of the tabs.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tab_pos(pos)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksettabpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tab_pos = pos--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksettabpos_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -640,13 +652,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_homogeneous_tabs</secondary></indexterm>
 <para>Toggle the display position of homogemeous tabs.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_homogeneous_tabs(toggle)-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksethomegeneoustabs.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--homogeneous_tabs = toggle--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksethomegeneoustabs_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -663,13 +679,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_tab_border</secondary></indexterm>
 <para>Set the width of tab borders.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tab_border(width)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksettabborder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tab_border = width---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksettabborder_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -686,13 +706,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_scrollable</secondary></indexterm>
 <para>Set tabs as scrollable.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_tab_scrollable(toggle)-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetscrollable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--tab_scrollable = toggle----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetscrollable_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -709,11 +733,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_popup_enable</secondary></indexterm>
 <para>Enable popups.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--popup_enable()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookpopupenable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -727,11 +751,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>popup_disable</secondary></indexterm>
 <para>Disable popups.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--popup_disable()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookpopupdisable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -745,13 +769,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>get_current page</secondary></indexterm>
 <para>Get the current page number.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_current_page()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookgetcurrentpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--current_page()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebookgetcurrentpage2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -765,13 +793,17 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>set_current page</secondary></indexterm>
 <para>Set the current page.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_current_page(page)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetcurrentpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--current_page = page--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksetcurrentpage_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -788,11 +820,11 @@ to the notebook to help the user locate pages or group pages together.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtknotebooksignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -896,11 +928,11 @@ resized as well but all cells retain the original relative position.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a table.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKTable~new(rows, cols, homog)-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktableinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -927,11 +959,11 @@ resized as well but all cells retain the original relative position.</para>
 <secondary>attach</secondary></indexterm>
 <para>Attach a widget to a table.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--attach(widget, left, right, top, bottom, xopt, yopt, xpad, ypad)-----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktableattach.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -982,11 +1014,11 @@ resized as well but all cells retain the original relative position.</para>
 <secondary>attach_defaults</secondary></indexterm>
 <para>Attach a widget to a table with default options and padding.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--attach_defaults(widget, left, right, top, bottom)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktableattachdefaults.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1021,13 +1053,17 @@ resized as well but all cells retain the original relative position.</para>
 <secondary>set_row_spacing</secondary></indexterm>
 <para>Set the table row spacing.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_row_spacing(spacing)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktablesetrowspacings.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--row_spacing = spacing------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktablesetrowspacings_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1044,13 +1080,17 @@ resized as well but all cells retain the original relative position.</para>
 <secondary>set_col_spacing</secondary></indexterm>
 <para>Set the table column spacing.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_col_spacing(spacing)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktablesetcolspacings.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--col_spacing = spacing------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtktablesetcolspacings_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1079,12 +1119,11 @@ The child widget appears below the expander widget.</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create an expander.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKExpander~newwithmnemonic(--+---------+--)------------------------><
-                                   +--label--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandernewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1103,12 +1142,11 @@ The child widget appears below the expander widget.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an expander.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKExpander~new(--+---------+--)------------------------------------><
-                       +--label--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpanderinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1127,13 +1165,17 @@ The child widget appears below the expander widget.</para>
 <secondary>set_expanded</secondary></indexterm>
 <para>Set the expander state.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_expanded(state)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetexpanded.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--expanded = state-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetexpanded_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1150,13 +1192,17 @@ The child widget appears below the expander widget.</para>
 <secondary>set_label</secondary></indexterm>
 <para>Set the expander label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_label(label)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label = label--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetlabel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1173,13 +1219,17 @@ The child widget appears below the expander widget.</para>
 <secondary>get_label</secondary></indexterm>
 <para>Get the expander label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_label()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandergetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandergetlabel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1193,13 +1243,17 @@ The child widget appears below the expander widget.</para>
 <secondary>set_use_underline</secondary></indexterm>
 <para>Set the expander underline.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_use_underline(flag)----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetuseunderline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_underline = flag-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetuseunderline_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1216,13 +1270,17 @@ The child widget appears below the expander widget.</para>
 <secondary>set_spacing</secondary></indexterm>
 <para>Set the expander spacing.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_spacing(spacing)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetspacing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--spacing = spacing----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersetspacing_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1239,11 +1297,11 @@ The child widget appears below the expander widget.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/layout/layout_gtkexpandersignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

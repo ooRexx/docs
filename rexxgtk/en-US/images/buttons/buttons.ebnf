@@ -1,0 +1,73 @@
+buttons_gtkbuttonnewwithlabel ::= 'newwithlabel(' label ')'
+
+buttons_gtkbuttonnewwithmnemonic ::= 'newwithmnemonic(' label ')'
+
+buttons_gtkbuttonnewfromstock ::= 'newfromstock(' label ')'
+
+buttons_gtkbuttoninit ::= 'new(' ')'
+
+buttons_gtkbuttonsetusestock ::= 'set_use_stock(' flag ')'
+
+buttons_gtkbuttonsetusestock_eq ::= 'use_stock' '=' flag
+
+buttons_gtkbuttonsetlabel ::= 'set_label(' text ')'
+
+buttons_gtkbuttonsetlabel_eq ::= 'label' '=' text
+
+buttons_gtkbuttongetlabel ::= 'get_label(' ')'
+
+buttons_gtkbuttongetlabel2 ::= 'label(' ')'
+
+buttons_gtkbuttonsetrelief ::= 'set_relief(' style ')'
+
+buttons_gtkbuttonsetrelief_eq ::= 'relief' '=' style
+
+buttons_gtkbuttonuseunderline ::= 'use_underline(' flag ')'
+
+buttons_gtkbuttonuseunderline_eq ::= 'underline' '=' flag
+
+buttons_gtkbuttonsignalconnect ::= 'signal_connect(' name ')'
+
+buttons_gtkcheckbuttonnewwithlabel ::= 'newwithlabel(' label ')'
+
+buttons_gtkcheckbuttonnewwithmnemonic ::= 'newwithmnemonic(' label ')'
+
+buttons_gtkcheckbuttoninit ::= 'new(' ')'
+
+buttons_gtkradiobuttonnewwithlabel ::= 'newwithlabel(' group ',' label ')'
+
+buttons_gtkradiobuttonnewwithmnemonic ::= 'newwithmnemonic(' group ',' label ')'
+
+buttons_gtkradiobuttoninit ::= 'new(' group ( ',' label )? ')'
+
+buttons_gtkradiobuttonsignalconnect ::= 'signal_connect(' name ')'
+
+buttons_gtktogglebuttonnewwithlabel ::= 'newwithlabel(' label ')'
+
+buttons_gtktogglebuttonnewwithmnemonic ::= 'newwithmnemonic(' label ')'
+
+buttons_gtktogglebuttoninit ::= 'new(' ')'
+
+buttons_gtktogglebuttongetmode ::= 'get_mode(' ')'
+
+buttons_gtktogglebuttongetmode2 ::= 'mode(' ')'
+
+buttons_gtktogglebuttonsetmode ::= 'set_mode(' mode ')'
+
+buttons_gtktogglebuttonsetmode_eq ::= 'mode' '=' mode
+
+buttons_gtktogglebuttongetactive ::= 'get_active(' ')'
+
+buttons_gtktogglebuttongetactive2 ::= 'active(' ')'
+
+buttons_gtktogglebuttonsetactive ::= 'set_active(' mode ')'
+
+buttons_gtktogglebuttonsetactive_eq ::= 'active' '=' mode
+
+buttons_gtktogglebuttongetinconsistent ::= 'get_inconsistent(' ')'
+
+buttons_gtktogglebuttongetinconsistent2 ::= 'inconsistent(' ')'
+
+buttons_gtktogglebuttonsetinconsistent ::= 'set_inconsistent(' mode ')'
+
+buttons_gtktogglebuttonsetinconsistent_eq ::= 'inconsistent' '=' mode

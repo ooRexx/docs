@@ -1,0 +1,113 @@
+misc_gtkaccelgroupinit ::= 'new(' ')'
+
+misc_gtkaccelgroupsignalconnect ::= 'signal_connect(' name ')'
+
+misc_gtkadjustmentinit ::= 'new(' value ',' upper ',' lower ',' step ',' page ',' pagesz ')'
+
+misc_gtkadjustmentgetvalue ::= 'get_value(' ')'
+
+misc_gtkadjustmentgetvalue2 ::= 'value(' ')'
+
+misc_gtkadjustmentsetvalue ::= 'set_value(' value ')'
+
+misc_gtkadjustmentsetvalue_eq ::= 'value' '=' value
+
+misc_gtkadjustmentclamppage ::= 'clamp_page(' lower ',' upper ')'
+
+misc_gtkadjustmentsignalconnect ::= 'signal_connect(' name ')'
+
+misc_gtkcalendarinit ::= 'new(' ')'
+
+misc_gtkcalendarselectmonth ::= 'select_month(' month ',' year ')'
+
+misc_gtkcalendarselectday ::= 'select_day(' day ')'
+
+misc_gtkcalendarmarkday ::= 'mark_day(' day ')'
+
+misc_gtkcalendarunmarkday ::= 'unmark_day(' day ')'
+
+misc_gtkcalendarclearmarks ::= 'clear_marks(' ')'
+
+misc_gtkcalendargetdisplayoptions ::= 'get_display_options(' ')'
+
+misc_gtkcalendarsetdisplayoptions ::= 'set_display_options(' flags ')'
+
+misc_gtkcalendargetdate ::= 'get_date(' ')'
+
+misc_gtkcalendarsignalconnect ::= 'signal_connect(' name ')'
+
+misc_gtkeventboxinit ::= 'new(' ')'
+
+misc_gtkeventboxsetabovechild ::= 'set_above_child(' flag ')'
+
+misc_gtkeventboxsetabovechild_eq ::= 'above_child' '=' flag
+
+misc_gtkeventboxgetabovechild ::= 'get_above_child(' ')'
+
+misc_gtkeventboxgetabovechild2 ::= 'above_child(' ')'
+
+misc_gtkeventboxsetvisiblewindow ::= 'set_visible_window(' flag ')'
+
+misc_gtkeventboxsetvisiblewindow_eq ::= 'visible_window' '=' flag
+
+misc_gtkeventboxgetvisiblewindow ::= 'get_visible_window(' ')'
+
+misc_gtkeventboxgetvisiblewindow2 ::= 'visible_window(' ')'
+
+misc_gtkhandleboxinit ::= 'new(' ')'
+
+misc_gtkhandleboxsetshadowtype ::= 'set_shadow_type(' type ')'
+
+misc_gtkhandleboxsetshadowtype_eq ::= 'shadow_type' '=' type
+
+misc_gtkhandleboxsetposition ::= 'set_position(' type ')'
+
+misc_gtkhandleboxsetposition_eq ::= 'position' '=' type
+
+misc_gtkhandleboxsetsnapedge ::= 'set_snap_edge(' type ')'
+
+misc_gtkhandleboxsetsnapedge_eq ::= 'snap_edge' '=' type
+
+misc_gtkhandleboxsignalconnect ::= 'signal_connect(' name ')'
+
+misc_gtkviewportinit ::= 'new(' hadj ',' vadj ')'
+
+misc_gtkviewportsignalconnect ::= 'signal_connect(' name ')'
+
+misc_gtkclipboardinit ::= 'new(' ')'
+
+misc_gslistinit ::= 'new(' ')'
+
+misc_gslistuninit ::= 'uninit(' ')'
+
+misc_gslistappend ::= 'append(' item ')'
+
+misc_gslistprepend ::= 'prepend(' item ')'
+
+misc_gslistinsert ::= 'insert(' item ',' pos ')'
+
+misc_gslistitem ::= 'item(' ')'
+
+misc_gslisthead ::= 'head(' ')'
+
+misc_gslistnext ::= 'next(' ')'
+
+misc_gslisttoarray ::= 'toarray(' ')'
+
+misc_glistinit ::= 'new(' ')'
+
+misc_glistuninit ::= 'uninit(' ')'
+
+misc_glistappend ::= 'append(' item ')'
+
+misc_glistprepend ::= 'prepend(' item ')'
+
+misc_glistinsert ::= 'insert(' item ',' pos ')'
+
+misc_glistitem ::= 'item(' ')'
+
+misc_glisthead ::= 'first(' ')'
+
+misc_glistnext ::= 'next(' ')'
+
+misc_glisttoarray ::= 'toarray(' ')'

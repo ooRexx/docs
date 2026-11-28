@@ -64,11 +64,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a scrolled window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKScrolledWindow~new(hadj, vadj)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -91,13 +91,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_hadjustment</secondary></indexterm>
 <para>Get the horizontal adjustment.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_hadjustment()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowgethadjustment.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hadjustment()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowgethadjustment2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -111,13 +115,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_vadjustment</secondary></indexterm>
 <para>Get the vertical adjustment.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_vadjustment()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowgetvadjustment.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--vadjustment()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowgetvadjustment2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -131,11 +139,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_policy</secondary></indexterm>
 <para>Set the adjustment policy</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_policy(hpolicy, vpolicy)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowsetpolicy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -158,11 +166,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>add_with_viewport</secondary></indexterm>
 <para>Add a child without native scrolling support.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--add_with_viewport(child)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowaddwithviewport.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -181,11 +189,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrolling/scrolling_gtkscrolledwindowsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

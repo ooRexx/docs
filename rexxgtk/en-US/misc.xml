@@ -65,11 +65,11 @@ GTKWindow (<xref linkend="gtkwindow" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an accelerator group.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKAccelGroup~new()-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkaccelgroupinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -83,11 +83,11 @@ GTKWindow (<xref linkend="gtkwindow" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkaccelgroupsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -155,11 +155,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an adjustment.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKAdjustment~new(value, upper, lower, step, page, pagesz)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -198,13 +198,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>get_value</secondary></indexterm>
 <para>Get the current value.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_value()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentgetvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--value()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentgetvalue2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -218,13 +222,17 @@ method and provide the name of the signal to be connected.</para>
 <secondary>set_value</secondary></indexterm>
 <para>Set the current value.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_value(value)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentsetvalue.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--value = value--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentsetvalue_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -241,11 +249,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>clamp_page</secondary></indexterm>
 <para>Clamp the page.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--clamp_page(lower, upper)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentclamppage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -268,11 +276,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkadjustmentsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -344,11 +352,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a calendar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCalendar~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -362,11 +370,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>select_month</secondary></indexterm>
 <para>Select a month.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--select_month(month, year)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarselectmonth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -389,11 +397,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>select_day</secondary></indexterm>
 <para>Select a day.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--select_day(day)------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarselectday.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -412,11 +420,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>mark_day</secondary></indexterm>
 <para>Mark a day.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--mark_day(day)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarmarkday.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -435,11 +443,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>unmark_day</secondary></indexterm>
 <para>Unmark a day.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--unmark_day(day)------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarunmarkday.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -458,11 +466,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>clear_marks</secondary></indexterm>
 <para>Clear all marks.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--clear_marks()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarclearmarks.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -476,11 +484,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>get_display_options</secondary></indexterm>
 <para>Get the display options.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_display_options()------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendargetdisplayoptions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -494,11 +502,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>set_display_options</secondary></indexterm>
 <para>Set the display options.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_display_options(flags)-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarsetdisplayoptions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -517,11 +525,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>get_date</secondary></indexterm>
 <para>Get the date in Rexx format date().</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_date()-----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendargetdate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -535,11 +543,11 @@ and can be used to provide date selection capabilities to an application.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkcalendarsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -629,11 +637,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an event box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKEventBox~new()---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -647,13 +655,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_above_child</secondary></indexterm>
 <para>Set the z-order position with respect to a child.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_above_child(flag)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxsetabovechild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--above_child = flag---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxsetabovechild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -670,13 +682,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_above_child</secondary></indexterm>
 <para>Get the z-order position with respect to a child.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_above_child()----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxgetabovechild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--above_child()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxgetabovechild2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -690,13 +706,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_visible_window</secondary></indexterm>
 <para>Set the visibility of the window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_visible_window(flag)---------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxsetvisiblewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_window = flag------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxsetvisiblewindow_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -713,13 +733,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>get_visible_window</secondary></indexterm>
 <para>Get the visibility of the window.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_visible_window()-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxgetvisiblewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visible_window()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkeventboxgetvisiblewindow2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -744,11 +768,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an handle box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHandleBox~new()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -762,13 +786,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_shadow_type</secondary></indexterm>
 <para>Set the handle box shadow type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_shadow_type(type)------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetshadowtype.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--shadow_type = type---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetshadowtype_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -785,13 +813,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_position</secondary></indexterm>
 <para>Set the handle box position type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_position(type)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--position = type------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetposition_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -808,13 +840,17 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>set_snap_edge</secondary></indexterm>
 <para>Set the handle box snap edge type.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_snap_edge(type)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetsnapedge.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--snap_edge = type-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsetsnapedge_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -831,11 +867,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkhandleboxsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -905,11 +941,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new viewport.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKViewport~new(hadj, vadj)-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkviewportinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -932,11 +968,11 @@ GTKContainer class (<xref linkend="gtkcontainer" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkviewportsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1000,11 +1036,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a clipboard.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKClipboard~new()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gtkclipboardinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1027,11 +1063,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new GSList.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GSList~new()--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1045,11 +1081,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>uninit</secondary></indexterm>
 <para>Destroy a new GSList.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--uninit()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistuninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1063,11 +1099,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>append</secondary></indexterm>
 <para>Append an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append(item)---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1086,11 +1122,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>prepend</secondary></indexterm>
 <para>Prepend an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend(item)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistprepend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1109,11 +1145,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>insert</secondary></indexterm>
 <para>Insert an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert(item, pos)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistinsert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1136,11 +1172,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>item</secondary></indexterm>
 <para>Get the list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--item()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1159,11 +1195,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>first</secondary></indexterm>
 <para>Get the first list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--head()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslisthead.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1177,11 +1213,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>next</secondary></indexterm>
 <para>Get the next list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--next()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslistnext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1195,11 +1231,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>toarray</secondary></indexterm>
 <para>Get the next list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--toarray()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_gslisttoarray.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1222,11 +1258,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new GList.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GList~new()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1240,11 +1276,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>uninit</secondary></indexterm>
 <para>Destroy a GList.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--uninit()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistuninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1258,11 +1294,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>append</secondary></indexterm>
 <para>Append an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--append(item)---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistappend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1281,11 +1317,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>prepend</secondary></indexterm>
 <para>Prepend an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--prepend(item)--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistprepend.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1304,11 +1340,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>insert</secondary></indexterm>
 <para>Insert an item to the list.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--insert(item, pos)----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistinsert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1331,11 +1367,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>item</secondary></indexterm>
 <para>Get the list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--item()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -1354,11 +1390,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>head</secondary></indexterm>
 <para>Get the first list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--first()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glisthead.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1372,11 +1408,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>next</secondary></indexterm>
 <para>Get the next list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--next()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glistnext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -1390,11 +1426,11 @@ method and provide the name of the signal to be connected.</para>
 <secondary>toarray</secondary></indexterm>
 <para>Get the next list item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--toarray()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/misc/misc_glisttoarray.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>

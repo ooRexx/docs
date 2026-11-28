@@ -78,11 +78,11 @@ with it.</para>
 <secondary>newwithlabel</secondary></indexterm>
 <para>Create a push button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKButton~newwithlabel(label)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonnewwithlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -101,11 +101,11 @@ with it.</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create a push button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKButton~newwithmnemonic(label)------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -124,11 +124,11 @@ with it.</para>
 <secondary>newfromstock</secondary></indexterm>
 <para>Create a push button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKButton~newfromstock(label)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonnewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -147,11 +147,11 @@ with it.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a push button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKButton~new()-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -165,13 +165,17 @@ with it.</para>
 <secondary>set_use_stock</secondary></indexterm>
 <para>Indicate the label is a stock item.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_use_stock(flag)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetusestock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--use_stock = flag-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetusestock_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -188,13 +192,17 @@ with it.</para>
 <secondary>set_label</secondary></indexterm>
 <para>Set the button label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_label(text)------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label = text---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetlabel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -211,13 +219,17 @@ with it.</para>
 <secondary>get_label</secondary></indexterm>
 <para>Get the button label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_label()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttongetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttongetlabel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -231,13 +243,17 @@ with it.</para>
 <secondary>get_label</secondary></indexterm>
 <para>Set the button relief.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_relief(style)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetrelief.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--relief = style-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsetrelief_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -254,13 +270,17 @@ with it.</para>
 <secondary>use_underline</secondary></indexterm>
 <para>Set the button underline flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--use_underline(flag)--------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonuseunderline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--underline =  flag----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonuseunderline_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -279,11 +299,11 @@ with it.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -374,11 +394,11 @@ some descriptive text describing the alternatives.</para>
 <secondary>newwithlabel</secondary></indexterm>
 <para>Create a check button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCheckButton~newwithlabel(label)----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkcheckbuttonnewwithlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -397,11 +417,11 @@ some descriptive text describing the alternatives.</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create a check button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCheckButton~newwithmnemonic(label)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkcheckbuttonnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -420,11 +440,11 @@ some descriptive text describing the alternatives.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a check button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKCheckButton~new()------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkcheckbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -457,11 +477,11 @@ only one of the buttons can be in the checked state.</para>
 <secondary>newwithlabel</secondary></indexterm>
 <para>Create a radio button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKRadioButton~newwithlabel(group, label)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkradiobuttonnewwithlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -485,11 +505,11 @@ only one of the buttons can be in the checked state.</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create a check button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKRadioButton~newwithmnemonic(group, label)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkradiobuttonnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -513,12 +533,11 @@ only one of the buttons can be in the checked state.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a radio button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKRadioButton~new(group--+-----------+--)--------------------------><
-                               +--, label--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkradiobuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -542,11 +561,11 @@ only one of the buttons can be in the checked state.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtkradiobuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -613,11 +632,11 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>newwithlabel</secondary></indexterm>
 <para>Create a toggle button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToggleButton~newwithlabel(label)---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonnewwithlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -636,11 +655,11 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>newwithmnemonic</secondary></indexterm>
 <para>Create a toggle button with a label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToggleButton~newwithmnemonic(label)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonnewwithmnemonic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -659,11 +678,11 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a toggle button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKToggleButton~new()-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -677,13 +696,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>get_mode</secondary></indexterm>
 <para>Get the display mode of the button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_mode()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetmode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mode()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetmode2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -697,13 +720,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>set_mode</secondary></indexterm>
 <para>Set the display mode of the button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_mode(mode)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetmode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mode = mode----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetmode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -720,13 +747,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>get_active</secondary></indexterm>
 <para>Get the active state.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_active()---------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active()-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetactive2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -740,13 +771,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>set_active</secondary></indexterm>
 <para>Set the active state of the button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_active(mode)-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--active = mode--------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetactive_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -763,13 +798,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>get_inconsistent</secondary></indexterm>
 <para>Get the inconsistent state.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_inconsistent()---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetinconsistent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--inconsistent()-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttongetinconsistent2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -783,13 +822,17 @@ GTKButton class (<xref linkend="gtkbutton" />).</para>
 <secondary>set_inconsistent</secondary></indexterm>
 <para>Set the inconsistent state of the button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_inconsistent(mode)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetinconsistent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--inconsistent = mode--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/buttons/buttons_gtktogglebuttonsetinconsistent_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

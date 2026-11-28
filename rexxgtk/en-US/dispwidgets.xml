@@ -76,11 +76,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>newfromfile</secondary></indexterm>
 <para>Create an image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImage~newfromfile(filename)--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagenewfromfile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -99,11 +99,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>newfromstock</secondary></indexterm>
 <para>Create an image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImage~newfromstock(stockname, size)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagenewfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -126,11 +126,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>newfromiconname</secondary></indexterm>
 <para>Create an image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImage~newfromiconname(iconname, size)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagenewfromiconname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -153,11 +153,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImage~new()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimageinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -171,11 +171,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_from_file</secondary></indexterm>
 <para>Set the image from a file.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_from_file(filename)----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagesetfromfile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -194,11 +194,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_from_stock</secondary></indexterm>
 <para>Set the image from a stock image.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_from_stock(stockname, size)--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagesetfromstock.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -221,11 +221,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_from_icon_name</secondary></indexterm>
 <para>Set the image from an icon.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_from_icon_name(iconname, size)-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkimagesetfromiconname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -267,12 +267,11 @@ made so that the text is selectable.</para>
 <secondary>init</secondary></indexterm>
 <para>Create an label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKImage~new(--+--------+--)----------------------------------------><
-                    +--text--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -291,13 +290,17 @@ made so that the text is selectable.</para>
 <secondary>get_label</secondary></indexterm>
 <para>Get the text of the label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_label()----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelgetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelgetlabel2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -311,13 +314,17 @@ made so that the text is selectable.</para>
 <secondary>set_label</secondary></indexterm>
 <para>Set the text of the label.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_label(test)------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--label = text---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetlabel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -334,13 +341,17 @@ made so that the text is selectable.</para>
 <secondary>set_justify</secondary></indexterm>
 <para>Set the label justification.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_justify(type)----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetjustify.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--justify = type-------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetjustify_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -357,13 +368,17 @@ made so that the text is selectable.</para>
 <secondary>get_justify</secondary></indexterm>
 <para>Get the label justification.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_justify()--------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelgetjustify.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--justify()------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelgetjustify2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -377,13 +392,17 @@ made so that the text is selectable.</para>
 <secondary>set_selectable</secondary></indexterm>
 <para>Set the label selectable flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_selectable(flag)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetselectable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--selectable = flag----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsetselectable_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -400,11 +419,11 @@ made so that the text is selectable.</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtklabelsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -479,11 +498,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an progress bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKProgressBar~new()------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -497,13 +516,17 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_fraction</secondary></indexterm>
 <para>Set the portion on fill.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_fraction(fraction)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarsetfraction.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--fraction = fraction--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarsetfraction_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -520,11 +543,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_pulse_step</secondary></indexterm>
 <para>Set the pulse step.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_pulse_step(fraction)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarsetpulsestep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -543,11 +566,11 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>pulse</secondary></indexterm>
 <para>Pulse the progress bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pulse()--------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarpulse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -561,13 +584,17 @@ GTKWidget class (<xref linkend="gtkwidget" />).</para>
 <secondary>set_text</secondary></indexterm>
 <para>Set the text of the progress bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_text(text)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarsettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = text----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkprogressbarsettext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -597,11 +624,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>init</secondary></indexterm>
 <para>Create a status bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKStatusBar~new()--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -615,11 +642,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>get_context_id</secondary></indexterm>
 <para>Get the context id for the status bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_context_id(desc)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbargetcontextid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -638,11 +665,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>push</secondary></indexterm>
 <para>Push the message onto the status bar..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--push(cid, text)------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarpush.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -665,11 +692,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>pop</secondary></indexterm>
 <para> Pop a message from the status bar..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--pop(cid)-------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarpop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -688,11 +715,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>pop</secondary></indexterm>
 <para>Remove a message from the status bar..</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--remove(cid, mid)-----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarremove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -715,13 +742,17 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>set_has_resize_grip</secondary></indexterm>
 <para>Add a resize grip to the status bar.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_has_resize_grip(flag)--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarsethasresizegrip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--has_resize_grip = flag-----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarsethasresizegrip_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -738,13 +769,17 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>get_has_resize_grip</secondary></indexterm>
 <para>Return the bollean flag for the resize grip.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_has_resize_grip()------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbargethasresizegrip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--has_resize_grip()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbargethasresizegrip2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -758,11 +793,11 @@ usually (but not always) placed at the bottom of a window.</para>
 <secondary>signal+connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dispwidgets/dispwidgets_gtkstatusbarsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

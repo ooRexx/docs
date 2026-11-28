@@ -1,0 +1,193 @@
+abstract_gtkboxpackstart ::= 'pack_start(' widget ',' expand ',' fill ',' pad ')'
+
+abstract_gtkboxpackend ::= 'pack_end(' widget ',' expand ',' fill ',' pad ')'
+
+abstract_gtkboxpackstartdefaults ::= 'pack_start_defaults(' widget ')'
+
+abstract_gtkboxpackenddefaults ::= 'pack_end_defaults(' widget ')'
+
+abstract_gtkcontaineradd ::= 'add(' widget ')'
+
+abstract_gtkcontainerremove ::= 'remove(' widget ')'
+
+abstract_gtkcontainersetborderwidth ::= 'set_border_width(' width ')'
+
+abstract_gtkcontainersetborderwidth_eq ::= 'border_width' '=' width
+
+abstract_gtkcontainersignalconnect ::= 'signal_connect(' name ')'
+
+abstract_gtkmenushellappend ::= 'append(' child ')'
+
+abstract_gtkmenushellprepend ::= 'prepend(' child ')'
+
+abstract_gtkmenushellinsert ::= 'insert(' child ')'
+
+abstract_gtkmenushelldeactivate ::= 'deactivate(' ')'
+
+abstract_gtkmenushellselectitem ::= 'select_item(' child ')'
+
+abstract_gtkmenushellselectfirst ::= 'select_first(' ss ')'
+
+abstract_gtkmenushelldeselect ::= 'deselect(' ')'
+
+abstract_gtkmenushellactivateitem ::= 'activate_item(' child ',' force ')'
+
+abstract_gtkmenushellcancel ::= 'cancel(' ')'
+
+abstract_gtkmenushellsettakefocus ::= 'set_take_focus(' take ')'
+
+abstract_gtkmenushellgettakefocus ::= 'get_take_focus(' ')'
+
+abstract_gtkmenushellsignalconnect ::= 'signal_connect(' name ')'
+
+abstract_gtkpanedadd1 ::= 'add1(' widget ')'
+
+abstract_gtkpanedadd2 ::= 'add2(' widget ')'
+
+abstract_gtkpanedpack1 ::= 'pack1(' widget ')'
+
+abstract_gtkpanedpack2 ::= 'pack2(' widget ')'
+
+abstract_gtkrangesignalconnect ::= 'signal_connect(' name ')'
+
+abstract_gtkscalesetdigits ::= 'set_digits(' digits ')'
+
+abstract_gtkscalesetdigits_eq ::= 'digits' '=' digits
+
+abstract_gtkscalegetdigits ::= 'get_digits(' ')'
+
+abstract_gtkscalegetdigits2 ::= 'digits(' ')'
+
+abstract_gtkscalesetvaluepos ::= 'set_scale_pos(' value ')'
+
+abstract_gtkscalesetvaluepos_eq ::= 'scale_pos' '=' value
+
+abstract_gtkscalegetvaluepos ::= 'get_scale_pos(' ')'
+
+abstract_gtkscalegetvaluepos2 ::= 'scale_pos(' ')'
+
+abstract_gtkwidgetinit ::= 'new(' ')'
+
+abstract_gtkwidgetshow ::= 'show(' ')'
+
+abstract_gtkwidgetshowall ::= 'showall(' ')'
+
+abstract_gtkwidgethide ::= 'hide(' ')'
+
+abstract_gtkwidgethideall ::= 'hideall(' ')'
+
+abstract_gtkwidgetsetsizerequest ::= 'set_resize_request(' width ',' height ')'
+
+abstract_gtkwidgetdestroy ::= 'destroy(' ')'
+
+abstract_gtkwidgetgrabfocus ::= 'grab_focus(' ')'
+
+abstract_gtkwidgetsetfont ::= 'set_font(' font ')'
+
+abstract_gtkwidgetsetfont_eq ::= 'font' '=' font
+
+abstract_gtkwidgetsetfont2 ::= 'modify_font(' font ')'
+
+abstract_gtkwidgetgetfont ::= 'get_font(' ')'
+
+abstract_gtkwidgetgetfont2 ::= 'font(' ')'
+
+abstract_gtkwidgetgetname ::= 'get_name(' ')'
+
+abstract_gtkwidgetgetname2 ::= 'name(' ')'
+
+abstract_gtkwidgetsetname ::= 'set_name(' name ')'
+
+abstract_gtkwidgetsetname_eq ::= 'name' '=' name
+
+abstract_gtkwidgetsetsensitive ::= 'set_sensitive(' flag ')'
+
+abstract_gtkwidgetsetsensitive_eq ::= 'sensitive' '=' flag
+
+abstract_gtkwidgetmodifybg ::= 'modifyBG(' type ',' color ')'
+
+abstract_gtkwidgetmodifyfg ::= 'modifyFG(' type ',' color ')'
+
+abstract_gtkwidgetsetdata ::= 'set_data(' name ',' value ')'
+
+abstract_gtkwidgetgetdata ::= 'get_data(' name ')'
+
+abstract_gtkwidgetactivate ::= 'activate(' ')'
+
+abstract_gtkwidgetreparent ::= 'reparent(' parent ')'
+
+abstract_gtkwidgetisfocus ::= 'isfocus(' ')'
+
+abstract_gtkwidgetgrabdefault ::= 'grab_default(' ')'
+
+abstract_gtkwidgetsetparentwindow ::= 'set_parent_window(' parent ')'
+
+abstract_gtkwidgetgetparentwindow ::= 'get_parent_window(' ')'
+
+abstract_gtkwidgetgetparentwindow2 ::= 'parent_window(' ')'
+
+abstract_gtkwidgetgettoplevel ::= 'get_toplevel(' ')'
+
+abstract_gtkwidgetgettoplevel2 ::= 'toplevel(' ')'
+
+abstract_gtkwidgetisancestor ::= 'isancestor(' ancestor ')'
+
+abstract_gtkwidgetgetancestor ::= 'get_ancestor(' type ')'
+
+abstract_gtkwidgetgetancestor2 ::= 'ancestor(' type ')'
+
+abstract_gtkwidgetsetdirection ::= 'set_direction(' dir ')'
+
+abstract_gtkwidgetsetdirection_eq ::= 'direction' '=' dir
+
+abstract_gtkwidgetgetdirection ::= 'get_direction(' ')'
+
+abstract_gtkwidgetgetdirection2 ::= 'direction(' ')'
+
+abstract_gtkwidgetsetdefaultdirection ::= 'set_default_direction(' dir ')'
+
+abstract_gtkwidgetsetdefaultdirection_eq ::= 'default_direction' '=' dir
+
+abstract_gtkwidgetgetdefaultdirection ::= 'get_default_direction(' ')'
+
+abstract_gtkwidgetgetdefaultdirection2 ::= 'default_direction(' ')'
+
+abstract_gtkwidgetqueuedrawarea ::= 'queue_draw_area(' x ',' y ',' width ',' height ')'
+
+abstract_gtkwidgetresetshapes ::= 'reset_shapes(' ')'
+
+abstract_gtkwidgetsetscrolladjustments ::= 'set_scroll_adjustments(' hadj ',' vadj ')'
+
+abstract_gtkwidgetmnemonicactivate ::= 'mnemonic_activate(' flag ')'
+
+abstract_gtkwidgetgetaccessible ::= 'get_accessible(' ')'
+
+abstract_gtkwidgetgetchildvisible ::= 'get_child_visible(' ')'
+
+abstract_gtkwidgetgetchildvisible2 ::= 'child_visible(' ')'
+
+abstract_gtkwidgetgetparent ::= 'get_parent(' ')'
+
+abstract_gtkwidgetgetparent2 ::= 'parent(' ')'
+
+abstract_gtkwidgetgetmenus ::= 'get_menus(' ')'
+
+abstract_gtkwidgetsetevents ::= 'set_events(' event ')'
+
+abstract_gtkwidgetsetevents_eq ::= 'events' '=' event
+
+abstract_gtkwidgetaddaccelerator ::= 'add_accelerator(' signame ',' accelgrp ',' key ',' mods ',' flags ')'
+
+abstract_gtkwidgetremoveaccelerator ::= 'remove_accelerator(' accelgrp ',' key ',' mods ')'
+
+abstract_gtkwidgetsetaccelpath ::= 'set_accel_path(' accelgrp ',' key ',' mods ')'
+
+abstract_gtkwidgetrealize ::= 'realize(' ')'
+
+abstract_gtkwidgetunrealize ::= 'unrealize(' ')'
+
+abstract_gtkwidgetuserdata_eq ::= 'user_data' '=' data
+
+abstract_gtkwidgetuserdata ::= 'user_data(' ')'
+
+abstract_gtkwidgetsignalconnect ::= 'signal_connect(' name ')'

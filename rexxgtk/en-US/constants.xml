@@ -55,11 +55,11 @@ to port a C program to ooRexx because you do not have to define them yourself.</
 
 <para>Here is an example of how you would use one of these constants.</para>
 
-<programlisting>
-<![CDATA[
->>--gtk~gtk_buttons_ok---------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/constants/constants_gtk_buttons_ok.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The following is the list of constanst available in the GTK class.</para>
 

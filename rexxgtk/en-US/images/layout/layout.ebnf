@@ -1,0 +1,109 @@
+layout_gtkalignmentinit ::= 'new(' xalign ',' yalign ',' xscale ',' yscale ')'
+
+layout_gtkhboxinit ::= 'new(' homog ',' spacing ')'
+
+layout_gtlvboxinit ::= 'new(' homog ',' spacing ')'
+
+layout_gtkfixedinit ::= 'new(' ')'
+
+layout_gtkfixedput ::= 'put(' widget ',' xpos ',' ypos ')'
+
+layout_gtkfixedmove ::= 'move(' widget ',' xpos ',' ypos ')'
+
+layout_gtkhpanedinit ::= 'new(' ')'
+
+layout_gtkvpanedinit ::= 'new(' ')'
+
+layout_gtknotebookinit ::= 'new(' ')'
+
+layout_gtknotebookappendpage ::= 'append_page(' page ',' label ')'
+
+layout_gtknotebookprependpage ::= 'prepend_page(' page ',' label ')'
+
+layout_gtknotebookinsertpage ::= 'insert_page(' page ',' label ',' pos ')'
+
+layout_gtknotebookappendpagemenu ::= 'append_page_menu(' page ',' label ',' menu ')'
+
+layout_gtknotebookprependpagemenu ::= 'prepend_page_menu(' page ',' label ',' menu ')'
+
+layout_gtknotebookinsertpagemenu ::= 'insert_page_menu(' page ',' label ',' menu ',' pos ')'
+
+layout_gtknotebookremovepage ::= 'remove_page(' pos ')'
+
+layout_gtknotebooksetshowborder ::= 'set_show_border(' toggle ')'
+
+layout_gtknotebooksetshowborder_eq ::= 'show_border' '=' toggle
+
+layout_gtknotebooksetshowtabs ::= 'set_show_tabs(' toggle ')'
+
+layout_gtknotebooksetshowtabs_eq ::= 'show_tabs' '=' toggle
+
+layout_gtknotebooksettabpos ::= 'set_tab_pos(' pos ')'
+
+layout_gtknotebooksettabpos_eq ::= 'tab_pos' '=' pos
+
+layout_gtknotebooksethomegeneoustabs ::= 'set_homogeneous_tabs(' toggle ')'
+
+layout_gtknotebooksethomegeneoustabs_eq ::= 'homogeneous_tabs' '=' toggle
+
+layout_gtknotebooksettabborder ::= 'set_tab_border(' width ')'
+
+layout_gtknotebooksettabborder_eq ::= 'tab_border' '=' width
+
+layout_gtknotebooksetscrollable ::= 'set_tab_scrollable(' toggle ')'
+
+layout_gtknotebooksetscrollable_eq ::= 'tab_scrollable' '=' toggle
+
+layout_gtknotebookpopupenable ::= 'popup_enable(' ')'
+
+layout_gtknotebookpopupdisable ::= 'popup_disable(' ')'
+
+layout_gtknotebookgetcurrentpage ::= 'get_current_page(' ')'
+
+layout_gtknotebookgetcurrentpage2 ::= 'current_page(' ')'
+
+layout_gtknotebooksetcurrentpage ::= 'set_current_page(' page ')'
+
+layout_gtknotebooksetcurrentpage_eq ::= 'current_page' '=' page
+
+layout_gtknotebooksignalconnect ::= 'signal_connect(' name ')'
+
+layout_gtktableinit ::= 'new(' rows ',' cols ',' homog ')'
+
+layout_gtktableattach ::= 'attach(' widget ',' left ',' right ',' top ',' bottom ',' xopt ',' yopt ',' xpad ',' ypad ')'
+
+layout_gtktableattachdefaults ::= 'attach_defaults(' widget ',' left ',' right ',' top ',' bottom ')'
+
+layout_gtktablesetrowspacings ::= 'set_row_spacing(' spacing ')'
+
+layout_gtktablesetrowspacings_eq ::= 'row_spacing' '=' spacing
+
+layout_gtktablesetcolspacings ::= 'set_col_spacing(' spacing ')'
+
+layout_gtktablesetcolspacings_eq ::= 'col_spacing' '=' spacing
+
+layout_gtkexpandernewwithmnemonic ::= 'newwithmnemonic(' label? ')'
+
+layout_gtkexpanderinit ::= 'new(' label? ')'
+
+layout_gtkexpandersetexpanded ::= 'set_expanded(' state ')'
+
+layout_gtkexpandersetexpanded_eq ::= 'expanded' '=' state
+
+layout_gtkexpandersetlabel ::= 'set_label(' label ')'
+
+layout_gtkexpandersetlabel_eq ::= 'label' '=' label
+
+layout_gtkexpandergetlabel ::= 'get_label(' ')'
+
+layout_gtkexpandergetlabel2 ::= 'label(' ')'
+
+layout_gtkexpandersetuseunderline ::= 'set_use_underline(' flag ')'
+
+layout_gtkexpandersetuseunderline_eq ::= 'use_underline' '=' flag
+
+layout_gtkexpandersetspacing ::= 'set_spacing(' spacing ')'
+
+layout_gtkexpandersetspacing_eq ::= 'spacing' '=' spacing
+
+layout_gtkexpandersignalconnect ::= 'signal_connect(' name ')'

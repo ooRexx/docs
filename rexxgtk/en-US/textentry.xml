@@ -73,11 +73,11 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create an entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKEntry~new()------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentryinit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -91,13 +91,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_max_length</secondary></indexterm>
 <para>Set the maximum length of text in the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_max_length(maxlen)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetmaxlength.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--max_length = maxlen--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetmaxlength_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -114,13 +118,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>get_max_length</secondary></indexterm>
 <para>Get the maximum length of text in the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_max_length()-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetmaxlength.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--max_length()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetmaxlength2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -134,13 +142,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_text</secondary></indexterm>
 <para>Set the text in the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_text(text)-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = text----------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysettext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -157,13 +169,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>get_text</secondary></indexterm>
 <para>Get the text in the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_text()-----------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text()---------------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygettext2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -177,13 +193,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_width_chars</secondary></indexterm>
 <para>Set the width (in characters) of the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_width_chars(width)-----------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetwidthchars.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--width_chars = width--------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetwidthchars_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -200,13 +220,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>get_visibility</secondary></indexterm>
 <para>Get the text visibility flag.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_visibility()-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetvisibility.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visibility()---------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetvisibility2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -220,13 +244,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_visibility</secondary></indexterm>
 <para>Set the visibility of the text in the entry box.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_visibility(flag)-------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetvisibility.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visibility = flag----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetvisibility_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -243,13 +271,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>get_visibility_char</secondary></indexterm>
 <para>Get the text invisible char.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--get_visibility_char()------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetinvisiblechar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visibility_char()----------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrygetinvisiblechar2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -263,13 +295,17 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>set_visibility_char</secondary></indexterm>
 <para>Set the invisible character.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_visibility_char(ichar)-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetinvisibilechar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--visibility_char = ichar----------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysetinvisibilechar_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -286,11 +322,11 @@ GTKWindow class (<xref linkend="gtkwindow" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkentrysignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -403,11 +439,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>newwithrange</secondary></indexterm>
 <para>Create a new HScale with a range.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHScale~newwithrange(min, max, step)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkhscalenewwithrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -434,11 +470,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new HScale.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHScale~new(value, lower, upper, step, page, pagesz)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkhscaleinit6.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -477,11 +513,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new HScale with a range.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKHScale~new(min, max, step)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkhscaleinit3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -520,11 +556,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>newwithrange</secondary></indexterm>
 <para>Create a new VScale with a range.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKVScale~newwithrange(min, max, step)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkvscalenewwithrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -551,11 +587,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new VScale.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKVScale~new(value, lower, upper, step, page, pagesz)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkvscaleinit6.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -594,11 +630,11 @@ GTKScale class (<xref linkend="gtkscale" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new VScale with a range.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKVScale~new(min, max, step)---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkvscaleinit3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -643,11 +679,11 @@ GTKEntry class (<xref linkend="gtkentry" />).</para>
 <secondary>newwithrange</secondary></indexterm>
 <para>Create a new spin button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKSpinButton~newwithrange(rxadj, crate, digits)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkspinbuttonnewwithrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -675,11 +711,11 @@ GTKEntry class (<xref linkend="gtkentry" />).</para>
 <secondary>init</secondary></indexterm>
 <para>Create a new spin button.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--.GTKSpinButton~new(lower, upper, step)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkspinbuttoninit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -706,13 +742,17 @@ GTKEntry class (<xref linkend="gtkentry" />).</para>
 <secondary>set_digits</secondary></indexterm>
 <para>Set the digits.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--set_digits(digits)---------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkspinbuttonsetdigits.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--digits = digits------------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkspinbuttonsetdigits_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
@@ -729,11 +769,11 @@ GTKEntry class (<xref linkend="gtkentry" />).</para>
 <secondary>signal_connect</secondary></indexterm>
 <para>Connect a signal to an ooRexx method.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting>
-<![CDATA[
->>--signal_connect(name)-------------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/textentry/textentry_gtkspinbuttonsignalconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>

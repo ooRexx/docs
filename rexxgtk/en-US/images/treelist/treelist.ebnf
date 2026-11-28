@@ -1,0 +1,165 @@
+treelist_gtktreepathinit1 ::= 'newfromstring(' spath ')'
+
+treelist_gtktreepathinit0 ::= 'new(' ')'
+
+treelist_gtktreepathtostring ::= 'to_string(' ')'
+
+treelist_gtktreepathup ::= 'up(' ')'
+
+treelist_gtktreepathdown ::= 'down(' ')'
+
+treelist_gtktreepathprev ::= 'prev(' ')'
+
+treelist_gtktreepathnext ::= 'next(' ')'
+
+treelist_gtktreepathprependindex ::= 'prepend_index(' idx ')'
+
+treelist_gtktreepathappendindex ::= 'append_index(' idx ')'
+
+treelist_gtktreepathgetdepth ::= 'get_depth(' ')'
+
+treelist_gtktreepathgetdepth2 ::= 'depth(' ')'
+
+treelist_gtktreepathisancestor ::= 'is_ancestor(' node ')'
+
+treelist_gtktreepathisdescendant ::= 'is_descendant(' node ')'
+
+treelist_gtktreemodelinit ::= '.GTKTreeModel(' pointer ')'
+
+treelist_gtktreemodelgetncolumns ::= 'get_n_columns(' ')'
+
+treelist_gtktreemodelgetncolumns2 ::= 'n_columns(' ')'
+
+treelist_gtktreemodelgetcolumntype ::= 'get_column_type(' idx ')'
+
+treelist_gtktreemodelgetcolumntype2 ::= 'column_type(' idx ')'
+
+treelist_gtktreemodelgetiter ::= 'get_iter(' path ')'
+
+treelist_gtktreemodelgetiterfromstring ::= 'get_iter_from_string(' str ')'
+
+treelist_gtktreemodelgetvalue ::= 'get_value(' iter ',' col ')'
+
+treelist_gtktreemodelgetvalue2 ::= 'value(' iter ',' col ')'
+
+treelist_gtktreemodeliternext ::= 'iter_next(' iter ')'
+
+treelist_gtktreemodelgetpath ::= 'get_path(' iter ')'
+
+treelist_gtktreemodelgetpath2 ::= 'path(' iter ')'
+
+treelist_gtktreemodelhasparent ::= 'has_parent(' iter ')'
+
+treelist_gtktreemodelgetparent ::= 'get_parent(' iter ')'
+
+treelist_gtktreerowreferenceinit ::= 'new(' ')'
+
+treelist_gtktreerowreferencevalid ::= 'valid(' ')'
+
+treelist_gtktreerowreferencegetpath ::= 'get_path(' ')'
+
+treelist_gtltreeselectioninit ::= 'new(' ptr ')'
+
+treelist_gtktreeselectiongetselectedrows ::= 'get_selected_rows(' ')'
+
+treelist_gtltreeselectionsetmode ::= 'set_mode(' mode ')'
+
+treelist_gtltreeselectionsetmode_eq ::= 'mode' '=' mode
+
+treelist_gtltreeselectionsignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtktreeviewcolumnnewwithattributes ::= 'newwithattributes(' title ',' rend ( ',' attr ',' col )* ')'
+
+treelist_gtktreeviewcolumninit ::= '.GTKTreeViewColumn(' ')'
+
+treelist_gtktreeviewcolumnsettitle ::= 'set_title(' title ')'
+
+treelist_gtktreeviewcolumnsettitle_eq ::= 'title' '=' title
+
+treelist_gtktreeviewcolumngettitle ::= 'get_title(' title ')'
+
+treelist_gtktreeviewcolumngettitle2 ::= 'title(' ')'
+
+treelist_gtktreeviewcolumnpackstart ::= 'pack_start(' flag ')'
+
+treelist_gtktreeviewcolumnpackend ::= 'pack_end(' flag ')'
+
+treelist_gtktreeviewcolumnsetattribute ::= 'set_attribute(' rend ',' attr ',' col ')'
+
+treelist_gtktreeviewcolumnsignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtktreeviewinit ::= 'new(' ')'
+
+treelist_gtktreeviewappendcolumn ::= 'append_column(' col ')'
+
+treelist_gtktreeviewremovecolumn ::= 'remove_column(' col ')'
+
+treelist_gtktreeviewinsertcolumn ::= 'insert_column(' col ',' pos ')'
+
+treelist_gtktreeviewsetmodel ::= 'set_model(' model ')'
+
+treelist_gtktreeviewsetmodel_eq ::= 'model' '=' model
+
+treelist_gtktreeviewgetmodel ::= 'get_model(' ')'
+
+treelist_gtktreeviewgetmodel2 ::= 'model(' ')'
+
+treelist_gtktreeviewgetselection ::= 'get_selection(' ')'
+
+treelist_gtktreeviewexpandall ::= 'expand_all(' ')'
+
+treelist_gtktreeviewsignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtkcellrenderersetfixedsize ::= 'set_fixed_size(' width ',' height ')'
+
+treelist_gtkcellrenderersignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtkcellrendereraccelinit ::= 'new(' ')'
+
+treelist_gtkcellrendereraccelsignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtlcellrenderercomboinit ::= 'new(' ')'
+
+treelist_gtlcellrenderercombosignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtlcellrendererpixbufinit ::= 'new(' ')'
+
+treelist_gtlcellrendererprogressinit ::= 'new(' ')'
+
+treelist_gtkcellrenderertextinit ::= 'new(' ')'
+
+treelist_gtkcellrenderertextsignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtkcellrenderertoggleinit ::= 'new(' ')'
+
+treelist_gtkcellrenderertogglesetradio ::= 'set_radio(' flag ')'
+
+treelist_gtkcellrenderertogglesetradio_eq ::= 'radio' '=' flag
+
+treelist_gtkcellrenderertogglegetradio ::= 'get_radio(' ')'
+
+treelist_gtkcellrenderertogglegetradio2 ::= 'radio(' ')'
+
+treelist_gtkcellrenderertogglesetactive ::= 'set_active(' flag ')'
+
+treelist_gtkcellrenderertogglesetactive_eq ::= 'active' '=' flag
+
+treelist_gtkcellrenderertogglegetactive ::= 'get_active(' ')'
+
+treelist_gtkcellrenderertogglegetactive2 ::= 'active(' ')'
+
+treelist_gtkcellrenderertogglesignalconnect ::= 'signal_connect(' name ')'
+
+treelist_gtkliststoreinit ::= 'new(' type ')'
+
+treelist_gtkliststoreappend ::= 'append(' ')'
+
+treelist_gtkliststoresetvalue ::= 'set_value(' iter ',' column ',' val ')'
+
+treelist_gtltreestoreinit ::= 'new(' coltype ( ',' coltype )* ')'
+
+treelist_gtltreestoreappend ::= 'append(' iter? ')'
+
+treelist_gtltreestoresetvalue ::= 'set_value(' iter ( ',' col ',' val )* ')'
+
+treelist_gtltreestoreremove ::= 'set_value(' iter ')'

@@ -1,0 +1,113 @@
+windows_gtkdialoginit ::= 'new(' title ',' parent ',' flags ( ',' btext ',' bid )* ')'
+
+windows_gtkdialogaddbutton ::= 'add_button(' btext ',' bid ')'
+
+windows_gtkdialoghasseparator ::= 'has_separator(' ')'
+
+windows_gtkdialogsethasseparator ::= 'set_has_separator(' flag ')'
+
+windows_gtkdialogsethasseparator_eq ::= 'has_separator' '=' flag
+
+windows_gtkdialogsetdefaultresponse ::= 'set_default_response(' rid ')'
+
+windows_gtkdialogsetdefaultresponse_eq ::= 'default_response' '=' rid
+
+windows_gtkdialogdefaultresponse ::= 'default_response(' ')'
+
+windows_gtkdialogdialogrun ::= 'dialog_run(' ')'
+
+windows_gtkdialogdialogvbox ::= 'vbox(' ')'
+
+windows_gtkdialogsignalconnect ::= 'signal_connect(' name ')'
+
+windows_gtkmessagedialoginit ::= 'new(' parent ',' flags ',' type ',' bset ',' text ')'
+
+windows_gtkwindowinit ::= 'new(' type ')'
+
+windows_gtkwindowsettitle ::= 'set_title(' title ')'
+
+windows_gtkwindowsettitle_eq ::= 'title' '=' title
+
+windows_gtkwindowsetmodal ::= 'set_modal(' flag ')'
+
+windows_gtkwindowsetmodal_eq ::= 'modal' '=' flag
+
+windows_gtkwindowaddaccelgroup ::= 'add_accelgroup(' group ')'
+
+windows_gtkwindowsignalconnect ::= 'signal_connect(' name ')'
+
+windows_gtkaboutdialoginit ::= 'new(' ')'
+
+windows_gtkaboutdialogsetname ::= 'set_name(' text ')'
+
+windows_gtkaboutdialogsetname_eq ::= 'name' '=' text
+
+windows_gtkaboutdialogsetversion ::= 'set_version(' text ')'
+
+windows_gtkaboutdialogsetversion_eq ::= 'version' '=' text
+
+windows_gtkaboutdialogsetcopyright ::= 'set_copyright(' text ')'
+
+windows_gtkaboutdialogsetcopyright_eq ::= 'copyright' '=' text
+
+windows_gtkaboutdialogsetcomments ::= 'set_comments(' text ')'
+
+windows_gtkaboutdialogsetcomments_eq ::= 'comments' '=' text
+
+windows_gtkaboutdialogsetlicense ::= 'set_license(' text ')'
+
+windows_gtkaboutdialogsetlicense_eq ::= 'license' '=' text
+
+windows_gtkaboutdialogsetwraplicense ::= 'set_wrap_license(' flag ')'
+
+windows_gtkaboutdialogsetwraplicense_eq ::= 'wrap_license' '=' flag
+
+windows_gtkaboutdialogsetwebsite ::= 'set_website(' text ')'
+
+windows_gtkaboutdialogsetwebsite_eq ::= 'website' '=' text
+
+windows_gtkaboutdialogsetwebsitelabel ::= 'set_website_label(' text ')'
+
+windows_gtkaboutdialogsetwebsitelabel_eq ::= 'website_label' '=' text
+
+windows_gtkaboutdialogsetauthors ::= 'set_authors(' author_array ')'
+
+windows_gtkaboutdialogsetartists ::= 'set_artists(' artist_array ')'
+
+windows_gtkaboutdialogsetdocumentors ::= 'set_documentors(' doc_array ')'
+
+windows_gtkaboutdialogsetlogo ::= 'set_logo(' logo ')'
+
+windows_gtkaboutdialogsetlogo_eq ::= 'logo' '=' logo
+
+windows_gtkassistantinit ::= 'new(' ')'
+
+windows_gtkassistantsetcurrentpage ::= 'set_currentpage(' pagenum ')'
+
+windows_gtkassistantsetcurrentpage_eq ::= 'currentpage' '=' pagenum
+
+windows_gtkassistantgetcurrentpage ::= 'get_currentpage(' ')'
+
+windows_gtkassistantgetcurrentpage2 ::= 'currentpage(' ')'
+
+windows_gtkassistantgetnthpage ::= 'get_nth_page(' pagenum ')'
+
+windows_gtkassistantgetnthpage2 ::= 'nth_page(' pagenum ')'
+
+windows_gtkassistantprependpage ::= 'prepend_page(' page ')'
+
+windows_gtkassistantappendpage ::= 'append_page(' page ')'
+
+windows_gtkassistantinsertpage ::= 'insert_page(' page ')'
+
+windows_gtkassistantsetpagetype ::= 'set_page_type(' page ',' pagenum ')'
+
+windows_gtkassistantsetpagetitle ::= 'set_page_title(' page ',' title ')'
+
+windows_gtkassistantsetpagecomplete ::= 'set_page_complete(' page ',' flag ')'
+
+windows_gtkassistantsetpageheaderimage ::= 'set_page_header(' page ',' title ')'
+
+windows_gtkassistantsetpagesideimage ::= 'set_page_side_image(' page ',' filename ')'
+
+windows_gtkassistantsignalconnect ::= 'signal_connext(' name ')'

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="605" height="37">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="56" height="32" rx="10"/>
+         <rect x="29" y="1" width="56" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">new(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#xalign" xlink:title="xalign">
+            <rect x="107" y="3" width="58" height="32"/>
+            <rect x="105" y="1" width="58" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="115" y="21">xalign</text></a>
+         <rect x="185" y="3" width="24" height="32" rx="10"/>
+         <rect x="183" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="193" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#yalign" xlink:title="yalign">
+            <rect x="229" y="3" width="56" height="32"/>
+            <rect x="227" y="1" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="237" y="21">yalign</text></a>
+         <rect x="305" y="3" width="24" height="32" rx="10"/>
+         <rect x="303" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="313" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#xscale" xlink:title="xscale">
+            <rect x="349" y="3" width="60" height="32"/>
+            <rect x="347" y="1" width="60" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="357" y="21">xscale</text></a>
+         <rect x="429" y="3" width="24" height="32" rx="10"/>
+         <rect x="427" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="437" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#yscale" xlink:title="yscale">
+            <rect x="473" y="3" width="58" height="32"/>
+            <rect x="471" y="1" width="58" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="481" y="21">yscale</text></a>
+         <rect x="551" y="3" width="26" height="32" rx="10"/>
+         <rect x="549" y="1" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="559" y="21">)</text>
+         <polygon points="595 17 603 13 603 21"/>
+         <polygon points="595 17 587 13 587 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M85 17 h10 M95 17 h10 M163 17 h10 M173 17 h10
+            M207 17 h10 M217 17 h10 M283 17 h10 M293 17 h10 M327 17 h10 M337 17 h10 M407 17 h10
+            M417 17 h10 M451 17 h10 M461 17 h10 M529 17 h10 M539 17 h10 M575 17 h10 M585 17 h3"/>
+</svg>
