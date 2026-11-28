@@ -6,7 +6,7 @@ methods_ftpchdir ::= 'ftpChDir(' newdir ')'
 
 methods_ftpdelete ::= 'ftpDelete(' filename ')'
 
-methods_ftpdir ::= 'ftpDir(' pattern ')'
+methods_ftpdir ::= 'ftpDir(' pattern? ')'
 
 methods_ftpget ::= 'ftpGet(' localfilename ',' remotefilename ( ',' mode )? ')'
 
@@ -16,7 +16,7 @@ methods_ftpgettype ::= 'ftpGetType()'
 
 methods_ftplogoff ::= 'ftpLogoff()'
 
-methods_ftpls ::= 'ftpLs(' pattern ')'
+methods_ftpls ::= 'ftpLs(' pattern? ')'
 
 methods_ftpmkdir ::= 'ftpMkDir(' newdir ')'
 
@@ -30,14 +30,13 @@ methods_ftpquote ::= 'ftpQuote(' cmd ')'
 
 methods_ftprename ::= 'ftpRename(' oldfile ',' newfile ')'
 
-methods_ftprmdir ::= 'ftpRmDir(' newdir ')'
+methods_ftprmdir ::= 'ftpRmDir(' dir ')'
 
 methods_ftpsetmode ::= 'ftpSetMode(' ( 'PASSIVE' | 'ACTIVE') ')'
 
 methods_ftpsettype ::= 'ftpSetType(' ( 'ASCII' | 'BINARY') ')'
 
-methods_ftpsetuser ::= 'ftpSetUser(' host ',' user
-                                                  ( ',' ( password )? ( ',' acct )? )? ')'
+methods_ftpsetuser ::= 'ftpSetUser(' host ( ',' ( $'"anonymous"' | user ) ( ',' password ( ',' acct )? )? )? ')'
 
 methods_ftpsite ::= 'ftpSite(' cmd ')'
 
@@ -45,7 +44,7 @@ methods_ftpsys ::= 'ftpSys()'
 
 methods_ftptrace ::= 'ftpTrace()'
 
-methods_ftptracelog ::= 'ftpTraceLog(' filename ',' 'REPLACE'? ')'
+methods_ftptracelog ::= 'ftpTraceLog(' filename ( ',' 'REPLACE' )? ')'
 
 methods_ftptracelogoff ::= 'ftpTraceLogoff()'
 

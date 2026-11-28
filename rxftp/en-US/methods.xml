@@ -778,7 +778,7 @@ FtpErrno. Possible values:</para>
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
-      <term><parameter>newdir</parameter></term>
+      <term><parameter>dir</parameter></term>
       <listitem><para>The name and optional path to the directory to be removed.
       </para></listitem>
    </varlistentry>
@@ -927,7 +927,9 @@ the user on.
    </varlistentry>
    <varlistentry>
       <term><parameter>user</parameter></term>
-      <listitem><para>The user name for the server.
+      <listitem><para>(optional) The user name for the server. The default is
+      <computeroutput>anonymous</computeroutput>; for the anonymous user the
+      password given, if any, is not used.
       </para></listitem>
    </varlistentry>
    <varlistentry>
