@@ -6,22 +6,17 @@ mimepart_crlf ::= 'crlf'
 
 mimepart_content ::= 'content'
 
-mimepart_description ::= 'description'
-mimepart_description ::= 'description' '=' newdescription
+mimepart_description ::= 'description' | 'description' '=' newdescription
 
-mimepart_disposition ::= 'disposition'
-mimepart_disposition ::= 'disposition' '=' newdisposition
+mimepart_disposition ::= 'disposition' | 'disposition' '=' newdisposition
 
-mimepart_encoding ::= 'encoding'
-mimepart_encoding ::= 'encoding' '=' newencoding
+mimepart_encoding ::= 'encoding' | 'encoding' '=' newencoding
 
-mimepart_id ::= 'id'
-mimepart_id ::= 'id' '=' newid
+mimepart_id ::= 'id' | 'id' '=' newid
 
 mimepart_string ::= 'string'
 
-mimepart_type ::= 'type'
-mimepart_type ::= 'type' '=' newtype
+mimepart_type ::= 'type' | 'type' '=' newtype
 
 mimemultipart_new ::= 'new(' type? ')'
 
@@ -29,20 +24,15 @@ mimemultipart_addpart ::= 'addPart(' part ')'
 
 mimemultipart_crlf ::= 'crlf'
 
-mimemultipart_description ::= 'description'
-mimemultipart_description ::= 'description' '=' newdescription
+mimemultipart_description ::= 'description' | 'description' '=' newdescription
 
-mimemultipart_disposition ::= 'disposition'
-mimemultipart_disposition ::= 'disposition' '=' newdisposition
+mimemultipart_disposition ::= 'disposition' | 'disposition' '=' newdisposition
 
-mimemultipart_encoding ::= 'encoding'
-mimemultipart_encoding ::= 'encoding' '=' newencoding
+mimemultipart_encoding ::= 'encoding' | 'encoding' '=' newencoding
 
-mimemultipart_id ::= 'id'
-mimemultipart_id ::= 'id' '=' newid
+mimemultipart_id ::= 'id' | 'id' '=' newid
 
 mimemultipart_string ::= 'string'
 
-mimemultipart_type ::= 'type'
-mimemultipart_type ::= 'type' '=' newtype   
+mimemultipart_type ::= 'type' | 'type' '=' newtype
 

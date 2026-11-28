@@ -4,25 +4,25 @@ socket_gethostbyaddr ::= 'getHostByAddr(' ipaddr ')'
 
 socket_gethostbyname ::= 'getHostByName(' hostname ')'
 
-socket_gethostid ::= 'getHostId()'
+socket_gethostid ::= 'getHostId'
 
-socket_gethostname ::= 'getHostName()'
+socket_gethostname ::= 'getHostName'
 
-socket_accept ::= 'accept()'
+socket_accept ::= 'accept'
 
 socket_bind ::= 'bind(' address ')'
 
-socket_close ::= 'close()'
+socket_close ::= 'close'
 
 socket_connect ::= 'connect(' address ')'
 
-socket_errno ::= 'errno()'
+socket_errno ::= 'errno'
 
 socket_getoption ::= 'getOption(' option ')'
 
-socket_getpeername ::= 'getPeerName()'
+socket_getpeername ::= 'getPeerName'
 
-socket_getsockname ::= 'getSockName()'
+socket_getsockname ::= 'getSockName'
 
 socket_ioctl ::= 'ioctl(' cmd ',' data ')'
 
@@ -38,33 +38,33 @@ socket_send ::= 'send(' data ')'
 
 socket_setoption ::= 'setOption(' name ',' value ')'
 
-socket_string ::= 'string()'
+socket_string ::= 'string'
 
 inetaddr_new ::= 'new(' hostname ',' port ( ',' family )? ')'
 
-inetaddr_address ::= 'address()'
+inetaddr_address ::= 'address'
 
 inetaddr_address_equals ::= 'address' '=' ipaddress
 
-inetaddr_family ::= 'family()'
+inetaddr_family ::= 'family'
 
 inetaddr_family_equals ::= 'family' '=' newfamily
 
-inetaddr_makestem ::= 'makeStem()'
+inetaddr_makestem ::= 'makeStem'
 
-inetaddr_port ::= 'port()'
+inetaddr_port ::= 'port'
 
 inetaddr_port_equals ::= 'port' '=' newport
 
 hostinfo_new ::= 'new(' hostname ')'
 
-hostinfo_addr ::= 'addr()'
+hostinfo_addr ::= 'addr'
 
-hostinfo_address ::= 'address()'
+hostinfo_address ::= 'address'
 
-hostinfo_alias ::= 'alias()'
+hostinfo_alias ::= 'alias'
 
-hostinfo_name ::= 'name()'
+hostinfo_name ::= 'name'
 
-hostinfo_makestem ::= 'makeStem()'
+hostinfo_makestem ::= 'makeStem'
 

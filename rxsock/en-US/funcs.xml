@@ -109,9 +109,13 @@ All parameters that you supply are only used to bypass copyright information.
 <para>The SockDropFuncs call drops all RxSock functions.
 </para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
-<programlisting language="rexx">
-SockDropFuncs()
-</programlisting>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/funcs/funcs_sockdropfuncs.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
 <para>To unload the dynamic load library (DLL), first call SockDropFuncs() and then exit
 all CMD.EXE shells. After exiting all command shells, the DLL is dropped by the
 system and can be deleted or replaced.
@@ -568,12 +572,12 @@ address.</para>
 <para><emphasis role="bold">Return values:</emphasis></para>
 <para>The value 1 indicates successful execution of the call. The value 0 indicates an
 error.</para>
-<note><para>SockGetHostByAdress() interfaces with the C function gethostbyaddr().
+<note><para>SockGetHostByAddr() interfaces with the C function gethostbyaddr().
 </para></note>
 </section>
 
 <section id="sockgethostbyname"><title>SockGetHostByName</title>
-<indexterm><primary>SockGetHostName</primary></indexterm>
+<indexterm><primary>SockGetHostByName</primary></indexterm>
 <indexterm><primary>function</primary>
 <secondary>SockGetHostByName</secondary></indexterm>
 <indexterm><primary>lookup host information</primary></indexterm>

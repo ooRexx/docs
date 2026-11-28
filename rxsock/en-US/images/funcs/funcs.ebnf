@@ -1,5 +1,7 @@
 funcs_sockloadfuncs ::= 'SockLoadFuncs(' ( parm )? ')'
 
+funcs_sockdropfuncs ::= 'SockDropFuncs()'
+
 funcs_sockversion ::= 'SockVersion()'
 
 funcs_sockaccept ::= 'SockAccept(' socket ( ',' address )? ')'
@@ -20,7 +22,7 @@ funcs_sockgetpeername ::= 'SockGetPeerName(' socket ',' address ')'
 
 funcs_sockgetsockname ::= 'SockGetSockName(' socket ',' address ')'
 
-funcs_sockgetsockopt ::= 'SockGetSockOpt(' socket ',' level ',' optName ',' optVal ')'
+funcs_sockgetsockopt ::= 'SockGetSockOpt(' socket ',' level ',' optname ',' optval ')'
 
 funcs_sockinit ::= 'SockInit()'
 
@@ -34,13 +36,13 @@ funcs_sockrecv ::= 'SockRecv(' socket ',' var ',' len ( ',' flags )? ')'
 
 funcs_sockrecvfrom ::= 'SockRecvFrom(' socket ',' var ',' len ( ',' flags )? ',' address ')'
 
-funcs_sockselect ::= 'SockSelect(' reads ',' writes ',' excepts ( ',' timeout )? ')'
+funcs_sockselect ::= 'SockSelect(' reads? ',' writes? ',' excepts? ( ',' timeout )? ')'
 
 funcs_socksend ::= 'SockSend(' socket ',' data ( ',' flags )? ')'
 
 funcs_socksendto ::= 'SockSendTo(' socket ',' data ( ',' flags )? ',' address ')'
 
-funcs_socksetsockopt ::= 'SockSetSockOpt(' socket ',' level ',' optName ',' optVal ')'
+funcs_socksetsockopt ::= 'SockSetSockOpt(' socket ',' level ',' optname ',' optval ')'
 
 funcs_sockshutdown ::= 'SockShutDown(' socket ',' howto ')'
 
