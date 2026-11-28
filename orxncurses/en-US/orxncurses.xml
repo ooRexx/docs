@@ -849,7 +849,7 @@ scr~clear()
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/methods/window_cleartobot.svg" scale="50" />
+<imagedata fileref="images/methods/window_clrtobot.svg" scale="50" />
 </imageobject>
 </mediaobject>
 
@@ -876,7 +876,7 @@ scr~clrtobot()
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/methods/window_cleartoeol.svg" scale="50" />
+<imagedata fileref="images/methods/window_clrtoeol.svg" scale="50" />
 </imageobject>
 </mediaobject>
 
@@ -911,7 +911,7 @@ do forever
 <section id="Colorpair">
 <title>Color_pair</title>
 <indexterm><primary>Color_pair</primary></indexterm>
-<para>Returns the number of possible COLOR_PAIR attributes.</para>
+<para>Returns the attribute for a color pair.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
 
 <mediaobject>
@@ -921,11 +921,16 @@ do forever
 </mediaobject>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
-<para>None.</para>
+<variablelist>
+   <varlistentry>
+      <term>num</term>
+      <listitem><para>Color pair number.</para></listitem>
+   </varlistentry>
+</variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
-<para>Possible color pairs attributes.</para>
+<para>The COLOR_PAIR attribute (numeric).</para>
 <example>
-<title>Get the number of possible COLOR_PAIR attributes</title>
+<title>Use a color pair as the background</title>
 <programlisting language="rexx">
 scr = .window~new()
 
@@ -1391,7 +1396,12 @@ barney = fred~dupwin()
 </mediaobject>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
-<para>None.</para>
+<variablelist>
+   <varlistentry>
+      <term>ch</term>
+      <listitem><para>The character.</para></listitem>
+   </varlistentry>
+</variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
 <para>Either ERR (-1) or OK (0).</para>
 </section>
@@ -2182,7 +2192,7 @@ do i = len to 1 by -1
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/methods/window_insdelin.svg" scale="50" />
+<imagedata fileref="images/methods/window_insdelln.svg" scale="50" />
 </imageobject>
 </mediaobject>
 
@@ -2352,33 +2362,6 @@ scr~insertln()
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <para>None.</para>
-<para><emphasis role="bold">Returns:</emphasis></para>
-<para>One or zero.</para>
-</section>
-
-<section id="Isbitset">
-<title>Isbitset</title>
-<indexterm><primary>Isbitset</primary></indexterm>
-<para>Return true if a bit is set.</para>
-<para><emphasis role="bold">Syntax:</emphasis></para>
-
-<mediaobject>
-<imageobject>
-<imagedata fileref="images/methods/window_isbitset.svg" scale="50" />
-</imageobject>
-</mediaobject>
-
-<para><emphasis role="bold">Arguments:</emphasis></para>
-<variablelist>
-   <varlistentry>
-      <term>field</term>
-      <listitem><para>Field value to test.</para></listitem>
-   </varlistentry>
-   <varlistentry>
-      <term>bit</term>
-      <listitem><para>The bit to test.</para></listitem>
-   </varlistentry>
-</variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
 <para>One or zero.</para>
 </section>
@@ -4368,12 +4351,16 @@ scr~slk_restore()
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
+      <term>num</term>
+      <listitem><para>Soft label number.</para></listitem>
+   </varlistentry>
+   <varlistentry>
       <term>text</term>
       <listitem><para>Soft label text.</para></listitem>
    </varlistentry>
    <varlistentry>
-      <term>num</term>
-      <listitem><para>Soft label number.</para></listitem>
+      <term>fmt</term>
+      <listitem><para>Justification: 0 (left), 1 (center) or 2 (right).</para></listitem>
    </varlistentry>
 </variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -4661,8 +4648,12 @@ sonny = scr~subwin(5, 20, 11, 31)
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
    <varlistentry>
-      <term>bf</term>
-      <listitem><para>On/off boolean.</para></listitem>
+      <term>start</term>
+      <listitem><para>First line to mark.</para></listitem>
+   </varlistentry>
+   <varlistentry>
+      <term>cnt</term>
+      <listitem><para>Number of lines to mark.</para></listitem>
    </varlistentry>
 </variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
@@ -4816,7 +4807,7 @@ do y = 2 to maxy
 <section id="Useenv">
 <title>Use_env</title>
 <indexterm><primary>Use_env</primary></indexterm>
-<para>Use the default terminal colors.</para>
+<para>Use or ignore the LINES and COLUMNS environment variables for the size of the screen. It must be called before the first window is created.</para>
 <para><emphasis role="bold">Syntax:</emphasis></para>
 
 <mediaobject>
@@ -4826,7 +4817,12 @@ do y = 2 to maxy
 </mediaobject>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
-<para>None.</para>
+<variablelist>
+   <varlistentry>
+      <term>bf</term>
+      <listitem><para>On/off boolean (on is the default).</para></listitem>
+   </varlistentry>
+</variablelist>
 <para><emphasis role="bold">Returns:</emphasis></para>
 <para>Either ERR (-1) or OK (0).</para>
 </section>
@@ -5475,6 +5471,33 @@ pea = pod~subpad(20, 20, 30, 30)
 <para>None.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
 <para>Mouse event ID (numeric).</para>
+</section>
+
+<section id="Isbitset">
+<title>Isbitset</title>
+<indexterm><primary>Isbitset</primary></indexterm>
+<para>Return true if a bit is set.</para>
+<para><emphasis role="bold">Syntax:</emphasis></para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/methods/me_isbitset.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para><emphasis role="bold">Arguments:</emphasis></para>
+<variablelist>
+   <varlistentry>
+      <term>field</term>
+      <listitem><para>Field value to test.</para></listitem>
+   </varlistentry>
+   <varlistentry>
+      <term>bit</term>
+      <listitem><para>The bit to test.</para></listitem>
+   </varlistentry>
+</variablelist>
+<para><emphasis role="bold">Returns:</emphasis></para>
+<para>One or zero.</para>
 </section>
 
 <section id="meventx">
