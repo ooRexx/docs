@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="763" height="69">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="166" height="32" rx="10"/>
+         <rect x="29" y="1" width="166" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">addAutoStartMethod(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#inClass" xlink:title="inClass">
+            <rect x="237" y="35" width="66" height="32"/>
+            <rect x="235" y="33" width="66" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="245" y="53">inClass</text></a>
+         <rect x="343" y="3" width="24" height="32" rx="10"/>
+         <rect x="341" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="351" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#methodName" xlink:title="methodName">
+            <rect x="387" y="3" width="104" height="32"/>
+            <rect x="385" y="1" width="104" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="395" y="21">methodName</text></a>
+         <rect x="531" y="35" width="24" height="32" rx="10"/>
+         <rect x="529" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="539" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#parameters" xlink:title="parameters">
+            <rect x="575" y="35" width="94" height="32"/>
+            <rect x="573" y="33" width="94" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="583" y="53">parameters</text></a>
+         <rect x="709" y="3" width="26" height="32" rx="10"/>
+         <rect x="707" y="1" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="717" y="21">)</text>
+         <polygon points="753 17 761 13 761 21"/>
+         <polygon points="753 17 745 13 745 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M195 17 h10 M205 17 h20 M225 17 h106
+            M205 17 q10 0 10 10 v12 q0 10 10 10 M225 49 h10 M301 49 h10
+            M311 49 q10 0 10 -10 v-12 q0 -10 10 -10 M331 17 h10 M365 17 h10 M375 17 h10 M489 17 h10
+            M499 17 h20 M519 17 h178 M499 17 q10 0 10 10 v12 q0 10 10 10 M519 49 h10 M553 49 h10
+            M563 49 h10 M667 49 h10 M677 49 q10 0 10 -10 v-12 q0 -10 10 -10 M697 17 h10 M733 17 h10
+            M743 17 h3"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="53">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 33 1 29 1 37"/>
+         <polygon points="17 33 9 29 9 37"/>
+         <rect x="31" y="19" width="144" height="32" rx="10"/>
+         <rect x="29" y="17" width="144" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="37">setListTabulators(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#id" xlink:title="id">
+            <rect x="195" y="19" width="32" height="32"/>
+            <rect x="193" y="17" width="32" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="203" y="37">id</text></a>
+         <rect x="267" y="19" width="24" height="32" rx="10"/>
+         <rect x="265" y="17" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="275" y="37">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#tab" xlink:title="tab">
+            <rect x="311" y="19" width="40" height="32"/>
+            <rect x="309" y="17" width="40" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="319" y="37">tab</text></a>
+         <rect x="391" y="19" width="26" height="32" rx="10"/>
+         <rect x="389" y="17" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="399" y="37">)</text>
+         <polygon points="435 33 443 29 443 37"/>
+         <polygon points="435 33 427 29 427 37"/>
+         <path class="line" d="M17 33 h2 M19 33 h10 M173 33 h10 M183 33 h10 M225 33 h10 M235 33 h20
+            M255 33 h10 M289 33 h10 M299 33 h10 M349 33 h10 M359 33 h20
+            M359 33 q10 0 10 -10 v-12 q0 -10 -10 -10 M255 1 h104 M255 1 q-10 0 -10 10 v12 q0 10 10 10
+            M379 33 h10 M415 33 h10 M425 33 h3"/>
+</svg>

@@ -355,14 +355,11 @@
 <section id="mthNewClsUserDialog" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>UserDialog</secondary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+----------+--+---------------+--)-----><
-          +-dlgData.-+  +-,--headerFile-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthnewclsuserdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>UserDialog</computeroutput> object.
@@ -434,11 +431,11 @@
 <section id="mthAddIconResource" xreflabel="addIconResource"><title>addIconResource</title>
 <indexterm><primary>addIconResource</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>addIconResource</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addIconResource(--id--,--fileName--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthaddiconresource.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addIconResource</emphasis> adds an icon resource file name to the dialog.  The icon file
@@ -542,16 +539,11 @@
 <section id="mthCreate" xreflabel="create"><title>create</title>
 <indexterm><primary>create</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>create</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--create(--x--,--y--,--cx--,--cy--+---------+--+---------+--+------------+--->
-                                    +-,-title-+  +-,-style-+  +-,-dlgClass-+
-
->----+------------+--+------------+--+------------+--)-------------------------><
-     +-,-fontName-+  +-,-fontSize-+  +-,-expected-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">create</emphasis> method begins the creation of the in-memory Windows dialog
@@ -761,16 +753,11 @@ if success then dlg~execute
 <section id="mthCreateCenter" xreflabel="createCenter"><title>createCenter</title>
 <indexterm><primary>createCenter</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createCenter</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createCenter(--cx--,--cy--,--+---------+--+---------+--+------------+------>
-                                 +-,-title-+  +-,-style-+  +-,-dlgClass-+
-
->----+------------+--+------------+--+------------+--)-------------------------><
-     +-,-fontName-+  +-,-fontSize-+  +-,-expected-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecenter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createCenter</emphasis> method begins the creation of an in-memory dialog
@@ -1332,15 +1319,11 @@ if success then dlg~execute
 <section id="mthCreateBitmapButton" xreflabel="createBitmapButton"><title>createBitmapButton</title>
 <indexterm><primary>createBitmapButton</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createBitmapButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createBitmapButton(-id-,-x-,-y-+------+-+------+-+----------+-+--------+--->
-                                   +-,-cx-+ +-,-cy-+ +-,-style--+ +-,-text-+
-
->--+------------+-,-normal-+------------+--+-------------+--+-------------+--)--><
-   +-,-methName-+          +-,-focused--+  +-,-selected--+  +-,-disabled--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatebitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   The <emphasis role="italic">createBitmapButton</emphasis> method creates a bitmap push button in the dialog template.
   A bitmap push button uses a bitmap instead of plain text for the face of the button. You can provide four different
@@ -1588,15 +1571,11 @@ self~createBitmapButton(601, 20, 317, 80, 30, "FRAME USEPAL", , "onBmpPushed", -
 <section id="mthCreateCheckBox" xreflabel="createCheckBox"><title>createCheckBox</title>
 <indexterm><primary>createCheckBox</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createCheckBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createCheckBox(-id-,--x-,--y--+------+--+------+--+---------+--+---------+->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+  +-,-label-+
-
->----+-----------------+--+--------------+--)----------------------------------><
-     +-,-attributeName-+  +-,-connectMth-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createCheckBox</emphasis> method creates a check box in the dialog template.
@@ -1913,15 +1892,11 @@ self~createCheckBox(IDC_CB_CONDENSED, 125, 19, 30, 20, style, label)
 <section id="mthCreateCheckBoxGroup" xreflabel="createCheckBoxGroup"><title>createCheckBoxGroup</title>
 <indexterm><primary>createCheckBoxGroup</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createCheckBoxGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                             +-----+
-                                             V     |
->>--createCheckBoxGroup(id,-x-,-y-+------+-,---txt-+--+---------+-+----------+-)--><
-                                  +-,-cx-+            +-,-style-+ +-,-idStat-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecheckboxgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createCheckBoxGroup</emphasis> method creates a group of check boxes in the dialog
@@ -2182,12 +2157,11 @@ self~objectrexx = 1
 <section id="mthCreateCheckBoxStem" xreflabel="createCheckBoxStem"><title>createCheckBoxStem</title>
 <indexterm><primary>createCheckBoxStem</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createCheckBoxStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createCheckBoxStem(id,-x-,-y-+------+-,-txt.-+-------+-+---------+-+----------+-)-><
-                                 +-,-cx-+        +-,-max-+ +-,-style-+ +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecheckboxstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createCheckBoxStem</emphasis> method creates a group of check box controls. Unlike the
@@ -2488,12 +2462,11 @@ self~objectrexx = 1
 <section id="mthCreateGroupBox" xreflabel="createGroupbox"><title>createGroupbox</title>
 <indexterm><primary>createGroupbox</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createGroupBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createGroupbox(-+------+-,-x-,-y-,-cx-,-cy--+---------+-+--------+-)-------><
-                    +--id--+                    +-,-style-+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreategroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createGroupbox</emphasis> method creates a group <xref linkend="clsGroupBox"/> in
@@ -2634,12 +2607,11 @@ self~objectrexx = 1
 <section id="mthCreateOkCancelLeftBottom" xreflabel="createOkCancelLeftBottom"><title>createOkCancelLeftBottom</title>
 <indexterm><primary>createOkCancelLeftBottom</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createOkCancelLeftBottom</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createOkCancelLeftBottom---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateokcancelleftbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createOkCancelLeftBottom</emphasis> method adds an OK and a Cancel push button group to
@@ -2684,13 +2656,11 @@ self~objectrexx = 1
 <section id="mthCreateOkCancelLeftTop" xreflabel="createOkCancelLeftTop"><title>createOkCancelLeftTop</title>
 <indexterm><primary>createOkCancelLeftTop</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createOkCancelLeftTop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createOkCancelLeftTop------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateokcancellefttop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createOkCancelLeftTop</emphasis> method creates an OK and a Cancel push button group in
@@ -2735,12 +2705,11 @@ self~objectrexx = 1
 <section id="mthCreateOkCancelRightBottom" xreflabel="createOkCancelRightBottom"><title>createOkCancelRightBottom</title>
 <indexterm><primary>createOkCancelRightBottom</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createOkCancelRightBottom</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createOkCancelRightBottom--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateokcancelrightbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createOkCancelRightBottom</emphasis> method creates an OK and a Cancel push button group
@@ -2811,12 +2780,11 @@ self~objectrexx = 1
 <section id="mthCreateOkCancelRightTop" xreflabel="createOkCancelRightTop"><title>createOkCancelRightTop</title>
 <indexterm><primary>createOkCancelRightTop</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createOkCancelRightTop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createOkCancelRightTop-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateokcancelrighttop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createOkCancelRightTop</emphasis> method creates an OK and a Cancel push button in the
@@ -2861,13 +2829,11 @@ self~objectrexx = 1
 <section id="mthCreatePushButton" xreflabel="createPushButton"><title>createPushButton</title>
 <indexterm><primary>createPushButton</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createPushButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createPushButton(-id-,-x-,-y-,-cx-,-cy-,-+---------+-+-------+-+-------+-)-><
-                                             +-,-style-+ +-,-txt-+ +-,-mth-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatepushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createPushButton</emphasis> method creates a push <xref linkend="clsButton"/>
@@ -3109,14 +3075,11 @@ MyDialog~createPushButton(555, 100, 80, 40, 15, "NOTAB", "&amp;Get new Info", "g
 <section id="mthCreatePushButtonGroup" xreflabel="createPushButtonGroup"><title>createPushButtonGroup</title>
 <indexterm><primary>createPushButtonGroup</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createPushButtonGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                                      +-----------+
-                                                      V           |
->>--createPushButtonGroup(-x-,-y-+------+-+------+-,-txt- -id- -m-+--+-----+-+-----+-)-><
-                                 +-,-cx-+ +-,-cy-+                   +-,-r-+ +-,-o-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatepushbuttongroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Use the <emphasis role="italic">createPushButtonGroup</emphasis> method to create more than one push button in the
@@ -3373,12 +3336,11 @@ self~createPushButtonGroup(20, 235, , ,                       -
 <section id="mthCreatePushButtonStem" xreflabel="createPushButtonStem"><title>createPushButtonStem</title>
 <indexterm><primary>createPushButtonStem</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createPushButtonStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createPushButtonStem(-+---+-+-----+-+------+-+------+-,-inp.-+-----+-+---------+-)-><
-                          +-x-+ +-,-y-+ +-,-cx-+ +-,-cy-+        +-,-r-+ +-,-align-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatepushbuttonstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Use the <emphasis role="italic">createPushButtonStem</emphasis> method to create more than one push button in the dialog
@@ -3731,16 +3693,11 @@ self~createPushButtonStem( , , , , inp., .false, "TOP")
 <section id="mthCreateRadioButton" xreflabel="createRadioButton"><title>createRadioButton</title>
 <indexterm><primary>createRadioButton</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createRadioButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createRadioButton(-id-,-x-,-y-+------+--+------+--+---------+-------------->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+
-
->--+--------+--+--------+--+--------------+--)---------------------------------><
-   +-,-text-+  +-,-attr-+  +-,-connectMth-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createRadioButton</emphasis> method adds a radio button to the dialog template. The radio
@@ -4042,14 +3999,11 @@ end
 <section id="mthCreateRadioButtonGroup" xreflabel="createRadioButtonGroup"><title>createRadioButtonGroup</title>
 <indexterm><primary>createRadioButtonGroup</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createRadioButtonGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                                 +-----+
-                                                 V     |
->>--createRadioButtonGroup(id1,-x-,-y-+------+-,---txt-+--+---------+-+----------+-)--><
-                                      +-,-cx-+            +-,-style-+ +-,-idSt-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateradiobuttongroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a complete group of auto radio buttons.
@@ -4291,15 +4245,11 @@ MyDialog~execute
 <section id="mthCreateRadioButtonStem" xreflabel="createRadioButtonStem"><title>createRadioButtonStem</title>
 <indexterm><primary>createRadioButtonStem</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createRadioButtonStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createRadioButtonStem(-id-,-x-,-y--+------+-,-text.--+-------+------------->
-                                       +-,-cx-+          +-,-max-+
-
->--+---------+--+----------+-)-------------------------------------------------><
-   +-,-style-+  +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateradiobuttonstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createRadioButtonStem</emphasis> method adds a group of radio button controls to the
@@ -4597,12 +4547,11 @@ MyDialog~execute
 <section id="mthCreateComboBox" xreflabel="createComboBox"><title>createComboBox</title>
 <indexterm><primary>createComboBox</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createComboBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createComboBox(--id--,--x--,--y--,--cx--,--cy--+---------+--+------------+--)-><
-                                                   +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createComboBox</emphasis> method creates a combo <xref linkend="clsComboBox"/> in
@@ -4832,15 +4781,11 @@ MyDialog~execute
 <section id="mthCreateComboBoxInput" xreflabel="createComboBoxInput"><title>createComboBoxInput</title>
 <indexterm><primary>createComboBoxInput</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createComboBoxInput</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createComboBoxInput(-id-,-x-,-y-+-------+-,-cx2-+---------+-,--text-------->
-                                 +-,-cx1-+       +-,-count-+
-
->---+---------+---+----------+--+------------+--)------------------------------><
-    +-,-style-+   +-,-idStat-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatecomboboxinput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createComboBoxInput</emphasis> method is used to create a combo box and a static text
@@ -5051,13 +4996,11 @@ MyDialog~execute
 <section id="mthCreateDateTimePicker" xreflabel="createDateTimePicker"><title>createDateTimePicker</title>
 <indexterm><primary>createDateTimePicker</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createDateTimePicker</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--createDateTimePicker(-id--x-,--y-,--cx-,--cy-+---------+--+------------+--)-><
-                                                 +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatedatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a date <xref linkend="clsDateTimePicker"/> picker control in the dialog template and specifies the
@@ -5278,13 +5221,11 @@ MyDialog~execute
 <section id="mthCreateEdit" xreflabel="createEdit"><title>createEdit</title>
 <indexterm><primary>createEdit</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEdit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createEdit(-id-,-x-,-y-,-cx--+------+--+---------+--+------------+--)------><
-                                 +-,-cy-+  +-,-style-+  +-,-attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates an <xref linkend="clsEdit"/> control in the dialog template and specifies the resource ID,
@@ -5565,16 +5506,11 @@ dlg~createEdit(201, 12, 14, 150, ,"AUTOSCROLLH", "FIRSTNAME")
 <section id="mthCreateEditInput" xreflabel="createEditInput"><title>createEditInput</title>
 <indexterm><primary>createEditInput</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEditInput</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createEditInput(-id-,-x-,-y-+-------+-,-cx2-,-+------+-,-text-+----------+->
-                                +-,-cx1-+         +-,-cy-+         +-,-style-+
-
->--+------------+-+--------+-)-------------------------------------------------><
-   +-,-idStatic-+ +-,-attr-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateeditinput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEditInput</emphasis> method creates an edit control and a static text control (the
@@ -5878,15 +5814,11 @@ self~createEditInput(402, 20, 30, , 150, , "Your eMail address")
 <indexterm><primary>createEditInputGroup</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEditInputGroup</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
-                                                        +---+
-                                                        V   |
->>--createEditInputGroup(-id-,-x-,-y-+-------+-,-cx2-,--txt-+-+------+-+-------+-)-><
-                                     +-,-cx1-+                 +-,-s-+ +-,-id2-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateeditinputgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEditInputGroup</emphasis> method creates a group of one or more edit controls and
@@ -6201,16 +6133,11 @@ self~createEditInputGroup(301, 20, 20, , 130, "Name FirstName Street City")
 <section id="mthCreateEditInputStem" xreflabel="createEditInputStem"><title>createEditInputStem</title>
 <indexterm><primary>createEditInputStem</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEditInputStem</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--createEditInputStem(-id-,-x-,-y-+-------+-,-cx2-,-text.-------------------->
-                                    +-,-cx1-+
-
->--+---------+-+----------+-)--------------------------------------------------><
-   +-,-style-+ +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateeditinputstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEditInputStem</emphasis> method creates a group of edit controls with static text
@@ -6529,12 +6456,11 @@ self~createEditInputStem(401, 20, 20, , 150, FNames.)
 <section id="mthCreatePasswordEdit" xreflabel="createPasswordEdit"><title>createPasswordEdit</title>
 <indexterm><primary>createPasswordEdit</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createPasswordEdit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createPasswordEdit(-id-,-x-,-y-,-cx--+------+--+---------+-+--------+--)---><
-                                         +-,-cy-+  +-,-style-+ +-,-attr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatepasswordedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createPasswordEdit</emphasis> method creates an edit edit control in the dialog
@@ -6802,12 +6728,11 @@ self~createEditInputStem(401, 20, 20, , 150, FNames.)
 <section id="mthCreateListBox" xreflabel="createListBox"><title>createListBox</title>
 <indexterm><primary>createListBox</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createListBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createListBox(--id-,-x-,-y-,-cx-,-cy--+---------+-+------------+-)---------><
-                                          +-,-style-+ +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatelistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a list <xref linkend="clsListBox"/> to the dialog template.
@@ -7027,12 +6952,11 @@ self~createEditInputStem(401, 20, 20, , 150, FNames.)
 <section id="mthCreateListView" xreflabel="createListView"><title>createListView</title>
 <indexterm><primary>createListView</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createListView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createListView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatelistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsListView"/> control in the dialog template and specifies the resource ID, position, size,
@@ -7316,13 +7240,11 @@ self~createListView(555, 100, 80, 40, 120, "REPORT ASCENDING EDIT NOSORTHEADER",
 <section id="mthCreateMonthCalendar" xreflabel="createMonthCalendar"><title>createMonthCalendar</title>
 <indexterm><primary>createMonthCalendar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createMonthCalendar</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--createMonthCalendar(-id--x-,--y-,--cx-,--cy-+---------+--+------------+--)-><
-                                                +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatemonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a month <xref linkend="clsMonthCalendar"/> control in the dialog template.
@@ -7529,13 +7451,11 @@ self~createListView(555, 100, 80, 40, 120, "REPORT ASCENDING EDIT NOSORTHEADER",
 <section id="mthCreateProgressBar" xreflabel="createProgressBar"><title>createProgressBar</title>
 <indexterm><primary>createProgressBar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createProgressBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createProgressBar(--id--,--x--,--y--,--cx--,--cy-+-----------+--)----------><
-                                                     +--,-style--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createProgressBar</emphasis> method creates a
@@ -7684,12 +7604,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateReBar" xreflabel="createReBar"><title>createReBar</title>
 <indexterm><primary>createReBar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createReBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createReBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                            +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreaterebar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsReBar"/> control in the dialog template and specifies the resource ID, position, size, and
@@ -7908,12 +7827,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateScrollBar" xreflabel="createScrollBar"><title>createScrollBar</title>
 <indexterm><primary>createScrollBar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createScrollBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createScrollBar(--id--,--x--,--y--,--cx--,--cy--+----------+--)------------><
-                                                    +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatescrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createScrollBar</emphasis> method creates a scroll bar in the dialog template.
@@ -8079,12 +7997,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateBlackFrame" xreflabel="createBlackFrame"><title>createBlackFrame</title>
 <indexterm><primary>createBlackFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createBlackFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createBlackFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateblackframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createBlackFrame</emphasis> method creates a black
@@ -8215,12 +8132,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateBlackRect" xreflabel="createBlackRect"><title>createBlackRect</title>
 <indexterm><primary>createBlackRect</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createBlackRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createBlackRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateblackrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createBlackRect</emphasis> method creates a black
@@ -8351,12 +8267,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateEtchedFrame" xreflabel="createEtchedFrame"><title>createEtchedFrame</title>
 <indexterm><primary>createEtchedFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEtchedFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createEtchedFrame(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)------------><
-                        +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateetchedframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEtchedFrame</emphasis>() method adds an etched
@@ -8486,12 +8401,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateEtchedHorizontal" xreflabel="createEtchedHorizontal"><title>createEtchedHorizontal</title>
 <indexterm><primary>createEtchedHorizontal</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEtchedHorizontal</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createEtchedHorizontal(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)-------><
-                             +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateetchedhorizontal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEtchedHorizontal</emphasis>() method adds an etched horizontal
@@ -8620,12 +8534,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateEtchedVertical" xreflabel="createEtchedVertical"><title>createEtchedVertical</title>
 <indexterm><primary>createEtchedVertical</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createEtchedVertical</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createEtchedVertical(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)---------><
-                           +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateetchedvertical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createEtchedVertical</emphasis>() method creates an etched vertical
@@ -8755,12 +8668,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateGrayFrame" xreflabel="createGrayFrame"><title>createGrayFrame</title>
 <indexterm><primary>createGrayFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createGrayFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createGrayFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreategrayframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createGrayFrame</emphasis> method creates a gray
@@ -8891,12 +8803,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateGrayRect" xreflabel="createGrayRect"><title>createGrayRect</title>
 <indexterm><primary>createGrayRect</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createGrayRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createGrayRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)----------------><
-                     +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreategrayrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createGrayRect</emphasis> method creates a gray
@@ -9027,13 +8938,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateStatic" xreflabel="createStatic"><title>createStatic</title>
 <indexterm><primary>createStatic</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createStatic</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStatic(--+----+--,-x-,-y-,-cx-,-cy--+----------+--+---------+--)-----><
-                   +-id-+                     +-,-style--+  +-,-text--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatestatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   The <emphasis role="italic">createStatic</emphasis> method is used to create a static control in the dialog template.
   It is a generic method that can be used for any type of static control.  The 3 basic types of static controls are
@@ -9416,12 +9325,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateStaticFrame" xreflabel="createStaticFrame"><title>createStaticFrame</title>
 <indexterm><primary>createStaticFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createStaticFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStaticFrame(--id--,-x--,-y--,-cx--,-cy--+----------+--)--------------><
-                                                  +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatestaticframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates one of the frame, rectangle, or etched line <link linkend="figFramesRects">static</link> controls in the dialog
@@ -9625,13 +9533,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateStaticImage" xreflabel="createStaticImage"><title>createStaticImage</title>
 <indexterm><primary>createStaticImage</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createStaticImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStaticImage(--id--,-x--,-y--,-cx--,-cy--+----------+--)--------------><
-                                                  +-,-style--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatestaticimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   The <emphasis role="italic">createStaticImage</emphasis> method creates a static control that displays images in the
   dialog template.
@@ -9850,13 +9756,11 @@ self~createProgressBar("IDC_PBAR_DONE", 10, self~sizeY - 22, self~sizeX - 20, 12
 <section id="mthCreateStaticText" xreflabel="createStaticText"><title>createStaticText</title>
 <indexterm><primary>createStaticText</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createStaticText</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--createStaticText(-+------+--x-,--y-+------+-+------+-+----------+-+--------+-)-><
-                      +-id-,-+         +-,-cx-+ +-,-cy-+ +-,-style--+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatestatictext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createStaticText</emphasis> method creates a static text control in the dialog template.
@@ -10177,12 +10081,11 @@ return 0
 <section id="mthCreateWhiteFrame" xreflabel="createWhiteFrame"><title>createWhiteFrame</title>
 <indexterm><primary>createWhiteFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createWhiteFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createWhiteFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatewhiteframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createWhiteFrame</emphasis> method creates a white
@@ -10313,12 +10216,11 @@ return 0
 <section id="mthCreateWhiteRect" xreflabel="createWhiteRect"><title>createWhiteRect</title>
 <indexterm><primary>createWhiteRect</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createWhiteRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createWhiteRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatewhiterect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createWhiteRect</emphasis> method creates a white
@@ -10452,12 +10354,11 @@ return 0
 <section id="mthCreateStatusBar" xreflabel="createStatusBar"><title>createStatusBar</title>
 <indexterm><primary>createStatusBar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createStatusBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStatusBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                              +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatestatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsStatusBar"/> control in the dialog template and specifies the resource ID, position, size, and
@@ -10620,12 +10521,11 @@ return 0
 <section id="mthCreateTab" xreflabel="createTab"><title>createTab</title>
 <indexterm><primary>createTab</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createTab</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createTab(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)----><
-                                        +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatetab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsTab"/> control in the dialog template and specifies the resource ID, position,
@@ -10839,12 +10739,11 @@ self~createTab(IDC_tab, 10, 120, 200, 100, "MULTILINE FIXED", "CURRENTPAGE")
 <section id="mthCreateToolBar" xreflabel="createToolBar"><title>createToolBar</title>
 <indexterm><primary>createToolBar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createToolBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createToolBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                            +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatetoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsToolBar"/> control in the dialog template and specifies the resource ID, position, size, and
@@ -11061,12 +10960,11 @@ self~createToolBar(IDC_TOOLBAR, 0, 0, 20, 11,               -
 <section id="mthCreateTrackBar" xreflabel="createTrackbar"><title>createTrackbar</title>
 <indexterm><primary>createTrackbar</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createTrackbar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createTrackBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatetrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsTrackBar"/> control in the dialog template and specifies the resource ID,
@@ -11285,12 +11183,11 @@ self~createTrackbar(IDC_TB_PRESSURE, self~sizeX - 30, 15, 20, self~sizeY - 30, -
 <section id="mthCreateTreeView" xreflabel="createTreeView"><title>createTreeView</title>
 <indexterm><primary>createTreeView</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createTreeView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createTreeView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreatetreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a tree <xref linkend="clsTreeView"/> control in the dialog template and specifies the resource ID,
@@ -11581,12 +11478,11 @@ self~createTreeView(IDC_TV_ORG_CHART, 100, 80, 40, 120, -
 <section id="mthCreateUpDown" xreflabel="createUpDown"><title>createUpDown</title>
 <indexterm><primary>createUpDown</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>createUpDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createUpDown(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                           +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthcreateupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates an <xref linkend="clsUpDown"/> control in the dialog template and specifies the resource ID, position, size,
@@ -11806,12 +11702,11 @@ self~createTreeView(IDC_TV_ORG_CHART, 100, 80, 40, 120, -
  <section id="mthDefineDialog" xreflabel="defineDialog"><title>defineDialog</title>
  <indexterm><primary>defineDialog</primary></indexterm>
  <indexterm><primary>UserDialog class</primary><secondary>defineDialog</secondary></indexterm>
- <programlisting>
- <![CDATA[
->>--defineDialog---------------------------------><
-
- ]]>
- </programlisting>
+ <mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthdefinedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">defineDialog</emphasis> method is invoked automatically by the ooDialog framework. It is
@@ -11872,13 +11767,11 @@ self~createTreeView(IDC_TV_ORG_CHART, 100, 80, 40, 120, -
 <section id="mthLoad" xreflabel="load"><title>load</title>
 <indexterm><primary>load</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>load</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--load(--rcFile--+-------+--+----------+--+-------------+--)-----------------><
-                   +-,-id--+  +--,-opts--+  +-,--expected-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthload.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">load</emphasis> method reads the dialog <xref linkend="ovvDialogTemplate"/>
@@ -11994,13 +11887,11 @@ self~createTreeView(IDC_TV_ORG_CHART, 100, 80, 40, 120, -
 <section id="mthLoadFrame" xreflabel="loadFrame"><title>loadFrame</title>
 <indexterm><primary>loadFrame</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>loadFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loadFrame(--rcFile--+-------+--+----------+--+-------------+--)------------><
-                        +-,-id--+  +--,-opts--+  +-,--expected-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthloadframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">loadFrame</emphasis> method starts the creation of the in-memory Windows dialog
@@ -12085,13 +11976,11 @@ self~createTreeView(IDC_TV_ORG_CHART, 100, 80, 40, 120, -
 <section id="mthLoadItems" xreflabel="loadItems"><title>loadItems</title>
 <indexterm><primary>loadItems</primary></indexterm>
 <indexterm><primary>UserDialog class</primary><secondary>loadItems</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loadItems(--rcFile--+-------+--+----------+--)-----------------------------><
-                        +-,-id--+  +--,-opts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/userdialog/userdialog_mthloaditems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">loadItems</emphasis> method finishes the creation of the in-memory Windows dialog

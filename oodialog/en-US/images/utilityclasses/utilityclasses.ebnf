@@ -1,0 +1,423 @@
+utilityclasses_mthnewapplicationmanager ::= 'new(' opaque ')'
+
+utilityclasses_ruapconstdir ::= 'constDir'
+
+utilityclasses_ruapconstdir2 ::= 'constDir' '[' symbol ']' '=' numericValue
+
+utilityclasses_atrsrcdir ::= 'srcDir'
+
+utilityclasses_atrsrcdir_eq ::= 'srcDir' '=' varName
+
+utilityclasses_mthaddtoconstdir ::= 'addToConstDir(' symbols ')'
+
+utilityclasses_mthautodetectionclsapplicationmanager ::= 'autoDetection(' on? ')'
+
+utilityclasses_mthdefaultfont ::= 'defaultFont(' fontName? ( ',' fontSize )? ')'
+
+utilityclasses_mthdefaulticon ::= 'defaultIcon(' src ( ',' id )? ( ',' binary )? ')'
+
+utilityclasses_ruapparseincludefile ::= 'parseIncludeFile(' fileName ')'
+
+utilityclasses_mthrequiredos ::= 'requiredOS(' os ',' appName ')'
+
+utilityclasses_ruapresolvenumericid ::= 'resolveNumericID(' id ')'
+
+utilityclasses_ruapresolvesymbolicid ::= 'resolveSymbolicID(' id ')'
+
+utilityclasses_mthsetdefaults ::= 'setDefaults(' usage? ( ',' symbols )? ( ',' auto )? ( ',' fName )? ( ',' fSize )? ')'
+
+utilityclasses_mthuseglobalconstdir ::= 'useGlobalConstDir(' mode symbolSrc? ')'
+
+utilityclasses_mthandclsdlgutil ::= 'and(' number1 ',' number2 ')'
+
+utilityclasses_mthcomctl32version ::= 'comCtl32Version(' format? ')'
+
+utilityclasses_mtherrmsg ::= 'errMsg(' errCode ')'
+
+utilityclasses_mthgetguid ::= 'getGUID(' conventional? ')'
+
+utilityclasses_mthgetsystemmetricsclsdlgutil ::= 'getSystemMetrics(' index ')'
+
+utilityclasses_mthhiword ::= 'hiWord(' param ')'
+
+utilityclasses_mthloword ::= 'loWord(' param ')'
+
+utilityclasses_mthmakelparam ::= 'makeLParam(' numLow ',' numHigh ')'
+
+utilityclasses_mthmakewparam ::= 'makeWParam(' numLow ',' numHigh ')'
+
+utilityclasses_mthorclsdlgutil ::= 'or(' number ( ',' number )* ')'
+
+utilityclasses_mthscreenarea ::= 'screenArea'
+
+utilityclasses_mthscreensize ::= 'screenSize(' flag? ( ',' dlgObj )? ')'
+
+utilityclasses_mthshiftleft ::= 'shiftLeft(' unsignedN ( ',' count )? ')'
+
+utilityclasses_mthshiftright ::= 'shiftRight(' unsignedN ( ',' count )? ')'
+
+utilityclasses_mthshiword ::= 'sHiWord(' param ')'
+
+utilityclasses_mthsigned ::= 'signed(' unsigned ')'
+
+utilityclasses_mthsigned32 ::= 'signed(' unsigned ')'
+
+utilityclasses_mthsloword ::= 'sLoWord(' param ')'
+
+utilityclasses_mthsshiftleft ::= 'sShiftLeft(' signedN ( ',' count )? ')'
+
+utilityclasses_mthsshiftright ::= 'sShiftRight(' signedN ( ',' count )? ')'
+
+utilityclasses_mththreadid ::= 'threadID'
+
+utilityclasses_mthunsigned ::= 'unsigned(' signed ')'
+
+utilityclasses_mthunsigned32 ::= 'unsigned32(' signed ')'
+
+utilityclasses_mthversion ::= 'version(' format? ')'
+
+utilityclasses_mthwindowfrompoint ::= 'windowFromPoint(' p ')'
+
+utilityclasses_rtnfindwindow ::= 'FindWindow(' Caption ')'
+
+utilityclasses_rtnlocate ::= 'Locate(' update? ')'
+
+utilityclasses_rtnmssleep ::= 'MSSleep(' duration ')'
+
+utilityclasses_mthis32on64bit ::= 'is32on64bit'
+
+utilityclasses_mthis64bit ::= 'is64bit'
+
+utilityclasses_mthisatleastvista ::= 'isAtLeastVista'
+
+utilityclasses_mthisatleastw2k ::= 'isAtLeastW2K'
+
+utilityclasses_mthisatleastw2k3 ::= 'isAtLeastW2K3'
+
+utilityclasses_mthisatleastwindows7 ::= 'isAtLeastWindows7'
+
+utilityclasses_mthisatleastxp ::= 'isAtLeastXP'
+
+utilityclasses_mthisserver2008 ::= 'isServer2008'
+
+utilityclasses_mthisserver2008r2 ::= 'isServer2008R2'
+
+utilityclasses_mthisvista ::= 'isVista'
+
+utilityclasses_mthisw2k ::= 'isW2K'
+
+utilityclasses_mthisw2k3 ::= 'isW2K3'
+
+utilityclasses_mthiswindows7 ::= 'isWindows7'
+
+utilityclasses_mthiswow64 ::= 'isWow64'
+
+utilityclasses_mthisxp ::= 'isXP'
+
+utilityclasses_mthisxp32 ::= 'isXP'
+
+utilityclasses_mthisxp64 ::= 'isXP64'
+
+utilityclasses_mthsettingchanged ::= 'settingChanged(' timeOut? ( ',' opts )? ( ',' area )? ')'
+
+utilityclasses_mthshellchangenotify ::= 'shellChangeNotify(' eventID? ( ',' opt )? ( ',' val1 )? ( ',' val2 )? ')'
+
+utilityclasses_rtnplay ::= 'Play(' fileName? ( ',' 'YES' | ',' 'LOOP' )? ')'
+
+utilityclasses_mthnewclspoint ::= 'new(' x? ',' y? ')'
+
+utilityclasses_atrxclspoint ::= 'x'
+
+utilityclasses_atrxclspoint_eq ::= 'x' '=' number
+
+utilityclasses_atryclspoint ::= 'y'
+
+utilityclasses_atryclspoint_eq ::= 'y' '=' number
+
+utilityclasses_mthplus ::= '"+"' point2
+
+utilityclasses_mthminus ::= '"-"' point2
+
+utilityclasses_mthcopyclspoint ::= 'copy'
+
+utilityclasses_mthdecr ::= 'decr(' decrX? ( ',' decrY )? ')'
+
+utilityclasses_mthincr ::= 'incr(' incrX? ( ',' incrY )? ')'
+
+utilityclasses_mthinrect ::= 'inRect(' rect ')'
+
+utilityclasses_mthstringpoint ::= 'string'
+
+utilityclasses_mthnewclsrect ::= 'new(' left? ( ',' top )? ( ',' right )? ( ',' bottom )? ')'
+
+utilityclasses_atrbottomclsrect ::= 'bottom'
+
+utilityclasses_atrbottomclsrect_eq ::= 'bottom' '=' number
+
+utilityclasses_atrleftclsrect ::= 'left'
+
+utilityclasses_atrleftclsrect_eq ::= 'left' '=' number
+
+utilityclasses_atrrightclsrect ::= 'right'
+
+utilityclasses_atrrightclsrect_eq ::= 'right' '=' number
+
+utilityclasses_atrtopclsrect ::= 'top'
+
+utilityclasses_atrtopclsrect_eq ::= 'top' '=' number
+
+utilityclasses_mthcopyclsrect ::= 'copy'
+
+utilityclasses_mthstringrect ::= 'string'
+
+utilityclasses_rtnscreensize ::= 'ScreenSize(' ')'
+
+utilityclasses_mthnewclssize ::= 'new(' width? ',' height? ')'
+
+utilityclasses_atrheightclssize ::= 'height'
+
+utilityclasses_atrheightclssize_eq ::= 'height' '=' number
+
+utilityclasses_atrwidthclssize ::= 'width'
+
+utilityclasses_atrwidthclssize_eq ::= 'width' '=' number
+
+utilityclasses_mthcomparsion_eq ::= 'sizeObj1' '=' sizeObj2
+
+utilityclasses_mthcomparsion_eq2 ::= 'sizeObj1' '=' '=' sizeObj2
+
+utilityclasses_mthcomparsion ::= 'sizeObj1' '\' '=' sizeObj2
+
+utilityclasses_mthcomparsion2 ::= 'sizeObj1' '\' '=' '=' sizeObj2
+
+utilityclasses_mthcomparsion3 ::= 'sizeObj1' '<' sizeObj2
+
+utilityclasses_mthcomparsion4 ::= 'sizeObj1' '<' '<' sizeObj2
+
+utilityclasses_mthcomparsion5 ::= 'sizeObj1' '<' '=' sizeObj2
+
+utilityclasses_mthcomparsion6 ::= 'sizeObj1' '<' '<' '=' sizeObj2
+
+utilityclasses_mthcomparsion7 ::= 'sizeObj1' '>' sizeObj2
+
+utilityclasses_mthcomparsion8 ::= 'sizeObj1' '>' '>' sizeObj2
+
+utilityclasses_mthcomparsion9 ::= 'sizeObj1' '>' '=' sizeObj2
+
+utilityclasses_mthcomparsion10 ::= 'sizeObj1' '>' '>' '=' sizeObj2
+
+utilityclasses_mthequateto ::= 'equateTo(' otherSize ')'
+
+utilityclasses_mthstringsize ::= 'string'
+
+utilityclasses_atrcmousebuttons ::= 'cMouseButtons'
+
+utilityclasses_atrcxcursor ::= 'cxCursor'
+
+utilityclasses_atrcxdrag ::= 'cxDrag'
+
+utilityclasses_atrcxfixedframe ::= 'cxFixedFrame'
+
+utilityclasses_atrcxicon ::= 'cxIcon'
+
+utilityclasses_atrcxscreen ::= 'cxScreen'
+
+utilityclasses_atrcxsize ::= 'cxSize'
+
+utilityclasses_atrcxsmicon ::= 'cxSmIcon'
+
+utilityclasses_atrcxvscroll ::= 'cxVscroll'
+
+utilityclasses_atrcycaption ::= 'cyCaption'
+
+utilityclasses_atrcycursor ::= 'cyCursor'
+
+utilityclasses_atrcydrag ::= 'cyDrag'
+
+utilityclasses_atrcyfixedframe ::= 'cyFixedFrame'
+
+utilityclasses_atrcyhscroll ::= 'cyHscroll'
+
+utilityclasses_atrcyicon ::= 'cyIcon'
+
+utilityclasses_atrcymenu ::= 'cyMenu'
+
+utilityclasses_atrcyscreen ::= 'cyScreen'
+
+utilityclasses_atrcysize ::= 'cySize'
+
+utilityclasses_atrcysmicon ::= 'cySmIcon'
+
+utilityclasses_atrmenudropalignment ::= 'menuDropAlignment'
+
+utilityclasses_cnstwheel_pagescroll_eq ::= 'val' '=' '.SPI~WHEEL_PAGESCROLL'
+
+utilityclasses_atrdragheight ::= 'dragHeight'
+
+utilityclasses_atrdragheight_eq ::= 'dragHeight' '=' height
+
+utilityclasses_atrdragwidth ::= 'dragWidth'
+
+utilityclasses_atrdragwidth_eq ::= 'dragWidth' '=' width
+
+utilityclasses_atrmenuanimation ::= 'menuAnimation'
+
+utilityclasses_atrmenuanimation_eq ::= 'menuAnimation' '=' onOff
+
+utilityclasses_atrmenufade ::= 'menuFade'
+
+utilityclasses_atrmenufade_eq ::= 'menuFade' '=' onOff
+
+utilityclasses_atrmousehoverheight ::= 'mouseHoverHeight'
+
+utilityclasses_atrmousehoverheight_eq ::= 'mouseHoverHeight' '=' height
+
+utilityclasses_atrmousehovertime ::= 'mouseHoverTime'
+
+utilityclasses_atrmousehovertime_eq ::= 'mouseHoverTime' '=' milliseconds
+
+utilityclasses_atrmousehoverwidth ::= 'mouseHoverWidth'
+
+utilityclasses_atrmousehoverwidth_eq ::= 'mouseHoverWidth' '=' width
+
+utilityclasses_atrupdateflag ::= 'updateFlag'
+
+utilityclasses_atrupdateflag_eq ::= 'updateFlag' '=' newFlag
+
+utilityclasses_atrwheelscrolllines ::= 'wheelScrollLines'
+
+utilityclasses_atrwheelscrolllines_eq ::= 'wheelScrollLines' '=' count
+
+utilityclasses_atrworkarea ::= 'workArea'
+
+utilityclasses_atrworkarea_eq ::= 'workArea' '=' rArea
+
+utilityclasses_mthkey2name ::= 'key2name(' numericCode ')'
+
+utilityclasses_mthnewclswindow ::= 'new(' hwnd ')'
+
+utilityclasses_wbwinitcode ::= 'initCode'
+
+utilityclasses_wbwinitcode_eq ::= 'initCode' '=' code
+
+utilityclasses_wbwhwnd ::= 'hwnd'
+
+utilityclasses_wbwfactorx ::= 'factorX'
+
+utilityclasses_wbwfactorx_eq ::= 'factorX' '=' ratio
+
+utilityclasses_wbwfactory ::= 'factorY'
+
+utilityclasses_wbwfactory_eq ::= 'factorY' '=' ratio
+
+utilityclasses_wbwpixelcx ::= 'pixelCX'
+
+utilityclasses_wbwpixelcy ::= 'pixelCY'
+
+utilityclasses_wbwsizex ::= 'sizeX'
+
+utilityclasses_wbwsizex_eq ::= 'sizeX' '=' dialogUnits
+
+utilityclasses_wbwsizey ::= 'sizeY'
+
+utilityclasses_wbwsizey_eq ::= 'sizeY' '=' dialogUnits
+
+utilityclasses_wbwclear ::= 'clear'
+
+utilityclasses_wbwclient2screen ::= 'client2screen(' pointOrRect ')'
+
+utilityclasses_wbwclientrect ::= 'clientRect(' hwnd? ')'
+
+utilityclasses_wbwclienttoscreen ::= 'clientToScreen(' x ',' y ')'
+
+utilityclasses_wbwdisable ::= 'disable'
+
+utilityclasses_wbwdraw ::= 'draw'
+
+utilityclasses_wbwenable ::= 'enable'
+
+utilityclasses_wbwforegroundwindow ::= 'foregroundWindow'
+
+utilityclasses_wbwgetclientrect ::= 'getClientRect(' hwnd? ')'
+
+utilityclasses_wbwgetexstyleraw ::= 'getExStyleRaw'
+
+utilityclasses_wbwgetid ::= 'getID'
+
+utilityclasses_wbwgetpos ::= 'getPos'
+
+utilityclasses_wbwgetrealpos ::= 'getRealPos'
+
+utilityclasses_wbwgetrealsize ::= 'getRealSize'
+
+utilityclasses_wbwgetrect ::= 'getRect'
+
+utilityclasses_wbwgetsize ::= 'getSize'
+
+utilityclasses_wbwgetstyleraw ::= 'getStyleRaw'
+
+utilityclasses_wbwgettext ::= 'getText'
+
+utilityclasses_wbwgettextsizepx ::= 'getTextSizePx(' text ')'
+
+utilityclasses_wbwgettextsizescreen ::= 'getTextSizeScreen(' text ( ',' type )? ( ',' fontSrc )? ( ',' fontSize )? ')'
+
+utilityclasses_wbwhide ::= 'hide'
+
+utilityclasses_wbwhidefast ::= 'hideFast'
+
+utilityclasses_wbwisenabled ::= 'isEnabled'
+
+utilityclasses_wbwisvisible ::= 'isVisible'
+
+utilityclasses_wbwmove ::= 'move(' xPos ',' yPos ( ',' showOpts )? ')'
+
+utilityclasses_wbwmoveto ::= 'moveTo(' point ( ',' showOpts )? ')'
+
+utilityclasses_wbwmoveto2 ::= 'moveTo(' x ',' y ( ',' showOpts )? ')'
+
+utilityclasses_wbwmoveto3 ::= 'moveTo(' newPos ( ',' showOpts )? ')'
+
+utilityclasses_wbwredraw ::= 'redraw'
+
+utilityclasses_wbwredrawclient ::= 'redrawClient(' eraseBkg? ')'
+
+utilityclasses_wbwresize ::= 'resize(' width ',' height ( ',' showOpts )? ')'
+
+utilityclasses_wbwresizeto ::= 'resizeTo(' size ')'
+
+utilityclasses_wbwresizeto2 ::= 'resizeTo(' cx ',' cy ')'
+
+utilityclasses_wbwresizeto3 ::= 'resizeTo(' newSize ')'
+
+utilityclasses_wbwscreen2client ::= 'screen2client(' pointOrRect ')'
+
+utilityclasses_wbwscreentoclient ::= 'screenToClient(' x ',' y ')'
+
+utilityclasses_wbwsendmessage ::= 'sendMessage(' id ',' msg ',' wParam ',' lParam ')'
+
+utilityclasses_wbwsendmessagehandle ::= 'sendMessageHandle(' id ',' msg ',' wParam ',' lParam ')'
+
+utilityclasses_wbwsetrect ::= 'setRect(' rectangle ( ',' showOpts )? ')'
+
+utilityclasses_wbwsetrect2 ::= 'setRect(' point ',' size ( ',' showOpts )? ')'
+
+utilityclasses_wbwsetrect3 ::= 'setRect(' x ',' y ',' cx ',' cy ( ',' showOpts )? ')'
+
+utilityclasses_wbwsetrect4 ::= 'setRect(' ptSizeRectangle ( ',' showOpts )? ')'
+
+utilityclasses_wbwsetstyleraw ::= 'setStyleRaw(' value ')'
+
+utilityclasses_wbwsettext ::= 'setText(' newText ')'
+
+utilityclasses_wbwsettitle ::= 'setTitle(' newText ')'
+
+utilityclasses_wbwshowfast ::= 'showFast'
+
+utilityclasses_wbwtitle ::= 'title'
+
+utilityclasses_wbwtitleequals_eq ::= 'title' '=' newText
+
+utilityclasses_wbwwindowrect ::= 'windowRect(' hwnd? ')'
+
+utilityclasses_rtnwintimer ::= 'WinTimer(' mode ',' msOrID ')'

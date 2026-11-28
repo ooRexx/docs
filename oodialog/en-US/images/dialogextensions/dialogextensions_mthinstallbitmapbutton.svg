@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="793" height="165">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="160" height="32" rx="10"/>
+         <rect x="29" y="1" width="160" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">installBitmapButton(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#id" xlink:title="id">
+            <rect x="211" y="3" width="32" height="32"/>
+            <rect x="209" y="1" width="32" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="219" y="21">id</text></a>
+         <rect x="283" y="35" width="24" height="32" rx="10"/>
+         <rect x="281" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="291" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#mth" xlink:title="mth">
+            <rect x="327" y="35" width="44" height="32"/>
+            <rect x="325" y="33" width="44" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="335" y="53">mth</text></a>
+         <rect x="411" y="3" width="24" height="32" rx="10"/>
+         <rect x="409" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="419" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bN" xlink:title="bN">
+            <rect x="455" y="3" width="38" height="32"/>
+            <rect x="453" y="1" width="38" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="463" y="21">bN</text></a>
+         <rect x="533" y="35" width="24" height="32" rx="10"/>
+         <rect x="531" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="541" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bF" xlink:title="bF">
+            <rect x="577" y="35" width="36" height="32"/>
+            <rect x="575" y="33" width="36" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="585" y="53">bF</text></a>
+         <rect x="673" y="35" width="24" height="32" rx="10"/>
+         <rect x="671" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="681" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bS" xlink:title="bS">
+            <rect x="717" y="35" width="36" height="32"/>
+            <rect x="715" y="33" width="36" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="725" y="53">bS</text></a>
+         <rect x="51" y="131" width="24" height="32" rx="10"/>
+         <rect x="49" y="129" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="149">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bD" xlink:title="bD">
+            <rect x="95" y="131" width="38" height="32"/>
+            <rect x="93" y="129" width="38" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="103" y="149">bD</text></a>
+         <rect x="193" y="131" width="24" height="32" rx="10"/>
+         <rect x="191" y="129" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="201" y="149">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#opts" xlink:title="opts">
+            <rect x="237" y="131" width="48" height="32"/>
+            <rect x="235" y="129" width="48" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="245" y="149">opts</text></a>
+         <rect x="325" y="99" width="26" height="32" rx="10"/>
+         <rect x="323" y="97" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="333" y="117">)</text>
+         <polygon points="369 113 377 109 377 117"/>
+         <polygon points="369 113 361 109 361 117"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M189 17 h10 M199 17 h10 M241 17 h10 M251 17 h20
+            M271 17 h128 M251 17 q10 0 10 10 v12 q0 10 10 10 M271 49 h10 M305 49 h10 M315 49 h10
+            M369 49 h10 M379 49 q10 0 10 -10 v-12 q0 -10 10 -10 M399 17 h10 M433 17 h10 M443 17 h10
+            M491 17 h10 M501 17 h20 M521 17 h120 M501 17 q10 0 10 10 v12 q0 10 10 10 M521 49 h10
+            M555 49 h10 M565 49 h10 M611 49 h10 M621 49 q10 0 10 -10 v-12 q0 -10 10 -10 M641 17 h20
+            M661 17 h120 M641 17 q10 0 10 10 v12 q0 10 10 10 M661 49 h10 M695 49 h10 M705 49 h10
+            M751 49 h10 M761 49 q10 0 10 -10 v-12 q0 -10 10 -10 M781 17 h2 m2 0 h2 m2 0 h2
+            M7 113 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 113 h20 M39 113 h122
+            M19 113 q10 0 10 10 v12 q0 10 10 10 M39 145 h10 M73 145 h10 M83 145 h10 M131 145 h10
+            M141 145 q10 0 10 -10 v-12 q0 -10 10 -10 M161 113 h20 M181 113 h132
+            M161 113 q10 0 10 10 v12 q0 10 10 10 M181 145 h10 M215 145 h10 M225 145 h10 M283 145 h10
+            M293 145 q10 0 10 -10 v-12 q0 -10 10 -10 M313 113 h10 M349 113 h10 M359 113 h3"/>
+</svg>

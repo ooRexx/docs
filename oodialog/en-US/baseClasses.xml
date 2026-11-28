@@ -149,12 +149,11 @@
 <section id="mthCreateReBarWindow" xreflabel="createReBarWindow"><title>createReBarWindow</title>
 <indexterm><primary>createReBarWindow</primary></indexterm>
 <indexterm><primary>CreateWindows class</primary><secondary>createReBarWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createReBarWindow(--id--+----------+--)------><
-                            +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthcreaterebarwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsReBar"/> control in the dialog.
@@ -347,12 +346,11 @@
 <section id="mthCreateStatusBarWindow" xreflabel="createStatusBarWindow"><title>createStatusBarWindow</title>
 <indexterm><primary>createStatusBarWindow</primary></indexterm>
 <indexterm><primary>CreateWindows class</primary><secondary>createStatusBarWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStatusBarWindow(--id--+----------+--)--><
-                                +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthcreatestatusbarwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsStatusBar"/> control in the dialog.
@@ -492,12 +490,11 @@
 <section id="mthCreateToolBarWindow" xreflabel="createToolBarWindow"><title>createToolBarWindow</title>
 <indexterm><primary>createStatusBarWindow</primary></indexterm>
 <indexterm><primary>CreateWindows class</primary><secondary>createStatusBarWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createStatusBarWindow(--id--+----------+--)--><
-                                +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthcreatetoolbarwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a <xref linkend="clsStatusBar"/> control in the dialog.
@@ -1179,12 +1176,11 @@
 <section id="mthCustomDraw" xreflabel="customDraw"><title>customDraw</title>
 <indexterm><primary>customDraw</primary></indexterm>
 <indexterm><primary>CustomDraw class</primary><secondary>customDraw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--customDraw-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthcustomdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Initializes the custom draw interface in ooDialog and allows dialog controls to register for custom draw.
@@ -1234,12 +1230,11 @@
 <section id="mthCustomDrawControl" xreflabel="customDrawControl"><title>customDrawControl</title>
 <indexterm><primary>customDrawControl</primary></indexterm>
 <indexterm><primary>CustomDraw class</primary><secondary>customDrawControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--customDrawControl(-id--+-----------+--+------------+-+------------+--)-----><
-                           +-,-ctrlName+  +-,-methName-+ +-,-reserved-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthcustomdrawcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Specifies that the programmer will custom draw the named control.
@@ -1335,12 +1330,11 @@
 <section id="mthRGB" xreflabel="rgb"><title>rgb</title>
 <indexterm><primary>rgb</primary></indexterm>
 <indexterm><primary>CustomDraw class</primary><secondary>rgb</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rgb(--+---+--+-----+--+-----+--)-------------><
-          +-r-+  +-,-g-+  +-,-b-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthrgb.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Constructs a COLORREF from the red, green, and blue components of a color. In the Windows API values of the type COLORREF
@@ -1574,229 +1568,235 @@
 
 
 <section id="dcoAssignFocus" xreflabel="assignFocus"><title>assignFocus</title>
-<programlisting>
-DialogControl::<xref linkend="mthAssignFocus"/>
+<para>DialogControl::<xref linkend="mthAssignFocus"/></para>
 
-<![CDATA[
->>--assignFocus----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoassignfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoClearRect" xreflabel="clearRect"><title>clearRect</title>
-<programlisting>
-DialogControl::<xref linkend="mthClearRectClsDialogControl"/>
+<para>DialogControl::<xref linkend="mthClearRectClsDialogControl"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--clearRect(--rectangle--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoclearrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoclearrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clearRect(--pt1--,--pt2--)-------------------><
+<para>Form 3:</para>
 
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoclearrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Generic form:</para>
 
->>--clearRect(--x-,--y-,--cx-,--cy--)------------><
-
-
-Generic form:
-
->>--clearRect(--rectCoordinates--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoclearrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoConnectCharEvent" xreflabel="connectCharEvent"><title>connectCharEvent</title>
-<programlisting>
-DialogControl::<xref linkend="mthConnectCharEvent"/>
+<para>DialogControl::<xref linkend="mthConnectCharEvent"/></para>
 
-<![CDATA[
->>--connectCharEvent(--+--------------+--)-------><
-                       +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoconnectcharevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoConnectFKeyPress" xreflabel="connectFKeyPress"><title>connectFKeyPress</title>
-<programlisting>
-DialogControl::<xref linkend="mthConnectFKeyPressDialogControlObject"/>
+<para>DialogControl::<xref linkend="mthConnectFKeyPressDialogControlObject"/></para>
 
-<![CDATA[
->>--connectFKeyPress(--methodName--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoconnectfkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoConnectKeyPress" xreflabel="connectKeyPress"><title>connectKeyPress</title>
-<programlisting>
-DialogControl::<xref linkend="mthConnectKeyPressDialogControlObject"/>
+<para>DialogControl::<xref linkend="mthConnectKeyPressDialogControlObject"/></para>
 
-<![CDATA[
->>--connectKeyPress(--methodName--,--keys--+-----------+--)-----><
-                                           +-,-filter--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoconnectkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoData" xreflabel="data"><title>data</title>
-<programlisting>
-DialogControl::<xref linkend="mthData"/>
+<para>DialogControl::<xref linkend="mthData"/></para>
 
-<![CDATA[
->>--data-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcodata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoDataEquals"><title>data=</title>
-<programlisting>
-DialogControl::<xref linkend="mthDataEquals"/>
+<para>DialogControl::<xref linkend="mthDataEquals"/></para>
 
-<![CDATA[
->>--data = newData-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcodataequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoDisconnectKeyPress" xreflabel="disconnectKeyPress"><title>disconnectKeyPress</title>
-<programlisting>
-DialogControl::<xref linkend="mthDisconnectKeyPressDialogControlObject"/>
+<para>DialogControl::<xref linkend="mthDisconnectKeyPressDialogControlObject"/></para>
 
-<![CDATA[
->>--disconnectKeyPress(--+--------------+--)-----><
-                         +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcodisconnectkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoGetTextSizeDlg" xreflabel="getTextSizeDlg"><title>getTextSizeDlg</title>
-<programlisting>
-DialogControl::<xref linkend="mthGetTextSizeDlgClsDialogControl"/>
+<para>DialogControl::<xref linkend="mthGetTextSizeDlgClsDialogControl"/></para>
 
-<![CDATA[
->>--getTextSizeDlg(--text--+-------------+--+-------------+--+---------+--)----><
-                           +-,-fontname--+  +-,-fontSize--+  +-,-hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcogettextsizedlg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoGroup" xreflabel="group"><title>group</title>
-<programlisting>
-DialogControl::<xref linkend="mthGroup"/>
+<para>DialogControl::<xref linkend="mthGroup"/></para>
 
-<![CDATA[
->>--group(--+-----------+--)---------------------><
-            +-wantStyle-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcogroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoHasKeyPressConnection" xreflabel="hasKeyPressConnection"><title>hasKeyPressConnection</title>
-<programlisting>
-DialogControl::<xref linkend="mthHasKeyPressConnectionDialogControlObject"/>
+<para>DialogControl::<xref linkend="mthHasKeyPressConnectionDialogControlObject"/></para>
 
-<![CDATA[
->>--hasKeyPressConnection(--+--------------+--)--><
-                            +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcohaskeypressconnection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoRedrawRect" xreflabel="redrawRect"><title>redrawRect</title>
-<programlisting>
-DialogControl::<xref linkend="mthRedrawRectClsDialogControl"/>
+<para>DialogControl::<xref linkend="mthRedrawRectClsDialogControl"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--redrawRect(--rectangle--+---------+--)-------><
-                            +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoredrawrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--redrawRect(--pt1--,--pt2--+---------+--)-----><
-                              +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoredrawrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--redrawRect(--x-,--y-,--x1-,--y1--+---------+--)-------------><
-                                     +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoredrawrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--redrawRect(--rectCoordinates--+---------+--)-><
-                                  +-,-erase-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcoredrawrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoSetColor" xreflabel="setColor"><title>setColor</title>
-<programlisting>
-DialogControl::<xref linkend="mthSetColor"/>
+<para>DialogControl::<xref linkend="mthSetColor"/></para>
 
-<![CDATA[
->>--setColor(--bk--+-------+--)------------------><
-                   +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcosetcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoSetSysColor" xreflabel="setSysColor"><title>setSysColor</title>
-<programlisting>
-DialogControl::<xref linkend="mthSetSysColor"/>
+<para>DialogControl::<xref linkend="mthSetSysColor"/></para>
 
-<![CDATA[
->>--setSysColor(--bk--+-------+--)---------------><
-                      +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcosetsyscolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoTabStop" xreflabel="tabStop"><title>tabStop</title>
-<programlisting>
-DialogControl::<xref linkend="mthTabStop"/>
+<para>DialogControl::<xref linkend="mthTabStop"/></para>
 
-<![CDATA[
->>--tabStop(--+-----------+--)-------------------><
-              +-wantStyle-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcotabstop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoTextSize" xreflabel="textSize"><title>textSize</title>
-<programlisting>
-DialogControl::<xref linkend="mthTextSize"/>
+<para>DialogControl::<xref linkend="mthTextSize"/></para>
 
-<![CDATA[
->>--textSize(--text--,--size--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcotextsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoUseUnicode" xreflabel="useUnicode"><title>useUnicode</title>
-<programlisting>
-DialogControl::<xref linkend="mthUseUnicode"/>
+<para>DialogControl::<xref linkend="mthUseUnicode"/></para>
 
-<![CDATA[
->>--useUnicode(--use--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcouseunicode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="dcoUsingUnicode" xreflabel="usingUnicode"><title>usingUnicode</title>
-<programlisting>
-DialogControl::<xref linkend="mthUsingUnicode"/>
+<para>DialogControl::<xref linkend="mthUsingUnicode"/></para>
 
-<![CDATA[
->>--usingUnicode---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dcousingunicode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -2066,608 +2066,524 @@ DialogControl::<xref linkend="mthUsingUnicode"/>
 </section>
 
 <section id="ddAddIconResource"><title>addIconResource</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthAddIconResource"/>
+<para>DynamicDialog::<xref linkend="mthAddIconResource"/></para>
 
-<![CDATA[
->>--addIconResource(--id--,--fileName--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddaddiconresource.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreate"><title>create</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreate"/>
+<para>DynamicDialog::<xref linkend="mthCreate"/></para>
 
-<![CDATA[
->>--create(--x--,--y--,--cx--,--cy--,--title-+-----------+--+------------+----->
-                                             +-,-options-+  +-,-dlgClass-+
-
->----+------------+--+------------+--+------------+--)-------------------------><
-     +-,-fontName-+  +-,-fontSize-+  +-,-expected-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateBitmapButton"><title>createBitmapButton</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateBitmapButton"/>
+<para>DynamicDialog::<xref linkend="mthCreateBitmapButton"/></para>
 
-<![CDATA[
->>--createBitmapButton(-id-,-x-,-y-+------+-+------+-+----------+-+--------+--->
-                                   +-,-cx-+ +-,-cy-+ +-,-style--+ +-,-text-+
-
->--+------------+-,-normal-+------------+--+-------------+--+-------------+--)--><
-   +-,-methName-+          +-,-focused--+  +-,-selected--+  +-,-disabled--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatebitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateBlackFrame"><title>createBlackFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateBlackFrame"/>
+<para>DynamicDialog::<xref linkend="mthCreateBlackFrame"/></para>
 
-<![CDATA[
->>--createBlackFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateblackframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateBlackRect"><title>createBlackRect</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateBlackRect"/>
+<para>DynamicDialog::<xref linkend="mthCreateBlackRect"/></para>
 
-<![CDATA[
->>--createBlackRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateblackrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateCenter"><title>createCenter</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateCenter"/>
+<para>DynamicDialog::<xref linkend="mthCreateCenter"/></para>
 
-<![CDATA[
->>--createCenter(--cx--,--cy--,--title-+-----------+--+------------+----------->
-                                       +-,-options-+  +-,-dlgClass-+
-
->----+------------+--+------------+--+------------+--)-------------------------><
-     +-,-fontName-+  +-,-fontSize-+  +-,-expected-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecenter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateCheckBox"><title>createCheckBox</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateCheckBox"/>
+<para>DynamicDialog::<xref linkend="mthCreateCheckBox"/></para>
 
-<![CDATA[
->>--createCheckBox(-id-,--x-,--y--+------+--+------+--+---------+--+---------+->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+  +-,-label-+
-
->----+-----------------+--+--------------+--)----><
-     +-,-attributeName-+  +-,-connectOpt-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateCheckBoxGroup"><title>createCheckBoxGroup</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateCheckBoxGroup"/>
+<para>DynamicDialog::<xref linkend="mthCreateCheckBoxGroup"/></para>
 
-<![CDATA[
-                                             +-----+
-                                             V     |
->>--createCheckBoxGroup(id,-x-,-y-+------+-,---txt-+--+---------+-+----------+-)--><
-                                  +-,-cx-+            +-,-style-+ +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecheckboxgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateCheckBoxStem"><title>createCheckBoxStem</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateCheckBoxStem"/>
+<para>DynamicDialog::<xref linkend="mthCreateCheckBoxStem"/></para>
 
-<![CDATA[
->>--createCheckBoxStem(id,-x-,-y-+------+-,-txt.-+-------+-+---------+-+----------+-)-><
-                                 +-,-cx-+        +-,-max-+ +-,-style-+ +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecheckboxstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateComboBox"><title>createComboBox</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateComboBox"/>
+<para>DynamicDialog::<xref linkend="mthCreateComboBox"/></para>
 
-<![CDATA[
->>--createComboBox(--id--,--x--,--y--,--cx--,--cy--+---------+--+------------+--)-><
-                                                   +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateComboBoxInput"><title>createComboBoxInput</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateComboBoxInput"/>
+<para>DynamicDialog::<xref linkend="mthCreateComboBoxInput"/></para>
 
-<![CDATA[
->>--createComboBoxInput(-id-,-x-,-y-+-------+-,-cx2-+---------+-,--text------->
-                                 +-,-cx1-+       +-,-count-+
-
->---+---------+---+----------+--+------------+--)------------------------------><
-    +-,-style-+   +-,-idStat-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatecomboboxinput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateDateTimePicker"><title>createDateTimePicker</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateDateTimePicker"/>
+<para>DynamicDialog::<xref linkend="mthCreateDateTimePicker"/></para>
 
-<![CDATA[
->>--createDateTimePicker(-id--x-,--y-,--cx-,--cy-+---------+--+------------+--)-><
-                                                 +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatedatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="ddCreateEdit"><title>createEdit</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEdit"/>
+<para>DynamicDialog::<xref linkend="mthCreateEdit"/></para>
 
-<![CDATA[
->>--createEdit(-id-,-x-,-y-,-cx--+------+--+---------+--+------------+--)------><
-                                 +-,-cy-+  +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEditInput"><title>createEditInput</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEditInput"/>
+<para>DynamicDialog::<xref linkend="mthCreateEditInput"/></para>
 
-<![CDATA[
->>--createEditInput(-id-,-x-,-y-+-------+-,-cx2-,-+------+-,-text-+----------+->
-                                +-,-cx1-+         +-,-cy-+         +-,-style-+
-
->--+------------+-+--------+-)-------------------------------------------------><
-   +-,-idStatic-+ +-,-attr-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateeditinput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEditInputGroup"><title>createEditInputGroup</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEditInputGroup"/>
+<para>DynamicDialog::<xref linkend="mthCreateEditInputGroup"/></para>
 
-<![CDATA[
-                                                        +---+
-                                                        V   |
->>--createEditInputGroup(-id-,-x-,-y-+-------+-,-cx2-,--txt-+-+------+-+-------+-)-><
-                                     +-,-cx1-+                 +-,-s-+ +-,-id2-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateeditinputgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEditInputStem"><title>createEditInputStem</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEditInputStem"/>
+<para>DynamicDialog::<xref linkend="mthCreateEditInputStem"/></para>
 
-<![CDATA[
->>--createEditInputStem(-id-,-x-,-y-+-------+-,-cx2-,-text.-------------------->
-                                    +-,-cx1-+
-
->--+---------+-+----------+-)--------------------------------------------------><
-   +-,-style-+ +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateeditinputstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEtchedFrame"><title>createEtchedFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEtchedFrame"/>
+<para>DynamicDialog::<xref linkend="mthCreateEtchedFrame"/></para>
 
-<![CDATA[
->>--createEtchedFrame(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)------------><
-                        +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateetchedframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEtchedHorizontal"><title>createEtchedHorizontal</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEtchedHorizontal"/>
+<para>DynamicDialog::<xref linkend="mthCreateEtchedHorizontal"/></para>
 
-<![CDATA[
->>--createEtchedHorizontal(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)-------><
-                             +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateetchedhorizontal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateEtchedVertical"><title>createEtchedVertical</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateEtchedVertical"/>
+<para>DynamicDialog::<xref linkend="mthCreateEtchedVertical"/></para>
 
-<![CDATA[
->>--createEtchedVertical(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)---------><
-                           +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateetchedvertical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateGrayFrame"><title>createGrayFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateGrayFrame"/>
+<para>DynamicDialog::<xref linkend="mthCreateGrayFrame"/></para>
 
-<![CDATA[
->>--createGrayFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreategrayframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateGrayRect"><title>createGrayRect</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateGrayRect"/>
+<para>DynamicDialog::<xref linkend="mthCreateGrayRect"/></para>
 
-<![CDATA[
->>--createGrayRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)----------------><
-                     +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreategrayrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateGroupbox"><title>createGroupbox</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateGroupBox"/>
+<para>DynamicDialog::<xref linkend="mthCreateGroupBox"/></para>
 
-<![CDATA[
->>--createGroupbox(-+------+-,-x-,-y-,-cx-,-cy--+---------+-+--------+-)-------><
-                    +--id--+                    +-,-style-+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreategroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateListBox"><title>createListBox</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateListBox"/>
+<para>DynamicDialog::<xref linkend="mthCreateListBox"/></para>
 
-<![CDATA[
->>--createListBox(--id-,-x-,-y-,-cx-,-cy--+---------+-+------------+-)---------><
-                                          +-,-style-+ +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatelistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateListView"><title>createListView</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateListView"/>
+<para>DynamicDialog::<xref linkend="mthCreateListView"/></para>
 
-<![CDATA[
->>--createListView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatelistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateMonthCalendar"><title>createMonthCalendar</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateMonthCalendar"/>
+<para>DynamicDialog::<xref linkend="mthCreateMonthCalendar"/></para>
 
-<![CDATA[
->>--createMonthCalendar(-id--x-,--y-,--cx-,--cy-+---------+--+------------+--)-><
-                                                +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatemonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateOkCancelLeftBottom"><title>createOkCancelLeftBottom</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateOkCancelLeftBottom"/>
+<para>DynamicDialog::<xref linkend="mthCreateOkCancelLeftBottom"/></para>
 
-<![CDATA[
->>--createOkCancelLeftBottom---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateokcancelleftbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateOkCancelLeftTop"><title>createOkCancelLeftTop</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateOkCancelLeftTop"/>
+<para>DynamicDialog::<xref linkend="mthCreateOkCancelLeftTop"/></para>
 
-<![CDATA[
->>--createOkCancelLeftTop------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateokcancellefttop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateOkCancelRightBottom"><title>createOkCancelRightBottom</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateOkCancelRightBottom"/>
+<para>DynamicDialog::<xref linkend="mthCreateOkCancelRightBottom"/></para>
 
-<![CDATA[
->>--createOkCancelRightBottom--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateokcancelrightbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateOkCancelRightTop"><title>createOkCancelRightTop</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateOkCancelRightTop"/>
+<para>DynamicDialog::<xref linkend="mthCreateOkCancelRightTop"/></para>
 
-<![CDATA[
->>--createOkCancelRightTop-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateokcancelrighttop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreatePasswordEdit"><title>createPasswordEdit</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreatePasswordEdit"/>
+<para>DynamicDialog::<xref linkend="mthCreatePasswordEdit"/></para>
 
-<![CDATA[
->>--createPasswordEdit(-id-,-x-,-y-,-cx--+------+--+---------+-+--------+--)---><
-                                         +-,-cy-+  +-,-style-+ +-,-attr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatepasswordedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateProgressBar"><title>createProgressBar</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateProgressBar"/>
+<para>DynamicDialog::<xref linkend="mthCreateProgressBar"/></para>
 
-<![CDATA[
->>--createProgressBar(--id--,--x--,--y--,--cx--,--cy-+-----------+--)----------><
-                                                     +--,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreatePushButton"><title>createPushButton</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreatePushButton"/>
+<para>DynamicDialog::<xref linkend="mthCreatePushButton"/></para>
 
-<![CDATA[
->>--createPushButton(-id-,-x-,-y-,-cx-,-cy-,-+---------+-+-------+-+-------+-)-><
-                                             +-,-style-+ +-,-txt-+ +-,-mth-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatepushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddcreatePushButtonGroup"><title>createPushButtonGroup</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreatePushButtonGroup"/>
+<para>DynamicDialog::<xref linkend="mthCreatePushButtonGroup"/></para>
 
-<![CDATA[
-                                                 +----------------+
-                                                 V                |
->>--createPushButtonGroup(-x-,-y-+------+-+------+-,-txt- -id- -m-+--+-----+-+-----+-)-><
-                                 +-,-cx-+ +-,-cy-+                   +-,-r-+ +-,-o-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatepushbuttongroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateRadioButton"><title>createRadioButton</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateRadioButton"/>
+<para>DynamicDialog::<xref linkend="mthCreateRadioButton"/></para>
 
-<![CDATA[
->>--createRadioButton(-id-,-x-,-y-+------+--+------+--+---------+-------------->
-                                  +-,-cx-+  +-,-cy-+  +-,-style-+
-
->--+--------+--+--------+--)---------------------------------------------------><
-   +-,-text-+  +-,-attr-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateRadioButtonGroup"><title>createRadioButtonGroup</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateRadioButtonGroup"/>
+<para>DynamicDialog::<xref linkend="mthCreateRadioButtonGroup"/></para>
 
-<![CDATA[
-                                                 +-----+
-                                                 V     |
->>--createRadioButtonGroup(id1,-x-,-y-+------+-,---txt-+--+---------+-+----------+-)--><
-                                      +-,-cx-+            +-,-style-+ +-,-idSt-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateradiobuttongroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateRadioButtonStem"><title>createRadioButtonStem</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateRadioButtonStem"/>
+<para>DynamicDialog::<xref linkend="mthCreateRadioButtonStem"/></para>
 
-<![CDATA[
->>--createRadioButtonStem(-id-,-x-,-y--+------+-,-text.--+-------+------------->
-                                       +-,-cx-+          +-,-max-+
-
->--+---------+--+----------+-)-------------------------------------------------><
-   +-,-style-+  +-,-idStat-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateradiobuttonstem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateScrollBar"><title>createScrollBar</title>
-<programlisting>
-DynamicDialog::create <xref linkend="mthCreateScrollBar"/>
+<para>DynamicDialog::create <xref linkend="mthCreateScrollBar"/></para>
 
-<![CDATA[
->>--createScrollBar(--id--,--x--,--y--,--cx--,--cy--+----------+--)------------><
-                                                    +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatescrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateStatic"><title>createStatic</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateStatic"/>
+<para>DynamicDialog::<xref linkend="mthCreateStatic"/></para>
 
-<![CDATA[
->>--createStatic(--+----+--,-x-,-y-,-cx-,-cy--+----------+--+---------+--)-----><
-                   +-id-+                     +-,-style--+  +-,-text--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatestatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateStaticFrame"><title>createStaticFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateStaticFrame"/>
+<para>DynamicDialog::<xref linkend="mthCreateStaticFrame"/></para>
 
-<![CDATA[
->>--createStaticFrame(--id--,-x--,-y--,-cx--,-cy--+----------+--)--------------><
-                                                  +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatestaticframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateStaticImage"><title>createStaticImage</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateStaticImage"/>
+<para>DynamicDialog::<xref linkend="mthCreateStaticImage"/></para>
 
-<![CDATA[
->>--createStaticImage(--id--,-x--,-y--,-cx--,-cy--+----------+--)--------------><
-                                                  +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatestaticimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateStaticText"><title>createStaticText</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateStaticText"/>
+<para>DynamicDialog::<xref linkend="mthCreateStaticText"/></para>
 
-<![CDATA[
->>--createStaticText(-+------+--x-,--y-+------+-+------+-+----------+-+--------+-)-><
-                      +-id-,-+         +-,-cx-+ +-,-cy-+ +-,-style--+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatestatictext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateWhiteFrame"><title>createWhiteFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateWhiteFrame"/>
+<para>DynamicDialog::<xref linkend="mthCreateWhiteFrame"/></para>
 
-<![CDATA[
->>--createWhiteFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatewhiteframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateWhiteRect"><title>createWhiteRect</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateWhiteRect"/>
+<para>DynamicDialog::<xref linkend="mthCreateWhiteRect"/></para>
 
-<![CDATA[
->>--createWhiteRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatewhiterect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateTab"><title>createTab</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateTab"/>
+<para>DynamicDialog::<xref linkend="mthCreateTab"/></para>
 
-<![CDATA[
->>--createTab(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)----><
-                                        +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatetab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateToolBar"><title>createToolBar</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateToolBar"/>
+<para>DynamicDialog::<xref linkend="mthCreateToolBar"/></para>
 
-<![CDATA[
->>--createToolBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                            +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatetoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateTrackBar"><title>createTrackBar</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateTrackBar"/>
+<para>DynamicDialog::<xref linkend="mthCreateTrackBar"/></para>
 
-<![CDATA[
->>--createTrackBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatetrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateTreeView"><title>createTreeView</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateTreeView"/>
+<para>DynamicDialog::<xref linkend="mthCreateTreeView"/></para>
 
-<![CDATA[
->>--createTreeView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreatetreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddCreateUpDown"><title>createUpDown</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthCreateUpDown"/>
+<para>DynamicDialog::<xref linkend="mthCreateUpDown"/></para>
 
-<![CDATA[
->>--createUpDown(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)-><
-                                           +-,-style-+  +-,-attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddcreateupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddDefineDialog"><title>defineDialog</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthDefineDialog"/>
+<para>DynamicDialog::<xref linkend="mthDefineDialog"/></para>
 
-<![CDATA[
->>--defineDialog---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_dddefinedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddLoad"><title>load</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthLoad"/>
+<para>DynamicDialog::<xref linkend="mthLoad"/></para>
 
-<![CDATA[
->>--load(--rcFile--+-------+--+----------+--+-------------+--)-----------------><
-                   +-,-id--+  +--,-opts--+  +-,--expected-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddload.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddLoadFrame"><title>loadFrame</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthLoadFrame"/>
+<para>DynamicDialog::<xref linkend="mthLoadFrame"/></para>
 
-<![CDATA[
->>--loadFrame(--rcFile--+-------+--+----------+--+-------------+--)------------><
-                        +-,-id--+  +--,-opts--+  +-,--expected-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddloadframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ddLoadItems"><title>loadItems</title>
-<programlisting>
-DynamicDialog::<xref linkend="mthLoadItems"/>
+<para>DynamicDialog::<xref linkend="mthLoadItems"/></para>
 
-<![CDATA[
->>--loadItems(--rcFile--+-------+--+----------+--)-----------------------------><
-                        +-,-id--+  +--,-opts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_ddloaditems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>
@@ -3309,56 +3225,59 @@ DynamicDialog::<xref linkend="mthLoadItems"/>
 </section>
 
 <section id="pbdGetFontName" xreflabel="getFontName"><title>getFontName (Class method)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthClsGetFontName"/>
+<para>PlainBaseDialog::<xref linkend="mthClsGetFontName"/></para>
 
-<![CDATA[
->>--getFontName----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetFontSize" xreflabel="getFontSize"><title>getFontSize (Class method)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthClsGetFontSize"/>
+<para>PlainBaseDialog::<xref linkend="mthClsGetFontSize"/></para>
 
-<![CDATA[
->>--getFontSize----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetfontsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNew" xreflabel="new"><title>new (Class method)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewDialogObject"/>
+<para>PlainBaseDialog::<xref linkend="mthNewDialogObject"/></para>
 
-<![CDATA[
->>--new(--library--,--id--+-------------+--+----------+--)---------------------><
-                          +-,--dlgData.-+  +-,--hFile-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnew.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetDefaultFont" xreflabel="setDefaultFont"><title>setDefaultFont (Class method)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthClsSetDefaultFont"/>
+<para>PlainBaseDialog::<xref linkend="mthClsSetDefaultFont"/></para>
 
-<![CDATA[
->>--setDefaultFont(--fontName--,--fontSize--)----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetdefaultfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAutoDetect" xreflabel="autoDetect"><title>autoDetect (Attribute)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="atrAutoDetect"/>
+<para>PlainBaseDialog::<xref linkend="atrAutoDetect"/></para>
 
-<![CDATA[
->>--autoDetect-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdautodetect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--autoDetect = onOff---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdautodetect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdDlgHandle" xreflabel="dlgHandle"><title>dlgHandle (Attribute)</title>
@@ -3371,1410 +3290,1393 @@ PlainBaseDialog::<xref linkend="atrDlgHandle"/>
 </section>
 
 <section id="pbdFontName" xreflabel="fontName"><title>fontName (Attribute)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="atrFontName"/>
+<para>PlainBaseDialog::<xref linkend="atrFontName"/></para>
 
-<![CDATA[
->>--fontName-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--fontName = nameVar---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfontname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdFontSize" xreflabel="fontSize"><title>fontSize (Attribute)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="atrFontSize"/>
+<para>PlainBaseDialog::<xref linkend="atrFontSize"/></para>
 
-<![CDATA[
->>--fontSize-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfontsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--fontSize = sizeVar---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfontsize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdOwnerDialog" xreflabel="ownerDialog"><title>ownerDialog (Attribute)</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="atrOwnerDialog"/>
+<para>PlainBaseDialog::<xref linkend="atrOwnerDialog"/></para>
 
-<![CDATA[
->>--ownerDialog----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdownerdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--ownerDialog = rexxDlg------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdownerdialog_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAddComboEntry" xreflabel="addComboEntry"><title>addComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthAddComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthAddComboEntry"/></para>
 
-<![CDATA[
->>--addComboEntry(--id--,--aString--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdaddcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAddListEntry" xreflabel="addListEntry"><title>addListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthAddListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthAddListEntry"/></para>
 
-<![CDATA[
->>--addListEntry(--id--,--aString--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdaddlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAddNewAttribute" xreflabel="addNewAttribute"><title>addNewAttribute</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthAddNewAttribute"/>
+<para>PlainBaseDialog::<xref linkend="mthAddNewAttribute"/></para>
 
-<![CDATA[
->>--addNewAttribute(--attrName--+------------+--+--------------+--+------------+--)--><
-                                +-,-initVal--+  +-,-unguarded--+  +-,-private--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdaddnewattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAddNewMethod" xreflabel="addNewMethod"><title>addNewMethod</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthAddNewMethod"/>
+<para>PlainBaseDialog::<xref linkend="mthAddNewMethod"/></para>
 
-<![CDATA[
->>--addNewMethod(--mthName--+--------------+--+------------+--)----------------><
-                            +-,-unguarded--+  +-,-private--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdaddnewmethod.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdBackgroundBitmap" xreflabel="backgroundBitmap"><title>backgroundBitmap</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthBackgroundBitmap"/>
+<para>PlainBaseDialog::<xref linkend="mthBackgroundBitmap"/></para>
 
-<![CDATA[
->>--backgroundBitmap(--bmpFilename--+-------------+--)-------------------------><
-                                    +-,--"USEPAL"-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdbackgroundbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdAutoDetection" xreflabel="autoDetection"><title>autoDetection</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthAutoDetection"/>
+<para>PlainBaseDialog::<xref linkend="mthAutoDetection"/></para>
 
-<![CDATA[
->>--autoDetection--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdBackgroundColor" xreflabel="backgroundColor"><title>backgroundColor</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthBackgroundColor"/>
+<para>PlainBaseDialog::<xref linkend="mthBackgroundColor"/></para>
 
-<![CDATA[
->>--backgroundColor(--color--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdbackgroundcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdCancel" xreflabel="cancel"><title>cancel</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthCancel"/>
+<para>PlainBaseDialog::<xref linkend="mthCancel"/></para>
 
-<![CDATA[
->>--cancel---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdcancel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdCenter" xreflabel="center"><title>center</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthCenter"/>
+<para>PlainBaseDialog::<xref linkend="mthCenter"/></para>
 
-<![CDATA[
->>--center(--+------------+--)-------------------><
-             +--showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdcenter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdChangeComboEntry" xreflabel="changeComboEntry"><title>changeComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthChangeComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthChangeComboEntry"/></para>
 
-<![CDATA[
->>--changeComboEntry(--id--,--+-------+--,--aString--)-------------------------><
-                              +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdchangecomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdChangeListEntry" xreflabel="changeListEntry"><title>changeListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthChangeListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthChangeListEntry"/></para>
 
-<![CDATA[
->>--changeListEntry(--id--,--+-------+--,--aString--)--------------------------><
-                             +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdchangelistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdComboAddDirectory" xreflabel="comboAddDirectory"><title>comboAddDirectory</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthComboAddDirectory"/>
+<para>PlainBaseDialog::<xref linkend="mthComboAddDirectory"/></para>
 
-<![CDATA[
->>--comboAddDirectory(--id--,--drvpath--,--fileAtrs--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdcomboadddirectory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdComboDrop" xreflabel="comboDrop"><title>comboDrop</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthComboDrop"/>
+<para>PlainBaseDialog::<xref linkend="mthComboDrop"/></para>
 
-<![CDATA[
->>--comboDrop(--id--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdcombodrop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectCheckBox" xreflabel="connectCheckBox"><title>connectCheckBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectCheckBox"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectCheckBox"/></para>
 
-<![CDATA[
->>--connectCheckBox(--id--+-------------------+--)---------------><
-                          +-,--attributeName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectcheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectComboBox" xreflabel="connectComboBox"><title>connectComboBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectComboBox"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectComboBox"/></para>
 
-<![CDATA[
->>--connectComboBox(--id--+------------------+--)---------------><
-                          +-,-attributeName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectDateTimePicker" xreflabel="connectDateTimePicker"><title>connectDateTimePicker</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectDateTimePicker"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectDateTimePicker"/></para>
 
-<![CDATA[
->>--connectDateTimePicker(--id--+------------------+--)---------><
-                                +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectdatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectEdit" xreflabel="connectEdit"><title>connectEdit</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectEdit"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectEdit"/></para>
 
-<![CDATA[
->>--connectEdit(--id--+------------------+--)----><
-                      +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectListBox" xreflabel="connectListBox"><title>connectListBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectListBox"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectListBox"/></para>
 
-<![CDATA[
->>--connectListBox(--id--+-------------------+--)---------------><
-                         +-,--attributeName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectlistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectListView" xreflabel="connectListView"><title>connectListView</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectListView"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectListView"/></para>
 
-<![CDATA[
->>--connectListView(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectlistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectMonthCalendar" xreflabel="connectMonthCalendar"><title>connectMonthCalendar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectMonthCalendar"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectMonthCalendar"/></para>
 
-<![CDATA[
->>--connectMonthCalendar(--id--+------------------+--)----------><
-                               +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectRadioButton" xreflabel="connectRadioButton"><title>connectRadioButton</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectRadioButton"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectRadioButton"/></para>
 
-<![CDATA[
->>--connectRadioButton(--id--+-------------------+--)-----------><
-                             +-,--attributeName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectTab" xreflabel="connectTab"><title>connectTab</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectTab"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectTab"/></para>
 
-<![CDATA[
->>--connectTab(--id--+------------------+--)-----><
-                     +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnecttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectTrackBar" xreflabel="connectTrackBar"><title>connectTrackBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectTrackBar"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectTrackBar"/></para>
 
-<![CDATA[
->>--connectTrackBar(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnecttrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectTreeview" xreflabel="connectTreeview"><title>connectTreeview</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectTreeView"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectTreeView"/></para>
 
-<![CDATA[
->>--connectTreeView(--id--+------------------+--)---------------><
-                          +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnecttreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdConnectUpDown" xreflabel="connectUpDown"><title>connectUpDown</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthConnectUpDown"/>
+<para>PlainBaseDialog::<xref linkend="mthConnectUpDown"/></para>
 
-<![CDATA[
->>--connectUpDown(--id--+------------------+--)--><
-                        +-,--attributeName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdconnectupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdDeleteComboEntry" xreflabel="deleteComboEntry"><title>deleteComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthDeleteComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthDeleteComboEntry"/></para>
 
-<![CDATA[
->>--deleteComboEntry(--id--,--index--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbddeletecomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdDeleteListEntry" xreflabel="deleteListEntry"><title>deleteListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthDeleteListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthDeleteListEntry"/></para>
 
-<![CDATA[
->>--deleteListEntry(--id--,--index--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbddeletelistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdDisableControl" xreflabel="disableControl"><title>disableControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthDisableControl"/>
+<para>PlainBaseDialog::<xref linkend="mthDisableControl"/></para>
 
-<![CDATA[
->>--disableControl(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbddisablecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdDlgUnit2pixel" xreflabel="dlgUnit2pixel"><title>dlgUnit2pixel</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthDlgUnit2pixel"/>
+<para>PlainBaseDialog::<xref linkend="mthDlgUnit2pixel"/></para>
 
-<![CDATA[
->>--dlgUnit2pixel(--du--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbddlgunit2pixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdEnableControl" xreflabel="enableControl"><title>enableControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthEnableControl"/>
+<para>PlainBaseDialog::<xref linkend="mthEnableControl"/></para>
 
-<![CDATA[
->>--enableControl(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdenablecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdEnsureVisible" xreflabel="ensureVisible"><title>ensureVisible</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthEnsureVisible"/>
+<para>PlainBaseDialog::<xref linkend="mthEnsureVisible"/></para>
 
-<![CDATA[
->>--ensureVisible--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdensurevisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdExecute" xreflabel="execute"><title>execute</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthExecute"/>
+<para>PlainBaseDialog::<xref linkend="mthExecute"/></para>
 
-<![CDATA[
->>--execute(--+-------------+--+---------+--)----><
-              +--showOption-+  +-,--icon-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdexecute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdFindComboEntry" xreflabel="findComboEntry"><title>findComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthFindComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthFindComboEntry"/></para>
 
-r<![CDATA[
->>--findComboEntry(--id--,--aString--)-----------><
-]]>
-</programlisting>
+<para>r</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfindcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdFindListEntry" xreflabel="findListEntry"><title>findListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthFindListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthFindListEntry"/></para>
 
-<![CDATA[
->>--findListEntry(--id--,--aString--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfindlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdFocusControl" xreflabel="focusControl"><title>focusControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthFocusControl"/>
+<para>PlainBaseDialog::<xref linkend="mthFocusControl"/></para>
 
-<![CDATA[
->>--focusControl(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdfocuscontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGet" xreflabel="get"><title>get</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGet"/>
+<para>PlainBaseDialog::<xref linkend="mthGet"/></para>
 
-<![CDATA[
->>--get------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetCheckBoxData" xreflabel="getCheckBoxData"><title>getCheckBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetCheckBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetCheckBoxData"/></para>
 
-<![CDATA[
->>--getCheckBoxData(--id--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcheckboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetComboBoxData" xreflabel="getComboBoxData"><title>getComboBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetComboBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetComboBoxData"/></para>
 
-<![CDATA[
->>--getComboBoxData(--id--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcomboboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetComboEntry" xreflabel="getComboEntry"><title>getComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthGetComboEntry"/></para>
 
-<![CDATA[
->>--getComboEntry(--id--,--index--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetComboItems" xreflabel="getComboItems"><title>getComboItems</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetComboItems"/>
+<para>PlainBaseDialog::<xref linkend="mthGetComboItems"/></para>
 
-<![CDATA[
->>--getComboItems(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcomboitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetControlData" xreflabel="getControlData"><title>getControlData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetControlData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetControlData"/></para>
 
-<![CDATA[
->>--getControlData(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcontroldata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetControlHandle" xreflabel="getControlHandle"><title>getControlHandle</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetControlHandle"/>
+<para>PlainBaseDialog::<xref linkend="mthGetControlHandle"/></para>
 
-<![CDATA[
->>--getControlHandle(--id--+---------+--)--------><
-                           +-,--hDlg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcontrolhandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetControlID" xreflabel="getControlID"><title>getControlID</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetControlID"/>
+<para>PlainBaseDialog::<xref linkend="mthGetControlID"/></para>
 
-<![CDATA[
->>--getControlID(--hwnd--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcontrolid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetControlText" xreflabel="getControlText"><title>getControlText</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetControlText"/>
+<para>PlainBaseDialog::<xref linkend="mthGetControlText"/></para>
 
-<![CDATA[
->>--getControlText(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcontroltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetCurrentComboIndex" xreflabel="getCurrentComboIndex"><title>getCurrentComboIndex</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetCurrentComboIndex"/>
+<para>PlainBaseDialog::<xref linkend="mthGetCurrentComboIndex"/></para>
 
-<![CDATA[
->>--getCurrentComboIndex(--id--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcurrentcomboindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetCurrentListIndex" xreflabel="getCurrentListIndex"><title>getCurrentListIndex</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetCurrentListIndex"/>
+<para>PlainBaseDialog::<xref linkend="mthGetCurrentListIndex"/></para>
 
-<![CDATA[
->>--getCurrentListIndex(--id--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetcurrentlistindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetData" xreflabel="getData"><title>getData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetData"/></para>
 
-<![CDATA[
->>--getData--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetDataAttribute" xreflabel="getDataAttribute"><title>getDataAttribute</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetDataAttribute"/>
+<para>PlainBaseDialog::<xref linkend="mthGetDataAttribute"/></para>
 
-<![CDATA[
->>--getDataAttribute(--attributeName--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetdataattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetDataStem" xreflabel="getDataStem"><title>getDataStem</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetDataStem"/>
+<para>PlainBaseDialog::<xref linkend="mthGetDataStem"/></para>
 
-<![CDATA[
->>--getDataStem(--dataStem.--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetdatastem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetEditData" xreflabel="getEditData"><title>getEditData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetEditData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetEditData"/></para>
 
-<![CDATA[
->>-aBaseDialog~getEditData(--id--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgeteditdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetFocus" xreflabel="getFocus"><title>getFocus</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetFocus"/>
+<para>PlainBaseDialog::<xref linkend="mthGetFocus"/></para>
 
-<![CDATA[
->>--getFocus-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetListBoxData" xreflabel="getListBoxData"><title>getListBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetListBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetListBoxData"/></para>
 
-<![CDATA[
->>--getListBoxData(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetlistboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetListEntry" xreflabel="getListEntry"><title>getListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthGetListEntry"/></para>
 
-<![CDATA[
->>--getListEntry(--id--,--index--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetListItems" xreflabel="getListItems"><title>getListItems</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetListItems"/>
+<para>PlainBaseDialog::<xref linkend="mthGetListItems"/></para>
 
-<![CDATA[
->>--getListItems(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetlistitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetMenuBar" xreflabel="getMenuBar"><title>getMenuBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetMenuBar"/>
+<para>PlainBaseDialog::<xref linkend="mthGetMenuBar"/></para>
 
-<![CDATA[
->>--getMenuBar-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetmenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetRadioButtonData" xreflabel="getRadioButtonData"><title>getRadioButtonData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetRadioButtonData"/>
+<para>PlainBaseDialog::<xref linkend="mthGetRadioButtonData"/></para>
 
-<![CDATA[
->>--getRadioButtonData(--id--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetradiobuttondata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetSelf" xreflabel="getSelf"><title>getSelf</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetSelf"/>
+<para>PlainBaseDialog::<xref linkend="mthGetSelf"/></para>
 
-<![CDATA[
->>--getSelf--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetself.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetTextSizeDlg" xreflabel="getTextSizeDlg"><title>getTextSizeDlg</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetTextSizeDlgClsPlainBaseDialog"/>
+<para>PlainBaseDialog::<xref linkend="mthGetTextSizeDlgClsPlainBaseDialog"/></para>
 
-<![CDATA[
->>--getTextSizeDlg(--text--+-------------+--+-------------+--+---------+--)----><
-                           +-,-fontname--+  +-,-fontSize--+  +-,-hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgettextsizedlg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetTextSizeDu" xreflabel="getTextSizeDu"><title>getTextSizeDu</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetTextSizeDu"/>
+<para>PlainBaseDialog::<xref linkend="mthGetTextSizeDu"/></para>
 
-<![CDATA[
->>--getTextSizeDu(--text--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgettextsizedu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdGetWindowText" xreflabel="getWindowText"><title>getWindowText</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthGetWindowText"/>
+<para>PlainBaseDialog::<xref linkend="mthGetWindowText"/></para>
 
-<![CDATA[
->>--getWindowText(--hwnd--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdgetwindowtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHasMenuBar" xreflabel="hasMenuBar"><title>hasMenuBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHasMenuBar"/>
+<para>PlainBaseDialog::<xref linkend="mthHasMenuBar"/></para>
 
-<![CDATA[
->>--hasMenuBar-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhasmenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHelp" xreflabel="help"><title>help</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHelp"/>
+<para>PlainBaseDialog::<xref linkend="mthHelp"/></para>
 
-<![CDATA[
->>--help-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhelp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHideControl" xreflabel="HideControl"><title>HideControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHideControl"/>
+<para>PlainBaseDialog::<xref linkend="mthHideControl"/></para>
 
-<![CDATA[
->>--hideControl(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhidecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHideControlFast" xreflabel="hideControlFast"><title>hideControlFast</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHideControlFast"/>
+<para>PlainBaseDialog::<xref linkend="mthHideControlFast"/></para>
 
-<![CDATA[
->>--hideControlFast(--id--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhidecontrolfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHideWindow" xreflabel="hideWindow"><title>hideWindow</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHideWindow"/>
+<para>PlainBaseDialog::<xref linkend="mthHideWindow"/></para>
 
-<![CDATA[
->>--hideWindow(--hwnd--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhidewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdHideWindowFast" xreflabel="hideWindowFast"><title>hideWindowFast</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthHideWindowFast"/>
+<para>PlainBaseDialog::<xref linkend="mthHideWindowFast"/></para>
 
-<![CDATA[
->>--hideWindowFast(--hwnd--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdhidewindowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdInitAutoDetection" xreflabel="initAutoDetection"><title>initAutoDetection</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthInitAutoDetection"/>
+<para>PlainBaseDialog::<xref linkend="mthInitAutoDetection"/></para>
 
-<![CDATA[
->>-initAutoDetection---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdinitautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdInitDialog" xreflabel="initDialog"><title>initDialog</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthInitDialog"/>
+<para>PlainBaseDialog::<xref linkend="mthInitDialog"/></para>
 
-<![CDATA[
->>--initDialog-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdinitdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdInsertComboEntry" xreflabel="insertComboEntry"><title>insertComboEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthInsertComboEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthInsertComboEntry"/></para>
 
-<![CDATA[
->>--insertComboEntry(--id--,--+-------+--,--string--)-----------><
-                              +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdinsertcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdInsertListEntry" xreflabel="insertListEntry"><title>insertListEntry</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthInsertListEntry"/>
+<para>PlainBaseDialog::<xref linkend="mthInsertListEntry"/></para>
 
-<![CDATA[
->>--insertListEntry(--id--,--+-------+--,--aString--)--------------------------><
-                             +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdinsertlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdIsDialogActive" xreflabel="isDialogActive"><title>isDialogActive</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthIsDialogActive"/>
+<para>PlainBaseDialog::<xref linkend="mthIsDialogActive"/></para>
 
-<![CDATA[
->>--isDialogActive-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdisdialogactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdIsMaximized" xreflabel="isMaximized"><title>isMaximized</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthIsMaximized"/>
+<para>PlainBaseDialog::<xref linkend="mthIsMaximized"/></para>
 
-<![CDATA[
->>--isMaximized----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdismaximized.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdIsMinimized" xreflabel="isMinimized"><title>isMinimized</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthIsMinimized"/>
+<para>PlainBaseDialog::<xref linkend="mthIsMinimized"/></para>
 
-<![CDATA[
->>--isMinimized----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdisminimized.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdLeaving" xreflabel="leaving"><title>leaving</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthLeaving"/>
+<para>PlainBaseDialog::<xref linkend="mthLeaving"/></para>
 
-<![CDATA[
->>--leaving--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdleaving.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdListAddDirectory" xreflabel="listAddDirectory"><title>listAddDirectory</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthListAddDirectory"/>
+<para>PlainBaseDialog::<xref linkend="mthListAddDirectory"/></para>
 
-<![CDATA[
->>--listAddDirectory(--id--,--drvPath--,--fileAtrs--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdlistadddirectory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdListDrop" xreflabel="listDrop"><title>listDrop</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthListDrop"/>
+<para>PlainBaseDialog::<xref linkend="mthListDrop"/></para>
 
-<![CDATA[
->>--listDrop(--id--)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdlistdrop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdMaximize" xreflabel="maximize"><title>maximize</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthMaximize"/>
+<para>PlainBaseDialog::<xref linkend="mthMaximize"/></para>
 
-<![CDATA[
->>--maximize-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdmaximize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdMinimize" xreflabel="minimize"><title>minimize</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthMinimize"/>
+<para>PlainBaseDialog::<xref linkend="mthMinimize"/></para>
 
-<![CDATA[
->>--minimize-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdminimize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewCheckBox" xreflabel="newCheckBox"><title>newCheckBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewCheckBox"/>
+<para>PlainBaseDialog::<xref linkend="mthNewCheckBox"/></para>
 
-<![CDATA[
->>--newCheckBox(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewcheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewComboBox" xreflabel="newComboBox"><title>newComboBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewComboBox"/>
+<para>PlainBaseDialog::<xref linkend="mthNewComboBox"/></para>
 
-<![CDATA[
->>--newComboBox(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewDateTimePicker" xreflabel="newDateTimePicker"><title>newDateTimePicker</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewDateTimePicker"/>
+<para>PlainBaseDialog::<xref linkend="mthNewDateTimePicker"/></para>
 
-<![CDATA[
->>--newDateTimePicker(--id--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewdatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewEdit" xreflabel="newEdit"><title>newEdit</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewEdit"/>
+<para>PlainBaseDialog::<xref linkend="mthNewEdit"/></para>
 
-<![CDATA[
->>--newEdit(--id--)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewGroupBox" xreflabel="newGroupBox"><title>newGroupBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewGroupBox"/>
+<para>PlainBaseDialog::<xref linkend="mthNewGroupBox"/></para>
 
-<![CDATA[
->>--newGroupBox(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewgroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewListBox" xreflabel="newListBox"><title>newListBox</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewListBox"/>
+<para>PlainBaseDialog::<xref linkend="mthNewListBox"/></para>
 
-<![CDATA[
->>--newListBox(--id--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewlistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewListView" xreflabel="newListView"><title>newListView</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewListView"/>
+<para>PlainBaseDialog::<xref linkend="mthNewListView"/></para>
 
-<![CDATA[
->>--newListView(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewlistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </section>
 <section id="pbdNewMonthCalendar" xreflabel="newMonthCalendar"><title>newMonthCalendar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewMonthCalendar"/>
+<para>PlainBaseDialog::<xref linkend="mthNewMonthCalendar"/></para>
 
-<![CDATA[
->>--newMonthCalendar(--id--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewProgressBar" xreflabel="newProgressBar"><title>newProgressBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewProgressBar"/>
+<para>PlainBaseDialog::<xref linkend="mthNewProgressBar"/></para>
 
-<![CDATA[
->>--newProgressBar(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewPushButton" xreflabel="newPushButton"><title>newPushButton</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewPushButton"/>
+<para>PlainBaseDialog::<xref linkend="mthNewPushButton"/></para>
 
-<![CDATA[
->>--newPushButton(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewpushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewRadioButton" xreflabel="newRadioButton"><title>newRadioButton</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewRadioButton"/>
+<para>PlainBaseDialog::<xref linkend="mthNewRadioButton"/></para>
 
-<![CDATA[
->>--newRadioButton(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewScrollBar" xreflabel="newScrollBar"><title>newScrollBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewScrollBar"/>
+<para>PlainBaseDialog::<xref linkend="mthNewScrollBar"/></para>
 
-<![CDATA[
->>--newScrollBar(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewscrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewStatic" xreflabel="newStatic"><title>newStatic</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewStatic"/>
+<para>PlainBaseDialog::<xref linkend="mthNewStatic"/></para>
 
-<![CDATA[
->>--newStatic(--id--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewstatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewTab" xreflabel="newTab"><title>newTab</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewTab"/>
+<para>PlainBaseDialog::<xref linkend="mthNewTab"/></para>
 
-<![CDATA[
->>--newTab(--id--)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewToolBar" xreflabel="newToolBar"><title>newToolBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewToolBar"/>
+<para>PlainBaseDialog::<xref linkend="mthNewToolBar"/></para>
 
-<![CDATA[
->>--newToolBar(--id--)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewtoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewToolTip" xreflabel="newToolTip"><title>newToolTip</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewToolTip"/>
+<para>PlainBaseDialog::<xref linkend="mthNewToolTip"/></para>
 
-<![CDATA[
->>--newToolTip(--id--)-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewtooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewTrackBar" xreflabel="newTrackBar"><title>newTrackBar</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewTrackBar"/>
+<para>PlainBaseDialog::<xref linkend="mthNewTrackBar"/></para>
 
-<![CDATA[
->>--newTrackBar(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewtrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewTreeView" xreflabel="newTreeView"><title>newTreeView</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewTreeView"/>
+<para>PlainBaseDialog::<xref linkend="mthNewTreeView"/></para>
 
-<![CDATA[
->>--newTreeView(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewtreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNewUpDown" xreflabel="newUpDown"><title>newUpDown</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNewUpDown"/>
+<para>PlainBaseDialog::<xref linkend="mthNewUpDown"/></para>
 
-<![CDATA[
->>--newUpDown(--id--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnewupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdNoAutoDetection" xreflabel="noAutoDetection"><title>noAutoDetection</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthNoAutoDetection"/>
+<para>PlainBaseDialog::<xref linkend="mthNoAutoDetection"/></para>
 
-<![CDATA[
->>--noAutoDetection------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdnoautodetection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdOk" xreflabel="ok"><title>ok</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthOk"/>
+<para>PlainBaseDialog::<xref linkend="mthOk"/></para>
 
-<![CDATA[
->>--ok-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdok.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdPixel2dlgUnit" xreflabel="pixel2dlgUnit"><title>pixel2dlgUnit</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthPixel2dlgUnit"/>
+<para>PlainBaseDialog::<xref linkend="mthPixel2dlgUnit"/></para>
 
-<![CDATA[
->>--pixel2dlgUnit(--pixels--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdpixel2dlgunit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdRestore" xreflabel="restore"><title>restore</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthRestore"/>
+<para>PlainBaseDialog::<xref linkend="mthRestore"/></para>
 
-<![CDATA[
->>--restore--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdrestore.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSendMessageToControl" xreflabel="sendMessageToControl"><title>sendMessageToControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSendMessageToControl"/>
+<para>PlainBaseDialog::<xref linkend="mthSendMessageToControl"/></para>
 
-<![CDATA[
->>--sendMessageToControl(--id--,--msg--,--wParam--,--lParam--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsendmessagetocontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSendMessageToControlH" xreflabel="sendMessageToControlH"><title>sendMessageToControlH</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSendMessageToControlH"/>
+<para>PlainBaseDialog::<xref linkend="mthSendMessageToControlH"/></para>
 
-<![CDATA[
->>--sendMessageToControlH(--id--,--msg--,--wParam--,--lParam--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsendmessagetocontrolh.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSendMessageToWindow" xreflabel="sendMessageToWindow"><title>sendMessageToWindow</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSendMessageToWindow"/>
+<para>PlainBaseDialog::<xref linkend="mthSendMessageToWindow"/></para>
 
-<![CDATA[
->>--sendMessageToWindow(--hwnd--,--msg--,--wParam--,--lParam--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsendmessagetowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSendMessageToWindowH" xreflabel="sendMessageToWindowH"><title>sendMessageToWindowH</title>
-<programlisting>
-PlainBaseDialog::sendMessageToWindowH<xref linkend="mthSendMessageToWindowH"/>)
+<para>PlainBaseDialog::sendMessageToWindowH<xref linkend="mthSendMessageToWindowH"/>)</para>
 
-<![CDATA[
->>--sendMessageToWindowH(--hwnd,--msg--,--wParam--,--lParam--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsendmessagetowindowh.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetCheckBoxData" xreflabel="setCheckBoxData"><title>setCheckBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetCheckBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetCheckBoxData"/></para>
 
-<![CDATA[
->>--setCheckBoxData(--id--,--data--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcheckboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetComboBoxData" xreflabel="setComboBoxData"><title>setComboBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetComboBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetComboBoxData"/></para>
 
-<![CDATA[
->>--setComboBoxData(--id--,--data--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcomboboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetControlData" xreflabel="setControlData"><title>setControlData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetControlData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetControlData"/></para>
 
-<![CDATA[
->>--setControlData(--id--,--dataValue--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcontroldata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetControlText" xreflabel="setControlText"><title>setControlText</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetControlText"/>
+<para>PlainBaseDialog::<xref linkend="mthSetControlText"/></para>
 
-<![CDATA[
->>--setControlText(--id--,--text--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcontroltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetCurrentComboIndex" xreflabel="setCurrentComboIndex"><title>setCurrentComboIndex</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetCurrentComboIndex"/>
+<para>PlainBaseDialog::<xref linkend="mthSetCurrentComboIndex"/></para>
 
-<![CDATA[
->>--setCurrentComboIndex(--id--+----------+--)---><
-                               +-,--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcurrentcomboindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetCurrentListIndex" xreflabel="setCurrentListIndex"><title>setCurrentListIndex</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetCurrentListIndex"/>
+<para>PlainBaseDialog::<xref linkend="mthSetCurrentListIndex"/></para>
 
-<![CDATA[
->>--setCurrentListIndex(--id--+----------+--)----><
-                              +-,--index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetcurrentlistindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetData" xreflabel="setData"><title>setData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetData"/></para>
 
-<![CDATA[
->>--setData--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetDataAttribute" xreflabel="setDataAttribute"><title>setDataAttribute</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetDataAttribute"/>
+<para>PlainBaseDialog::<xref linkend="mthSetDataAttribute"/></para>
 
-<![CDATA[
->>--setDataAttribute(--attributeName--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetdataattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetDataStem" xreflabel="setDataStem"><title>setDataStem</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetDataStem"/>
+<para>PlainBaseDialog::<xref linkend="mthSetDataStem"/></para>
 
-<![CDATA[
->>--setDataStem(--dataStem.--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetdatastem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetDlgFont" xreflabel="setDlgFont"><title>setDlgFont</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetDlgFont"/>
+<para>PlainBaseDialog::<xref linkend="mthSetDlgFont"/></para>
 
-<![CDATA[
->>--setDlgFont(--fontName--+-----------+--)------><
-                           +-,-fontSize+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetdlgfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetEditData" xreflabel="setEditData"><title>setEditData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetEditData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetEditData"/></para>
 
-<![CDATA[
->>--setEditData(--id--,--data--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdseteditdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetFocus" xreflabel="setFocus"><title>setFocus</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetFocus"/>
+<para>PlainBaseDialog::<xref linkend="mthSetFocus"/></para>
 
-<![CDATA[
->>--setFocus(--hwnd--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetFocusToWindow" xreflabel="setFocusToWindow"><title>setFocusToWindow</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetFocusToWindow"/>
+<para>PlainBaseDialog::<xref linkend="mthSetFocusToWindow"/></para>
 
-<![CDATA[
->>--setFocusToWindow(--hwnd--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetfocustowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetGroup" xreflabel="setGroup"><title>setGroup</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetGroup"/>
+<para>PlainBaseDialog::<xref linkend="mthSetGroup"/></para>
 
-<![CDATA[
->>--setGroup(--id--+-----------+--)--------------><
-                   +-wantStyle-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetListBoxData" xreflabel="setListBoxData"><title>setListBoxData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetListBoxData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetListBoxData"/></para>
 
-<![CDATA[
->>--setListBoxData(--id--,--data--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetlistboxdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetListTabulators" xreflabel="setListTabulators"><title>setListTabulators</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetListTabulators"/>
+<para>PlainBaseDialog::<xref linkend="mthSetListTabulators"/></para>
 
-<![CDATA[
-                               +-,---+
-                               V     |
->>--setListTabulators(--id--,----tab-+--)--------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetlisttabulators.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetRadioButtonData" xreflabel="setRadioButtonData"><title>setRadioButtonData</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetRadioButtonData"/>
+<para>PlainBaseDialog::<xref linkend="mthSetRadioButtonData"/></para>
 
-<![CDATA[
->>--setRadioButtonData(--id--,--data--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetradiobuttondata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetTabStop" xreflabel="setTabStop"><title>setTabStop</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetTabStop"/>
+<para>PlainBaseDialog::<xref linkend="mthSetTabStop"/></para>
 
-<![CDATA[
->>--setTabStop(--id--,--+-----------+--)---------><
-                        +-wantStyle-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsettabstop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdSetWindowText" xreflabel="setWindowText"><title>setWindowText</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthSetWindowText"/>
+<para>PlainBaseDialog::<xref linkend="mthSetWindowText"/></para>
 
-<![CDATA[
->>--setWindowText(--hwnd--,--text--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdsetwindowtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdShow" xreflabel="show"><title>show</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthShowClsPlainBaseDialog"/>
+<para>PlainBaseDialog::<xref linkend="mthShowClsPlainBaseDialog"/></para>
 
-<![CDATA[
->>--show(--+--------+--)-------------------------><
-           +--opts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdshow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdShowControl" xreflabel="showControl"><title>showControl</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthShowControl"/>
+<para>PlainBaseDialog::<xref linkend="mthShowControl"/></para>
 
-<![CDATA[
->>--showControl(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdshowcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdShowControlFast" xreflabel="showControlFast"><title>showControlFast</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthShowControlFast"/>
+<para>PlainBaseDialog::<xref linkend="mthShowControlFast"/></para>
 
-<![CDATA[
->>--showItemFast(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdshowcontrolfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdShowWindow" xreflabel="showWindow"><title>showWindow</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthShowWindow"/>
+<para>PlainBaseDialog::<xref linkend="mthShowWindow"/></para>
 
-<![CDATA[
->>--showWindow(--hwnd--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdshowwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdShowWindowFast" xreflabel="showWindowFast"><title>showWindowFast</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthShowWindowFast"/>
+<para>PlainBaseDialog::<xref linkend="mthShowWindowFast"/></para>
 
-<![CDATA[
->>-showWindowFast(--hwnd--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdshowwindowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdTabToNext" xreflabel="tabToNext"><title>tabToNext</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthTabToNext"/>
+<para>PlainBaseDialog::<xref linkend="mthTabToNext"/></para>
 
-<![CDATA[
->>--tabToNext------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdtabtonext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdTabToPrevious" xreflabel="tabToPrevious"><title>tabToPrevious</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthTabToPrevious"/>
+<para>PlainBaseDialog::<xref linkend="mthTabToPrevious"/></para>
 
-<![CDATA[
->>--tabToPrevious--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdtabtoprevious.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdTiledBackgroundBitmap" xreflabel="tiledBackgroundBitmap"><title>tiledBackgroundBitmap</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthTiledBackgroundBitmap"/>
+<para>PlainBaseDialog::<xref linkend="mthTiledBackgroundBitmap"/></para>
 
-<![CDATA[
->>--tiledBackgroundBitmap(--bmpFilename--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdtiledbackgroundbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdToTheTop" xreflabel="toTheTop"><title>toTheTop</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthToTheTop"/>
+<para>PlainBaseDialog::<xref linkend="mthToTheTop"/></para>
 
-<![CDATA[
->>--toTheTop-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdtothetop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="pbdValidate" xreflabel="validate"><title>validate</title>
-<programlisting>
-PlainBaseDialog::<xref linkend="mthValidate"/>
+<para>PlainBaseDialog::<xref linkend="mthValidate"/></para>
 
-<![CDATA[
->>--validate-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_pbdvalidate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Section PlainBaseDialog Class -->
@@ -4840,14 +4742,17 @@ PlainBaseDialog::<xref linkend="mthValidate"/>
 <indexterm><primary>ResourceUtils class</primary><secondary>constDir</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>constDir</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
->>--constDir-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_atrconstdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--constDir[symbol] = numericValue--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_atrconstdir2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">constDir</emphasis> attribute is assigned a <computeroutput>Directory</computeroutput>
@@ -4927,12 +4832,11 @@ PlainBaseDialog::<xref linkend="mthValidate"/>
 <indexterm><primary>ApplicationManager class</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>ResourceUtils class</primary><secondary>parseIncludeFile</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--parseIncludeFile(--fileName--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthparseincludefile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reads a file and adds any symbol <xref linkend="defPoundDefine"/>s found to the <xref linkend="atrConstDir"/>
@@ -4996,12 +4900,11 @@ PlainBaseDialog::<xref linkend="mthValidate"/>
 <indexterm><primary>ApplicationManager class</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>ResourceUtils class</primary><secondary>resolveNumericID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resolveNumericID(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthresolvenumericid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Attempts to resolve a number with an index in the <xref linkend="atrConstDir"/> attribute of this
@@ -5063,12 +4966,11 @@ PlainBaseDialog::<xref linkend="mthValidate"/>
 <indexterm><primary>ApplicationManager class</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>parseIncludeFile</secondary></indexterm>
 <indexterm><primary>ResourceUtils class</primary><secondary>resolveSymbolicID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resolveSymbolicID(--id--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/baseclasses/baseclasses_mthresolvesymbolicid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Resolves <emphasis role="italic">id</emphasis> to its numeric value using the <xref linkend="atrConstDir"/>

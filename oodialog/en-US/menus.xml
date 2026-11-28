@@ -1007,12 +1007,11 @@
 <section id="mthConnectCommandEventCls" xreflabel="connectCommandEvent"><title>connectCommandEvent (Class method)</title>
 <indexterm><primary>connectCommandEvent</primary><secondary>menu object</secondary><tertiary>class method</tertiary></indexterm>
 <indexterm><primary>menu object</primary><secondary>connectCommandEvent</secondary><tertiary>class method</tertiary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectCommandEvent(--id-,--methodName-,--dlg--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectcommandeventcls.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a menu command item <xref linkend="ovvEvents"/> notification with a method in the specified Rexx
@@ -1153,12 +1152,11 @@
 <section id="atrHMenu" xreflabel="hMenu"><title>hMenu (Attribute)</title>
 <indexterm><primary>hMenu</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>hMenu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hMenu--------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_atrhmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows <xref linkend="defHandle"/> of the menu.
@@ -1197,12 +1195,11 @@
 <section id="atrWID" xreflabel="wID"><title>wID (Attribute)</title>
 <indexterm><primary>wID</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>wID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wID----------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_atrwid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The resource ID of this menu.
@@ -1241,12 +1238,11 @@
 <section id="mthCheckClsMenu" xreflabel="check"><title>check</title>
 <indexterm><primary>check</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>check</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--check(--IDs--+--------------+--)-------------><
-                 +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthcheckclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Checks one or more menu items. Separators can not be checked.
@@ -1349,12 +1345,11 @@
 <section id="mthCheckRadio" xreflabel="checkRadio"><title>checkRadio</title>
 <indexterm><primary>checkRadio</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>checkRadio</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--checkRadio(--start-,-end-,-check--+--------------+--)-------><
-                                      +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthcheckradio.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Checks a specified menu item in a group of items and makes it a radio item. At the same time, the function clears all
@@ -1441,12 +1436,11 @@
 <section id="mthConnectAllCommandEvents" xreflabel="connectAllCommandEvents"><title>connectAllCommandEvents</title>
 <indexterm><primary>connectAllCommandEvents</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>connectAllCommandEvents</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectAllCommandEvents(--+-------+--+-------+--)-----------><
-                              +--mth--+  +-,-dlg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectallcommandevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects every command item in the menu to a method, or methods, in the Rexx dialog.
@@ -1537,12 +1531,11 @@
 <section id="mthConnectCommandEvent" xreflabel="connectCommandEvent"><title>connectCommandEvent</title>
 <indexterm><primary>connectCommandEvent</primary><secondary>menu object</secondary><tertiary>instance method</tertiary></indexterm>
 <indexterm><primary>menu object</primary><secondary>connectCommandEvent</secondary><tertiary>instance method</tertiary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectCommandEvent(--id--,--methodName--+--------+--)---------------------><
-                                             +-,-dlg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectcommandevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a menu command item <xref linkend="ovvEvents"/> notification with a method in a Rexx dialog. The
@@ -1668,12 +1661,11 @@
 <section id="mthConnectMenuEvent" xreflabel="connectMenuEvent"><title>connectMenuEvent</title>
 <indexterm><primary>connectMenuEvent</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>connectMenuEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectMenuEvent(--mName-,-event--+-----------+--+--------+--)-------------><
-                                      +-,-hFilter-+  +-,-dlg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectmenuevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects menu <xref linkend="ovvEvents"/> notifications to a method in the Rexx dialog. These are menu
@@ -2128,12 +2120,11 @@
 <section id="mthConnectSomeCommandEvents" xreflabel="connectSomeCommandEvents"><title>connectSomeCommandEvents</title>
 <indexterm><primary>connectSomeCommandEvents</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>connectSomeCommandEvents</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectSomeCommandEvents(--ids-+-------+-+--------------+-+-------+--)-----><
-                                   +-,-mth-+ +-,-byPosition-+ +-,-dlg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectsomecommandevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a collection of menu command items to a method, or methods, in the Rexx dialog.
@@ -2263,12 +2254,11 @@
 <section id="mthDeletePopup" xreflabel="deletePopup"><title>deletePopup</title>
 <indexterm><primary>deletePopup</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>deletePopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deletePopup(--id--+---------------+--)-------><
-                      +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthdeletepopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deletes the specified popup menu from this menu.
@@ -2351,12 +2341,11 @@
 <section id="mthDestroyClsMenu" xreflabel="destroy"><title>destroy</title>
 <indexterm><primary>destroy</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>destroy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--destroy--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthdestroyclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the operating system resources for the <xref linkend="ovvUnderlying"/> menu of this
@@ -2427,12 +2416,11 @@
 <section id="mthDisableClsMenu" xreflabel="disable"><title>disable</title>
 <indexterm><primary>disable</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>disable</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disable(--IDs--+--------------+--)-----------><
-                   +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthdisableclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Disables one or more menu items. Separators can not be disabled. Note that disable and gray are the exact same thing.
@@ -2520,12 +2508,11 @@
 <section id="mthEnableClsMenu" xreflabel="enable"><title>enable</title>
 <indexterm><primary>enable</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>enable</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enable(--IDs--+--------------+--)------------><
-                  +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthenableclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Enables one or more menu items. Separators can not be enabled.
@@ -2614,12 +2601,11 @@
 <section id="mthGetAutoConnectStatus" xreflabel="getAutoConnectStatus"><title>getAutoConnectStatus</title>
 <indexterm><primary>getAutoConnectStatus</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getAutoConnectStatus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getAutoConnectStatus-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetautoconnectstatus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <computeroutput>Directory</computeroutput> object containing the current status of
@@ -2680,12 +2666,11 @@
 <section id="mthGetCountClsMenu" xreflabel="getCount"><title>getCount</title>
 <indexterm><primary>getCount</primary><secondary>Menu class</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getCount</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCount-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetcountclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the number of menu items in this menu.
@@ -2737,12 +2722,11 @@
 <section id="mthGetHandle" xreflabel="getHandle"><title>getHandle</title>
 <indexterm><primary>getHandle</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getHandle------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgethandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the Windows <xref linkend="defHandle"/> of the <xref linkend="ovvUnderlying"/>
@@ -2797,12 +2781,11 @@
 <section id="mthGetHelpID" xreflabel="getHelpID"><title>getHelpID</title>
 <indexterm><primary>getHelpID</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getHelpID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getHelpID------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgethelpid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the Help context identifier for this menu.
@@ -2832,12 +2815,11 @@
 <section id="mthGetIDClsMenu" xreflabel="getID"><title>getID</title>
 <indexterm><primary>getID</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getID(--pos--)-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetidclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the resource ID of the specified menu item.  This is always done by position, if the ID is already known, there
@@ -2908,12 +2890,11 @@
 <section id="mthGetItemState" xreflabel="getItemState"><title>getItemState</title>
 <indexterm><primary>getItemState</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getItemState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemState(--id--+---------------+--)------><
-                       +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetitemstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a string of 0 or more keywords that indicate the current state of the specified menu item.
@@ -3015,12 +2996,11 @@
 <section id="mthGetMaxHeight" xreflabel="getMaxHeight"><title>getMaxHeight</title>
 <indexterm><primary>getMaxHeight</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getMaxHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMaxHeight---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetmaxheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current maximum height for this menu, in pixels.  Note that 0, indicates that the maximum height is the
@@ -3079,12 +3059,11 @@
 <section id="mthGetMenuHandle" xreflabel="getMenuHandle"><title>getMenuHandle</title>
 <indexterm><primary>getMenuHandle</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getMenuHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMenuHandle(--id--+---------------+--)-----><
-                        +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetmenuhandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the Windows <xref linkend="defHandle"/> of the <xref linkend="ovvUnderlying"/>
@@ -3165,12 +3144,11 @@
 <section id="mthGetPopup" xreflabel="getPopup"><title>getPopup</title>
 <indexterm><primary>getPopup</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getPopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getPopup(--id--+---------------+--)----------><
-                   +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgetpopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the specified popup menu from this menu. This menu is unchanged.
@@ -3261,12 +3239,11 @@
 <section id="mthGetTextClsMenu" xreflabel="getText"><title>getText</title>
 <indexterm><primary>getText</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getText(--id--+---------------+--)-----------><
-                  +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgettextclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the text, the label, for the specified menu item. Separators do not have any text.
@@ -3351,12 +3328,11 @@
 <section id="mthGetType" xreflabel="getType"><title>getType</title>
 <indexterm><primary>getType</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>getType</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getType(--id--+---------------+--)-----------><
-                  +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgettype.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a string of 0 or more keywords that indicate the type of the specified menu item.
@@ -3481,12 +3457,11 @@
 <section id="mthGray" xreflabel="gray"><title>gray</title>
 <indexterm><primary>gray</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>gray</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--gray(--IDs--+--------------+--)--------------><
-                +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthgray.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Grays one or more menu items. Separators can not be grayed. Note that disable and gray are the exact same thing.
@@ -3574,12 +3549,11 @@
 <section id="mthHilite" xreflabel="hilite"><title>hilite</title>
 <indexterm><primary>hilite</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>hilite</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hilite(--IDs--+--------------+--)------------><
-                  +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthhilite.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   High lights one or more menu items. Separators can not be high lighted. A high lighted menu item is drawn as though it
@@ -3655,16 +3629,11 @@
 <section id="mthInsertItem" xreflabel="insertItem"><title>insertItem</title>
 <indexterm><primary>insertItem</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>insertItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertItem(-idBefore-,-id-,-text--+----------+--+--------+------->
-                                      +-,-state--+  +-,-type-+
-
->------------+--------------+--+-----------+--+---------+--)---------><
-             +-,-byPosition-+  +-,-connect-+  +-,-mName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthinsertitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new menu command item into this menu.
@@ -3905,13 +3874,11 @@
 <section id="mthInsertPopup" xreflabel="insertPopup"><title>insertPopup</title>
 <indexterm><primary>insertPopup</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>insertPopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertPopup(-idBefore-,-id-,-pop-,-txt-+----------+-+--------+-+---------+--)--><
-                                           +-,-state--+ +-,-type-+ +-,-byPos-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthinsertpopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new submenu into this menu.
@@ -4125,12 +4092,11 @@
 <section id="mthInsertSeparator" xreflabel="insertSeparator"><title>insertSeparator</title>
 <indexterm><primary>insertSeparator</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>insertSeparator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertSeparator(--idBefore-,-id--+---------+--)-------------><
-                                     +-,-byPos-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthinsertseparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a separator into this menu at the specified position.
@@ -4214,12 +4180,11 @@
 <section id="mthIsCheckedMenu" xreflabel="isChecked"><title>isChecked</title>
 <indexterm><primary>isChecked</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isChecked</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isChecked(--id--+---------------+--)---------><
-                    +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthischeckedmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is checked.
@@ -4279,12 +4244,11 @@
 <section id="mthIsCommandItem" xreflabel="isCommandItem"><title>isCommandItem</title>
 <indexterm><primary>isCommandItem</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isCommandItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isCommandItem(--id--+---------------+--)-----><
-                        +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthiscommanditem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is command menu item, that is if the menu item is one that a user would expect
@@ -4345,12 +4309,11 @@
 <section id="mthIsDisabled" xreflabel="isDisabled"><title>isDisabled</title>
 <indexterm><primary>isDisabled</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isDisabled</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isDisabled(--id--+---------------+--)--------><
-                     +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisdisabled.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is disabled or not.
@@ -4410,12 +4373,11 @@
 <section id="mthIsEnabledClsMenu" xreflabel="isEnabled"><title>isEnabled</title>
 <indexterm><primary>isEnabled</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isEnabled</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isEnabled(--id--+---------------+--)---------><
-                    +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisenabledclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is enabled or not.
@@ -4475,12 +4437,11 @@
 <section id="mthIsGrayed" xreflabel="isGrayed"><title>isGrayed</title>
 <indexterm><primary>isGrayed</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isGrayed</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isEnabled(--id--+---------------+--)---------><
-                    +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisgrayed.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is grayed or not.
@@ -4540,12 +4501,11 @@
 <section id="mthIsPopup" xreflabel="isPopup"><title>isPopup</title>
 <indexterm><primary>isPopup</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isPopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isPopup(--id--+---------------+--)-----------><
-                  +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthispopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is a submenu (a pop up menu.)
@@ -4606,12 +4566,11 @@
 <section id="mthIsSeparator" xreflabel="isSeparator"><title>isSeparator</title>
 <indexterm><primary>isSeparator</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isSeparator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isSeparator(--id--+---------------+--)-------><
-                      +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisseparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the specified menu item is a separator.
@@ -4672,12 +4631,11 @@
 <section id="mthIsValidItemID" xreflabel="isValidItemID"><title>isValidItemID</title>
 <indexterm><primary>isValidItemID</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isValidItemID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isValidItemID(--id--+---------------+--)---------><
-                        +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisvaliditemid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if a specific menu item <xref linkend="sctMenuItemIDs"/> is valid for this menu and if one of the
@@ -4779,12 +4737,11 @@
 <section id="mthIsValidMenu" xreflabel="isValidMenu"><title>isValidMenu</title>
 <indexterm><primary>isValidMenu</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isValidMenu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isValidMenu--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisvalidmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Checks if this menu is valid. This menu would not be valid if it has been
@@ -4810,12 +4767,11 @@
 <section id="mthIsValidMenuHandle" xreflabel="isValidMenuHandle"><title>isValidMenuHandle</title>
 <indexterm><primary>isValidMenuHandle</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>isValidMenuHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isValidMenuHandle(--handle--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisvalidmenuhandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Given a <xref linkend="defHandle"/>, determines if the handle is a menu handle and, if it is, if the menu
@@ -4848,12 +4804,11 @@
 <section id="mthItemTextToMethodName" xreflabel="itemTextToMethodName"><title>itemTextToMethodName</title>
 <indexterm><primary>itemTextToMethodName</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>itemTextToMethodName</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemTextToMethodName(--text--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthitemtexttomethodname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Converts <emphasis role="italic">text</emphasis> to a method name as if <emphasis role="italic">text</emphasis> were
@@ -4938,12 +4893,11 @@
 <section id="mthReleaseMenuHandle" xreflabel="releaseMenuHandle"><title>releaseMenuHandle</title>
 <indexterm><primary>releaseMenuHandle</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>releaseMenuHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseMenuHandle(--handle--)---------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthreleasemenuhandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases (frees) the operating system resources used by a menu. The menu is specified by its Windows
@@ -4996,12 +4950,11 @@
 <section id="mthRemoveItem" xreflabel="removeItem"><title>removeItem</title>
 <indexterm><primary>removeItem</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>removeItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeItem(--id--+---------------+--)--------><
-                     +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthremoveitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes (deletes) the specified menu command item from this menu.
@@ -5082,12 +5035,11 @@
 <section id="mthRemovePopup" xreflabel="removePopup"><title>removePopup</title>
 <indexterm><primary>removePopup</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>removePopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removePopup(--id--+---------------+--)-------><
-                      +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthremovepopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes, but does not delete, the specified popup menu from the menu.
@@ -5178,12 +5130,11 @@
 <section id="mthRemoveSeparator" xreflabel="removeSeparator"><title>removeSeparator</title>
 <indexterm><primary>removeSeparator</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>removeSeparator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeSeparator(--id--+---------------+--)---><
-                          +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthremoveseparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes (deletes) the specified menu separator from this menu.
@@ -5278,12 +5229,11 @@
 <section id="mthSetAutoConnection" xreflabel="setAutoConnection"><title>setAutoConnection</title>
 <indexterm><primary>setAutoConnection</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>setAutoConnection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setAutoConnection(--onOff--+----------+--)---><
-                               +-,-mName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthsetautoconnection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Set the current status of <xref linkend="varAutoConnection"/>.
@@ -5368,12 +5318,11 @@
 <section id="mthSetHelpID" xreflabel="setHelpID"><title>setHelpID</title>
 <indexterm><primary>setHelpID</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>setHelpID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setHelpID(--id--+------------+--)------------><
-                    +-,-recurse--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthsethelpid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the Help context identifier for the this menu, and optionally all submenus.
@@ -5447,12 +5396,11 @@
 <section id="mthSetID" xreflabel="setID"><title>setID</title>
 <indexterm><primary>setID</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>setID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setID(--id-,-newID--+--------------+--)------><
-                        +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthsetid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets or resets the resource ID of the specified menu item.
@@ -5517,12 +5465,11 @@
 <section id="mthSetMaxHeight" xreflabel="setMaxHeight"><title>setMaxHeight</title>
 <indexterm><primary>setMaxHeight</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>setMaxHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMaxHeight(--height--+------------+--)-----><
-                           +-,-recurse--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthsetmaxheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the maximum height for this menu, and optionally all submenus.
@@ -5598,12 +5545,11 @@
 <section id="mthSetTextClsMenu" xreflabel="setText"><title>setText</title>
 <indexterm><primary>setText</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>setText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setText(--id--,--text--+---------------+--)--><
-                           +-,-byPosition--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthsettextclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text of the specified menu item. Separator menu items do not have text.
@@ -5668,12 +5614,11 @@
 <section id="mthUncheckClsMenu" xreflabel="uncheck"><title>uncheck</title>
 <indexterm><primary>uncheck</primary><secondary>menu object</secondary></indexterm>
 <indexterm><primary>menu object</primary><secondary>uncheck</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--uncheck(--IDs--+--------------+--)-----------><
-                   +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthuncheckclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Unchecks one or more menu items. Separators can not be checked.
@@ -5776,12 +5721,11 @@
 <section id="mthUnhilite" xreflabel="unhilite"><title>unhilite</title>
 <indexterm><primary>unhilite</primary></indexterm>
 <indexterm><primary>menu object</primary><secondary>unhilite</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--unhilite(--IDs--+--------------+--)-----------><
-                    +-,-byPosition-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthunhilite.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the high light from one or more menu items. Separators can not be high lighted. A high lighted menu item is
@@ -5913,12 +5857,11 @@
 <section id="mthAttachTo" xreflabel="attachTo"><title>attachTo</title>
 <indexterm><primary>attachTo</primary></indexterm>
 <indexterm><primary>menu bar object</primary><secondary>attachTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--attachTo(--dlg--)--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthattachto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Attaches this menu bar to the specified dialog.
@@ -6038,12 +5981,11 @@
 <section id="mthDetach" xreflabel="detach"><title>detach</title>
 <indexterm><primary>detach</primary></indexterm>
 <indexterm><primary>menu bar object</primary><secondary>detach</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--detach---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthdetach.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Detaches this menu bar from its assigned dialog.
@@ -6095,12 +6037,11 @@
 <section id="mthIsAttached" xreflabel="isAttached"><title>isAttached</title>
 <indexterm><primary>isAttached</primary></indexterm>
 <indexterm><primary>menu bar object</primary><secondary>isAttached</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isAttached-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisattached.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this menu bar is currently attached to a dialog.
@@ -6131,12 +6072,11 @@
 <section id="mthRedrawClsMenu" xreflabel="redraw"><title>redraw</title>
 <indexterm><primary>redraw</primary><secondary>menu bar object</secondary></indexterm>
 <indexterm><primary>menu bar object</primary><secondary>redraw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--redraw---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthredrawclsmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tells the dialog this menu bar is attached to, to redraw the menu.
@@ -6175,12 +6115,11 @@
 <section id="mthReplace" xreflabel="replace"><title>replace</title>
 <indexterm><primary>replace</primary></indexterm>
 <indexterm><primary>menu bar object</primary><secondary>replace</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--replace(--newMenuBar--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthreplace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   If this menu bar is attached to a dialog, the menu bar for the dialog is replaced by the specified menu bar.
@@ -6318,12 +6257,11 @@
 
 <section id="mthNewClsBinaryMenuBar" xreflabel="new"><title>new (Class)</title>
 <indexterm><primary>new</primary><secondary>BinaryMenuBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(-+----------+-+------+-+-------+-+------------+-+--------+-+---------+-)--><
-         +--menuSrc-+ +-,-id-+ +-,-hID-+ +-,-attachTo-+ +-,-auto-+ +-,-mName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthnewclsbinarymenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>BinaryMenuBar</computeroutput> object.
@@ -6549,13 +6487,11 @@
 <section id="mthNewClsScriptMenuBar" xreflabel="new"><title>new (Class)</title>
 <indexterm><primary>new</primary><secondary>ScriptMenuBar class</secondary></indexterm>
 <indexterm><primary>ScriptMenuBar class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--rcFile--+------+-+----------+-+---------+-+-----------+-+------------+-)--><
-                  +-,-id-+ +-,-helpID-+ +-,-count-+ +-,-connect-+ +-,-attachTo-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthnewclsscriptmenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ScriptMenuBar</computeroutput> object. The menu template is obtained from the
@@ -6766,14 +6702,11 @@
 
 <section id="mthNewClsUserMenuBar" xreflabel="new"><title>new (Class)</title>
 <indexterm><primary>new</primary><secondary>UserMenuBar class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+-----+-+----------+-+---------+-+--------+-+---------+--)-----------><
-          +--id-+ +-,-helpID-+ +-,-count-+ +-,-auto-+ +-,-mName-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthnewclsusermenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>UserMenuBar</computeroutput> object. The menu template of a user menu bar is
@@ -6916,12 +6849,11 @@
 <section id="mthAddItem" xreflabel="addItem"><title>addItem</title>
 <indexterm><primary>addItem</primary></indexterm>
 <indexterm><primary>UserMenuBar class</primary><secondary>addItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addItem(--id-,-text--+---------+--+---------+--)------------><
-                         +-,-opts--+  +-,-mName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthadditem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a menu command item to the menu template. This method is only valid after the
@@ -7106,12 +7038,11 @@
 <section id="mthAddPopup" xreflabel="addPopup"><title>addPopup</title>
 <indexterm><primary>addPopup</primary></indexterm>
 <indexterm><primary>UserMenuBar class</primary><secondary>addPopup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addPopup(--id--,--name--+--------+--+----------+--)----><
-                            +-,-opts-+  +-,-helpID-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthaddpopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a popup menu, a submenu, to the menu template. This method is only valid after the
@@ -7285,12 +7216,11 @@
 <section id="mthAddSeparatorMenu" xreflabel="addSeparator"><title>addSeparator</title>
 <indexterm><primary>addSeparator</primary><secondary>UserMenuBar class</secondary></indexterm>
 <indexterm><primary>UserMenuBar class</primary><secondary>addSeparator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addSeparator(--id--+---------+--)------------><
-                       +-,-opts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthaddseparatormenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a separator, which is a horizontal line, to the menu template. This method is only valid after the
@@ -7414,12 +7344,11 @@
 <section id="mthComplete" xreflabel="complete"><title>complete</title>
 <indexterm><primary>complete</primary></indexterm>
 <indexterm><primary>UserMenuBar class</primary><secondary>complete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--complete-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthcomplete.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">complete</emphasis> method finalizes the in-memory template and converts it to an actual
@@ -7477,12 +7406,11 @@
 <section id="mthIsComplete" xreflabel="isComplete"><title>isComplete</title>
 <indexterm><primary>isComplete</primary></indexterm>
 <indexterm><primary>UserMenuBar class</primary><secondary>isComplete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isComplete-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthiscomplete.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if the menu template has been finished and converted to a menu.
@@ -7720,12 +7648,11 @@
 <section id="mthConnectContextMenuCls" xreflabel="connectContextMenu"><title>connectContextMenu (Class)</title>
 <indexterm><primary>connectContextMenu</primary><secondary>PopupMenu class</secondary><tertiary>class method</tertiary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>connectContextMenu</secondary><tertiary>class method</tertiary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectContextMenu(--dlg--,--methodName--+---------+--+-----------+--)-----><
-                                             +-,-hwnd--+  +-,-handles-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectcontextmenucls.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects the context menu <xref linkend="ovvEvents"/> notification to a method in a Rexx dialog.
@@ -7839,12 +7766,11 @@
 <section id="mthNewClsPopupMenu" xreflabel="new"><title>new (Class)</title>
 <indexterm><primary>new</primary><secondary>PopupMenu class</secondary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+----+--+-----------+--)---------------><
-          +-id-+  +-,-helpID--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthnewclspopupmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>PopupMenu</computeroutput> object. Initially the menu is empty.
@@ -7919,12 +7845,11 @@
 <section id="mthAssignTo" xreflabel="assignTo"><title>assignTo</title>
 <indexterm><primary>assignTo</primary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>assignTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--assignTo(--dlg--+-------+-+----------+--)----><
-                    +-,-auto+ +-,-mName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthassignto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns this popup menu to a dialog. This is only used when the menu is used as a context, or shortcut, menu.
@@ -8029,12 +7954,11 @@
 <section id="mthConnectContextMenu" xreflabel="connectContextMenu"><title>connectContextMenu</title>
 <indexterm><primary>connectContextMenu</primary><secondary>PopupMenu class</secondary><tertiary>instance method</tertiary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>connectContextMenu</secondary><tertiary>instance method</tertiary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectContextMenu(--methodName--+--------+--+---------+--)----------------><
-                                     +-,-dlg--+  +-,-hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectcontextmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects the context menu <xref linkend="ovvEvents"/> notification to a method in a Rexx dialog.
@@ -8151,12 +8075,11 @@
 <section id="mthIsAssigned" xreflabel="isAssigned"><title>isAssigned</title>
 <indexterm><primary>isAssigned</primary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>isAssigned</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isAssigned-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthisassigned.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this menu has an assigned owner.
@@ -8210,12 +8133,11 @@
 <section id="mthShowClsPopupMenu" xreflabel="show"><title>show</title>
 <indexterm><primary>show</primary><secondary>PopupMenu class</secondary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>show</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--show(--p--+-------+--+--------+--+--------------+--+---------------+--)----><
-              +-,-dlg-+  +-,-opts-+  +-,-bothButtons-+  +-,-excludeRect-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthshowclspopupmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Displays a context menu and returns after the user has selected an item or canceled the menu.  When the user selects an
@@ -8487,12 +8409,11 @@
 <section id="mthTrack" xreflabel="track"><title>track</title>
 <indexterm><primary>track</primary></indexterm>
 <indexterm><primary>PopupMenu class</primary><secondary>track</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--track(--p--+-------+--+--------+--+--------------+--+---------------+--)---><
-               +-,-dlg-+  +-,-opts-+  +-,-bothButtons-+  +-,-excludeRect-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthtrack.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Displays a context menu and returns the menu ID that the user has selected.  When the user selects an item, <emphasis
@@ -8959,12 +8880,11 @@
 
 <section id="mthNewClsSystemMenu" xreflabel="new"><title>new (Class)</title>
 <indexterm><primary>new</primary><secondary>SystemMenu class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--dlg--)---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthnewclssystemmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>SystemMenu</computeroutput> object.
@@ -9042,12 +8962,11 @@
 <section id="mthConnectAllCommandEventsClsSystemMenu" xreflabel="connectAllCommandEvents"><title>connectAllCommandEvents</title>
 <indexterm><primary>connectAllCommandEvents</primary><secondary>SystemMenu class</secondary></indexterm>
 <indexterm><primary>SystemMenu class</primary><secondary>connectAllCommandEvents</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectAllCommandEvents(--+-------+--+-------+--)-----------><
-                              +--mth--+  +-,-dlg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectallcommandeventsclssystemmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects every command item in the system menu to a method, or methods, in the Rexx dialog.
@@ -9139,12 +9058,11 @@
 <section id="mthConnectCommandEventClsSystemMenu" xreflabel="connectCommandEvent"><title>connectCommandEvent</title>
 <indexterm><primary>connectCommandEvent</primary><secondary>SystemMenu class</secondary></indexterm>
 <indexterm><primary>SystemMenu class</primary><secondary>connectCommandEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectCommandEvent(--id--,--methodName--+--------+--)---------------------><
-                                             +-,-dlg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectcommandeventclssystemmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a system menu command item <xref linkend="ovvEvents"/> notification with a method in a Rexx
@@ -9249,12 +9167,11 @@
 <section id="mthRevert" xreflabel="revert"><title>revert</title>
 <indexterm><primary>revert</primary></indexterm>
 <indexterm><primary>SystemMenu class</primary><secondary>revert</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--revert---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthrevert.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reverts the system menu for the dialog back to the standard system menu.
@@ -9321,12 +9238,11 @@
 <section id="mthConnectSomeCommandEventsClsSystemMenu" xreflabel="connectSomeCommandEvents"><title>connectSomeCommandEvents</title>
 <indexterm><primary>connectSomeCommandEvents</primary><secondary>SystemMenu class</secondary></indexterm>
 <indexterm><primary>SystemMenu class</primary><secondary>connectSomeCommandEvents</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectSomeCommandEvents(--ids-+-------+-+--------------+-+-------+--)-----><
-                                   +-,-mth-+ +-,-byPosition-+ +-,-dlg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/menus/menus_mthconnectsomecommandeventsclssystemmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a collection of menu command items to a method, or methods, in the Rexx dialog.

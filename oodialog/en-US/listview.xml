@@ -740,11 +740,11 @@
 <para>
   List view objects can not be instantiated by the programmer from Rexx code. Rather a list-view object is obtained
   by using the <xref linkend="mthNewListView"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newListView(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_tmthnewlistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newListView() [PlainBaseDialog method] -->
 
@@ -753,12 +753,11 @@
 <para>
   A list-view object can be created in the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateListView"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createListView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_tmthcreatelistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createListView() [UserDialog method] -->
 
@@ -769,25 +768,22 @@
   To connect event notifications from a list-view object use the <xref linkend="mthConnectListViewEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectListViewEvent(--id--,--event--+---------------+--)----><
-                                        +-,--methodName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_tmthconnectlistviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectListViewEvent() [EventNotification method] -->
 
 <section id="mthAddClsListview" xreflabel="add"><title>add</title>
 <indexterm><primary>add</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>add</secondary></indexterm>
-<programlisting>
-<![CDATA[
-          +-------+
-          V       |
->>--add(----+-----+--text--+--------+--)---------><
-            +--,--+        +-,-icon-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">add</emphasis> method adds a new item to a list-view, or defines the text
@@ -910,11 +906,11 @@
 <section id="mthAddExtendedStyle" xreflabel="addExtendedStyle"><title>addExtendedStyle</title>
 <indexterm><primary>addExtendedStyle</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>addExtendedStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-addExtendedStyle(--style--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddextendedstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addExtendedStyle</emphasis> method adds one or more of the <link
@@ -1151,11 +1147,11 @@
 <section id="mthAddFullRow" xreflabel="addFullRow"><title>addFullRow</title>
 <indexterm><primary>addFullRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>addFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addFullRow(--row--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Add an item to the list-view at the end of the list using a <link linkend="clsLvFullRow">LvFullRow</link> object.
@@ -1225,14 +1221,11 @@
 <section id="mthAddRow" xreflabel="addRow"><title>addRow</title>
 <indexterm><primary>addRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>addRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                     +-,----+
-                                     V      |
->>--addRow(--+------+--,--------+--+--------+--)-><
-             +-item-+  +-,-icon-+  +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addRow</emphasis> method adds a new item to a list-view. This method is
@@ -1304,12 +1297,11 @@
 <section id="mthAddRowFromArray" xreflabel="addRowFromArray"><title>addRowFromArray</title>
 <indexterm><primary>addRowFromArray</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>addRowFromArray</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addRowFromArray(--data--+--------------+--+-------------+--)--------------><
-                            +-,-itemIndex--+  +-,-strIfNil--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddrowfromarray.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts an item into this list-view from an array of values.  The string value of each item in the array is used as the
@@ -1388,37 +1380,11 @@
 <section id="mthAddStyleClsListView" xreflabel="addStyle"><title>addStyle</title>
 <indexterm><primary>addStyle</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                              +-------------------+
-                              V                   |
->>-aListControl~addStyle(--"----+-ICON----------+-+--"--)-------><
-                                +-SMALLICON-----+
-                                +-LIST----------+
-                                +-REPORT--------+
-                                +-ALIGNLEFT-----+
-                                +-ALIGNTOP------+
-                                +-AUTOARRANGE---+
-                                +-ASCENDING-----+
-                                +-DESCENDING----+
-                                +-EDIT----------+
-                                +-HSCROLL-------+
-                                +-VSCROLL-------+
-                                +-NOSCROLL------+
-                                +-NOHEADER------+
-                                +-NOSORTHEADER--+
-                                +-NOWRAP--------+
-                                +-SINGLESEL-----+
-                                +-SHOWSELALWAYS-+
-                                +-SHAREIMAGES---+
-                                +-GROUP---------+
-                                +-HIDDEN--------+
-                                +-NOTAB---------+
-                                +-NOBORDER------+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddstyleclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The addStyle method adds new window styles to a
 list-view control.</para>
@@ -1441,11 +1407,11 @@ styles, refer to <xref linkend="mthCreateListView"/>.
 
 <section id="mthAlignLeft" xreflabel="alignLeft"><title>alignLeft</title>
 <indexterm><primary>alignLeft</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--alignLeft------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthalignleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The alignLeft method aligns items along the left
 window border.</para>
@@ -1466,11 +1432,11 @@ window border.</para>
 
 <section id="mthAlignTop" xreflabel="alignTop"><title>alignTop</title>
 <indexterm><primary>alignTop</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--alignTop-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaligntop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The alignTop method aligns items along the upper
 window border.</para>
@@ -1491,11 +1457,11 @@ window border.</para>
 
 <section id="mthArrange" xreflabel="arrange"><title>arrange</title>
 <indexterm><primary>arrange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--arrange--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mtharrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The arrange method aligns items according to the
 current alignment style of the list-view control.</para>
@@ -1516,11 +1482,11 @@ current alignment style of the list-view control.</para>
 
 <section id="mthBkColor" xreflabel="bkColor"><title>bkColor</title>
 <indexterm><primary>bkColor</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--bkColor--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthbkcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The bkColor method retrieves the background color
 for a list-view control.</para>
@@ -1533,11 +1499,11 @@ for a list-view control.</para>
 
 <section id="mthBkColorEquals" xreflabel="bkColor="><title>bkColor=</title>
 <indexterm><primary>bkColor=</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--bkColor = color------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthbkcolorequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The bkColor= method sets the background color of
 a list-view control.</para>
@@ -1570,12 +1536,11 @@ yellow:
 <section id="mthCheckClsListControl" xreflabel="check"><title>check</title>
 <indexterm><primary>check</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~check(--index--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthcheckclslistcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>check</computeroutput> method sets the check mark for
 a list-view item.  This method is only valid for list-view controls that have
@@ -1636,12 +1601,11 @@ with a specified zip code.
 
 <section id="mthCheckAll" xreflabel="checkAll"><title>checkAll</title>
 <indexterm><primary>checkAll</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~CheckAll-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthcheckall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>checkAll</computeroutput> method sets the check mark
 for every list-view item.  This method is only valid for list-view controls that
@@ -1685,13 +1649,11 @@ that allows the user to check all the check boxes:
 
 <section id="mthColumnInfo" xreflabel="columnInfo"><title>columnInfo</title>
 <indexterm><primary>columnInfo</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~columnInfo(--column--)-----------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthcolumninfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The columnInfo method retrieves the attributes
 of a column of a list-view control.</para>
@@ -1729,13 +1691,11 @@ RetStem.!WIDTH variable will be set to 0.
 
 <section id="mthColumnWidth" xreflabel="columnWidth"><title>columnWidth</title>
 <indexterm><primary>columnWidth</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~columnWidth(--column--)----------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthcolumnwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The columnWidth method retrieves the width of a
 column in a report or list view.</para>
@@ -1769,12 +1729,11 @@ when the column is clicked on:
 <section id="mthColumnWidthPX" xreflabel="columnWidthPX"><title>columnWidthPX</title>
 <indexterm><primary>columnWidthPX</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>columnWidthPX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--columnWidthPX(--colIndex--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthcolumnwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the width, in pixels, of the specified column in a list-view control when it has the list or report view styles.
@@ -1812,12 +1771,11 @@ when the column is clicked on:
 <section id="mthDeleteClsListView" xreflabel="delete"><title>delete</title>
 <indexterm><primary>delete</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>delete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delete(--index--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdeleteclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deletes the specified item from the list-view control.
@@ -1864,12 +1822,11 @@ when the column is clicked on:
 <section id="mthDeleteAllClsListview" xreflabel="deleteAll"><title>deleteAll</title>
 <indexterm><primary>deleteAll</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>deleteAll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteAll------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdeleteallclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deletes all items from the list-view control.
@@ -1893,12 +1850,11 @@ when the column is clicked on:
 <section id="mthDeleteColumn" xreflabel="deleteColumn"><title>deleteColumn</title>
 <indexterm><primary>deleteColumn</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>deleteColumn</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteColumn(--colIndex--+------------------+--)------------><
-                             +-,-adjustFullRows-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdeletecolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deletes the specified column in this list-view.
@@ -1979,13 +1935,11 @@ when the column is clicked on:
 
 <section id="mthDeselect" xreflabel="deselect"><title>deselect</title>
 <indexterm><primary>deselect</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~deselect(--item--)---------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdeselect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deselect method deselects an item.</para>
 <variablelist>
@@ -2017,12 +1971,11 @@ when the column is clicked on:
 <section id="mthDeselectAll" xreflabel="deselectAll"><title>deselectAll</title>
 <indexterm><primary>deselectAll</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>deselectAll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deselectAll----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdeselectall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deselects all items in the list-view.
@@ -2057,13 +2010,11 @@ when the column is clicked on:
 <section id="mthDropHighLighted" xreflabel="dropHighlighted"><title>dropHighlighted</title>
 <indexterm><primary>dropHighlighted</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~DropHighlighted------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthdrophighlighted.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The dropHighlighted method retrieves the item that
 is highlighted as a drag-and-drop target.</para>
@@ -2077,13 +2028,11 @@ is highlighted as a drag-and-drop target.</para>
 <section id="mthEdit" xreflabel="edit"><title>edit</title>
 <indexterm><primary>edit</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~edit(--item--)-------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The edit method begins editing of the text of the
 specified list-view item.</para>
@@ -2106,13 +2055,11 @@ other cases.
 <section id="mthEndEdit" xreflabel="endEdit"><title>endEdit</title>
 <indexterm><primary>endEdit</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~EndEdit--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthendedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The endEdit method cancels editing of the list
 view item that is being edited.</para>
@@ -2121,15 +2068,11 @@ view item that is being edited.</para>
 <section id="mthEnsureVisible" xreflabel="ensureVisible"><title>ensureVisible</title>
 <indexterm><primary>ensureVisible</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                         +-0-+
->>-aListControl~ensureVisible(--item--,--+---+--)---------------><
-                                         +-1-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthensurevisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The ensureVisible method ensures that a list-view
 item is entirely or partially visible by scrolling the list-view control,
@@ -2176,15 +2119,11 @@ This is the default.
 <section id="mthFindClsListView" xreflabel="find"><title>find</title>
 <indexterm><primary>find</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                +- -1--+     +-0-+
->>-aListControl~find(--text--,--+------+--,--+---+--)-----------><
-                                +-item-+     +-1-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfindclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The find method searches for a list-view item containing <emphasis role="italic">text</emphasis>. The text of this item must exactly match <emphasis role="italic">text</emphasis>.</para>
 <variablelist>
@@ -2213,17 +2152,11 @@ end of the list.
 
 <section id="mthFindNearestXY" xreflabel="findNearestXY"><title>findNearestXY</title>
 <indexterm><primary>findNearestXY</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~findNearestXY(--x--,--y--+--------------------+--)-------------><
-                                         |       +-DOWN--+    |
-                                         +-,--"--+-UP----+--"-+
-                                                 +-LEFT--+
-                                                 +-RIGHT-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfindnearestxy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The findNearestXY method searches, in the specified
 direction, for the item nearest to the specified position.</para>
@@ -2250,15 +2183,11 @@ direction, for the item nearest to the specified position.</para>
 
 <section id="mthFindPartial" xreflabel="findPartial"><title>findPartial</title>
 <indexterm><primary>findPartial</primary></indexterm>
-<programlisting>
-<![CDATA[
-                                       +- -1--+     +-0-+
->>-aListControl~findPartial(--text--,--+------+--,--+---+--)----><
-                                       +-item-+     +-1-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfindpartial.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The findPartial method searches for a list-view
 item containing <emphasis role="italic">text</emphasis>. An item matches if its text begins with <emphasis role="italic">text</emphasis>.</para>
@@ -2289,11 +2218,11 @@ end of the list.
 <section id="mthFirstVisible" xreflabel="firstVisible"><title>firstVisible</title>
 <indexterm><primary>firstVisible</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>firstVisible</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--firstVisible---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfirstvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the index of the topmost visible item when in this list-view is in list or report view.
@@ -2326,12 +2255,11 @@ end of the list.
 <section id="mthFixFullRowColumns" xreflabel="fixFullRowColumns"><title>fixFullRowColumns</title>
 <indexterm><primary>fixFullRowColumns</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>fixFullRowColumns</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fixFullRowColumns(--colIndex--+-------------+--)------------><
-                                  +-,-inserted--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfixfullrowcolumns.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A convenience method used to adjust the subitem columns in the <xref linkend="clsLvFullRow"/> objects used for <link
@@ -2412,13 +2340,11 @@ end of the list.
 <section id="mthFocus" xreflabel="focus"><title>focus</title>
 <indexterm><primary>focus</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~focus(--item--)------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The focus method assigns the focus to the specified
 item, which is then surrounded by the standard focus rectangle. Although more
@@ -2452,13 +2378,11 @@ than one item can be selected, only one item can have the focus.</para>
 <section id="mthFocused" xreflabel="focused"><title>focused</title>
 <indexterm><primary>focused</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~Focused--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfocused.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The focused method retrieves the number of the
 item that has currently the focus.</para>
@@ -2471,12 +2395,11 @@ item that has currently the focus.</para>
 
 <section id="mthGetCheck" xreflabel="getCheck"><title>getCheck</title>
 <indexterm><primary>getCheck</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~getCheck(--index--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetcheck.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>getCheck</computeroutput> method determines if the
 item at the specified list index has a checked check box. This method will
@@ -2538,12 +2461,11 @@ determine if a list-view control currently has the check box extended style.
 <section id="mthGetColumnCount" xreflabel="getColumnCount"><title>getColumnCount</title>
 <indexterm><primary>getColumnCount</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getColumnCount-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetcolumncount.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method returns the number of columns in the list-view control when it is in report view.
@@ -2577,12 +2499,11 @@ colCount = list~getColumnCount
 <section id="mthGetColumnInfo" xreflabel="getColumnInfo"><title>getColumnInfo</title>
 <indexterm><primary>getColumnInfo</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getColumnInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getColumnInfo(--index--,--directory--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetcolumninfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves information for the column specified in a <computeroutput>Directory</computeroutput> object.
@@ -2698,12 +2619,11 @@ colCount = list~getColumnCount
 <section id="mthGetColumnOrder" xreflabel="getColumnOrder"><title>getColumnOrder</title>
 <indexterm><primary>getColumnOrder</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getColumnOrder-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetcolumnorder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current column order of the list-view when in report view. The order of the columns can
@@ -2820,12 +2740,11 @@ Current order:
 <section id="mthGetColumnText" xreflabel="getColumnText"><title>getColumnText</title>
 <indexterm><primary>getColumnText</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getColumnText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getColumnText(--index--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetcolumntext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the column header text for a list-view when it is in report view.
@@ -2858,12 +2777,11 @@ Current order:
 <section id="mthGetExtendedStyleClsListView" xreflabel="getExtendedStyle"><title>getExtendedStyle</title>
 <indexterm><primary>getExtendedStyle</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getExtendedStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~GetExtendedStyle-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetextendedstyleclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>getExtendedStyle</computeroutput> method returns
 the extended <link linkend="varListControlExtendedStyles">styles</link> of a
@@ -2955,12 +2873,11 @@ view control does have the style.
 
 <section id="mthGetExtendedStyleRaw" xreflabel="getExtendedStyleRaw"><title>getExtendedStyleRaw</title>
 <indexterm><primary>getExtendedStyleRaw</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~GetExtendedStyleRaw--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetextendedstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>getExtendedStyleRaw</computeroutput> method returns
 the extended <link linkend="varListControlExtendedStyles">styles</link> of a
@@ -3027,12 +2944,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetFullRow" xreflabel="getFullRow"><title>getFullRow</title>
 <indexterm><primary>getFullRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFullRow(--itemIndex--+-----------------+--)--------------><
-                            +-,-useForSorting-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <link linkend="clsLvFullRow">LvFullRow</link> object for the specified item in this list view.
@@ -3140,11 +3056,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetHoverTime" xreflabel="getHoverTime"><title>getHoverTime</title>
 <indexterm><primary>getHoverTime</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getHoverTime---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgethovertime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method retrieves the current hover time.  The hover time is expressed as milliseconds.  The hover time only affects
@@ -3295,11 +3211,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetItem" xreflabel="getItem"><title>getItem</title>
 <indexterm><primary>getItem</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItem(--_item--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns some, or all, of the information the list-view maintains on the specified item. The information is returned as a
@@ -3417,12 +3333,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetItemDataClsListView" xreflabel="getItemData"><title>getItemData</title>
 <indexterm><primary>getItemData</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemData(--index--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetitemdataclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the item data associated with the specified list-view item.
@@ -3521,12 +3436,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetItemInfo" xreflabel="getItemInfo"><title>getItemInfo</title>
 <indexterm><primary>getItemInfo</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getItemInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemInfo(--index--,--directory--+------------+--)--------><
-                                       +-,-subItem--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetiteminfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the attributes of an item, or one of its subitems, in a <computeroutput>Directory</computeroutput> object.
@@ -3669,12 +3583,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetItemPos" xreflabel="getItemPos"><title>getItemPos</title>
 <indexterm><primary>getItemPos</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getItemPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemPos(--index--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetitempos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the <xref linkend="defClientArea"/> coordinates of an item in a list-view control as a
@@ -3728,12 +3641,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetItemRect" xreflabel="getItemRect"><title>getItemRect</title>
 <indexterm><primary>getItemRect</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getItemRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemRect(--index--+---------+--)----------><
-                         +-,-part--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetitemrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the bounding <xref linkend="ovvRectangleCoordinates"/> for all or part of an item in the current view.
@@ -3842,12 +3754,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetSubitem" xreflabel="getSubitem"><title>getSubitem</title>
 <indexterm><primary>getSubitem</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getSubitem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSubitem(--_item--+----------------+--)----><
-                        +-,-subItemIndex-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Receives some, or all, of the information of a subitem of a list-view item. The information is returned as a <link
@@ -3955,12 +3866,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetSubitemRect" xreflabel="getSubitemRect"><title>getSubitemRect</title>
 <indexterm><primary>getSubitemRect</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getSubitemRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSubitemRect(--index-,-subitemIdx--+---------+--)---------><
-                                         +-,-part--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetsubitemrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the bounding <xref linkend="ovvRectangleCoordinates"/> for all or part of a subitem in the current view
@@ -4079,11 +3989,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetToolTipsClsListview" xreflabel="getToolTips"><title>getToolTips</title>
 <indexterm><primary>getToolTips</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getToolTips</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getToolTips----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgettooltipsclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the child <link linkend="clsToolTip">ToolTip</link> control used by this list-view.
@@ -4108,11 +4018,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthGetView" xreflabel="getView"><title>getView</title>
 <indexterm><primary>getView</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>getView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getView--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthgetview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current view of this list-view.
@@ -4187,12 +4097,11 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthHasCheckBoxes" xreflabel="hasCheckBoxes"><title>hasCheckBoxes</title>
 <indexterm><primary>hasCheckBoxes</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>hasCheckBoxes</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hasCheckBoxes--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthhascheckboxes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the list-view has the CHECKBOXES extended style.
@@ -4217,26 +4126,29 @@ replaces the <computeroutput>getExtendedStyle</computeroutput> invocation with a
 <section id="mthHitTestInfoClsListView" xreflabel="hitTestInfo"><title>hitTestInfo</title>
 <indexterm><primary>hitTestInfo</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>hitTestInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
+<para>Form 1:</para>
 
-Form 1:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthhittestinfoclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hitTestInfo(--pos--+---------+--)------------><
-                       +-,-info--+
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthhittestinfoclslistview2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hitTestInfo(--x--,--y--+---------+--)--------><
-                           +-,-info--+
+<para>Generic Form:</para>
 
-Generic Form:
-
->>--hitTestInfo(--hitPoint--+---------+--)-------><
-                            +-,-info--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthhittestinfoclslistview3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines which list-view item, if any, is at the specified position.
@@ -4502,13 +4414,11 @@ Generic Form:
 <section id="mthInsertClsListControl" xreflabel="insert"><title>insert</title>
 <indexterm><primary>insert</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insert(--+------+--,--+---------+--,--text--+--------+--)---><
-             +-item-+     +-subitem-+           +-,-icon-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthinsertclslistcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <computeroutput>insert</computeroutput> method inserts a new item into the list-view control, or
@@ -4597,12 +4507,11 @@ Generic Form:
 <section id="mthInsertColumn" xreflabel="insertColumn"><title>insertColumn</title>
 <indexterm><primary>insertColumn</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>insertColumn</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertColumn(--+----------+-txt-,-width-+-------+-+------------------+--)--><
-                   +--colIdx--+             +-,-fmt-+ +-,-adjustFullRows-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthinsertcolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new column into this list-view, using <link linkend="defDialogUnit">dialog</link> units to specify the width.
@@ -4719,12 +4628,11 @@ Generic Form:
 <section id="mthInsertColumnPX" xreflabel="insertColumnPX"><title>insertColumnPX</title>
 <indexterm><primary>insertColumnPX</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>insertColumnPX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertColumnPX(-+--------+-,-txt-,-width-+-------+-+------------------+-)--><
-                    +-colIdx-+               +-,-fmt-+ +-,-adjustFullRows-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthinsertcolumnpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new column into the list-view specifying the column width in pixels.
@@ -4854,11 +4762,11 @@ Generic Form:
 <section id="mthInsertFullRow" xreflabel="insertFullRow"><title>insertFullRow</title>
 <indexterm><primary>insertFullRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>insertFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertFullRow(--row--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthinsertfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds an item to the list-view by inserting it into the list at the position specified by the <emphasis
@@ -4923,12 +4831,11 @@ Generic Form:
 <section id="mthIsCheckedClsListControl" xreflabel="isChecked"><title>isChecked</title>
 <indexterm><primary>isChecked</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>isChecked</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~isChecked(--index--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthischeckedclslistcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>isChecked</computeroutput> method determines if a
 check box for a list-view item is checked or not.  This method will always
@@ -4985,15 +4892,11 @@ has a check mark, then that patient is mailed a statement.
 <section id="mthItemInfo" xreflabel="itemInfo"><title>itemInfo</title>
 <indexterm><primary>itemInfo</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--itemInfo(--item--,--+--------+--)------------><
-                        +-column-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthiteminfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The itemInfo method retrieves the attributes of a list-view item as a <computeroutput>Stem</computeroutput> object.
@@ -5054,13 +4957,11 @@ and on the system colors used for a selection.
 
 <section id="mthItemPos" xreflabel="itemPos"><title>itemPos</title>
 <indexterm><primary>itemPos</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~itemPos(--item--)----------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitempos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemPos method retrieves the position of the
 upper left corner of the item.</para>
@@ -5090,13 +4991,11 @@ self~connectListViewEvent(104,"BEGINDRAG","mthDefListDragHandler")
 <section id="mthItemsClsListView" xreflabel="items"><title>items</title>
 <indexterm><primary>items</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~Items----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitemsclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The items method retrieves the number of items
 in a list-view control.</para>
@@ -5109,13 +5008,11 @@ in a list-view control.</para>
 
 <section id="mthItemsPerPage" xreflabel="itemsPerPage"><title>itemsPerPage</title>
 <indexterm><primary>itemsPerPage</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~ItemsPerPage---------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitemsperpage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemsPerPage method calculates the number of
 items that vertically fit the visible area of a list-view control that is
@@ -5131,13 +5028,11 @@ view control.
 
 <section id="mthItemState" xreflabel="itemState"><title>itemState</title>
 <indexterm><primary>itemState</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~itemState(--item--)--------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitemstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemState method retrieves the state of a list
 view item.</para>
@@ -5174,15 +5069,11 @@ and on the system colors used for a selection.
 
 <section id="mthItemText" xreflabel="itemText"><title>itemText</title>
 <indexterm><primary>itemText</primary></indexterm>
-<programlisting>
-<![CDATA[
-                                    +-0------+
->>-aListControl~itemText(--item--,--+--------+--)---------------><
-                                    +-column-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitemtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemText method retrieves the text of a list
 view item or a column.</para>
@@ -5207,13 +5098,11 @@ view item or a column.</para>
 <section id="mthLast" xreflabel="last"><title>last</title>
 <indexterm><primary>last</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~Last-----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthlast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The last method retrieves the number of the last
 item in a list-view control.</para>
@@ -5226,13 +5115,11 @@ item in a list-view control.</para>
 
 <section id="mthLastSelected" xreflabel="lastSelected"><title>lastSelected</title>
 <indexterm><primary>lastSelected</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~LastSelected---------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthlastselected.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The lastSelected method returns the number of the
 item selected last.</para>
@@ -5246,12 +5133,11 @@ item selected last.</para>
 <section id="mthModify" xreflabel="modify"><title>modify</title>
 <indexterm><primary>modify</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modify(--+------+--,--+---------+--,--text--+--------+--)---><
-             +-item-+     +-subitem-+           +-,-icon-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodify.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">modify</emphasis> method modifies or sets the text for the item label, or
@@ -5347,19 +5233,11 @@ item selected last.</para>
 
 <section id="mthModifyColumn" xreflabel="modifyColumn"><title>modifyColumn</title>
 <indexterm><primary>modifyColumn</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~modifyColumn(--column--,--+------+--,--width---->
-                                          +-text-+
-
->--+---------------------+--)-----------------------------------><
-   |       +-LEFT---+    |
-   +-,--"--+-CENTER-+--"-+
-           +-RIGHT--+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodifycolumn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The modifyColumn method sets new attributes for
 a column of a list-view control.</para>
@@ -5414,12 +5292,11 @@ column. It can be one of the following values:
 <section id="mthModifyColumnPX" xreflabel="modifyColumnPX"><title>modifyColumnPX</title>
 <indexterm><primary>modifyColumnPX</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>modifyColumnPX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modifyColumnPX(--index--+---------+--+----------+--+--------+--)-----------><
-                            +-,-text--+  +-,-width--+  +-,-fmt--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodifycolumnpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies some, or all, of the attributes of an existing column in a list-view control.
@@ -5521,11 +5398,11 @@ column. It can be one of the following values:
 <section id="mthModifyFullRow" xreflabel="modifyFullRow"><title>modifyFullRow</title>
 <indexterm><primary>modifyFullRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>modifyFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modifyFullRow(--row--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodifyfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies the information for an item, and all its subitems, in a list-view using a <xref linkend="clsLvFullRow"/> object.
@@ -5615,11 +5492,11 @@ column. It can be one of the following values:
 <section id="mthModifyItem" xreflabel="modifyItem"><title>modifyItem</title>
 <indexterm><primary>modifyItem</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>modifyItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modifyItem(--lvItem--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodifyitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies some or all of the data this list-view maintains for an item using a <xref linkend="clsLvItem"/> object.
@@ -5706,11 +5583,11 @@ column. It can be one of the following values:
 <section id="mthModifySubitem" xreflabel="modifySubitem"><title>modifySubitem</title>
 <indexterm><primary>modifySubitem</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>modifySubitem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modifySubitem(--lvSubitem--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthmodifysubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies some or all of the data this list-view maintains for a subitem of an item using a <xref linkend="clsLvSubItem"/>
@@ -5787,13 +5664,11 @@ column. It can be one of the following values:
 <section id="mthNext" xreflabel="next"><title>next</title>
 <indexterm><primary>next</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~next(--item--)-------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The next method retrieves the item that follows,
 or is to the right of, <emphasis role="italic">item</emphasis>.</para>
@@ -5814,13 +5689,11 @@ or is to the right of, <emphasis role="italic">item</emphasis>.</para>
 
 <section id="mthNextLeft" xreflabel="nextLeft"><title>nextLeft</title>
 <indexterm><primary>nextLeft</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~nextLeft(--item--)---------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnextleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The nextLeft method retrieves the item left to <emphasis role="italic">item</emphasis>.</para>
 <variablelist>
@@ -5841,13 +5714,11 @@ item itself is excluded from the search.
 
 <section id="mthNextRight" xreflabel="nextRight"><title>nextRight</title>
 <indexterm><primary>nextRight</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~nextRight(--item--)--------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnextright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The nextRight method retrieves the item right to <emphasis role="italic">item</emphasis>.</para>
 <variablelist>
@@ -5868,13 +5739,11 @@ item itself is excluded from the search.
 
 <section id="mthNextSelected" xreflabel="nextSelected"><title>nextSelected</title>
 <indexterm><primary>nextSelected</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~nextSelected(--item--)-----------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnextselected.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The nextSelected method retrieves the selected
 item that follows, or is to the right of, <emphasis role="italic">item</emphasis>.</para>
@@ -5896,13 +5765,11 @@ item itself is excluded from the search.
 
 <section id="mthPrepare4nItems" xreflabel="prepare4nItems"><title>prepare4nItems</title>
 <indexterm><primary>prepare4nItems</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~prepare4nItems(--items--)--------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthprepare4nitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The prepare4nItems method prepares a list-view
 control for adding a large number of items.</para>
@@ -5932,11 +5799,11 @@ control for adding a large number of items.</para>
 <section id="mthPrependFullRow" xreflabel="prependFullRow"><title>prependFullRow</title>
 <indexterm><primary>prependFullRow</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>prependFullRow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--prependFullRow(--row--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthprependfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds an item to this list-view at the first position in the list using a <xref linkend="clsLvFullRow"/> object.
@@ -6000,13 +5867,11 @@ control for adding a large number of items.</para>
 <section id="mthPrevious" xreflabel="previous"><title>previous</title>
 <indexterm><primary>previous</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~previous(--item--)---------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthprevious.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The previous method retrieves the item that precedes,
 or is to the left of, <emphasis role="italic">item</emphasis>.</para>
@@ -6027,13 +5892,11 @@ or is to the left of, <emphasis role="italic">item</emphasis>.</para>
 
 <section id="mthPreviousSelected" xreflabel="previousSelected"><title>previousSelected</title>
 <indexterm><primary>previousSelected</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~previousSelected(--item--)-------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthpreviousselected.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The previousSelected method retrieves the selected
 item that precedes, or is to the left of, <emphasis role="italic">item</emphasis>.</para>
@@ -6055,15 +5918,11 @@ item itself is excluded from the search.
 
 <section id="mthRedrawItems" xreflabel="redrawItems"><title>redrawItems</title>
 <indexterm><primary>redrawItems</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~RedrawItems--+--------------------------+------><
-                             +-(--first--+---------+--)-+
-                                         +-,--last-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthredrawitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The redrawItems method forces a list-view control
 to redraw a range of items.</para>
@@ -6095,31 +5954,11 @@ to redraw a range of items.</para>
 
 <section id="mthRemoveExtendedStyle" xreflabel="removeExtendedStyle"><title>removeExtendedStyle</title>
 <indexterm><primary>removeExtendedStyle</primary></indexterm>
-<programlisting>
-<![CDATA[
-                                         +--------------------+
-                                         V                    |
->>-aListControl~removeExtendedStyle(--"----+-BORDERSELECT-----+--"--)-------><
-                                           +-CHECKBOXES-------+
-                                           +-DOUBLEBUFFER-----+
-                                           +-FLATSB-----------+
-                                           +-FULLROWSELECT----+
-                                           +-GRIDLINES--------+
-                                           +-HEADERDRAGDROP---+
-                                           +-INFOTIP----------+
-                                           +-LABELTIP---------+
-                                           +-MULTIWORKAREAS---+
-                                           +-ONECLICKACTIVATE-+
-                                           +-REGIONAL---------+
-                                           +-SIMPLESELECT-----+
-                                           +-SUBITEMIMAGES----+
-                                           +-TRACKSELECT------+
-                                           +-TWOCLICKACTIVATE-+
-                                           +-UNDERLINECOLD----+
-                                           +-UNDERLINEHOT-----+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthremoveextendedstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>removeExtendedStyle</computeroutput> method removes
 one or more extended <link linkend="varListControlExtendedStyles">styles</link> of
@@ -6171,12 +6010,11 @@ view.
 <section id="mthRemoveItemDataClsListView" xreflabel="removeItemData"><title>removeItemData</title>
 <indexterm><primary>removeItemData</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>removeItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeItemData(--index--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthremoveitemdataclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes and returns the item data associated with the specified list-view item.
@@ -6283,37 +6121,11 @@ return 0
 <section id="mthRemoveStyleClsListView" xreflabel="removeStyle"><title>removeStyle</title>
 <indexterm><primary>removeStyle</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                 +-------------------+
-                                 V                   |
->>-aListControl~removeStyle(--"----+-ICON----------+-+--"--)----><
-                                   +-SMALLICON-----+
-                                   +-LIST----------+
-                                   +-REPORT--------+
-                                   +-ALIGNLEFT-----+
-                                   +-ALIGNTOP------+
-                                   +-AUTOARRANGE---+
-                                   +-ASCENDING-----+
-                                   +-DESCENDING----+
-                                   +-EDIT----------+
-                                   +-HSCROLL-------+
-                                   +-VSCROLL-------+
-                                   +-NOSCROLL------+
-                                   +-NOHEADER------+
-                                   +-NOSORTHEADER--+
-                                   +-NOWRAP--------+
-                                   +-SINGLESEL-----+
-                                   +-SHOWSELALWAYS-+
-                                   +-SHAREIMAGES---+
-                                   +-GROUP---------+
-                                   +-HIDDEN--------+
-                                   +-NOTAB---------+
-                                   +-NOBORDER------+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthremovestyleclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The removeStyle method removes one or more window
 styles of a list-view control.</para>
@@ -6336,32 +6148,11 @@ different styles, refer to <xref linkend="mthCreateListView"/>.
 
 <section id="mthReplaceExtendedStyle" xreflabel="replaceExtendedStyle"><title>replaceExtendedStyle</title>
 <indexterm><primary>replaceExtendedStyle</primary></indexterm>
-<programlisting>
-<![CDATA[
-                                                     +--------------------+
-                                                     V                    |
->>-aListControl~replaceExtendedStyle(-oldStyle--,--"---+-BORDERSELECT-----+--"-)-><
-                                                       +-CHECKBOXES-------+
-                                                       +-DOUBLEBUFFER-----+
-                                                       +-FLATSB-----------+
-                                                       +-FULLROWSELECT----+
-                                                       +-GRIDLINES--------+
-                                                       +-HEADERDRAGDROP---+
-                                                       +-INFOTIP----------+
-                                                       +-LABELTIP---------+
-                                                       +-MULTIWORKAREAS---+
-                                                       +-ONECLICKACTIVATE-+
-                                                       +-REGIONAL---------+
-                                                       +-SIMPLESELECT-----+
-                                                       +-SUBITEMIMAGES----+
-                                                       +-TRACKSELECT------+
-                                                       +-TWOCLICKACTIVATE-+
-                                                       +-UNDERLINECOLD----+
-                                                       +-UNDERLINEHOT-----+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthreplaceextendedstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>replaceExtendedStyle</computeroutput> method removes
 some of the List-View control's
@@ -6424,37 +6215,11 @@ adds check boxes to the list view.
 <section id="mthReplaceStyleClsListView" xreflabel="replaceStyle"><title>replaceStyle</title>
 <indexterm><primary>replaceStyle</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                                               +-------------------+
-                                               V                   |
->>-aListControl~replaceStyle(--oldStyle--,--"----+-ICON----------+-+--"--)-><
-                                                 +-SMALLICON-----+
-                                                 +-LIST----------+
-                                                 +-REPORT--------+
-                                                 +-ALIGNLEFT-----+
-                                                 +-ALIGNTOP------+
-                                                 +-AUTOARRANGE---+
-                                                 +-ASCENDING-----+
-                                                 +-DESCENDING----+
-                                                 +-EDIT----------+
-                                                 +-HSCROLL-------+
-                                                 +-VSCROLL-------+
-                                                 +-NOSCROLL------+
-                                                 +-NOHEADER------+
-                                                 +-NOSORTHEADER--+
-                                                 +-NOWRAP--------+
-                                                 +-SINGLESEL-----+
-                                                 +-SHOWSELALWAYS-+
-                                                 +-SHAREIMAGES---+
-                                                 +-GROUP---------+
-                                                 +-HIDDEN--------+
-                                                 +-NOTAB---------+
-                                                 +-NOBORDER------+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthreplacestyleclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The replaceStyle method removes a window style
 of a list-view control and sets new styles.</para>
@@ -6537,15 +6302,11 @@ of the different styles, refer to <xref linkend="mthCreateListView"/>.
 <section id="mthScrollClsListview" xreflabel="scroll"><title>scroll</title>
 <indexterm><primary>scroll</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                         +-0-+     +-0-+
->>-aListControl~scroll(--+---+--,--+---+--)------><
-                         +-x-+     +-y-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthscrollclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Scroll method scrolls the content of a list
 view control.</para>
@@ -6584,13 +6345,11 @@ number of lines to be scrolled. The default value is 0.
 <section id="mthSelectClsListView" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~select(--item--)-----------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthselectclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The select method selects an item.</para>
 <variablelist>
@@ -6622,13 +6381,11 @@ number of lines to be scrolled. The default value is 0.
 <section id="mthSelectedClsListView" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~Selected-------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthselectedclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selected method returns the number of the selected
 item.</para>
@@ -6642,13 +6399,11 @@ item.</para>
 <section id="mthSelectedItemsClsListView" xreflabel="selectedItems"><title>selectedItems</title>
 <indexterm><primary>selectedItems</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~SelectedItems--------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthselecteditemsclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectedItems method determines the number
 of selected items in a list-view control.</para>
@@ -6662,12 +6417,11 @@ of selected items in a list-view control.</para>
 <section id="mthSetColumnOrder" xreflabel="setColumnOrder"><title>setColumnOrder</title>
 <indexterm><primary>setColumnOrder</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setColumnOrder(--order--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetcolumnorder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the column order of a list-view control to some other order. Typically this method might be
@@ -6764,14 +6518,11 @@ of selected items in a list-view control.</para>
 
 <section id="mthSetColumnWidth" xreflabel="setColumnWidth"><title>setColumnWidth</title>
 <indexterm><primary>setColumnWidth</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~setColumnWidth(--column--+----------+--)--------><
-                                         +-,--width-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetcolumnwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setColumnWidth method sets the width of a column
 in a report or list view.</para>
@@ -6818,12 +6569,11 @@ is sized automatically to the widest item in the list.
 <section id="mthSetColumnWidthPX" xreflabel="setColumnWidthPX"><title>setColumnWidthPX</title>
 <indexterm><primary>setColumnWidth</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>setColumnWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setColumnWidthPX(--colIndex--+-----------+--)---------------><
-                                 +--,-width--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetcolumnwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the width, in pixels, of a column in a list-view control that has the report or list style.
@@ -6899,11 +6649,11 @@ is sized automatically to the widest item in the list.
 <section id="mthSetFullRowText" xreflabel="setFullRowText"><title>setFullRowText</title>
 <indexterm><primary>setFullRowText</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>setFullRowText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFullRowText(--row--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetfullrowtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies all, or some, of the text for a list-view item and its subitems using a <xref linkend="clsLvFullRow"/> object.
@@ -7019,13 +6769,11 @@ is sized automatically to the widest item in the list.
 
 <section id="mthSetHoverTime" xreflabel="setHoverTime"><title>setHoverTime</title>
 <indexterm><primary>setHoverTime</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~setHoverTime(--+------+--)----------------------><
-                               +-time-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsethovertime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>This method is used to change the <emphasis role="italic">hover</emphasis>
 time.  The hover time only affects list-view controls that have the track
@@ -7072,12 +6820,11 @@ second the row is automatically selected.
 <section id="mthSetImageListClsListView" xreflabel="setImageList"><title>setImageList</title>
 <indexterm><primary>setImageList</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImageList(--src-+---------------+-+----------+-+----------+-)-----------><
-                       +-,-typeOrWidth-+ +-,-height-+ +-,-ilType-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetimagelistclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns, or removes, the specified image list for the list-view control. Using <computeroutput>.nil</computeroutput> for
@@ -7269,12 +7016,11 @@ second the row is automatically selected.
 <section id="mthSetItemDataClsListView" xreflabel="setItemData"><title>setItemData</title>
 <indexterm><primary>setItemData</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>setItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemData(--index--,--data--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetitemdataclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the item data associated with the specified list-view item.
@@ -7364,15 +7110,11 @@ second the row is automatically selected.
 
 <section id="mthSetItemPos" xreflabel="setItemPos"><title>setItemPos</title>
 <indexterm><primary>setItemPos</primary></indexterm>
-<programlisting>
-<![CDATA[
-                                      +-0-+     +-0-+
->>-aListControl~setItemPos(--item--,--+---+--,--+---+--)--------><
-                                      +-x-+     +-y-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetitempos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setItemPos method moves an item to a specified
 position in a list-view control, which must be in icon or small-icon view.</para>
@@ -7419,23 +7161,11 @@ self~connectListViewEvent(104,"BEGINDRAG","mthDefListDragHandler")
 
 <section id="mthSetItemState" xreflabel="setItemState"><title>setItemState</title>
 <indexterm><primary>setItemState</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~setItemState(--item--+------------------------------+--)-><
-                                     |       +-----------------+    |
-                                     |       V                 |    |
-                                     +-,--"----+-CUT---------+-+--"-+
-                                               +-NOTCUT------+
-                                               +-DROP--------+
-                                               +-NOTDROP-----+
-                                               +-FOCUSED-----+
-                                               +-NOTFOCUSED--+
-                                               +-SELECTED----+
-                                               +-NOTSELECTED-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetitemstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setItemState method sets the state of a list
 view item.</para>
@@ -7499,13 +7229,11 @@ and on the system colors used for a selection.
 
 <section id="mthSetItemText" xreflabel="setItemText"><title>setItemText</title>
 <indexterm><primary>setItemText</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemText(--item--,--+-----------+--,--text--)------------><
-                           +--subitem--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetitemtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The setItemText method changes the text of a label, or the text of a subitem, of a list-view item.
@@ -7557,11 +7285,11 @@ and on the system colors used for a selection.
 <section id="mthSetToolTipsClsListView" xreflabel="setToolTips"><title>setToolTips</title>
 <indexterm><primary>setToolTips</primary><secondary>ListView class</secondary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>setToolTips</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setToolTips(--toolTip--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsettooltipsclslistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the child <link linkend="clsToolTip">ToolTip</link> control used by this list-view.
@@ -7602,11 +7330,11 @@ and on the system colors used for a selection.
 <section id="mthSetView" xreflabel="setView"><title>setView</title>
 <indexterm><primary>setView</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>setView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setView(--view--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsetview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the view of this list-view.
@@ -7707,13 +7435,11 @@ and on the system colors used for a selection.
 
 <section id="mthSmalSpacing" xreflabel="smallSpacing"><title>smallSpacing</title>
 <indexterm><primary>smallSpacing</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~SmallSpacing---------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsmalspacing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The smallSpacing method determines the spacing
 between items in a small-icon list-view control.</para>
@@ -7726,13 +7452,11 @@ between items in a small-icon list-view control.</para>
 
 <section id="mthSnapToGrid" xreflabel="snapToGrid"><title>snapToGrid</title>
 <indexterm><primary>snapToGrid</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~SnapToGrid-----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsnaptogrid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The snapToGrid method snaps all icons to the nearest
 grid position.</para>
@@ -7754,12 +7478,11 @@ grid position.</para>
 <section id="mthSortItems" xreflabel="sortItems"><title>sortItems</title>
 <indexterm><primary>sortItems</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>sortItems</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sortItems(--methodName--+----------+--)------><
-                            +-,-param--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsortitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sortItems</emphasis> method causes the list-view control to sort its items using the
@@ -8036,13 +7759,11 @@ grid position.</para>
 
 <section id="mthSpacing" xreflabel="spacing"><title>spacing</title>
 <indexterm><primary>spacing</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~Spacing--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthspacing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The spacing method determines the spacing between
 items in an icon list-view control.</para>
@@ -8055,13 +7776,11 @@ items in an icon list-view control.</para>
 
 <section id="mthStringWidth" xreflabel="stringWidth"><title>stringWidth</title>
 <indexterm><primary>stringWidth</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~stringWidth(--text--)------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthstringwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The stringWidth method determines the width of
 a specified string using the current font of the list-view control.</para>
@@ -8084,12 +7803,11 @@ or 0 in all other cases.
 <section id="mthStringWidthPX" xreflabel="stringWidthPX"><title>stringWidthPX</title>
 <indexterm><primary>stringWidthPX</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>stringWidthPX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--stringWidthPX(--text--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthstringwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the width, in pixels, of the specified string using the list-view's current font.
@@ -8130,13 +7848,11 @@ or 0 in all other cases.
 
 <section id="mthTextBkColor" xreflabel="textBkColor"><title>textBkColor</title>
 <indexterm><primary>textBkColor</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~TextBkColor----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthtextbkcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The textBkColor method retrieves the background
 color of the text in a list-view control.</para>
@@ -8150,13 +7866,11 @@ color of the text in a list-view control.</para>
 
 <section id="mthTextBkColorEquals" xreflabel="textBkColor="><title>textBkColor=</title>
 <indexterm><primary>textBkColor=</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~textBkColor=(--color--)----------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthtextbkcolorequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The textBkColor= method sets the background color
 for the text in a list-view control.</para>
@@ -8175,13 +7889,11 @@ for the text in a list-view control.</para>
 
 <section id="mthTextColor" xreflabel="textColor"><title>textColor</title>
 <indexterm><primary>textColor</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~TextColor------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthtextcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The textColor method retrieves the text color of
 a list-view control.</para>
@@ -8195,13 +7907,11 @@ a list-view control.</para>
 
 <section id="mthTextColorEquals" xreflabel="textColor"><title>textColor=</title>
 <indexterm><primary>textColor=</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~textColor=(--color--)------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthtextcolorequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The textColor= method sets the text color of a
 list-view control.</para>
@@ -8231,12 +7941,11 @@ blue:
 <section id="mthUncheckClsListControl" xreflabel="uncheck"><title>uncheck</title>
 <indexterm><primary>uncheck</primary>
 <secondary>ListView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~uncheck(--index--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthuncheckclslistcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>uncheck</computeroutput> method removes the check mark
 for a list-view item.  This method is only valid for list-view controls that
@@ -8306,12 +8015,11 @@ dynamically remove some patients from the statement list.
 
 <section id="mthUncheckAll" xreflabel="uncheckAll"><title>uncheckAll</title>
 <indexterm><primary>uncheckAll</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~UncheckAll-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthuncheckall.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>uncheckAll</computeroutput> method clears the check
 mark for every list-view item.  This method is only valid for list-view controls
@@ -8355,13 +8063,11 @@ that allows the user to remove the check mark from all the check boxes:
 
 <section id="mthUpdateItem" xreflabel="updateItem"><title>updateItem</title>
 <indexterm><primary>updateItem</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-aListControl~updateItem(--item--)-------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthupdateitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The updateItem method updates a list-view item.</para>
 <variablelist>
@@ -8619,12 +8325,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthNewClsLvCustomDrawSimple" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>LvCustomDrawSimple class</secondary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnewclslvcustomdrawsimple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <computeroutput>LvCustomDrawSimple</computeroutput> class can not be instantiated by the Rexx programmer. When
@@ -8636,14 +8341,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrClrText" xreflabel="clrText"><title>clrText (Attribute)</title>
 <indexterm><primary>clrText</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>clrText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrText--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrclrtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrText-=-varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrclrtext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom color that the text of the list-view item should be drawn with. This attribute is information sent back
@@ -8695,14 +8403,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrClrTextBk" xreflabel="clrTextBk"><title>clrTextBk (Attribute)</title>
 <indexterm><primary>clrTextBk</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>clrTextBk</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrTextBk------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrclrtextbk.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrTextBk = varName--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrclrtextbk_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom color that the text background of the list-view itme should be drawn with. This attribute is information
@@ -8754,14 +8465,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrDrawStage" xreflabel="drawStage"><title>drawStage (Attribute)</title>
 <indexterm><primary>drawStage</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>drawStage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawStage------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrdrawstage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--drawStage = varName--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrdrawstage_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the draw <link linkend="sctCustomDrawOverview">stage</link> of the current paint cycle. This attribute is
@@ -8838,14 +8552,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrFont" xreflabel="font"><title>font (Attribute)</title>
 <indexterm><primary>font</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>font</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--font-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrfont_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom font that the list-view should use for the text. This attribute is information sent back to the list-view
@@ -8916,14 +8633,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrIDLV" xreflabel="id"><title>id (Attribute)</title>
 <indexterm><primary>id</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>id</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--id-------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atridlv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--id = varName---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atridlv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the resource ID of the list-view control sending the custom draw event notification message. This attribute is
@@ -8980,14 +8700,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrItem" xreflabel="item"><title>item (Attribute)</title>
 <indexterm><primary>item</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>item</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--item-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--item = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritem_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the 0-based index of the list-view item that needs to be drawn. This attribute is information sent from the
@@ -9049,14 +8772,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrItemDataClsLvCustomDrawSimple" xreflabel="itemData"><title>itemData (Attribute)</title>
 <indexterm><primary>itemData</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>itemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemData-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemdataclslvcustomdrawsimple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemData = varName---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemdataclslvcustomdrawsimple_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the item <emphasis role="italic">data</emphasis> for the list-view item that needs to be drawn. This attribute is
@@ -9123,14 +8849,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrReplyLV" xreflabel="reply"><title>reply (Attribute)</title>
 <indexterm><primary>reply</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>reply</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--reply----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrreplylv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--reply = varName------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrreplylv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the <link linkend="sctConstantsClsCustomDraw">CDRF_*</link> response value that is used to reply to the event
@@ -9193,14 +8922,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrSubItem" xreflabel="subItem"><title>subItem (Attribute)</title>
 <indexterm><primary>subItem</primary></indexterm>
 <indexterm><primary>LvCustomDrawSimple class</primary><secondary>subItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--subItem--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--subItem = varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrsubitem_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index of the subitem that needs to be drawn. This attribute is information sent from the list-view control.
@@ -9464,12 +9196,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthFromArray" xreflabel="fromArray"><title>fromArray (Class Method)</title>
 <indexterm><primary>fromArray</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>fromArray</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fromArray(--data--+-----------+--+-------------+--+------------------+--)--><
-                      +-,-iIndex--+  +-,-strIfNil--+  +-,-useForSorting--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthfromarray.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>LvFullRow</computeroutput> object from an array of values. The string value of each item
@@ -9575,14 +9306,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthNewClsLvFullRow" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>LvFullRow class</secondary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
-                +--------------+
-                V              |
->>--new(--item--+--------------+--+-----------+--)--------------><
-                +--,--subItem--+  +-,-sorting-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnewclslvfullrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>LvFullRow</computeroutput> object.
@@ -9704,14 +9432,17 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="atrUserDataClsLvFr" xreflabel="userData"><title>userData (Attribute)</title>
 <indexterm><primary>userData</primary><secondary>LvFullRow class</secondary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>userData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--userData----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atruserdataclslvfr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--userData = varName------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atruserdataclslvfr_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">userData</emphasis> attribute allows the programmer to associate some data with a
@@ -9780,11 +9511,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthAddSubItem" xreflabel="addSubItem"><title>addSubItem</title>
 <indexterm><primary>addSubItem</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>addSubItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addSubItem(--subitem--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthaddsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a subitem to this full row. Subitems are always added as the last subitem in the row.
@@ -9832,11 +9563,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthInsertSubItem" xreflabel="insertSubItem"><title>insertSubItem</title>
 <indexterm><primary>insertSubItem</primary></indexterm>
 <indexterm><primary>ListView class</primary><secondary>insertSubItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertSubItem(--subItem--,--colIndex--)------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthinsertsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new subitem into this full row and adjusts the subitem indexes for  all existing subitems, when needed.
@@ -9916,11 +9647,11 @@ that allows the user to remove the check mark from all the check boxes:
 <section id="mthItem" xreflabel="item"><title>item</title>
 <indexterm><primary>item</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>item</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--item-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the <xref linkend="clsLvItem"/> object of this full row.
@@ -9983,11 +9714,11 @@ Item text:              Clerk
 <section id="mthRemoveSubItem" xreflabel="removeSubItem"><title>removeSubItem</title>
 <indexterm><primary>removeSubItem</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>removeSubItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeSubItem(--index--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthremovesubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the specified subitem from this full row.
@@ -10040,11 +9771,11 @@ Item text:              Clerk
 <section id="mthSubItem" xreflabel="subItem"><title>subItem</title>
 <indexterm><primary>subItem</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>subItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--subItem(--index--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the subitem specified by <emphasis role="italic">index</emphasis> of this full row, or the
@@ -10101,11 +9832,11 @@ Subitem text:              ca@sharp.org
 <section id="mthSubItems" xreflabel="subItems"><title>subItems</title>
 <indexterm><primary>subItems</primary></indexterm>
 <indexterm><primary>LvFullRow class</primary><secondary>subItems</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--subItems-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthsubitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the count of subitems in this full row.
@@ -10279,15 +10010,11 @@ Item text:              ca@sharp.org
 <section id="mthNewClsLvItem" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>LvItem class</secondary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+--------+--+-------+--+--------------+--+------------+--+-------+---->
-          +--indx--+  +-,-txt-+  +-,-imageIndex-+  +-,-itemData-+  +-,-msk-+
-
->---+-------------+-+----------------+-+----------+-+-----------+-+--------+--)--><
-    +-,-itemState-+ +-,-itemStateMsk-+ +-,-indent-+ +-,-groupID-+ +-,-cols-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnewclslvitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>LvItem</computeroutput> object. <computeroutput>LvItem</computeroutput> objects can be
@@ -10759,14 +10486,17 @@ Item text:              Line 22
 <section id="atrColumnFormatsClsLvi" xreflabel="columnFormats"><title>columnFormats (Attribute)</title>
 <indexterm><primary>columnFormats</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>columnFormats</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--columnFormats--------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrcolumnformatsclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--columnFormats = varName----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrcolumnformatsclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   An array of column format values specifying the format of each item in a column in Tile view. See the remarks.
@@ -10830,14 +10560,17 @@ Item text:              Line 22
 <section id="atrColumnsClsLvi" xreflabel="columns"><title>columns (Attribute)</title>
 <indexterm><primary>columns</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>columns</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--columns--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrcolumnsclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--columns = varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrcolumnsclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   An array of column indexes specifying which columns are displayed for this item in Tile view, and the order of those
@@ -10898,14 +10631,17 @@ Item text:              Line 22
 <section id="atrGroupIDClsLvi" xreflabel="groupID"><title>groupID (Attribute)</title>
 <indexterm><primary>groupID</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>groupID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--groupID--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrgroupidclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--groupID = varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrgroupidclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the group ID of this item.
@@ -10952,14 +10688,17 @@ Item text:              Line 22
 <section id="atrImageIndexClsLvi" xreflabel="imageIndex"><title>imageIndex (Attribute)</title>
 <indexterm><primary>imageIndex</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>imageIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--imageIndex-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrimageindexclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--imageIndex = varName-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrimageindexclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index in the icon <link linkend="mthSetImageListClsListView">image</link> lists for this item.
@@ -11013,14 +10752,17 @@ Item text:              Line 22
 <section id="atrIndentClsLvi" xreflabel="indent"><title>indent (Attribute)</title>
 <indexterm><primary>indent</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>indent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--indent---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrindentclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--indent = varName-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrindentclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the number of image widths to indent this item.
@@ -11057,14 +10799,17 @@ Item text:              Line 22
 <section id="atrIndexClsLvi" xreflabel="index"><title>index (Attribute)</title>
 <indexterm><primary>index</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>index</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--index----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrindexclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--index = varName------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrindexclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index of this item in the list-view.
@@ -11094,14 +10839,17 @@ Item text:              Line 22
 <section id="atrItemDataClsLvi" xreflabel="itemData"><title>itemData (Attribute)</title>
 <indexterm><primary>itemData</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>itemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemData-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemdataclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemData = varName---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemdataclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the item data value for this item.
@@ -11153,14 +10901,17 @@ Item text:              Line 22
 <section id="atrItemStateClsLvi" xreflabel="itemState"><title>itemState (Attribute)</title>
 <indexterm><primary>itemState</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>itemState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemState------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemstateclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemState = varName--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemstateclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects this item's state.
@@ -11258,14 +11009,17 @@ Item text:              Line 22
 <section id="atrItemStateMaskClsLvi" xreflabel="itemStateMask"><title>itemStateMask (Attribute)</title>
 <indexterm><primary>itemStateMask</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>itemStateMask</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemStateMask--------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemstatemaskclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemStateMask = varName----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemstatemaskclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">itemStateMask</emphasis> attribute specifies which states in the <xref
@@ -11369,14 +11123,17 @@ Item text:              Line 22
 <section id="atrMaskClsLvi" xreflabel="mask"><title>mask (Attribute)</title>
 <indexterm><primary>mask</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>mask</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mask-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrmaskclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mask = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrmaskclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">mask</emphasis> attribute is used to specify which values of the
@@ -11538,14 +11295,17 @@ Item text:              Line 22
 <section id="atrOverlayImageIndexClsLvi" xreflabel="overlayImageIndex"><title>overlayImageIndex (Attribute)</title>
 <indexterm><primary>overlayImageIndex</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>overlayImageIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--overlayImageIndex----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atroverlayimageindexclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--overlayImageIndex = varName------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atroverlayimageindexclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the one-based index of the overlay image for this item.
@@ -11595,14 +11355,17 @@ Item text:              Line 22
 <section id="atrStateImageIndexClsLvi" xreflabel="stateImageIndex"><title>stateImageIndex (Attribute)</title>
 <indexterm><primary>stateImageIndex</primary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>stateImageIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--stateImageIndex------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrstateimageindexclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--stateImageIndex = varName--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrstateimageindexclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the one-based index of the state image for this item.
@@ -11653,14 +11416,17 @@ Item text:              Line 22
 <section id="atrTextClsLvi" xreflabel="text"><title>text (Attribute)</title>
 <indexterm><primary>text</primary><secondary>LvItem class</secondary></indexterm>
 <indexterm><primary>LvItem class</primary><secondary>text</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--text-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrtextclslvi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrtextclslvi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text, the label, for this item.
@@ -11810,12 +11576,11 @@ Item text:              Line 22
 <section id="mthNewClsLvSubItem"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>LvSubItem class</secondary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--item-,-subItem--+---------+--+--------------+--+--------+--)---------><
-                          +-,-text--+  +-,-imageIndex-+  +-,-mask-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_mthnewclslvsubitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>LvSubItem</computeroutput> object with the parameters specified.
@@ -12013,14 +11778,17 @@ Item text:              Line 22
 <section id="atrImageIndexClsLvSi" xreflabel="imageIndex"><title>imageIndex (Attribute)</title>
 <indexterm><primary>imageIndex</primary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>imageIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--imageIndex-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrimageindexclslvsi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--imageIndex = varName-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrimageindexclslvsi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index in the small icon <link linkend="mthSetImageListClsListView">image</link> list for this subitem.
@@ -12077,14 +11845,17 @@ Item text:              Line 22
 <section id="atrItemClsLvSi" xreflabel="item"><title>item (Attribute)</title>
 <indexterm><primary>item</primary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>item</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--item-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemclslvsi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--item = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atritemclslvsi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the index of the item in the list-view that this subitem belongs to.
@@ -12115,14 +11886,17 @@ Item text:              Line 22
 <section id="atrMaskClsLvSi" xreflabel="mask"><title>mask (Attribute)</title>
 <indexterm><primary>mask</primary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>mask</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mask-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrmaskclslvsi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mask = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrmaskclslvsi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">mask</emphasis> attribute is used to specify which values of the
@@ -12237,14 +12011,17 @@ Item text:              Line 22
 <section id="atrSubItemClsLvSi" xreflabel="subItem"><title>subItem (Attribute)</title>
 <indexterm><primary>subItem</primary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>subItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--subItem--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrsubitemclslvsi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--subItem = varName----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrsubitemclslvsi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the subitem index of the <computeroutput>LvSubItem</computeroutput> object.
@@ -12275,14 +12052,17 @@ Item text:              Line 22
 <section id="atrTextClsLvSi" xreflabel="text"><title>text (Attribute)</title>
 <indexterm><primary>text</primary><secondary>LvSubItem class</secondary></indexterm>
 <indexterm><primary>LvSubItem class</primary><secondary>text</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--text-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrtextclslvsi.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = varName-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/listview/listview_atrtextclslvsi_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the text, the label, for this subitem.

@@ -195,12 +195,11 @@
 
 <section id="mthNewClsDlgArea" xreflabel="init"><title>init</title>
 <indexterm><primary>new</primary><secondary>DlgArea class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--x--,--y--,--width--,--height--+-------------+--)------><
-                                        +--,--margin--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnewclsdlgarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>DlgArea</computeroutput> object.
@@ -266,11 +265,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrT" xreflabel="t"><title>t (Attribute)</title>
 <indexterm><primary>t</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>t</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--t--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrt.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the y coordinate, in dialog units, of the top margin of the area.
 </para>
@@ -280,11 +279,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrL" xreflabel="l"><title>l (Attribute)</title>
 <indexterm><primary>l</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>l</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--l--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrl.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the x coordinate, in dialog units, of the left margin of the area.
 </para>
@@ -294,11 +293,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrB" xreflabel="b"><title>b (Attribute)</title>
 <indexterm><primary>b</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>b</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--b--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrb.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the y coordinate, in dialog units, of the bottom margin of the area.
 </para>
@@ -309,11 +308,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrR" xreflabel="r"><title>r (Attribute)</title>
 <indexterm><primary>r</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>r</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--r--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the x coordinate, in dialog units, of the right margin of the area.
 </para>
@@ -323,11 +322,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrTop" xreflabel="top"><title>top (Attribute)</title>
 <indexterm><primary>top</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>top</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--top------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrtop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the y coordinate, in dialog units, of the top edge of the area.
 </para>
@@ -337,11 +336,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrLeft" xreflabel="left"><title>left (Attribute)</title>
 <indexterm><primary>left</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>left</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--left-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the x coordinate, in dialog units, of the left edge of the area.
 </para>
@@ -351,11 +350,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrWidthClsDlgArea" xreflabel="width"><title>width (Attribute)</title>
 <indexterm><primary>width</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>width</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--width----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrwidthclsdlgarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the width of the dialog area in dialog units.
 </para>
@@ -365,11 +364,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrHeight" xreflabel="height"><title>height (Attribute)</title>
 <indexterm><primary>height</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>height</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--height---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Reflects the height of the dialog area in dialog units.
 </para>
@@ -379,11 +378,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="atrMargin" xreflabel="margin"><title>margin (Attribute)</title>
 <indexterm><primary>margin</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>margin</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--margin---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrmargin.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the size, in dialog units, of the dialog area margin.
@@ -394,13 +393,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthCX" xreflabel="cx"><title>cx</title>
 <indexterm><primary>cx</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>cx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cx(--+---------+--)--------------------------><
-         +--flag---+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Returns a width, in dialog units, relative to the width of the dialog area. The <emphasis role="italic">cx</emphasis>
   and <xref linkend="mthW"/> methods are synonomous.
@@ -462,13 +459,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthCY" xreflabel="cy"><title>cy</title>
 <indexterm><primary>cy</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>cy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cy(--+---------+--)--------------------------><
-         +--flag---+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a height, in dialog units, relative to the height of the dialog area. The <emphasis
@@ -597,11 +592,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthHR" xreflabel="hr"><title>hr</title>
 <indexterm><primary>hr</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>hr</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hr-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthhr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the remaining height, in dialog units, between the last <xref linkend="mthYClsDlgArea"/> invocation and
@@ -613,11 +608,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthRightClsDlgArea" xreflabel="right"><title>right</title>
 <indexterm><primary>right</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>right</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--right----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthrightclsdlgarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the x coordinate, in dialog units, of the right edge of the area.
@@ -628,13 +623,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthW" xreflabel="w"><title>w</title>
 <indexterm><primary>w</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>w</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--w(--+---------+--)---------------------------><
-        +--flag---+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Returns a width, in dialog units, relative to the width of the dialog area. The <xref linkend="mthCX"/> and
   <emphasis role="italic">w</emphasis> methods are synonomous.
@@ -696,11 +689,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthWR" xreflabel="wr"><title>wr</title>
 <indexterm><primary>wr</primary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>wr</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wr-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthwr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the remaining width, in dialog units, between the last <xref linkend="mthXClsDlgArea"/> invocation and the
@@ -712,13 +705,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthXClsDlgArea" xreflabel="x"><title>x</title>
 <indexterm><primary>x</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>x</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--x(--+----------+--)--------------------------><
-        +--offSet--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthxclsdlgarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a x coordinate relative to the <xref linkend="defClientArea"/> of the dialog by specifying
@@ -762,13 +753,11 @@ b = .dlgArea~new(u~x("70%"), u~y , u~w("R"), u~h("R"))
 <section id="mthYClsDlgArea" xreflabel="y"><title>y</title>
 <indexterm><primary>y</primary><secondary>DlgArea class</secondary></indexterm>
 <indexterm><primary>DlgArea class</primary><secondary>y</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--y(--+----------+--)--------------------------><
-        +--offSet--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthyclsdlgarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a y coordinate relative to the <xref linkend="defClientArea"/> of the dialog by specifying
@@ -971,13 +960,11 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="mthNewClsDlgAreaU" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>DlgAreaU class</secondary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(-dlg--+----------+--+------------+--+--------+-)--------><
-              +-,-margin-+  +-,-noResize-+  +-noMove-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnewclsdlgareau.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <computeroutput>DlgAreaU</computeroutput> object creates a dialog area coterminous with the calling dialog. It is
@@ -1028,13 +1015,17 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="atrCorrectionFactor" xreflabel="correctionFactor"><title>correctionFactor (Attribute)</title>
 <indexterm><primary>correctionFactor</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>correctionFactor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--correctionFactor-----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrcorrectionfactor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--correctionFactor=num-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrcorrectionfactor_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   An attribute containing the value used to adjust the ratio of the top &amp; left margins to the bottom &amp; right
@@ -1045,13 +1036,17 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="atrLastError" xreflabel="lastError"><title>lastError (Attribute)</title>
 <indexterm><primary>lastError</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>lastError</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lastError------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrlasterror.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--lastError = errMsg---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrlasterror_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   An attribute holding the details if an error was encountered when parsing the calling dialog's
@@ -1061,13 +1056,17 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="atrNoMove" xreflabel="noMove"><title>noMove (Attribute)</title>
 <indexterm><primary>noMove</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>noMove</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noMove---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrnomove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--noMove = ids---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrnomove_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A <computeroutput>.Set</computeroutput> object holding the resource IDs of the dialog controls that the programmer
@@ -1086,13 +1085,17 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <indexterm><primary>noResize</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>noResize</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
->>--noResize-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrnoresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--noResize = ids-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrnoresize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A <computeroutput>.Set</computeroutput> object holding the resource IDs of the dialog controls that the programmer
@@ -1110,12 +1113,17 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="atrUpdateOnResize" xreflabel="updateOnResize"><title>updateOnResize (Attribute)</title>
 <indexterm><primary>updateOnResize</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>updateOnResize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateOnResize-------------------------------><
->>--updateOnResize = boolean---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrupdateonresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrupdateonresize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   An attribute that controls whether the <computeroutput>DlgAreaU</computeroutput> object forces the dialog controls to
@@ -1139,12 +1147,11 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="mthNoMovePut" xreflabel="noMovePut"><title>noMovePut</title>
 <indexterm><primary>noMovePut</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>noMovePut</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noMovePut(--resourceID--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnomoveput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a dialog control to the <xref linkend="atrNoMove"/> of dialog controls that will not be moved during the
@@ -1191,12 +1198,11 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="mthNoResizePut" xreflabel="noResizePut"><title>noResizePut</title>
 <indexterm><primary>noResizePut</primary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>noResizePut</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noResizePut(--resourceID--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnoresizeput.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a dialog control to the <xref linkend="atrNoResize"/> of dialog controls that will not be resized during
@@ -1244,12 +1250,11 @@ self~createPushButton(IDOK,b~x,b~y(-15),b~w,15,"Default","OK","OK")
 <section id="mthResizeClsDlgAreaU" xreflabel="resize"><title>resize</title>
 <indexterm><primary>resize</primary><secondary>DlgAreaU class</secondary></indexterm>
 <indexterm><primary>DlgAreaU class</primary><secondary>resize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--resize(--dlgObj--,--sizeInfo--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthresizeclsdlgareau.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">resize</emphasis> method causes the <computeroutput>DlgAreaU</computeroutput> object to
@@ -1990,14 +1995,17 @@ u~resize(self, sizeinfo)
 <section id="atrMaxSize" xreflabel="maxSize"><title>maxSize (Attribute)</title>
 <indexterm><primary>maxSize</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>maxSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--maxSize--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrmaxsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--maxSize = sizeObj----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrmaxsize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the maximum size the dialog is allowed to resize to. By default, there is no limit on the maximum size for the
@@ -2060,14 +2068,17 @@ u~resize(self, sizeinfo)
 <section id="atrMinSize" xreflabel="minSize"><title>minSize (Attribute)</title>
 <indexterm><primary>minSize</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>minSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--minSize--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrminsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--minSize = sizeObj----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_atrminsize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the minimum size the dialog is allowed to resize to. By default, the minimum size for the dialog is set to its
@@ -2132,12 +2143,11 @@ u~resize(self, sizeinfo)
 <section id="mthControlBottom" xreflabel="controlBottom"><title>controlBottom</title>
 <indexterm><primary>controlBottom</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>controlBottom</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--controlBottom(--id--,--howPinned--,--pinToEdge--+------------------+--)----><
-                                                    +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcontrolbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Defines the sizing for the bottom edge of the dialog control specified.
@@ -2219,12 +2229,11 @@ u~resize(self, sizeinfo)
 <section id="mthControlLeft" xreflabel="controlLeft"><title>controlLeft</title>
 <indexterm><primary>controlLeft</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>controlLeft</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--controlLeft(--id--,--howPinned--,--pinToEdge--+------------------+--)------><
-                                                  +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcontrolleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Defines the sizing for the left edge of the dialog control specified.
@@ -2306,12 +2315,11 @@ u~resize(self, sizeinfo)
 <section id="mthControlRight" xreflabel="controlRight"><title>controlRight</title>
 <indexterm><primary>controlRight</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>controlRight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--controlRight(--id--,--howPinned--,--pinToEdge--+------------------+--)-----><
-                                                   +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcontrolright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Defines the sizing for the right edge of the dialog control specified.
@@ -2392,12 +2400,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthControlSizing" xreflabel="controlSizing"><title>controlSizing</title>
 <indexterm><primary>controlSizing</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>controlSizing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--controlSizing(--id--+--------- +--+--------+--+---------+--+-----------+--)-----><
-                        +-,-right--+  +-,-top--+  +-,-left--+  +-,-bottom--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcontrolsizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Defines the sizing for some or all of the edges of the specified dialog control with one method call.
@@ -2526,12 +2533,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthControlTop" xreflabel="controlTop"><title>controlTop</title>
 <indexterm><primary>controlTop</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>controlTop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--controlTop(--id--,--howPinned--,--pinToEdge--+------------------+--)-------><
-                                                 +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthcontroltop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Defines the sizing for the bottom edge of the dialog control specified.
@@ -2614,12 +2620,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefaultBottom" xreflabel="defaultBottom"><title>defaultBottom</title>
 <indexterm><primary>defaultBottom</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>defaultBottom</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultBottom(--howPinned--,--pinToEdge--+------------------+--)-----------><
-                                             +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefaultbottom.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the default sizing policy for the bottom edge of dialog controls. Before the underlying Windows dialog starts
@@ -2699,12 +2704,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefaultLeft" xreflabel="defaultLeft"><title>defaultLeft</title>
 <indexterm><primary>defaultLeft</primary></indexterm>
 <indexterm><primary>Resizing class</primary><secondary>defaultLeft</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultLeft(--howPinned--,--pinToEdge--+------------------+--)-------------><
-                                           +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefaultleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the default sizing policy for the left edge of dialog controls. Before the underlying Windows dialog starts
@@ -2784,12 +2788,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefaultRight" xreflabel="defaultRight"><title>defaultRight</title>
 <indexterm><primary>defaultRight</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>defaultRight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultRight(--howPinned--,--pinToEdge--+------------------+--)------------><
-                                            +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefaultright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the default sizing policy for the right edge of dialog controls. Before the underlying Windows dialog starts
@@ -2870,12 +2873,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefaultSizing" xreflabel="defaultSizing"><title>defaultSizing</title>
 <indexterm><primary>defaultSizing</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>defaultSizing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultSizing(--+---------+--+---------+--+----------+--+------------+--)--><
-                    +--right--+  +-,--top--+  +-,--left--+  +-,--bottom--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefaultsizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Resets the default sizing policy. At the time the underlying dialog starts executing, every edge of every control in the
@@ -3010,12 +3012,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefaultTop" xreflabel="defaultTop"><title>defaultTop</title>
 <indexterm><primary>defaultTop</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>defaultTop</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultTop(--howPinned--,--pinToEdge--+------------------+--)--------------><
-                                          +--,--pinToWindow--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefaulttop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the default sizing policy for the top edge of dialog controls. Before the underlying Windows dialog starts
@@ -3099,11 +3100,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthDefineSizing" xreflabel="defineSizing"><title>defineSizing</title>
 <indexterm><primary>defineSizing</primary></indexterm>
 <indexterm><primary>Resizing class</primary><secondary>defineSizing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defineSizing---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthdefinesizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">defineSizing</emphasis> method is invoked automatically by the ooDialog framework. It is not
@@ -3182,11 +3183,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthNoMaxSize" xreflabel="noMaxSize"><title>noMaxSize</title>
 <indexterm><primary>noMaxSize</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>noMaxSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noMaxSize------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnomaxsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes any exsiting restriction on the maximum size the dialog can be resized to.
@@ -3230,11 +3231,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthNoMinSize" xreflabel="noMinSize"><title>noMinSize</title>
 <indexterm><primary>noMinSize</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>noMinSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noMinSize------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthnominsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes any exsiting restriction on the minimum size the dialog can be resized to.
@@ -3294,11 +3295,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthPagedTab" xreflabel="pagedTab"><title>pagedTab</title>
 <indexterm><primary>pagedTab</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>pagedTab</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pagedTab(--tabID--,--dlgIDs--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthpagedtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds the data necessary to properly resize the dialogs used as pages in a tab control.
@@ -3380,11 +3381,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthUseDefaultSizing" xreflabel="useDefaultSizing"><title>useDefaultSizing</title>
 <indexterm><primary>useDefaultSizing</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>useDefaultSizing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--useDefaultSizing(--ctrlID--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthusedefaultsizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the sizing information for the specified control to that of the current <link
@@ -3457,12 +3458,11 @@ self~controlRight(IDC_LV_MAIN, 'STATIONARY', 'RIGHT', self~IDC_IDC_DEFAULT_PINTO
 <section id="mthWantSizeEnded" xreflabel="wantSizeEnded"><title>wantSizeEnded</title>
 <indexterm><primary>wantSizeEnded</primary></indexterm>
 <indexterm><primary>ResizingAdmin class</primary><secondary>wantSizeEnded</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wantSizeEnded(--+-----------+--+----------------+--)--------><
-                    +--mthName--+  +--,--willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/resizabledialogs/resizabledialogs_mthwantsizeended.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Allows the user to specify that a method in the Rexx dialog is invoked when the EXITSIZEMOVE event happens.

@@ -1,0 +1,93 @@
+edit_tmthnewedit ::= 'newEdit(' id ')'
+
+edit_tmthcreateedit ::= 'createEdit(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+edit_tmthconnecteditevent ::= 'connectEditEvent(' id ',' event ( ',' methodName )? ')'
+
+edit_atrpasswordchar ::= 'passwordChar'
+
+edit_atrpasswordchar_eq ::= 'passwordChar' '=' varName
+
+edit_mthaddstyleclsedit ::= 'addStyle(' style ')'
+
+edit_mthcanundo ::= 'canUndo'
+
+edit_mthcleartext ::= 'clearText'
+
+edit_mthcopytext ::= 'copyText'
+
+edit_mthdisableinternalresize ::= 'disableInternalResize(' disable? ')'
+
+edit_mthensurecaretvisibility ::= 'ensureCaretVisibility'
+
+edit_mthfirstvisibleline ::= 'firstVisibleLine'
+
+edit_mthgetcueclsedit ::= 'getCue'
+
+edit_mthgetline ::= 'getLine(' lineIndex ')'
+
+edit_mthgetmargins ::= 'getMargins'
+
+edit_mthgetrectclsedit ::= 'getRect'
+
+edit_mthgetstyle ::= 'getStyle'
+
+edit_mthhideballoon ::= 'hideBalloon'
+
+edit_mthisgrandchildclsedit ::= 'isGrandchild(' ( ',' mthName )? ( ',' wantTab )? ')'
+
+edit_mthismodified ::= 'isModified'
+
+edit_mthissingleline ::= 'isSingleLine'
+
+edit_mthlinefromindex ::= 'lineFromIndex(' charIndex? ')'
+
+edit_mthlineindex ::= 'lineIndex(' index? ')'
+
+edit_mthlinelength ::= 'lineLength(' index? ')'
+
+edit_mthlines ::= 'lines'
+
+edit_mthlinescroll ::= 'lineScroll(' cChars ',' cLines ')'
+
+edit_mthmargins ::= 'margins'
+
+edit_mthnocontextmenu ::= 'noContextMenu(' undo? ')'
+
+edit_mthpastetext ::= 'pasteText'
+
+edit_mthremovestyleclsedit ::= 'removeStyle(' style ')'
+
+edit_mthreplaceseltext ::= 'replaceSelText(' text ( ',' canUndo )? ')'
+
+edit_mthreplacestyleclsedit ::= 'replaceStyle(' removedStyle ',' addedStyle ')'
+
+edit_mthscrollcommand ::= 'scrollCommand(' cmd? ( ',' repetitions )? ')'
+
+edit_mthselectclsedit ::= 'select(' start? ( ',' end )? ')'
+
+edit_mthselectedclsedit ::= 'selected'
+
+edit_mthselection ::= 'selection'
+
+edit_mthsetcueclsedit ::= 'setCue(' text ( ',' show )? ')'
+
+edit_mthsetlimit ::= 'setLimit(' count ')'
+
+edit_mthsetmargins ::= 'setMargins(' left? ( ',' right )? ')'
+
+edit_mthsetmodified ::= 'setModified(' state? ')'
+
+edit_mthsetreadonly ::= 'setReadOnly(' mode? ')'
+
+edit_mthsetrectclsedit ::= 'setRect(' rect ( ',' redraw )? ')'
+
+edit_mthsettabstops ::= 'setTabStops(' tabStops ')'
+
+edit_mthshowballoon ::= 'showBalloon(' title ',' text ( ',' icon )? ')'
+
+edit_mthtabequals_eq ::= 'tab' '=' tabStops
+
+edit_mthundo ::= 'undo'
+
+edit_mthwantreturn ::= 'wantReturn(' methodName? ')'

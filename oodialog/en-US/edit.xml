@@ -311,12 +311,11 @@
 <para>
   Edit objects can not be instantiated by the programmer from Rexx code. Rather an Edit object is obtained
   by using the <xref linkend="mthNewEdit"/> method of the dialog <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newEdit(--id--)------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_tmthnewedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newEdit() [PlainBaseDialog method] -->
 
@@ -325,13 +324,11 @@
 <para>
   An edit control can be added to the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateEdit"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createEdit(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)---><
-                                         +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_tmthcreateedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createEdit() [UserDialog method] -->
 
@@ -341,13 +338,11 @@
   To connect event notifications from an edit control use the <xref linkend="mthConnectEditEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectEditEvent(--id--,--event--+----------------+--)-----><
-                                     +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_tmthconnecteditevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectEditEvent() [EventNotification method] -->
 
@@ -355,14 +350,17 @@
 <section id="atrPasswordChar" xreflabel="passwordChar"><title>passwordChar (Attribute)</title>
 <indexterm><primary>passwordChar</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>passwordChar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--passwordChar---------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_atrpasswordchar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--passwordChar = varName-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_atrpasswordchar_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">passwordChar</emphasis> attribute reflects the password character for a password edit
@@ -400,12 +398,11 @@
 <section id="mthAddStyleClsEdit" xreflabel="addStyle"><title>addStyle</title>
 <indexterm><primary>addStyle</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>addStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addStyle(--style--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthaddstyleclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds one or more edit control styles to the edit control.
@@ -540,12 +537,11 @@
 <section id="mthCanUndo" xreflabel="canUndo"><title>canUndo</title>
 <indexterm><primary>canUndo</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>canUndo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--canUndo--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthcanundo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if there are any actions in the undo queue of the edit control.
@@ -578,12 +574,11 @@
 <section id="mthClearText" xreflabel="clearText"><title>clearText</title>
 <indexterm><primary>clearText</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>clearText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clearText------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthcleartext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Deletes (clears) the current selected text, if any, from the edit control
@@ -614,12 +609,11 @@
 <section id="mthCopyText" xreflabel="copyText"><title>copyText</title>
 <indexterm><primary>copyText</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>copyText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--copyText-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthcopytext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Copies the currently selected text in the edit control to the clipboard, in text format.
@@ -683,12 +677,11 @@
 <section id="mthDisableInternalResize" xreflabel="disableInternalResize"><title>disableInternalResize</title>
 <indexterm><primary>disableInternalResize</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>disableInternalResize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disableInternalResize(--+-----------+--)-----><
-                            +--disable--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthdisableinternalresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The edit control, internally, resizes itself in response to its parent dialog being resized.  There are times when
@@ -783,12 +776,11 @@
 <section id="mthEnsureCaretVisibility" xreflabel="ensureCaretVisibility"><title>ensureCaretVisibility</title>
 <indexterm><primary>ensureCaretVisibility</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>ensureCaretVisibility</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--ensureCaretVisibility------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthensurecaretvisibility.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls the position of the caret so that it is visible in the edit control.
@@ -819,12 +811,11 @@
 <section id="mthFirstVisibleLine" xreflabel="firstVisibleLine"><title>firstVisibleLine</title>
 <indexterm><primary>firstVisibleLine</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>firstVisibleLine</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--firstVisibleLine-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthfirstvisibleline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the index of the first visible line in a multiline edit control or the first visible character in a
@@ -872,12 +863,11 @@
 <section id="mthGetCueClsEdit" xreflabel="getCue"><title>getCue</title>
 <indexterm><primary>getCue</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>getCue</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCue---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthgetcueclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the cue text, or the empty string if there is no cue set. The cue text is set with the
@@ -933,12 +923,11 @@
 <section id="mthGetLine" xreflabel="getLine"><title>getLine</title>
 <indexterm><primary>getLine</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>getLine</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getLine(--lineIndex--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthgetline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text of the specified line.
@@ -1022,12 +1011,11 @@
 <section id="mthGetMargins" xreflabel="getMargins"><title>getMargins</title>
 <indexterm><primary>getMargins</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>getMargins</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMargins-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthgetmargins.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the width of the left and right margins of the edit control in a <computeroutput>Directory</computeroutput>
@@ -1087,12 +1075,11 @@
 <section id="mthGetRectClsEdit" xreflabel="getRect"><title>getRect</title>
 <indexterm><primary>getRect</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>getRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getRect--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthgetrectclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the current formatting rectangle of the edit control.
@@ -1152,12 +1139,11 @@
 <section id="mthGetStyle" xreflabel="getStyle"><title>getStyle</title>
 <indexterm><primary>getStyle</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>getStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getStyle-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthgetstyle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the edit control's current style as a blank delimited list of style keywords.
@@ -1231,12 +1217,11 @@
 <section id="mthHideBalloon" xreflabel="hideBalloon"><title>hideBalloon</title>
 <indexterm><primary>hideBalloon</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>hideBalloon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideBalloon----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthhideballoon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Hides the balloon information window displayed by the <xref linkend="mthShowBalloon"/> method.
@@ -1286,12 +1271,11 @@
 <section id="mthIsGrandchildClsEdit" xreflabel="isGrandchild"><title>isGrandchild</title>
 <indexterm><primary>isGrandchild</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>isGrandchild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isGrandchild(--+------------+--+------------+--)------------><
-                   +-,-mthName--+  +-,-wantTab--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthisgrandchildclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies the ooDialog framework that this edit control is a grandchild of the dialog and configures the underlying edit
@@ -1390,12 +1374,11 @@
 <section id="mthIsModified" xreflabel="isModified"><title>isModified</title>
 <indexterm><primary>isModified</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>isModified</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isModified-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthismodified.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if the text in the edit control has been modified.
@@ -1450,12 +1433,11 @@
 <section id="mthIsSingleLine" xreflabel="isSingleLine"><title>isSingleLine</title>
 <indexterm><primary>isSingleLine</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>isSingleLine</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isSingleLine---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthissingleline.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines if this edit control is a single line or a multi-line edit control.
@@ -1507,12 +1489,11 @@
 <section id="mthLineFromIndex" xreflabel="lineFromIndex"><title>lineFromIndex</title>
 <indexterm><primary>lineFromIndex</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>lineFromIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lineFromIndex(--+-------------+--)-----------><
-                    +--charIndex--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthlinefromindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the line index of the line that contains the character at the specified character index.
@@ -1581,12 +1562,11 @@ Character 55 is contained in line 2
 <section id="mthLineIndex" xreflabel="lineIndex"><title>lineIndex</title>
 <indexterm><primary>lineIndex</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>lineIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lineIndex(--+---------+--)-------------------><
-                +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthlineindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the one-based character index of the first character in the line specified.
@@ -1668,12 +1648,11 @@ Length of 3rd line: 21
 <section id="mthLineLength" xreflabel="lineLength"><title>lineLength</title>
 <indexterm><primary>lineLength</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>lineLength</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lineLength(--+---------+--)------------------><
-                 +--index--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthlinelength.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the length, in characters, of the specified line in an edit control.
@@ -1768,12 +1747,11 @@ Length of 3rd line: 21
 <section id="mthLines" xreflabel="lines"><title>lines</title>
 <indexterm><primary>lines</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>lines</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lines----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthlines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the number of lines in a multiline edit control.
@@ -1813,12 +1791,11 @@ Length of 3rd line: 21
 <section id="mthLineScroll" xreflabel="lineScroll"><title>lineScroll</title>
 <indexterm><primary>lineScroll</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>lineScroll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--lineScroll(--cChars--,--cLines--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthlinescroll.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls the text horizontally and vertically in a multiline edit control.
@@ -1881,12 +1858,11 @@ Length of 3rd line: 21
 <section id="mthMargins" xreflabel="margins"><title>margins</title>
 <indexterm><primary>margins</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>margins</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--margins--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthmargins.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the left and right margins of the edit control as a <computeroutput>String</computeroutput> object.
@@ -1919,12 +1895,11 @@ Length of 3rd line: 21
 <section id="mthNoContextMenu" xreflabel="noContextMenu"><title>noContextMenu</title>
 <indexterm><primary>noContextMenu</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>noContextMenu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--noContextMenu(--+--------+--)----------------><
-                    +--undo--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthnocontextmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the edit control's internal context menu. If the context menu was removed, it can be restored.
@@ -2006,12 +1981,11 @@ Length of 3rd line: 21
 <section id="mthPasteText" xreflabel="pasteText"><title>pasteText</title>
 <indexterm><primary>pasteText</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>pasteText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pasteText------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthpastetext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Copies the current content of the clipboard to the edit control at the current caret position.
@@ -2042,12 +2016,11 @@ Length of 3rd line: 21
 <section id="mthRemoveStyleClsEdit" xreflabel="removeStyle"><title>removeStyle</title>
 <indexterm><primary>removeStyle</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>removeStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeStyle(--style--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthremovestyleclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes one or more edit control styles from the edit control.
@@ -2135,12 +2108,11 @@ Length of 3rd line: 21
 <section id="mthReplaceSelText" xreflabel="replaceSelText"><title>replaceSelText</title>
 <indexterm><primary>replaceSelText</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>replaceSelText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--replaceSelText(--text--+-----------+--)------><
-                           +-,-canUndo-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthreplaceseltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Replaces the text selection in an edit control with the specified text.
@@ -2213,12 +2185,11 @@ Length of 3rd line: 21
 <section id="mthReplaceStyleClsEdit" xreflabel="replaceStyle"><title>replaceStyle</title>
 <indexterm><primary>replaceStyle</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>replaceStyle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--replaceStyle(--removedStyle--,--addedStyle--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthreplacestyleclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes and adds one or more edit control styles in one operation.
@@ -2320,12 +2291,11 @@ Length of 3rd line: 21
 <section id="mthScrollCommand" xreflabel="scrollCommand"><title>scrollCommand</title>
 <indexterm><primary>scrollCommand</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>scrollCommand</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--scrollCommand(--+-------+--+----------------+--)-----------><
-                    +--cmd--+  +-,-repetitions--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthscrollcommand.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls the text vertically in a multiline edit control.
@@ -2448,12 +2418,11 @@ Length of 3rd line: 21
 <section id="mthSelectClsEdit" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>select</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--select(--+---------+--+--------+--)----------><
-             +--start--+  +-,-end--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthselectclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">select</emphasis> method selects text, and sets the position of the cursor, within the
@@ -2527,12 +2496,11 @@ Length of 3rd line: 21
 <section id="mthSelectedClsEdit" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>selected</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selected-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthselectedclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <computeroutput>String</computeroutput> object containing the starting and ending position of the text
@@ -2592,12 +2560,11 @@ Length of 3rd line: 21
 <section id="mthSelection" xreflabel="selection"><title>selection</title>
 <indexterm><primary>selection</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>selection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selection------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthselection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a <computeroutput>Directory</computeroutput> object containing the starting and ending position of the text
@@ -2658,12 +2625,11 @@ Length of 3rd line: 21
 <section id="mthSetCueClsEdit" xreflabel="setCue"><title>setCue</title>
 <indexterm><primary>setCue</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setCue</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCue(--text--+---------+--)----------------><
-                   +-,-show--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetcueclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text for <emphasis role="italic">cue</emphasis> banner text.
@@ -2733,12 +2699,11 @@ Length of 3rd line: 21
 <section id="mthSetLimit" xreflabel="setLimit"><title>setLimit</title>
 <indexterm><primary>setLimit</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setLimit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setLimit(--count--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetlimit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the maximum number of characters the user can type in the edit control.
@@ -2790,12 +2755,11 @@ Length of 3rd line: 21
 <section id="mthSetMargins" xreflabel="setMargins"><title>setMargins</title>
 <indexterm><primary>setMargins</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setMargins</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setMargins(--+--------+--+----------+--)-----><
-                 +--left--+  +-,-right--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetmargins.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the left and right margins of the edit control as specified.
@@ -2867,12 +2831,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthSetModified" xreflabel="setModified"><title>setModified</title>
 <indexterm><primary>setModified</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setModified</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setModified(--+---------+--)-----------------><
-                  +--state--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetmodified.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the modified flag of an edit control to the state specified, <computeroutput>.true</computeroutput> or
@@ -2938,12 +2901,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthSetReadOnly" xreflabel="setReadOnly"><title>setReadOnly</title>
 <indexterm><primary>setReadOnly</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setReadOnly</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setReadOnly(--+------+--)--------------------><
-                  +-mode-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetreadonly.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds or removes the read only style for the edit control.
@@ -2989,12 +2951,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthSetRectClsEdit" xreflabel="setRect"><title>setRect</title>
 <indexterm><primary>setRect</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setRect(--rect--+-----------+--)-------------><
-                    +-,-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsetrectclsedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the formatting rectangle for the edit control, or resets it to the default.
@@ -3074,12 +3035,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthSetTabStops" xreflabel="setTabStops"><title>setTabStops</title>
 <indexterm><primary>setTabStops</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>setTabStops</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTabStops(--tabStops--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthsettabstops.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the tab stops for text copied into a multi-line edit control.
@@ -3145,12 +3105,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthShowBalloon" xreflabel="showBalloon"><title>showBalloon</title>
 <indexterm><primary>showBalloon</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>showBalloon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--showBalloon(--title,--text--+----------+--)--><
-                                +-,--icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthshowballoon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Displays a balloon tip information window for the edit control.
@@ -3310,12 +3269,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthTabEquals" xreflabel="tab ="><title>tab=</title>
 <indexterm><primary>tab=</primary><secondary>Edit class</secondary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>tab=</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--tab = tabStops-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthtabequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">tab =</emphasis> method is an alias for the
@@ -3328,12 +3286,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthUndo" xreflabel="undo"><title>undo</title>
 <indexterm><primary>undo</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>undo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--undo-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthundo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Undoes the last edit control operation in the edit control's undo queue.
@@ -3373,12 +3330,11 @@ The new left margin is 10 and the new right margin is 5
 <section id="mthWantReturn" xreflabel="wantReturn"><title>wantReturn</title>
 <indexterm><primary>wantReturn</primary></indexterm>
 <indexterm><primary>Edit class</primary><secondary>wantReturn</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wantReturn(--+--------------+--)-------------><
-                 +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/edit/edit_mthwantreturn.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects the <emphasis role="italic">Enter</emphasis> keypress to a method in the Rexx dialog and prevents the edit control

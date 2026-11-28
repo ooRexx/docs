@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="787" height="133">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="178" height="32" rx="10"/>
+         <rect x="29" y="1" width="178" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">connectScrollBarEvent(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#id" xlink:title="id">
+            <rect x="229" y="3" width="32" height="32"/>
+            <rect x="227" y="1" width="32" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="237" y="21">id</text></a>
+         <rect x="281" y="3" width="24" height="32" rx="10"/>
+         <rect x="279" y="1" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="289" y="21">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#event" xlink:title="event">
+            <rect x="325" y="3" width="56" height="32"/>
+            <rect x="323" y="1" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="333" y="21">event</text></a>
+         <rect x="421" y="35" width="24" height="32" rx="10"/>
+         <rect x="419" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="429" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#methodName" xlink:title="methodName">
+            <rect x="465" y="35" width="104" height="32"/>
+            <rect x="463" y="33" width="104" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="473" y="53">methodName</text></a>
+         <rect x="629" y="35" width="24" height="32" rx="10"/>
+         <rect x="627" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="637" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#willReply" xlink:title="willReply">
+            <rect x="673" y="35" width="74" height="32"/>
+            <rect x="671" y="33" width="74" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="681" y="53">willReply</text></a>
+         <rect x="31" y="99" width="26" height="32" rx="10"/>
+         <rect x="29" y="97" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="117">)</text>
+         <polygon points="75 113 83 109 83 117"/>
+         <polygon points="75 113 67 109 67 117"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M207 17 h10 M217 17 h10 M259 17 h10 M269 17 h10
+            M303 17 h10 M313 17 h10 M379 17 h10 M389 17 h20 M409 17 h188
+            M389 17 q10 0 10 10 v12 q0 10 10 10 M409 49 h10 M443 49 h10 M453 49 h10 M567 49 h10
+            M577 49 q10 0 10 -10 v-12 q0 -10 10 -10 M597 17 h20 M617 17 h158
+            M597 17 q10 0 10 10 v12 q0 10 10 10 M617 49 h10 M651 49 h10 M661 49 h10 M745 49 h10
+            M755 49 q10 0 10 -10 v-12 q0 -10 10 -10 M775 17 h2 m2 0 h2 m2 0 h2
+            M7 113 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 113 h10 M55 113 h10 M65 113 h3"/>
+</svg>

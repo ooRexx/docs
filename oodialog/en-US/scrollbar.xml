@@ -168,12 +168,11 @@ modify scroll bar controls.
   role="italic">new</emphasis>() method. Rather, a scroll bar object is obtained by using the
  <xref linkend="mthNewScrollBar"/>() method of the <xref linkend="chpDialogObject"/>
   object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newScrollBar(--id--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_tmthnewscrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End Dialog::newScrollBar() (dialog object method) -->
 
@@ -183,13 +182,11 @@ modify scroll bar controls.
   A scroll bar control can be created in the dialog template of a <xref linkend="clsUserDialog"/>
   through the <xref linkend="mthCreateScrollBar"/> method. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createScrollBar(-id-,--x-,--y-,--cx-,--cy-+----------+-+-------------+--)--><
-                                              +-,--style-+ +-,--attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_tmthcreatescrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createScrollBar() (UserDialog method) -->
 
@@ -200,11 +197,11 @@ modify scroll bar controls.
   To connect an individual event notification from a scroll bar control use the <xref linkend="mthConnectScrollBarEvent"/>
   method of the <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>--connectScrollBarEvent(--id--,--event--+----------------+-+--------------+-)--><
-                                          +--,-methodName--+ +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_tmthconnectscrollbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End EventNotification::connectScrollBarEvent() (dialog object method) -->
 
@@ -215,13 +212,11 @@ modify scroll bar controls.
  <xref linkend="mthConnectAllSBEvents"/> method of the <xref linkend="chpDialogObject"/>
   object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectAllSBEvents(-id-,-mName-+------+-+------+-+-----+-+--------------+-)--><
-                                   +-,-mn-+ +-,-mx-+ +-,-p-+ +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_tmthconnectallsbevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End EventNotification::connectAllSBEvents() (dialog object method) -->
@@ -233,19 +228,11 @@ modify scroll bar controls.
   in one method invocation use the <xref linkend="mthConnectEachSBEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--connectEachSBEvent(-id-,-mthWhenUp-,-mthWhenDown-+---------------+--------->
-                                                     +-,-mthWhenDrag-+
-
->--+-------+-+-------+-+-------+--+-----------+-+-----------+-+----------+----->
-   +-,-min-+-+-,-max-+ +-,-pos-+  +-,-mthPgUp-+ +-,-mthPgDn-+ +-,-mthTop-+
-
->--+-------------+-+------------+-+------------+-+-------------+--)------------><
-   +-,-mthBottom-+ +-,-mthTrack-+ +-,-mthEndSc-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_tmthconnecteachsbevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End EventNotification::connectEachSBEvent() (dialog object method) -->
@@ -368,12 +355,11 @@ modify scroll bar controls.
 <section id="mthDeterminePosition" xreflabel="determinePosition"><title>determinePosition</title>
 <indexterm><primary>determinePosition</primary></indexterm>
 <indexterm><primary>ScrollBar class</primary><secondary>determinePosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--determinePosition(--posData--,--+------------+--+-------------+--)---------><
-                                    +-singleStep-+  +-,--pageStep-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_mthdetermineposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">determinePosition</emphasis> method determines the new position of the scroll box based on the
@@ -431,13 +417,11 @@ modify scroll bar controls.
 <section id="mthPosition" xreflabel="position"><title>position</title>
 <indexterm><primary>position</primary></indexterm>
 <indexterm><primary>ScrollBar class</primary><secondary>position</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--position-------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_mthposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The position method retrieves the position of the scroll box in the associated scroll bar.</para>
 <variablelist>
@@ -450,13 +434,11 @@ modify scroll bar controls.
 <section id="mthRange" xreflabel="range"><title>range</title>
 <indexterm><primary>range</primary><secondary>ScrollBar class</secondary></indexterm>
 <indexterm><primary>ScrollBar class</primary><secondary>range</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--range----------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_mthrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The range method retrieves the minimum and maximum positions of the associated scroll bar.</para>
 <variablelist>
@@ -469,14 +451,11 @@ modify scroll bar controls.
 <section id="mthSetPos" xreflabel="setPos"><title>setPos</title>
 <indexterm><primary>setPos</primary><secondary>ScrollBar class</secondary></indexterm>
 <indexterm><primary>ScrollBar class</primary><secondary>setPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setPos(--position--+-----------+--)----------><
-                       +-,--redraw-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_mthsetpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setPos method sets the position of the scroll
 box for the associated scroll bar.</para>
@@ -511,14 +490,11 @@ The default value is 1.
 <section id="mthSetRange" xreflabel="setRange"><title>setRange</title>
 <indexterm><primary>setRange</primary><secondary>ScrollBar class</secondary></indexterm>
 <indexterm><primary>ScrollBar class</primary><secondary>setRange</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setRange(--min--,--max--+-----------+--)-----><
-                            +-,--redraw-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/scrollbar/scrollbar_mthsetrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setRange method sets the minimum and maximum positions for the associated scroll bar.</para>
 <variablelist>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="427" height="101">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="86" height="32" rx="10"/>
+         <rect x="29" y="33" width="86" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">itemText(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#item" xlink:title="item">
+            <rect x="137" y="35" width="48" height="32"/>
+            <rect x="135" y="33" width="48" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="145" y="53">item</text></a>
+         <rect x="205" y="35" width="24" height="32" rx="10"/>
+         <rect x="203" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="213" y="53">,</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#column" xlink:title="column">
+            <rect x="269" y="67" width="64" height="32"/>
+            <rect x="267" y="65" width="64" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="277" y="85">column</text></a>
+         <rect x="269" y="3" width="28" height="32" rx="10"/>
+         <rect x="267" y="1" width="28" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="277" y="21">0</text>
+         <rect x="373" y="35" width="26" height="32" rx="10"/>
+         <rect x="371" y="33" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="381" y="53">)</text>
+         <polygon points="417 49 425 45 425 53"/>
+         <polygon points="417 49 409 45 409 53"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M115 49 h10 M125 49 h10 M183 49 h10 M193 49 h10
+            M227 49 h10 M237 49 h20 M257 49 h104 M237 49 q10 0 10 10 v12 q0 10 10 10 M257 81 h10
+            M331 81 h10 M341 81 q10 0 10 -10 v-12 q0 -10 10 -10
+            M237 49 q10 0 10 -10 v-12 q0 -10 10 -10 M257 17 h10 M295 17 h10 M305 17 h36
+            M341 17 q10 0 10 10 v12 q0 10 10 10 M361 49 h10 M397 49 h10 M407 49 h3"/>
+</svg>

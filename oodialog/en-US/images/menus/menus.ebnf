@@ -1,0 +1,151 @@
+menus_mthconnectcommandeventcls ::= 'connectCommandEvent(' id ',' methodName ',' dlg ')'
+
+menus_atrhmenu ::= 'hMenu'
+
+menus_atrwid ::= 'wID'
+
+menus_mthcheckclsmenu ::= 'check(' IDs ( ',' byPosition )? ')'
+
+menus_mthcheckradio ::= 'checkRadio(' start ',' end ',' check ( ',' byPosition )? ')'
+
+menus_mthconnectallcommandevents ::= 'connectAllCommandEvents(' mth? ( ',' dlg )? ')'
+
+menus_mthconnectcommandevent ::= 'connectCommandEvent(' id ',' methodName ( ',' dlg )? ')'
+
+menus_mthconnectmenuevent ::= 'connectMenuEvent(' mName ',' event ( ',' hFilter )? ( ',' dlg )? ')'
+
+menus_mthconnectsomecommandevents ::= 'connectSomeCommandEvents(' ids ( ',' mth )? ( ',' byPosition )? ( ',' dlg )? ')'
+
+menus_mthdeletepopup ::= 'deletePopup(' id ( ',' byPosition )? ')'
+
+menus_mthdestroyclsmenu ::= 'destroy'
+
+menus_mthdisableclsmenu ::= 'disable(' IDs ( ',' byPosition )? ')'
+
+menus_mthenableclsmenu ::= 'enable(' IDs ( ',' byPosition )? ')'
+
+menus_mthgetautoconnectstatus ::= 'getAutoConnectStatus'
+
+menus_mthgetcountclsmenu ::= 'getCount'
+
+menus_mthgethandle ::= 'getHandle'
+
+menus_mthgethelpid ::= 'getHelpID'
+
+menus_mthgetidclsmenu ::= 'getID(' pos ')'
+
+menus_mthgetitemstate ::= 'getItemState(' id ( ',' byPosition )? ')'
+
+menus_mthgetmaxheight ::= 'getMaxHeight'
+
+menus_mthgetmenuhandle ::= 'getMenuHandle(' id ( ',' byPosition )? ')'
+
+menus_mthgetpopup ::= 'getPopup(' id ( ',' byPosition )? ')'
+
+menus_mthgettextclsmenu ::= 'getText(' id ( ',' byPosition )? ')'
+
+menus_mthgettype ::= 'getType(' id ( ',' byPosition )? ')'
+
+menus_mthgray ::= 'gray(' IDs ( ',' byPosition )? ')'
+
+menus_mthhilite ::= 'hilite(' IDs ( ',' byPosition )? ')'
+
+menus_mthinsertitem ::= 'insertItem(' idBefore ',' id ',' text ( ',' state )? ( ',' type )? ( ',' byPosition )? ( ',' connect )? ( ',' mName )? ')'
+
+menus_mthinsertpopup ::= 'insertPopup(' idBefore ',' id ',' pop ',' txt ( ',' state )? ( ',' type )? ( ',' byPos )? ')'
+
+menus_mthinsertseparator ::= 'insertSeparator(' idBefore ',' id ( ',' byPos )? ')'
+
+menus_mthischeckedmenu ::= 'isChecked(' id ( ',' byPosition )? ')'
+
+menus_mthiscommanditem ::= 'isCommandItem(' id ( ',' byPosition )? ')'
+
+menus_mthisdisabled ::= 'isDisabled(' id ( ',' byPosition )? ')'
+
+menus_mthisenabledclsmenu ::= 'isEnabled(' id ( ',' byPosition )? ')'
+
+menus_mthisgrayed ::= 'isEnabled(' id ( ',' byPosition )? ')'
+
+menus_mthispopup ::= 'isPopup(' id ( ',' byPosition )? ')'
+
+menus_mthisseparator ::= 'isSeparator(' id ( ',' byPosition )? ')'
+
+menus_mthisvaliditemid ::= 'isValidItemID(' id ( ',' byPosition )? ')'
+
+menus_mthisvalidmenu ::= 'isValidMenu'
+
+menus_mthisvalidmenuhandle ::= 'isValidMenuHandle(' handle ')'
+
+menus_mthitemtexttomethodname ::= 'itemTextToMethodName(' text ')'
+
+menus_mthreleasemenuhandle ::= 'releaseMenuHandle(' handle ')'
+
+menus_mthremoveitem ::= 'removeItem(' id ( ',' byPosition )? ')'
+
+menus_mthremovepopup ::= 'removePopup(' id ( ',' byPosition )? ')'
+
+menus_mthremoveseparator ::= 'removeSeparator(' id ( ',' byPosition )? ')'
+
+menus_mthsetautoconnection ::= 'setAutoConnection(' onOff ( ',' mName )? ')'
+
+menus_mthsethelpid ::= 'setHelpID(' id ( ',' recurse )? ')'
+
+menus_mthsetid ::= 'setID(' id ',' newID ( ',' byPosition )? ')'
+
+menus_mthsetmaxheight ::= 'setMaxHeight(' height ( ',' recurse )? ')'
+
+menus_mthsettextclsmenu ::= 'setText(' id ',' text ( ',' byPosition )? ')'
+
+menus_mthuncheckclsmenu ::= 'uncheck(' IDs ( ',' byPosition )? ')'
+
+menus_mthunhilite ::= 'unhilite(' IDs ( ',' byPosition )? ')'
+
+menus_mthattachto ::= 'attachTo(' dlg ')'
+
+menus_mthdetach ::= 'detach'
+
+menus_mthisattached ::= 'isAttached'
+
+menus_mthredrawclsmenu ::= 'redraw'
+
+menus_mthreplace ::= 'replace(' newMenuBar ')'
+
+menus_mthnewclsbinarymenubar ::= 'new(' menuSrc? ( ',' id )? ( ',' hID )? ( ',' attachTo )? ( ',' auto )? ( ',' mName )? ')'
+
+menus_mthnewclsscriptmenubar ::= 'new(' rcFile ( ',' id )? ( ',' helpID )? ( ',' count )? ( ',' connect )? ( ',' attachTo )? ')'
+
+menus_mthnewclsusermenubar ::= 'new(' id? ( ',' helpID )? ( ',' count )? ( ',' auto )? ( ',' mName )? ')'
+
+menus_mthadditem ::= 'addItem(' id ',' text ( ',' opts )? ( ',' mName )? ')'
+
+menus_mthaddpopup ::= 'addPopup(' id ',' name ( ',' opts )? ( ',' helpID )? ')'
+
+menus_mthaddseparatormenu ::= 'addSeparator(' id ( ',' opts )? ')'
+
+menus_mthcomplete ::= 'complete'
+
+menus_mthiscomplete ::= 'isComplete'
+
+menus_mthconnectcontextmenucls ::= 'connectContextMenu(' dlg ',' methodName ( ',' hwnd )? ( ',' handles )? ')'
+
+menus_mthnewclspopupmenu ::= 'new(' id? ( ',' helpID )? ')'
+
+menus_mthassignto ::= 'assignTo(' dlg ( ',' auto )? ( ',' mName )? ')'
+
+menus_mthconnectcontextmenu ::= 'connectContextMenu(' methodName ( ',' dlg )? ( ',' hwnd )? ')'
+
+menus_mthisassigned ::= 'isAssigned'
+
+menus_mthshowclspopupmenu ::= 'show(' p ( ',' dlg )? ( ',' opts )? ( ',' bothButtons )? ( ',' excludeRect )? ')'
+
+menus_mthtrack ::= 'track(' p ( ',' dlg )? ( ',' opts )? ( ',' bothButtons )? ( ',' excludeRect )? ')'
+
+menus_mthnewclssystemmenu ::= 'new(' dlg ')'
+
+menus_mthconnectallcommandeventsclssystemmenu ::= 'connectAllCommandEvents(' mth? ( ',' dlg )? ')'
+
+menus_mthconnectcommandeventclssystemmenu ::= 'connectCommandEvent(' id ',' methodName ( ',' dlg )? ')'
+
+menus_mthrevert ::= 'revert'
+
+menus_mthconnectsomecommandeventsclssystemmenu ::= 'connectSomeCommandEvents(' ids ( ',' mth )? ( ',' byPosition )? ( ',' dlg )? ')'

@@ -1,0 +1,103 @@
+resizabledialogs_mthnewclsdlgarea ::= 'new(' x ',' y ',' width ',' height ( ',' margin )? ')'
+
+resizabledialogs_atrt ::= 't'
+
+resizabledialogs_atrl ::= 'l'
+
+resizabledialogs_atrb ::= 'b'
+
+resizabledialogs_atrr ::= 'r'
+
+resizabledialogs_atrtop ::= 'top'
+
+resizabledialogs_atrleft ::= 'left'
+
+resizabledialogs_atrwidthclsdlgarea ::= 'width'
+
+resizabledialogs_atrheight ::= 'height'
+
+resizabledialogs_atrmargin ::= 'margin'
+
+resizabledialogs_mthcx ::= 'cx(' flag? ')'
+
+resizabledialogs_mthcy ::= 'cy(' flag? ')'
+
+resizabledialogs_mthhr ::= 'hr'
+
+resizabledialogs_mthrightclsdlgarea ::= 'right'
+
+resizabledialogs_mthw ::= 'w(' flag? ')'
+
+resizabledialogs_mthwr ::= 'wr'
+
+resizabledialogs_mthxclsdlgarea ::= 'x(' offSet? ')'
+
+resizabledialogs_mthyclsdlgarea ::= 'y(' offSet? ')'
+
+resizabledialogs_mthnewclsdlgareau ::= 'new(' dlg ( ',' margin )? ( ',' noResize )? noMove? ')'
+
+resizabledialogs_atrcorrectionfactor ::= 'correctionFactor'
+
+resizabledialogs_atrcorrectionfactor_eq ::= 'correctionFactor' '=' num
+
+resizabledialogs_atrlasterror ::= 'lastError'
+
+resizabledialogs_atrlasterror_eq ::= 'lastError' '=' errMsg
+
+resizabledialogs_atrnomove ::= 'noMove'
+
+resizabledialogs_atrnomove_eq ::= 'noMove' '=' ids
+
+resizabledialogs_atrnoresize ::= 'noResize'
+
+resizabledialogs_atrnoresize_eq ::= 'noResize' '=' ids
+
+resizabledialogs_atrupdateonresize ::= 'updateOnResize'
+
+resizabledialogs_atrupdateonresize_eq ::= 'updateOnResize' '=' boolean
+
+resizabledialogs_mthnomoveput ::= 'noMovePut(' resourceID ')'
+
+resizabledialogs_mthnoresizeput ::= 'noResizePut(' resourceID ')'
+
+resizabledialogs_mthresizeclsdlgareau ::= 'resize(' dlgObj ',' sizeInfo ')'
+
+resizabledialogs_atrmaxsize ::= 'maxSize'
+
+resizabledialogs_atrmaxsize_eq ::= 'maxSize' '=' sizeObj
+
+resizabledialogs_atrminsize ::= 'minSize'
+
+resizabledialogs_atrminsize_eq ::= 'minSize' '=' sizeObj
+
+resizabledialogs_mthcontrolbottom ::= 'controlBottom(' id ',' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthcontrolleft ::= 'controlLeft(' id ',' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthcontrolright ::= 'controlRight(' id ',' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthcontrolsizing ::= 'controlSizing(' id ( ',' right )? ( ',' top )? ( ',' left )? ( ',' bottom )? ')'
+
+resizabledialogs_mthcontroltop ::= 'controlTop(' id ',' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthdefaultbottom ::= 'defaultBottom(' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthdefaultleft ::= 'defaultLeft(' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthdefaultright ::= 'defaultRight(' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthdefaultsizing ::= 'defaultSizing(' right? ( ',' top )? ( ',' left )? ( ',' bottom )? ')'
+
+resizabledialogs_mthdefaulttop ::= 'defaultTop(' howPinned ',' pinToEdge ( ',' pinToWindow )? ')'
+
+resizabledialogs_mthdefinesizing ::= 'defineSizing'
+
+resizabledialogs_mthnomaxsize ::= 'noMaxSize'
+
+resizabledialogs_mthnominsize ::= 'noMinSize'
+
+resizabledialogs_mthpagedtab ::= 'pagedTab(' tabID ',' dlgIDs ')'
+
+resizabledialogs_mthusedefaultsizing ::= 'useDefaultSizing(' ctrlID ')'
+
+resizabledialogs_mthwantsizeended ::= 'wantSizeEnded(' mthName? ( ',' willReply )? ')'

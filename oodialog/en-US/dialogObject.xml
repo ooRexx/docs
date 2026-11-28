@@ -1623,12 +1623,11 @@
 <section id="mthClsGetFontName" xreflabel="getFontName"><title>getFontName (Class method)</title>
 <indexterm><primary>getFontName</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFontName----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthclsgetfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Returns the current default dialog font name. The default dialog font is used whenever a dialog
   template, used in a dynamically defined dialog, does not specify a font.
@@ -1671,12 +1670,11 @@
 <section id="mthClsGetFontSize" xreflabel="getFontSize"><title>getFontSize (Class method)</title>
 <indexterm><primary>getFontSize</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFontSize----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthclsgetfontsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Returns the current default dialog font size. The default dialog font is used whenever a dialog template, used in a
   dynamically defined dialog, does not specify a font.
@@ -1707,13 +1705,11 @@
 <section id="mthNewDialogObject" xreflabel="new"><title>new (Class method)</title>
 <indexterm><primary>new</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>new method</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+---------+--,--id--+-------------+--+----------+--)-----------------><
-          +-library-+        +-,--dlgData.-+  +-,--hFile-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewdialogobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   <indexterm><primary>dlgData.</primary></indexterm>
@@ -1863,12 +1859,11 @@
 
 <section id="mthClsSetDefaultFont" xreflabel="setDefaultFont"><title>setDefaultFont (Class method)</title>
 <indexterm><primary>setDefaultFont</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDefaultFont(--fontName--,--fontSize--)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthclssetdefaultfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method changes the default dialog font used for all dialogs. The default dialog font is used whenever a
@@ -1960,14 +1955,17 @@ say 'Starting standard dialog demonstration...'
 <indexterm><primary>autoDetect</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>autoDetect</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
->>--autoDetect-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrautodetect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--autoDetect = onOff---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrautodetect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether automatic data field <link linkend="sctUnderstandingDataAttributes">detection</link> is on or off.
@@ -2002,15 +2000,19 @@ say 'Starting standard dialog demonstration...'
 
 
 <section id="rudoConstDir" xreflabel="constDir"><title>constDir (Attribute)</title>
-<programlisting>
-ResourceUtils::<xref linkend="atrConstDir"/>
+<para>ResourceUtils::<xref linkend="atrConstDir"/></para>
 
-<![CDATA[
->>--constDir-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_rudoconstdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--constDir[symbol] = numericValue--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_rudoconstdir2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -2018,14 +2020,17 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <indexterm><primary>dlgHandle</primary></indexterm>
 <indexterm><primary>dialog object</primary>
 <secondary>dlgHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dlgHandle------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrdlghandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--dlgHandle = varName--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrdlghandle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the window <xref linkend="defHandle"/> of the <xref linkend="ovvUnderlying"/>
@@ -2072,14 +2077,17 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <section id="atrDlgID" xreflabel="dlgID"><title>dlgID (Attribute)</title>
 <indexterm><primary>dlgID</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>dlgID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dlgID----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrdlgid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--dlgID = id-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrdlgid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">dlgID</emphasis> attribute reflects a whole number value that can be used to identify this
@@ -2194,44 +2202,53 @@ Dialog ID: 101
 
 
 <section id="wbdoFactorX" xreflabel="factorX"><title>factorX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorX"/>
+<para>WindowBase::<xref linkend="atrFactorX"/></para>
 
-<![CDATA[
->>--factorX--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdofactorx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorX = ratio------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdofactorx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdoFactorY" xreflabel="factorY"><title>factorY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorY"/>
+<para>WindowBase::<xref linkend="atrFactorY"/></para>
 
-<![CDATA[
->>--factorY--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdofactory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorY = ratio------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdofactory_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="atrFontName" xreflabel="fontName"><title>fontName (Attribute)</title>
 <indexterm><primary>fontName</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>fontName</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fontName-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrfontname.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--fontName = nameVar---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrfontname_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Prior to the creation of the underlying Windows dialog, the font name attribute specifies the name of the font that
@@ -2344,14 +2361,17 @@ WindowBase::<xref linkend="atrFactorY"/>
 <section id="atrFontSize" xreflabel="fontSize"><title>fontSize (Attribute)</title>
 <indexterm><primary>fontSize</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--fontSize-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrfontsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--fontSize = sizeVar---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrfontsize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">fontSize</emphasis> attribute is the counterpart to the
@@ -2400,42 +2420,47 @@ WindowBase::<xref linkend="atrFactorY"/>
 
 
 <section id="wbdoHwnd" xreflabel="hwnd"><title>hwnd (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrHwnd"/>
+<para>WindowBase::<xref linkend="atrHwnd"/></para>
 
-<![CDATA[
->>--hwnd-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdohwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdoInitCode" xreflabel="initCode"><title>initCode (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrInitCode"/>
+<para>WindowBase::<xref linkend="atrInitCode"/></para>
 
-<![CDATA[
->>--initCode-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdoinitcode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--initCode = code------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdoinitcode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="atrOwnerDialog" xreflabel="ownerDialog"><title>ownerDialog (Attribute)</title>
 <indexterm><primary>ownerDialog</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>ownerDialog</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--ownerDialog----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrownerdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--ownerDialog = rexxDlg------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_atrownerdialog_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">ownerDialog</emphasis> attribute reflects the dialog that owns this dialog. An owner
@@ -2527,49 +2552,57 @@ WindowBase::<xref linkend="atrInitCode"/>
 
 
 <section id="wbdoPixelCX" xreflabel="pixelCX"><title>pixelCX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCX"/>
+<para>WindowBase::<xref linkend="atrPixelCX"/></para>
 
-<![CDATA[
->>--pixelCX--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdopixelcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdoPixelCY" xreflabel="pixelCY"><title>pixelCY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCY"/>
+<para>WindowBase::<xref linkend="atrPixelCY"/></para>
 
-<![CDATA[
->>--pixelCY--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdopixelcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbdoSizeX" xreflabel="sizeX"><title>sizeX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeX"/>
+<para>WindowBase::<xref linkend="atrSizeX"/></para>
 
-<![CDATA[
->>--sizeX----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdosizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeX = dialogUnits--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdosizex_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbdoSizeY" xreflabel="sizeY"><title>sizeY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeY"/>
+<para>WindowBase::<xref linkend="atrSizeY"/></para>
 
-<![CDATA[
->>--sizeY----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdosizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeY = dialogUnits--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_wbdosizey_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Section: Attributes -->
@@ -2595,12 +2628,11 @@ WindowBase::<xref linkend="atrSizeY"/>
 <section id="mthAddNewAttribute" xreflabel="addNewAttribute"><title>addNewAttribute</title>
 <indexterm><primary>addNewAttribute</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>addNewAttribute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addNewAttribute(--attrName--+------------+--+--------------+--+------------+--)--><
-                                +-,-initVal--+  +-,-unguarded--+  +-,-private--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthaddnewattribute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a new attribute (a new method) to this dialog.
@@ -2682,12 +2714,11 @@ WindowBase::<xref linkend="atrSizeY"/>
 <section id="mthAddNewMethod" xreflabel="addNewMethod"><title>addNewMethod</title>
 <indexterm><primary>addNewMethod</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>addNewMethod</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addNewMethod(--mthName--+--------------+--+------------+--)----------------><
-                            +-,-unguarded--+  +-,-private--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthaddnewmethod.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a new method to this dialog.
@@ -2772,38 +2803,35 @@ WindowBase::<xref linkend="atrSizeY"/>
 
 
 <section id="deAddAutoStartMethod" xreflabel="addAutoStartMethod"><title>addAutoStartMethod</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthAddAutoStartMethod"/>
+<para>DialogExtensions::<xref linkend="mthAddAutoStartMethod"/></para>
 
-<![CDATA[
->>--addAutoStartMethod(--+---------+--,--methodName--+---------------+--)------><
-                         +-inClass-+                 +-,--parameters-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deaddautostartmethod.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deEndAsyncExecution" xreflabel="endAsyncExecution"><title>endAsyncExecution</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthEndAsyncExecution"/>
+<para>DialogExtensions::<xref linkend="mthEndAsyncExecution"/></para>
 
-<![CDATA[
->>--endAsyncExecution----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deendasyncexecution.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthExecute" xreflabel="execute"><title>execute</title>
 <indexterm><primary>execute</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>execute</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--execute(--+-------------+--+---------+--)----><
-              +--showOption-+  +-,--icon-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthexecute.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">execute</emphasis> method, creates the <xref linkend="ovvUnderlying"/>
@@ -2980,26 +3008,24 @@ end
 
 
 <section id="deExecuteAsync" xreflabel="executeAsync"><title>executeAsync</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthExecuteAsync"/>
+<para>DialogExtensions::<xref linkend="mthExecuteAsync"/></para>
 
-<![CDATA[
->>--executeAsync(--+-----------+--+---------------+--+---------+--)------------><
-                   +--ignored--+  +-,--showOption-+  +-,--icon-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deexecuteasync.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthInitDialog" xreflabel="initDialog"><title>initDialog</title>
 <indexterm><primary>initDialog</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>initDialog</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initDialog-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthinitdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">initDialog</emphasis> method is invoked automatically by the ooDialog framework. It is
@@ -3050,12 +3076,11 @@ DialogExtensions::<xref linkend="mthExecuteAsync"/>
 
 <section id="mthIsDialogActive" xreflabel="isDialogActive"><title>isDialogActive</title>
 <indexterm><primary>isDialogActive</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--isDialogActive-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthisdialogactive.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The isDialogActive method returns 1 if the Windows dialog still exists. </para>
 <variablelist>
@@ -3070,72 +3095,66 @@ if MyDialog~isDialogActive then ...
 </section>
 
 <section id="rudoParseIncludeFile" xreflabel="parseIncludefile"><title>parseIncludefile</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthParseIncludeFile"/>
+<para>ResourceUtils::<xref linkend="mthParseIncludeFile"/></para>
 
-<![CDATA[
->>--parseIncludeFile(--fileName--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_rudoparseincludefile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="dePopup" xreflabel="popup"><title>popup</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthPopup"/>
+<para>DialogExtensions::<xref linkend="mthPopup"/></para>
 
-<![CDATA[
->>--popup(--+--------------+--+------------+--+---------+--)-------------------><
-            +--showOption--+  +-,-ignored--+  +-,-icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_depopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="dePopupAsChild" xreflabel="popupAsChild"><title>popupAsChild</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthPopupAsChild"/>
+<para>DialogExtensions::<xref linkend="mthPopupAsChild"/></para>
 
-<![CDATA[
->>--popupAsChild(--+-parent-+---------------+--+------------+--+---------+--)--><
-                            +-,-showOption--+  +-,-ignored--+  +-,-icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_depopupaschild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="rudoResolveNumericID" xreflabel="resolveNumericID"><title>resolveNumericID</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthResolveNumericID"/>
+<para>ResourceUtils::<xref linkend="mthResolveNumericID"/></para>
 
-<![CDATA[
->>--resolveNumericID(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_rudoresolvenumericid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="rudoResolveSymbolicID" xreflabel="resolveSymbolicID"><title>resolveSymbolicID</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthResolveSymbolicID"/>
+<para>ResourceUtils::<xref linkend="mthResolveSymbolicID"/></para>
 
-<![CDATA[
->>--resolveSymbolicID(--id--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_rudoresolvesymbolicid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthSetDlgFont" xreflabel="setDlgFont"><title>setDlgFont</title>
 <indexterm><primary>setDlgFont</primary><secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDlgFont(--fontName--+-------------+--)----><
-                           +-,-fontSize--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetdlgfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the font that to be used for the underlying Windows dialog, when it is created. This method sets the
@@ -3254,12 +3273,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthCreateToolTip" xreflabel="createToolTip"><title>createToolTip</title>
 <indexterm><primary>createToolTip</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>createToolTip</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createToolTip(--id--+----------+--)----------><
-                        +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthcreatetooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates the underlying Windows ToolTip control and returns an instantiated Rexx <xref linkend="clsToolTip"/> object.
@@ -3396,12 +3414,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewCheckBox" xreflabel="newCheckBox"><title>newCheckBox</title>
 <indexterm><primary>newCheckBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newCheckBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newCheckBox(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewcheckbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newCheckBox</emphasis> method returns an object of the
@@ -3456,12 +3473,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewComboBox" xreflabel="newComboBox"><title>newComboBox</title>
 <indexterm><primary>newComboBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newComboBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newComboBox(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newComboBox</emphasis> method returns an object of the
@@ -3532,12 +3548,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewDateTimePicker" xreflabel="newDateTimePicker"><title>newDateTimePicker</title>
 <indexterm><primary>newDateTimePicker</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newDateTimePicker</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newDateTimePicker(--id--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewdatetimepicker.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newDateTimePicker</emphasis> method returns a date and time picker object that represents
@@ -3593,12 +3608,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewEdit" xreflabel="newEdit"><title>newEdit</title>
 <indexterm><primary>newEdit</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newEdit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newEdit(--id--)------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewedit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newEdit</emphasis> method returns an object of the
@@ -3649,12 +3663,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewGroupBox" xreflabel="newGroupBox"><title>newGroupBox</title>
 <indexterm><primary>newGroupBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newGroupBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newGroupBox(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewgroupbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newGroupBox</emphasis> method returns an object of the
@@ -3719,12 +3732,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewListBox" xreflabel="newListBox"><title>newListBox</title>
 <indexterm><primary>newListBox</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newListBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newListBox(--id--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewlistbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newListBox</emphasis> method returns an object of the
@@ -3783,12 +3795,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewListView" xreflabel="newListView"><title>newListView</title>
 <indexterm><primary>newListView</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newListView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newListView(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewlistview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newListView</emphasis> method returns an object of the
@@ -3840,12 +3851,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewMonthCalendar" xreflabel="newMonthCalendar"><title>newMonthCalendar</title>
 <indexterm><primary>newMonthCalendar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newMonthCalendar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newMonthCalendar(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewmonthcalendar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newMonthCalendar</emphasis> method returns an object of the
@@ -3908,12 +3918,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewProgressBar" xreflabel="newProgressBar"><title>newProgressBar</title>
 <indexterm><primary>newProgressBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newProgressBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newProgressBar(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewprogressbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newProgressBar</emphasis> method returns an object of the
@@ -3971,12 +3980,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewPushButton" xreflabel="newPushButton"><title>newPushButton</title>
 <indexterm><primary>newPushButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newPushButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newPushButton(--id--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewpushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newPushButton</emphasis> method returns an object of the
@@ -4028,12 +4036,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewRadioButton" xreflabel="newRadioButton"><title>newRadioButton</title>
 <indexterm><primary>newRadioButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newRadioButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newRadioButton(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewradiobutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newRadioButton</emphasis> method returns an object of the
@@ -4085,11 +4092,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewReBar" xreflabel="newReBar"><title>newReBar</title>
 <indexterm><primary>newReBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newReBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newReBar(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewrebar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newReBar</emphasis> method returns an object of the <xref linkend="clsReBar"/> control
@@ -4142,12 +4149,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewScrollBar" xreflabel="newScrollBar"><title>newScrollBar</title>
 <indexterm><primary>newScrollBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newScrollBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newScrollBar(--id--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewscrollbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newScrollBar</emphasis> method returns an object of the
@@ -4199,12 +4205,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewStatic" xreflabel="newStatic"><title>newStatic</title>
 <indexterm><primary>newStatic</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newStatic</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newStatic(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewstatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newStatic</emphasis> method returns an object of the
@@ -4267,11 +4272,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewStatusBar" xreflabel="newStatusBar"><title>newStatusBar</title>
 <indexterm><primary>newStatusBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newStatusBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newStatusBar(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewstatusbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newStatusBar</emphasis> method returns an object of the <xref linkend="clsStatusBar"/> control
@@ -4324,12 +4329,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewTab" xreflabel="newTab"><title>newTab</title>
 <indexterm><primary>newTab</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newTab</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newTab(--id--)-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newTab</emphasis> method returns an object of the
@@ -4378,12 +4382,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewToolBar" xreflabel="newToolBar"><title>newToolBar</title>
 <indexterm><primary>newToolBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newToolBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newToolBar(--id--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewtoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newToolBar</emphasis> method returns an object of the
@@ -4461,11 +4464,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewToolTip" xreflabel="newToolTip"><title>newToolTip</title>
 <indexterm><primary>newToolTip</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newToolTip</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newToolTip(--id--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewtooltip.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newToolTip</emphasis> method returns an object of the <xref linkend="clsToolTip"/> class. This
@@ -4533,12 +4536,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewTrackBar" xreflabel="newTrackBar"><title>newTrackBar</title>
 <indexterm><primary>newTrackBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newTrackBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newTrackBar(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewtrackbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newTrackBar</emphasis> method returns an object of the
@@ -4611,12 +4613,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewTreeView" xreflabel="newTreeView"><title>newTreeView</title>
 <indexterm><primary>newTreeView</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newTreeView</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newTreeView(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewtreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newTreeView</emphasis> method returns an object of the
@@ -4677,12 +4678,11 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <section id="mthNewUpDown" xreflabel="newUpDown"><title>newUpDown</title>
 <indexterm><primary>newUpDown</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>newUpDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--newUpDown(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthnewupdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">newUpDown</emphasis> method returns an object of the
@@ -4743,382 +4743,344 @@ controlObject = dialogObject~new[ControlName](resourceID)
 </para>
 
 <section id="enAddUserMsg" xreflabel="addUserMsg"><title>addUserMsg</title>
-<programlisting>
-EventNotification::<xref linkend="mthAddUserMsg"/>
+<para>EventNotification::<xref linkend="mthAddUserMsg"/></para>
 
-<![CDATA[
->>--addUserMsg(-methodName-,-winMsg-+------+-+----------+-+------+-+----------+-+------+-)-><
-                                    +-,-f1-+ +-,-wParam-+ +-,-f2-+ +-,-lParam-+ +-,-f3-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enaddusermsg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectActivate" xreflabel="connectActivate"><title>connectActivate</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectActivate"/>
+<para>EventNotification::<xref linkend="mthConnectActivate"/></para>
 
-<![CDATA[
->>--connectActivate(--+--------------+--)--------><
-                      +--methodName--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectAllSBEvents" xreflabel="connectAllSBEvents"><title>connectAllSBEvents</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectAllSBEvents"/>
+<para>EventNotification::<xref linkend="mthConnectAllSBEvents"/></para>
 
-<![CDATA[
->>--connectAllSBEvents(--id--,--methodName--+-------+-+-------+-+-------+--)---><
-                                            +-,-min-+ +-,-max-+ +-,-pos-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectallsbevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectButtonEvent" xreflabel="connectButtonEvent"><title>connectButtonEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectButtonEvent"/>
+<para>EventNotification::<xref linkend="mthConnectButtonEvent"/></para>
 
-<![CDATA[
->>--connectButtonEvent(--id--,--event--+---------------+--)--------------------><
-                                       +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectbuttonevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectComboBoxEvent" xreflabel="connectComboBoxEvent"><title>connectComboBoxEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectComboBoxEvent"/>
+<para>EventNotification::<xref linkend="mthConnectComboBoxEvent"/></para>
 
-<![CDATA[
->>--connectComboBoxEvent(--id--,--event--+---------------+--)------------------><
-                                         +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectcomboboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectCommandEvents" xreflabel="connectCommandEvents"><title>connectCommandEvents</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectCommandEvents"/>
+<para>EventNotification::<xref linkend="mthConnectCommandEvents"/></para>
 
-<![CDATA[
->>--connectCommandEvents(--id--,--methodName--)--><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectcommandevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectDateTimePickerEvent" xreflabel="connectDateTimePickerEvent"><title>connectDateTimePickerEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectDateTimePickerEvent"/>
+<para>EventNotification::<xref linkend="mthConnectDateTimePickerEvent"/></para>
 
-<![CDATA[
->>--connectDateTimePickerEvent(--id--,--event--+---------+--+-------------+-)--><
-                                               +-,-mName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectdatetimepickerevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectDraw" xreflabel="connectDraw"><title>connectDraw</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectDraw"/>
+<para>EventNotification::<xref linkend="mthConnectDraw"/></para>
 
-<![CDATA[
->>--connectDraw--(--+-----+--+---------------+--)------------------------------><
-                    +--id-+  +-,--methodName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectEachSBEvent" xreflabel="connectEachSBEvent"><title>connectEachSBEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectEachSBEvent"/>
+<para>EventNotification::<xref linkend="mthConnectEachSBEvent"/></para>
 
-<![CDATA[
->>--connectEachSBEvent(-id-,-mthWhenUp-,-mthWhenDown-+---------------+--------->
-                                                     +-,-mthWhenDrag-+
-
->--+-------+-+-------+-+-------+--+-----------+-+-----------+-+----------+----->
-   +-,-min-+-+-,-max-+ +-,-pos-+  +-,-mthPgUp-+ +-,-mthPgDn-+ +-,-mthTop-+
-
->--+-------------+-+------------+-+------------+-+-------------+--)------------><
-   +-,-mthBottom-+ +-,-mthTrack-+ +-,-mthEndSc-+ +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecteachsbevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectEditEvent" xreflabel="connectEditEvent"><title>connectEditEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectEditEvent"/>
+<para>EventNotification::<xref linkend="mthConnectEditEvent"/></para>
 
-<![CDATA[
->>--connectEditEvent(--id--,--event--+---------------+--)----------------------><
-                                     +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecteditevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectFKeyPress" xreflabel="connectFKeyPress"><title>connectFKeyPress</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectFKeyPressDialogObject"/>
+<para>EventNotification::<xref linkend="mthConnectFKeyPressDialogObject"/></para>
 
-<![CDATA[
->>--connectFKeyPress(--methodName--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectfkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectHelp" xreflabel="connectHelp"><title>connectHelp</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectHelp"/>
+<para>EventNotification::<xref linkend="mthConnectHelp"/></para>
 
-<![CDATA[
->>--connectHelp(--methodname--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecthelp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectKeyPress" xreflabel="connectKeyPress"><title>connectKeyPress</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectKeyPressDialogObject"/>
+<para>EventNotification::<xref linkend="mthConnectKeyPressDialogObject"/></para>
 
-<![CDATA[
->>--connectKeyPress(--methodName--,--keys-+------------+--)--------------------><
-                                          +-,--filter--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectListBoxEvent" xreflabel="connectListBoxEvent"><title>connectListBoxEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectListBoxEvent"/>
+<para>EventNotification::<xref linkend="mthConnectListBoxEvent"/></para>
 
-<![CDATA[
->>--connectListBoxEvent(--id--,--event--+---------------+--)-------------------><
-                                        +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectlistboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectListViewEvent" xreflabel="connectListViewEvent"><title>connectListViewEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectListViewEvent"/>
+<para>EventNotification::<xref linkend="mthConnectListViewEvent"/></para>
 
-<![CDATA[
->>--connectListviewEvent(--id--,--event--+---------------+--)------------------><
-                                         +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectlistviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectMonthCalendarEvent" xreflabel="connectMonthCalendarEvent"><title>connectMonthCalendarEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectMonthCalendarEvent"/>
+<para>EventNotification::<xref linkend="mthConnectMonthCalendarEvent"/></para>
 
-<![CDATA[
->>--connectMonthCalendarEvent(--id--,--event--+---------+--+-------------+-)---><
-                                              +-,-mName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectmonthcalendarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectMove" xreflabel="connectMove"><title>connectMove</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectMove"/>
+<para>EventNotification::<xref linkend="mthConnectMove"/></para>
 
-<![CDATA[
->>--connectMove(--methodName--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectmove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectNotifyEvent" xreflabel="connectNotifyEvent"><title>connectNotifyEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectNotifyEvent"/>
+<para>EventNotification::<xref linkend="mthConnectNotifyEvent"/></para>
 
-<![CDATA[
->>--connectNotifyEvent(--id--,--event--+---------------+--)--------------------><
-                                       +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectnotifyevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectPosChanged" xreflabel="connectPosChanged"><title>connectPosChanged</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectPosChanged"/>
+<para>EventNotification::<xref linkend="mthConnectPosChanged"/></para>
 
-<![CDATA[
->>--connectPosChanged(--methodName--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectposchanged.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectResize" xreflabel="connectResize"><title>connectResize</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectResize"/>
+<para>EventNotification::<xref linkend="mthConnectResize"/></para>
 
-<![CDATA[
->>--connectResize(--methodName--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectResizing" xreflabel="connectResizing"><title>connectResizing</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectResizing"/>
+<para>EventNotification::<xref linkend="mthConnectResizing"/></para>
 
-<![CDATA[
->>--connectResizing(--methodName--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectresizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectScrollBarEvent" xreflabel="connectScrollBarEvent"><title>connectScrollBarEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectScrollBarEvent"/>
+<para>EventNotification::<xref linkend="mthConnectScrollBarEvent"/></para>
 
-<![CDATA[
->>--connectScrollBarEvent(--id--,--event--+---------------+--)-----------------><
-                                          +-,--methodName=+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectscrollbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectSizeMoveEnded" xreflabel="connectSizeMoveEnded"><title>connectSizeMoveEnded</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectSizeMoveEnded"/>
+<para>EventNotification::<xref linkend="mthConnectSizeMoveEnded"/></para>
 
-<![CDATA[
->>--connectSizeMoveEnded(--methodName--+--------------+--)---------------------><
-                                       +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectsizemoveended.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectStaticEvent" xreflabel="connectStaticEvent"><title>connectStaticEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectStaticEvent"/>
+<para>EventNotification::<xref linkend="mthConnectStaticEvent"/></para>
 
-<![CDATA[
->>--connectStaticNotify(--id--,--event--,-+---------------+--)-----------------><
-                                          +-,--methodName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectstaticevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectTabEvent" xreflabel="connectTabEvent"><title>connectTabEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectTabEvent"/>
+<para>EventNotification::<xref linkend="mthConnectTabEvent"/></para>
 
-<![CDATA[
->>--connectTabEvent(--id--,--event--+---------------+--+--------------+--)-----><
-                                    +-,--methodName-+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecttabevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectToolBarEvent" xreflabel="connectToolBarEvent"><title>connectToolBarEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectToolBarEvent"/>
+<para>EventNotification::<xref linkend="mthConnectToolBarEvent"/></para>
 
-<![CDATA[
->>--connectToolBarEvent(--id--,--event--+-----------+--+--------------+--)-----><
-                                        +-,-mthName-+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecttoolbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectToolTipEvent" xreflabel="connectToolTipEvent"><title>connectToolTipEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectToolTipEvent"/>
+<para>EventNotification::<xref linkend="mthConnectToolTipEvent"/></para>
 
-<![CDATA[
->>--connectToolTipEvent(--id--,--event--+-----------+--+--------------+--)-----><
-                                        +-,-mthName-+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecttooltipevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectTrackBarEvent" xreflabel="connectTrackBarEvent"><title>connectTrackBarEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectTrackBarEvent"/>
+<para>EventNotification::<xref linkend="mthConnectTrackBarEvent"/></para>
 
-<![CDATA[
->>--connectTrackBarEvent(--id--,--event--+---------------+--)------------------><
-                                         +-,--methodName-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecttrackbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectTreeViewEvent" xreflabel="connectTreeViewEvent"><title>connectTreeViewEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectTreeViewEvent"/>
+<para>EventNotification::<xref linkend="mthConnectTreeViewEvent"/></para>
 
-<![CDATA[
->>-connectTreeViewEvent(--id--,--event--+-------------+--+-------------+--)----><
-                                        +-,--mthName--+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnecttreeviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enConnectUpDownEvent" xreflabel="connectUpDownEvent"><title>connectUpDownEvent</title>
-<programlisting>
-EventNotification::<xref linkend="mthConnectUpDownEvent"/>
+<para>EventNotification::<xref linkend="mthConnectUpDownEvent"/></para>
 
-<![CDATA[
->>--connectUpDownEvent(--id--,--event--+--------------+--+-------------+-)-----><
-                                       +-,-methodName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectupdownevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </section>
 
 <section id="enDefListDragHandler" xreflabel="defListDragHandler"><title>defListDragHandler</title>
-<programlisting>
-EventNotification::<xref linkend="mthDefListDragHandler"/>
+<para>EventNotification::<xref linkend="mthDefListDragHandler"/></para>
 
-<![CDATA[
->>--defListDragHandler(--id--,--item--,--point--)------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_endeflistdraghandler.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enDefTreeDragHandler" xreflabel="defTreeDragHandler"><title>defTreeDragHandler</title>
-<programlisting>
-EventNotification::<xref linkend="mthDefTreeDragHandler"/>
+<para>EventNotification::<xref linkend="mthDefTreeDragHandler"/></para>
 
-<![CDATA[
->>--defTreeDragHandler(--id--,--item--,--point--)------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_endeftreedraghandler.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enDisconnectKeyPress" xreflabel="disconnectKeyPress"><title>disconnectKeyPress</title>
-<programlisting>
-EventNotification::<xref linkend="mthDisconnectKeyPressDialogObject"/>
+<para>EventNotification::<xref linkend="mthDisconnectKeyPressDialogObject"/></para>
 
-<![CDATA[
->>--disconnectKeyPress(--+--------------+--)-----><
-                         +--methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_endisconnectkeypress.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="enHasKeyPressConnection" xreflabel="hasKeyPressConnection"><title>hasKeyPressConnection</title>
-<programlisting>
-EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
+<para>EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/></para>
 
-<![CDATA[
->>--hasKeyPressConnection(--+--------------+--)--><
-                            +--methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enhaskeypressconnection.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Section: Connecting Event Methods -->
@@ -5183,12 +5145,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthCancel" xreflabel="cancel"><title>cancel</title>
 <indexterm><primary>cancel</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>cancel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cancel---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthcancel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A default <emphasis role="italic">cancel</emphasis> method is provided by the ooDialog framework. The
@@ -5226,12 +5187,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthHelp" xreflabel="help"><title>help</title>
 <indexterm><primary>help</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>help</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--help-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhelp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A default <emphasis role="italic">help</emphasis> method is provided by the ooDialog framework. The
@@ -5245,12 +5205,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthOk" xreflabel="ok"><title>ok</title>
 <indexterm><primary>ok</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>ok</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--ok-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthok.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A default <emphasis role="italic">ok</emphasis> method is provided by the ooDialog framework. The
@@ -5355,12 +5314,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 
 <section id="mthLeaving" xreflabel="leaving"><title>leaving</title>
 <indexterm><primary>leaving</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--leaving--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthleaving.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">leaving</emphasis> method is invoked automatically when the underlying Windows dialog is
@@ -5372,12 +5330,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthValidate" xreflabel="validate"><title>validate</title>
 <indexterm><primary>validate</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>validate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--validate-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthvalidate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">validate</emphasis> method is a method that is intended to be over-ridden by the
@@ -5426,12 +5383,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthBackgroundColor" xreflabel="backgroundColor"><title>backgroundColor</title>
 <indexterm><primary>backgroundColor</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>backgroundColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--backgroundColor(--color--+---------+--)------><
-                             +--isClr--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthbackgroundcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color of the dialog's <xref linkend="defClientArea"/>. This is the color used to paint all areas of the
@@ -5501,12 +5457,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 <section id="mthBackgroundSysColor" xreflabel="backgroundSysColor"><title>backgroundSysColor</title>
 <indexterm><primary>backgroundSysColor</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>backgroundSysColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--backgroundSysColor(--color--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthbackgroundsyscolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color of the dialog's <xref linkend="defClientArea"/> to a system color. This is the color used to
@@ -5568,12 +5523,11 @@ EventNotification::<xref linkend="mthHasKeyPressConnectionDialogObject"/>
 
 <section id="mthCenter" xreflabel="center"><title>center</title>
 <indexterm><primary>center</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--center(--+------------+--)-------------------><
-             +--showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthcenter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The center method moves the dialog to the screen
 center. </para>
@@ -5600,12 +5554,11 @@ to manually update the display.
 <section id="mthDisableControl" xreflabel="disableControl"><title>disableControl</title>
 <indexterm><primary>disableControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>disableControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disableControl(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthdisablecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Disables the control with the specified resource id.
@@ -5682,12 +5635,11 @@ to manually update the display.
 <section id="mthEnableControl" xreflabel="enableControl"><title>enableControl</title>
 <indexterm><primary>enableControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>enableControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enableControl(--id--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthenablecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Enables the control with the specified resource id.
@@ -5764,12 +5716,11 @@ to manually update the display.
 <indexterm><primary>ensureVisible</primary>
 <secondary>dialog object</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
->>--ensureVisible--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthensurevisibleclsplainbasedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>ensureVisible</computeroutput> method causes the
 dialog to reposition itself so that the entire dialog is on the visible screen.
@@ -5828,12 +5779,11 @@ If the dialog is already completely on the screen, then no action is taken.
 <section id="mthFocusControl" xreflabel="focusControl"><title>focusControl</title>
 <indexterm><primary>focusControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>focusControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--focusControl(--id--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthfocuscontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the input focus to the specified dialog control.
@@ -5865,25 +5815,24 @@ If the dialog is already completely on the screen, then no action is taken.
 
 
 <section id="deGetControlRect" xreflabel="getControlRect"><title>getControlRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetControlRect"/>
+<para>DialogExtensions::<xref linkend="mthGetControlRect"/></para>
 
-<![CDATA[
->>--getControlRect(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetcontrolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthGetControlText" xreflabel="getControlText"><title>getControlText</title>
 <indexterm><primary>getControlText</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getControlText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlText(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcontroltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getControlText</emphasis> method gets the text of the specified dialog control.
@@ -5932,12 +5881,11 @@ DialogExtensions::<xref linkend="mthGetControlRect"/>
 
 <section id="mthGetFocus" xreflabel="getFocus"><title>getFocus</title>
 <indexterm><primary>getFocus</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFocus-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getFocus</emphasis> method returns the window <xref linkend="defHandle"/> of
@@ -5972,11 +5920,11 @@ DialogExtensions::<xref linkend="mthGetControlRect"/>
 <section id="mthGetWindowText" xreflabel="getWindowText"><title>getWindowText</title>
 <indexterm><primary>getWindowText</primary></indexterm>
 <indexterm><primary>dialog object class</primary><secondary>getWindowText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getWindowText(--hwnd--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetwindowtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the text of the specified window.
@@ -6052,12 +6000,11 @@ DialogExtensions::<xref linkend="mthGetControlRect"/>
 <section id="mthHideControl" xreflabel="hideControl"><title>hideControl</title>
 <indexterm><primary>hideControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hideControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideControl(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhidecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the <emphasis role="italic">visible</emphasis> style from the specified dialog control and immediately redraws
@@ -6138,12 +6085,11 @@ DialogExtensions::<xref linkend="mthGetControlRect"/>
 <section id="mthHideControlFast" xreflabel="hideControlFast"><title>hideControlFast</title>
 <indexterm><primary>hideControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hideControlFast</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideControlFast(--id--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhidecontrolfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the <emphasis role="italic">visible</emphasis> style from the specified dialog control with no redrawing of
@@ -6230,13 +6176,11 @@ DialogExtensions::<xref linkend="mthGetControlRect"/>
 
 <section id="mthHideWindow" xreflabel="hideWindow"><title>hideWindow</title>
 <indexterm><primary>hideWindow</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideWindow(--hwnd--)-------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhidewindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The hideWindow method hides a whole dialog window
 or a dialog item. </para>
@@ -6266,12 +6210,11 @@ MyDialog~hideWindow(hwnd)
 
 <section id="mthHideWindowFast" xreflabel="hideWindowFast"><title>hideWindowFast</title>
 <indexterm><primary>hideWindowFast</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--hideWindowFast(--hwnd--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhidewindowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The hideWindowFast method is similar to the <xref linkend="mthHideWindow"/> method, but it is faster because the window's
 or item's area is not redrawn. The hideWindowFast method
@@ -6292,12 +6235,11 @@ manually redraw the dialog window, using the <xref linkend="mthUpdateClsWindowBa
 
 <section id="mthIsMaximized" xreflabel="isMaximized"><title>isMaximized</title>
 <indexterm><primary>isMaximized</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--isMaximized----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthismaximized.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>isMaximized</computeroutput> method is used to check
 if a dialog is currently maximized.
@@ -6334,12 +6276,11 @@ being maximized.
 
 <section id="mthIsMinimized" xreflabel="isMinimized"><title>isMinimized</title>
 <indexterm><primary>isMinimized</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--isMinimized----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthisminimized.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>isMinimized</computeroutput> method is used to check
 if a dialog is currently minimized.
@@ -6381,13 +6322,11 @@ File Viewer <link linkend="exampleFileViewer">example</link>.)
 
 <section id="mthMaximize" xreflabel="maximize"><title>maximize</title>
 <indexterm><primary>maximize</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--maximize-------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthmaximize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>maximize</computeroutput> method maximizes the dialog
 on the screen.  This is the identical to the user clicking the maximize button
@@ -6439,12 +6378,11 @@ It is used in the FileViewer example.  The complete program listing is available
 
 <section id="mthMinimize" xreflabel="minimize"><title>minimize</title>
 <indexterm><primary>minimize</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--minimize-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthminimize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>minimize</computeroutput> method minimizes the dialog
 to the taskbar.  This is the identical to the user clicking the minimize button
@@ -6504,36 +6442,33 @@ listing is available (see the File Viewer <link linkend="exampleFileViewer">exam
 
 
 <section id="deMoveControl" xreflabel="moveControl"><title>moveControl</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthMoveControl"/>
+<para>DialogExtensions::<xref linkend="mthMoveControl"/></para>
 
-<![CDATA[
->>--moveControl(--id--,--xPos--,--yPos--+------------+--)----------------------><
-                                        +-,-showOpt--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_demovecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="deResizeControl" xreflabel="resizeControl"><title>resizeControl</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthResizeControl"/>
+<para>DialogExtensions::<xref linkend="mthResizeControl"/></para>
 
-<![CDATA[
->>--resizeControl(--id--,--width--,--height--+------------+--)-----------------><
-                                             +-,-showOpt--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deresizecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthRestore" xreflabel="restore"><title>restore</title>
 <indexterm><primary>restore</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--restore--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthrestore.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The <computeroutput>restore</computeroutput> method restores a minimized
 or maximized dialog to its original position.  This is the identical to the user
@@ -6581,50 +6516,46 @@ File Viewer <link linkend="exampleFileViewer">example</link>.)
 
 
 <section id="deSetControlColor" xreflabel="setControlColor"><title>setControlColor</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetControlColor"/>
+<para>DialogExtensions::<xref linkend="mthSetControlColor"/></para>
 
-<![CDATA[
->>--setControlColor(--id--,--bk--+-------+--)----><
-                                 +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetcontrolcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetControlFont" xreflabel="setControlFont"><title>setControlFont</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetControlFont"/>
+<para>DialogExtensions::<xref linkend="mthSetControlFont"/></para>
 
-<![CDATA[
->>--setControlFont(--id--,--fonthandle--+-----------+--)-----------------------><
-                                        +-.-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetcontrolfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetControlSysColor" xreflabel="setControlSysColor"><title>setControlSysColor</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetControlSysColor"/>
+<para>DialogExtensions::<xref linkend="mthSetControlSysColor"/></para>
 
-<![CDATA[
->>--setControlSysColor(--id--,--bk--+-------+--)-><
-                                    +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetcontrolsyscolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthSetControlText" xreflabel="setControlText"><title>setControlText</title>
 <indexterm><primary>setControlText</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setControlText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlText(--id--,--text--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetcontroltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setControlText</emphasis> method sets the text of the specified dialog control to that
@@ -6690,12 +6621,11 @@ DialogExtensions::<xref linkend="mthSetControlSysColor"/>
 
 <section id="mthSetFocus" xreflabel="setFocus"><title>setFocus</title>
 <indexterm><primary>setFocus</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFocus(--hwnd--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetfocus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setFocus</emphasis> method sets the input focus to a dialog control specified by <emphasis
@@ -6746,12 +6676,11 @@ DialogExtensions::<xref linkend="mthSetControlSysColor"/>
 
 <section id="mthSetFocusToWindow" xreflabel="setFocusToWindow"><title>setFocusToWindow</title>
 <indexterm><primary>setFocusToWindow</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFocusToWindow(--hwnd--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetfocustowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setFocusToWindow</emphasis> method moves the input focus to another top-level window or
@@ -6802,26 +6731,24 @@ DialogExtensions::<xref linkend="mthSetControlSysColor"/>
 
 
 <section id="deSetForegroundWindow" xreflabel="setForegroundWindow"><title>setForegroundWindow</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetForegroundWindow"/>
+<para>DialogExtensions::<xref linkend="mthSetForegroundWindow"/></para>
 
-<![CDATA[
->>--setForegroundWindow(--hwnd--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetforegroundwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthSetGroup" xreflabel="setGroup"><title>setGroup</title>
 <indexterm><primary>setGroup</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setGroup(--id--+-----------+--)--------------><
-                   +-wantStyle-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds or removes the <xref linkend="wsgroup"/> style for the control specified.
@@ -6905,13 +6832,11 @@ DialogExtensions::<xref linkend="mthSetForegroundWindow"/>
 
 <section id="mthSetTabStop" xreflabel="setTabStop"><title>setTabStop</title>
 <indexterm><primary>setTabStop</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTabStop(--id--,--+-----------+--)---------><
-                        +-wantStyle-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsettabstop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>Add or remove the <xref linkend="wstabstop"/> style for the
 specified control.  When  a control has the tabstop style, the user can set the
@@ -6966,43 +6891,50 @@ removing the tabstop style.
 
 
 <section id="deSetWindowRect" xreflabel="setWindowRect"><title>setWindowRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetWindowRect"/>
+<para>DialogExtensions::<xref linkend="mthSetWindowRect"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setWindowRect(--hwnd--,--rectangle--+---------+--)-------------------------><
-                                        +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setWindowRect(--hwnd--,--pt--,--size--+---------+--)-----------------------><
-                                          +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetwindowrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setWindowRect(--hwnd--,--x-,--y-,--cx-,--cy--+---------+--)----------------><
-                                                 +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetwindowrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setWindowRect(--hwnd--,--rectCoordinates--+---------+--)-------------------><
-                                              +-,-opts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetwindowrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthSetWindowText" xreflabel="setWindowText"><title>setWindowText</title>
 <indexterm><primary>setWindowText</primary></indexterm>
 <indexterm><primary>dialog object class</primary><secondary>setWindowText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setWindowText(--hwnd--,--text--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetwindowtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text for the specified window.
@@ -7078,13 +7010,11 @@ Generic form:
 
 <section id="mthShowClsPlainBaseDialog" xreflabel="show"><title>show</title>
 <indexterm><primary>show</primary><secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--show(--+--------+--)-------------------------><
-           +--opts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthshowclsplainbasedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the dialog window's show state.
@@ -7191,12 +7121,11 @@ Generic form:
 
 <section id="mthShowControl" xreflabel="showControl"><title>showControl</title>
 <indexterm><primary>showControl</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--showControl(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthshowcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The showControl method makes the given dialog item
 reappear on the screen. </para>
@@ -7214,13 +7143,11 @@ reappear on the screen. </para>
 
 <section id="mthShowControlFast" xreflabel="showControlFast"><title>showControlFast</title>
 <indexterm><primary>showControlFast</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--showItemFast(--id--)-------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthshowcontrolfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The showControlFast method shows an item without redrawing
 its area. It is the counterpart to the <xref linkend="mthHideControlFast"/> method.</para>
@@ -7229,12 +7156,11 @@ its area. It is the counterpart to the <xref linkend="mthHideControlFast"/> meth
 
 <section id="mthShowWindow" xreflabel="showWindow"><title>showWindow</title>
 <indexterm><primary>showWindow</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--showWindow(--hwnd--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthshowwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The showWindow method shows the window or item
 again. </para>
@@ -7252,13 +7178,11 @@ again. </para>
 
 <section id="mthShowWindowFast" xreflabel="showWindowFast"><title>showWindowFast</title>
 <indexterm><primary>showWindowFast</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-showWindowFast(--hwnd--)----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthshowwindowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The showWindowFast method is the counterpart to
 the <xref linkend="mthHideWindowFast"/> method.</para>
@@ -7268,12 +7192,11 @@ the <xref linkend="mthHideWindowFast"/> method.</para>
 <section id="mthTabToNext" xreflabel="tabToNext"><title>tabToNext</title>
 <indexterm><primary>tabToNext</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>tabToNext</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--tabToNext------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthtabtonext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the focus to the next tab stop dialog control in the dialog and returns the window
@@ -7322,12 +7245,11 @@ the <xref linkend="mthHideWindowFast"/> method.</para>
 <section id="mthTabToPrevious" xreflabel="tabToPrevious"><title>tabToPrevious</title>
 <indexterm><primary>tabToPrevious</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>tabToPrevious</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--tabToPrevious--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthtabtoprevious.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the focus to the previous tab stop dialog control in the dialog and returns the window
@@ -7375,12 +7297,11 @@ the <xref linkend="mthHideWindowFast"/> method.</para>
 
 <section id="mthToTheTop" xreflabel="toTheTop"><title>toTheTop</title>
 <indexterm><primary>toTheTop</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--toTheTop-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthtothetop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The toTheTop method makes the dialog the topmost
 dialog. </para>
@@ -7687,13 +7608,11 @@ a = .Alarm~new("17:30:00", msg)
 
 <section id="mthBackgroundBitmap" xreflabel="backgroundBitmap"><title>backgroundBitmap</title>
 <indexterm><primary>backgroundBitmap</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--backgroundBitmap(--bmpFilename--+-------------+--)-------------------------><
-                                    +-,--"USEPAL"-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthbackgroundbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The backgroundBitmap method sets a bitmap as the
 dialog's background picture. </para>
@@ -7716,195 +7635,183 @@ information.
 
 
 <section id="deChangeBitmapButton" xreflabel="changeBitmapButton"><title>changeBitmapButton</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthChangeBitmapButton"/>
+<para>DialogExtensions::<xref linkend="mthChangeBitmapButton"/></para>
 
-<![CDATA[
->>--changeBitmapButton(--id--,--normal--+-----------+--+------------+---------->
-                                        +-,-focused-+  +-,-selected-+
-
->--+------------+--+---------+--)----------------------------------------------><
-   +-,-disabled-+  +-,-style-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dechangebitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deDimBitmap" xreflabel="dimBitmap"><title>dimBitmap</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthDimBitmap"/>
+<para>DialogExtensions::<xref linkend="mthDimBitmap"/></para>
 
-<![CDATA[
->>--dimBitmap(--id-,-bmp-,-cx-,-cy--+---------+--+---------+--+---------+--)---><
-                                    +-,-stepX-+  +-,-stepY-+  +-,-steps-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dedimbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deDisplaceBitmap" xreflabel="displaceBitmap"><title>displaceBitmap</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthDisplaceBitmap"/>
+<para>DialogExtensions::<xref linkend="mthDisplaceBitmap"/></para>
 
-<![CDATA[
->>--displaceBitmap(--id--,--x--,--y--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dedisplacebitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="deDrawBitmap" xreflabel="drawBitmap"><title>drawBitmap</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthDrawBitmap"/>
+<para>DialogExtensions::<xref linkend="mthDrawBitmap"/></para>
 
-<![CDATA[
->>--drawBitmap(--+-------+--,--id--+-----+--+-----+--+--------+--+--------+---->
-                 +--hwnd-+         +-,-x-+ -+-,-y-+ -+-,-bmpX-+  +-,-bmpY-+
-
->--+---------+--+----------+--)------------------------------------------------><
-   +-,-width-+  +-,-height-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dedrawbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetBitmapPosition" xreflabel="getBitmapPosition"><title>getBitmapPosition</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetBitmapPosition"/>
+<para>DialogExtensions::<xref linkend="mthGetBitmapPosition"/></para>
 
-<![CDATA[
->>--getBitmapPosition(--id--,--pos--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetbitmapposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetBitmapSize" xreflabel="getBitmapSize"><title>getBitmapSize</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetBitmapSize"/>
+<para>DialogExtensions::<xref linkend="mthGetBitmapSize"/></para>
 
-<![CDATA[
->>--getBitmapSize(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetbitmapsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetBitmapSizeX" xreflabel="getBitmapSizeX"><title>getBitmapSizeX</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetBitmapSizeX"/>
+<para>DialogExtensions::<xref linkend="mthGetBitmapSizeX"/></para>
 
-<![CDATA[
->>--getBitmapSizeX(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetbitmapsizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetBitmapSizeY" xreflabel="getBitmapSizeY"><title>getBitmapSizeY</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetBitmapSizeY"/>
+<para>DialogExtensions::<xref linkend="mthGetBitmapSizeY"/></para>
 
-<![CDATA[
->>--getBitmapSizeX(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetbitmapsizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetBmpDisplacement" xreflabel="getBmpDisplacement"><title>getBmpDisplacement</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetBmpDisplacement"/>
+<para>DialogExtensions::<xref linkend="mthGetBmpDisplacement"/></para>
 
-<![CDATA[
->>--getBmpDisplacement(--id--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetbmpdisplacement.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deInstallAnimatedButton" xreflabel="installAnimatedButton"><title>installAnimatedButton</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthInstallAnimatedButton"/>
+<para>DialogExtensions::<xref linkend="mthInstallAnimatedButton"/></para>
 
-<![CDATA[
->>--installAnimatedButton(--id,--+-------+-+--------+-,-bmpF-+--------+-,-mX-,-mY-->
-                                +-,-mth-+ +-,-cls--+        +-,-bmpT-+
-
->--+---------+--+---------+--,--delay---+--------+--+--------+--)--------------><
-   +-,-sizeX-+  +-,-sizeY-+             -,+-xNow-+  +-,-yNow-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deinstallanimatedbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deInstallBitmapButton" xreflabel="installBitmapButton"><title>installBitmapButton</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthInstallBitmapButton"/>
+<para>DialogExtensions::<xref linkend="mthInstallBitmapButton"/></para>
 
-<![CDATA[
->>--installBitmapButton(-id-+-------+-,-bN--+------+-+------+-+-------+-+--------+-)-><
-                            +-,-mth-+       +-,-bF-+ +-,-bS-+ +-,-bD--+ +-,-opts-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deinstallbitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deScrollBitmapFromTo" xreflabel="scrollBitmapFromTo"><title>scrollBitmapFromTo</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthScrollBitmapFromTo"/>
+<para>DialogExtensions::<xref linkend="mthScrollBitmapFromTo"/></para>
 
-<![CDATA[
->>--scrollBitmapFromTo(--id--,--fromX--,--fromY--,--toX--,--toY---------------->
-
-
->--+---------+--+---------+--+---------+--+------------+--)--------------------><
-   +-,-stepX-+  +-,-stepY-+  +-,-delay-+  +-,-displace-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_descrollbitmapfromto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deScrollButton" xreflabel="scrollButton"><title>scrollButton</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthScrollButton"/>
+<para>DialogExtensions::<xref linkend="mthScrollButton"/></para>
 
-<![CDATA[
->>--scrollButton(--id--,--xPos--,--yPos--,--lft--,--top--,--rght--,--bttm--)---><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_descrollbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetBitmapPosition" xreflabel="setBitmapPosition"><title>setBitmapPosition</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetBitmapPosition"/>
+<para>DialogExtensions::<xref linkend="mthSetBitmapPosition"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setBitmapPosition(--id--,--point--)----------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetbitmapposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setBitmapPosition(--id--,--x--,--y--)--------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetbitmapposition2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setBitmapPosition(--id--,--newPosition--)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetbitmapposition3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthTiledBackgroundBitmap" xreflabel="tiledBackgroundBitmap"><title>tiledBackgroundBitmap</title>
 <indexterm><primary>tiledBackgroundBitmap</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--tiledBackgroundBitmap(--bmpFilename--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthtiledbackgroundbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The tiledBackgroundBitmap method sets a bitmap
 as the background brush (<trademark class="registered">Windows NT</trademark> only). If the bitmap size is
@@ -7930,12 +7837,11 @@ less than the size of the background, the bitmap is drawn repetitively. </para>
 
 <section id="mthAddComboEntry" xreflabel="addComboEntry"><title>addComboEntry</title>
 <indexterm><primary>addComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--addComboEntry(--id--,--aString--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthaddcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The addComboEntry method adds a string to the list
 of a combo box. The new item becomes the last one, if the list does not have
@@ -7966,13 +7872,11 @@ MyDialog~addComboEntry(103, "Another item")
 
 <section id="mthChangeComboEntry" xreflabel="changeComboEntry"><title>changeComboEntry</title>
 <indexterm><primary>changeComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--changeComboEntry(--id--,--+-------+--,--aString--)-------------------------><
-                              +-index-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthchangecomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The changeComboEntry method changes the value of
 a given entry in a combo box to a new string. </para>
@@ -8011,12 +7915,11 @@ the currently selected line of combo box 230 to the value in entry line 250:
 
 <section id="mthComboAddDirectory" xreflabel="comboAddDirectory"><title>comboAddDirectory</title>
 <indexterm><primary>comboAddDirectory</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--comboAddDirectory(--id--,--drvpath--,--fileAtrs--)----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthcomboadddirectory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The comboAddDirectory method adds all or selected
 file names in the given directory to the combo box. </para>
@@ -8069,12 +7972,11 @@ MyDialog~comboAddDirectory(203, drive":\"path"\*.rex", "READWRITE")
 
 <section id="mthComboDrop" xreflabel="comboDrop"><title>comboDrop</title>
 <indexterm><primary>comboDrop</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--comboDrop(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthcombodrop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The comboDrop method deletes all items from the
 list of the given combo box.</para>
@@ -8092,13 +7994,11 @@ list of the given combo box.</para>
 
 <section id="mthDeleteComboEntry" xreflabel="deleteComboEntry"><title>deleteComboEntry</title>
 <indexterm><primary>deleteComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteComboEntry(--id--,--index--)-----------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthdeletecomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteComboEntry method deletes a string from
 the combo box. </para>
@@ -8135,12 +8035,11 @@ to the method in the form of a text string from combo box 203:
 
 <section id="mthFindComboEntry" xreflabel="findComboEntry"><title>findComboEntry</title>
 <indexterm><primary>findComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--findComboEntry(--id--,--aString--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthfindcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The findComboEntry method returns the index corresponding
 to a given text string in the combo box. </para>
@@ -8164,12 +8063,11 @@ to a given text string in the combo box. </para>
 
 <section id="mthGetComboEntry" xreflabel="getComboEntry"><title>getComboEntry</title>
 <indexterm><primary>getComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getComboEntry(--id--,--index--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getComboEntry method returns the string at
 index of the combo box. </para>
@@ -8197,12 +8095,11 @@ then ...
 
 <section id="mthGetComboItems" xreflabel="getComboItems"><title>getComboItems</title>
 <indexterm><primary>getComboItems</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getComboItems(--id--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcomboitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getComboItems method returns the number of
 items in the combo box. </para>
@@ -8220,12 +8117,11 @@ items in the combo box. </para>
 
 <section id="mthGetCurrentComboIndex" xreflabel="getCurrentComboIndex"><title>getCurrentComboIndex</title>
 <indexterm><primary>getCurrentComboIndex</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCurrentComboIndex(--id--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcurrentcomboindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getCurrentComboIndex method returns the index
 of the currently selected item within the list. See <xref linkend="mthGetComboBoxData"/> for
@@ -8268,12 +8164,11 @@ each time the selected item within the combo box changes.</para>
 
 <section id="mthInsertComboEntry" xreflabel="insertComboEntry"><title>insertComboEntry</title>
 <indexterm><primary>insertComboEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertComboEntry(--id--,--+-------+--,--string--)--------------------------><
-                              +-index-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthinsertcomboentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The insertComboEntry method inserts a string into
 the list of a combo box. </para>
@@ -8307,13 +8202,11 @@ MyDialog~insertComboEntry(103, 2, "The new third line")
 
 <section id="mthSetCurrentComboIndex" xreflabel="setCurrentComboIndex"><title>setCurrentComboIndex</title>
 <indexterm><primary>setCurrentComboIndex</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCurrentComboIndex(--id--+----------+--)---><
-                               +-,--index-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetcurrentcomboindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setCurrentComboIndex method selects the item
 with the given index within the list. If called without an index, all items
@@ -8350,12 +8243,11 @@ how to select a combo box item using a data value. </para>
 
 <section id="mthAddListEntry" xreflabel="addListEntry"><title>addListEntry</title>
 <indexterm><primary>addListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--addListEntry(--id--,--aString--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthaddlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The addListEntry method adds a string to the given
 list box. See also <xref linkend="mthAddComboEntry"/>. The line is added at the end (by
@@ -8378,13 +8270,11 @@ default), or in sorted order if the list box was defined with the sorted flag. <
 
 <section id="mthChangeListEntry" xreflabel="changeListEntry"><title>changeListEntry</title>
 <indexterm><primary>changeListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--changeListEntry(--id--,--+-------+--,--aString--)--------------------------><
-                             +-index-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthchangelistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The changeListEntry method changes the contents
 of a line in a list box. </para>
@@ -8410,12 +8300,11 @@ omitted, the currently selected item is changed.
 
 <section id="mthDeleteListEntry" xreflabel="deleteListEntry"><title>deleteListEntry</title>
 <indexterm><primary>deleteListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteListEntry(--id--,--index--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthdeletelistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteListEntry method deletes an item from
 a list box. See also <xref linkend="mthDeleteComboEntry"/>. </para>
@@ -8439,12 +8328,11 @@ selected item is deleted.
 
 <section id="mthFindListEntry" xreflabel="findListEntry"><title>findListEntry</title>
 <indexterm><primary>findListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--findListEntry(--id--,--aString--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthfindlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The findListEntry method returns the index of the
 given string within the given list box. The first item has index 1, the second
@@ -8483,12 +8371,11 @@ contained in it:
 
 <section id="mthGetCurrentListIndex" xreflabel="getCurrentListIndex"><title>getCurrentListIndex</title>
 <indexterm><primary>getCurrentListIndex</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCurrentListIndex(--id--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcurrentlistindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The getCurrentListIndex method returns the index of the currently selected list box item, or 0 if no item is selected.
@@ -8510,12 +8397,11 @@ contained in it:
 
 <section id="mthGetListEntry" xreflabel="getListEntry"><title>getListEntry</title>
 <indexterm><primary>getListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListEntry(--id--,--index--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getListEntry method returns the string at index of the list. </para>
 <variablelist>
@@ -8542,35 +8428,34 @@ then ...
 
 
 <section id="deGetListItemHeight" xreflabel="getListItemHeight"><title>getListItemHeight</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetListItemHeight"/>
+<para>DialogExtensions::<xref linkend="mthGetListItemHeight"/></para>
 
-<![CDATA[
->>--getListItemHeight(--id--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetlistitemheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetListItemHeightPx" xreflabel="getListItemHeightPx"><title>getListItemHeightPx</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetListItemHeightPx"/>
+<para>DialogExtensions::<xref linkend="mthGetListItemHeightPx"/></para>
 
-<![CDATA[
->>--getListItemHeightPx(--id--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetlistitemheightpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthGetListItems" xreflabel="getListItems"><title>getListItems</title>
 <indexterm><primary>getListItems</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListItems(--id--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetlistitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getListItems method returns the number of items
 in the list box. </para>
@@ -8588,36 +8473,34 @@ in the list box. </para>
 
 
 <section id="deGetListWidth" xreflabel="getListWidth"><title>getListWidth</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetListWidth"/>
+<para>DialogExtensions::<xref linkend="mthGetListWidth"/></para>
 
-<![CDATA[
->>--getListWidth(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetlistwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetListWidthPx" xreflabel="getListWidthPx"><title>getListWidthPx</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetListWidthPx"/>
+<para>DialogExtensions::<xref linkend="mthGetListWidthPx"/></para>
 
-<![CDATA[
->>--getListWidthPx(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetlistwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthInsertListEntry" xreflabel="insertListEntry"><title>insertListEntry</title>
 <indexterm><primary>insertListEntry</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--insertListEntry(--id--,--+-------+--,--aString--)--------------------------><
-                             +-index-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthinsertlistentry.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The insertListEntry method inserts a string into
 the given list box. See also <xref linkend="mthInsertComboEntry"/>. </para>
@@ -8644,12 +8527,11 @@ after the currently selected item.
 
 <section id="mthListAddDirectory" xreflabel="listAddDirectory"><title>listAddDirectory</title>
 <indexterm><primary>listAddDirectory</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--listAddDirectory(--id--,--drvPath--,--fileAtrs--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthlistadddirectory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The listAddDirectory method adds all or selected
 file names of a given directory to the list box. See <xref linkend="mthComboAddDirectory"/> for
@@ -8659,12 +8541,11 @@ more information.</para>
 
 <section id="mthListDrop" xreflabel="listDrop"><title>listDrop</title>
 <indexterm><primary>listDrop</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--listDrop(--id--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthlistdrop.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The listDrop method removes all items from the
 list box. </para>
@@ -8683,13 +8564,11 @@ list box. </para>
 
 <section id="mthSetCurrentListIndex" xreflabel="setCurrentListIndex"><title>setCurrentListIndex</title>
 <indexterm><primary>setCurrentListIndex</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCurrentListIndex(--id--+----------+--)----><
-                              +-,--index-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetcurrentlistindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setCurrentListIndex selects the item with the
 given index in the list. If called without an index, all items in the list
@@ -8712,81 +8591,78 @@ a list box item using a data value. </para>
 
 
 <section id="deSetListColumnWidth" xreflabel="setListColumnWidth"><title>setListColumnWidth</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListColumnWidth"/>
+<para>DialogExtensions::<xref linkend="mthSetListColumnWidth"/></para>
 
-<![CDATA[
->>--setListColumnWidth(--id--,--width--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistcolumnwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetListColumnWidthPx" xreflabel="setListColumnWidthPx"><title>setListColumnWidthPx</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListColumnWidthPx"/>
+<para>DialogExtensions::<xref linkend="mthSetListColumnWidthPx"/></para>
 
-<![CDATA[
->>--setListColumnWidthPx(--id--,--width--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistcolumnwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetListItemHeight" xreflabel="setListItemHeight"><title>setListItemHeight</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListItemHeight"/>
+<para>DialogExtensions::<xref linkend="mthSetListItemHeight"/></para>
 
-<![CDATA[
->>--setListItemHeight(--id--,--height--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistitemheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetListItemHeightPx" xreflabel="setListItemHeightPx"><title>setListItemHeightPx</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListItemHeightPx"/>
+<para>DialogExtensions::<xref linkend="mthSetListItemHeightPx"/></para>
 
-<![CDATA[
->>--setListItemHeightPx(--id--,--height--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistitemheightpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetListWidth" xreflabel="setListWidth"><title>setListWidth</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListWidth"/>
+<para>DialogExtensions::<xref linkend="mthSetListWidth"/></para>
 
-<![CDATA[
->>--setListWidth(--id--,--scrollwidth--)---------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetListWidthPx" xreflabel="setListWidthPx"><title>setListWidthPx</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetListWidthPx"/>
+<para>DialogExtensions::<xref linkend="mthSetListWidthPx"/></para>
 
-<![CDATA[
->>--setListWidthPx(--id--,--scrollwidth--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetlistwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="mthSetListTabulators" xreflabel="setListTabulators"><title>setListTabulators</title>
 <indexterm><primary>setListTabulators</primary></indexterm>
-<programlisting>
-<![CDATA[
-                               +-,---+
-                               V     |
->>--setListTabulators(--id--,----tab-+--)--------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsetlisttabulators.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setListTabulators method sets the tabulators
 for a list box. Thus you can use items containing tab characters ("09"x),
@@ -8832,12 +8708,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetMenuBar" xreflabel="getMenuBar"><title>getMenuBar</title>
 <indexterm><primary>getMenuBar</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getMenuBar-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetmenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getMenuBar</emphasis> method returns the
@@ -8876,12 +8751,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthHasMenuBar" xreflabel="hasMenuBar"><title>hasMenuBar</title>
 <indexterm><primary>hasMenuBar</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hasMenuBar-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthhasmenubar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if the dialog has a menu bar attached.
@@ -8918,12 +8792,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthDlgUnit2pixel" xreflabel="dlgUnit2pixel"><title>dlgUnit2pixel</title>
 <indexterm><primary>dlgUnit2pixel</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>dlgUnit2pixel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dlgUnit2pixel(--du--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthdlgunit2pixel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Takes a dimension expressed in dialog units of this dialog and transforms it to a dimension expressed in pixels.
@@ -8975,12 +8848,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetSelf" xreflabel="getSelf"><title>getSelf</title>
 <indexterm><primary>getSelf</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getSelf</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSelf--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetself.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getSelf</emphasis> method returns the <xref linkend="defHandle"/> of the
@@ -9058,12 +8930,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 
 <section id="mthGet" xreflabel="get"><title>get</title>
 <indexterm><primary>get</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--get------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthget.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">get</emphasis> method returns the <xref linkend="defHandle"/> of the Windows
@@ -9134,13 +9005,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetControlHandle" xreflabel="getControlHandle"><title>getControlHandle</title>
 <indexterm><primary>getControlHandle</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getControlHandle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlHandle(--id--+---------+--)--------><
-                           +-,--hDlg-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcontrolhandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the window <xref linkend="defHandle"/> of the specified dialog control.
@@ -9202,12 +9071,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetControlID" xreflabel="getControlID"><title>getControlID</title>
 <indexterm><primary>getControlID</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getControlID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlID(--hwnd--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgetcontrolid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Given a valid window <xref linkend="defHandle"/> to a dialog control, the <emphasis
@@ -9332,12 +9200,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetTextSizeDu" xreflabel="getTextSizeDu"><title>getTextSizeDu</title>
 <indexterm><primary>getTextSizeDu</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextSizeDu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizeDu(--text--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgettextsizedu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Calculates the size the given string will occupy in the dialog.  The size is returned in
@@ -9430,12 +9297,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetTextSizeDlgClsPlainBaseDialog" xreflabel="getTextSizeDlg"><title>getTextSizeDlg</title>
 <indexterm><primary>getTextSizeDlg</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextSizeDlg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizeDlg(--text--+-------------+--+-------------+--+---------+--)----><
-                           +-,-fontname--+  +-,-fontSize--+  +-,-hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgettextsizedlgclsplainbasedialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Calculates the size, (width and height,) in <xref linkend="defDialogUnit"/> for a given string.
@@ -9523,11 +9389,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthGetTextSizeTitleBar" xreflabel="getTextSizeTitleBar"><title>getTextSizeTitleBar</title>
 <indexterm><primary>getTextSizeTitleBar</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getTextSizeTitleBar</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getTextSizeTitleBar(--text--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthgettextsizetitlebar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the size, width and height, of a string used in the caption bar for the title.
@@ -9588,12 +9454,11 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 <section id="mthPixel2dlgUnit" xreflabel="pixel2dlgUnit"><title>pixel2dlgUnit</title>
 <indexterm><primary>pixel2dlgUnit</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>pixel2dlgUnit</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--pixel2dlgUnit(--pixels--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthpixel2dlgunit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Takes a dimension expressed in pixels and transforms it to a dimension expressed in dialog units of this dialog.
@@ -9694,60 +9559,57 @@ MyDialog~addListEntry(102, var1  "09"x var2  "09"x var3  "09"x var4)
 </para>
 
 <section id="deDetermineSBPosition" xreflabel="determineSBPosition"><title>determineSBPosition</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthDetermineSBPosition"/>
+<para>DialogExtensions::<xref linkend="mthDetermineSBPosition"/></para>
 
-<![CDATA[
->>--determineSBPosition(--id--,--posdata--+----------+--+--------+--)----------><
-                                         +-,-single-+  +-,-page-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dedeterminesbposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetSBPos" xreflabel="getSBPos"><title>getSBPos</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetSBPos"/>
+<para>DialogExtensions::<xref linkend="mthGetSBPos"/></para>
 
-<![CDATA[
->>--getSBPos(--id--)-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetsbpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetSBRange" xreflabel="getSBRange"><title>getSBRange</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetSBRange"/>
+<para>DialogExtensions::<xref linkend="mthGetSBRange"/></para>
 
-<![CDATA[
->>--getSBRange(--id--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetsbrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetSBPos" xreflabel="setSBPos"><title>setSBPos</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetSBPos"/>
+<para>DialogExtensions::<xref linkend="mthSetSBPos"/></para>
 
-<![CDATA[
->>--setSBPos(--id--,--pos--+----------+--)-------><
-                           +-,-redraw-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetsbpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deSetSBRange" xreflabel="setSBRange"><title>setSBRange</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthSetSBRange"/>
+<para>DialogExtensions::<xref linkend="mthSetSBRange"/></para>
 
-<![CDATA[
->>--setSBRange(--id--,--min--,--max--,--+--------+--)--------------------------><
-                                        +-redraw-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_desetsbrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Section: Scroll Bar Methods -->
@@ -9757,12 +9619,11 @@ DialogExtensions::<xref linkend="mthSetSBRange"/>
 
 <section id="mthSendMessageToControl" xreflabel="sendMessageToControl"><title>sendMessageToControl</title>
 <indexterm><primary>sendMessageToControl</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessageToControl(--id--,--msg--,--wParam--,--lParam--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsendmessagetocontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sendMessageToControl</emphasis> method sends a Windows message to a dialog control and
@@ -9840,12 +9701,11 @@ MyDialog~sendMessageToControl(9001, "0x000000F1", 1, 0)
 <section id="mthSendMessageToControlH" xreflabel="sendMessageToControlH"><title>sendMessageToControlH</title>
 <indexterm><primary>sendMessageToControlH</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sendMessageToControlH</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessageToControlH(--id--,--msg--,--wParam--,--lParam--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsendmessagetocontrolh.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sendMessageToControlH</emphasis> method sends a Windows message to a dialog control and
@@ -9933,12 +9793,11 @@ MyDialog~sendMessageToControl(9001, "0x000000F1", 1, 0)
 <section id="mthSendMessageToWindow" xreflabel="sendMessageToWindow"><title>sendMessageToWindow</title>
 <indexterm><primary>sendMessageToControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sendMessageToControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessageToWindow(--hwnd--,--msg--,--wParam--,--lParam--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsendmessagetowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sendMessageToWindow</emphasis> method sends a Windows message to a window and returns the
@@ -10029,12 +9888,11 @@ MyDialog~sendMessageToControl(9001, "0x000000F1", 1, 0)
 <section id="mthSendMessageToWindowH" xreflabel="sendMessageToWindowH"><title>sendMessageToWindowH</title>
 <indexterm><primary>sendMessageToWindowH</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>sendMessageToWindowH</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sendMessageToWindowH(--hwnd,--msg--,--wParam--,--lParam--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_mthsendmessagetowindowh.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sendMessageToWindowH</emphasis> method sends a Windows message to a window and returns the
@@ -10124,217 +9982,212 @@ MyDialog~sendMessageToControl(9001, "0x000000F1", 1, 0)
 </para>
 
 <section id="deClearControlRect" xreflabel="clearControlRect"><title>clearControlRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthClearControlRect"/>
+<para>DialogExtensions::<xref linkend="mthClearControlRect"/></para>
 
-<![CDATA[
->>--clearControlRect(--id--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearcontrolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="deClearRectClsDialogExtensions" xreflabel="clearRect"><title>clearRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthClearRectClsDialogExtensions"/>
+<para>DialogExtensions::<xref linkend="mthClearRectClsDialogExtensions"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--clearRect(--hwnd--,--rectangle--)------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearrectclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearrectclsdialogextensions2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clearRect(--hwnd--,--pt1--,--pt2--)----------><
+<para>Form 3:</para>
 
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearrectclsdialogextensions3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Generic form:</para>
 
->>--clearRect(--hwnd--,--x-,--y-,--cx-,--cy--)---><
-
-
-Generic form:
-
->>--clearRect(--hwnd--,--rectCoordinates--)------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearrectclsdialogextensions4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="deClearWindowRect" xreflabel="clearWindowRect"><title>clearWindowRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthClearWindowRect"/>
+<para>DialogExtensions::<xref linkend="mthClearWindowRect"/></para>
 
-<![CDATA[
->>--clearWindowRect(--hwnd--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_declearwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deCreateBrushClsDialogExtensions" xreflabel="createBrush"><title>createBrush</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthCreateBrushClsDialogExtensions"/>
+<para>DialogExtensions::<xref linkend="mthCreateBrushClsDialogExtensions"/></para>
 
-<![CDATA[
->>--createBrush(--+---------+--+------------------+--)-------------------------><
-                  +--color--+  +-,-brushSpecifier-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_decreatebrushclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deDrawButton" xreflabel="drawButton"><title>drawButton</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthDrawButton"/>
+<para>DialogExtensions::<xref linkend="mthDrawButton"/></para>
 
-<![CDATA[
->>--drawButton(--id--)---------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dedrawbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deFreeControlDC" xreflabel="freeControlDC"><title>freeControlDC</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthFreeControlDC"/>
+<para>DialogExtensions::<xref linkend="mthFreeControlDC"/></para>
 
-<![CDATA[
->>--freeControlDC(--id--,--dc--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_defreecontroldc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="deFreeWindowDC" xreflabel="freeWindowDC"><title>freeWindowDC</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthFreeWindowDC"/>
+<para>DialogExtensions::<xref linkend="mthFreeWindowDC"/></para>
 
-<![CDATA[
->>--freeWindowDC(--hwnd--,--dc--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_defreewindowdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetControlDC" xreflabel="getControlDC"><title>getControlDC</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetControlDC"/>
+<para>DialogExtensions::<xref linkend="mthGetControlDC"/></para>
 
-<![CDATA[
->>--getControlDC(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetcontroldc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deGetWindowDC" xreflabel="getWindowDC"><title>getWindowDC</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthGetWindowDC"/>
+<para>DialogExtensions::<xref linkend="mthGetWindowDC"/></para>
 
-<![CDATA[
->>--getWindowDC(--hwnd--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_degetwindowdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deRedrawControl" xreflabel="redrawControl"><title>redrawControl</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthRedrawControl"/>
+<para>DialogExtensions::<xref linkend="mthRedrawControl"/></para>
 
-<![CDATA[
->>--redrawControl(--id--+-------------+--)-------><
-                       +-,--erasebkg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deredrawcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deRedrawRectClsDialogExtensions" xreflabel="redrawRect"><title>redrawRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthRedrawRectClsDialogExtensions"/>
+<para>DialogExtensions::<xref linkend="mthRedrawRectClsDialogExtensions"/></para>
 
-<![CDATA[
->>--redrawRect(--+------+-,-left-,-top-,-right-,-bottom-,-+-------+--)---------><
-                 +-hwnd-+                                 +-erase-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deredrawrectclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deRedrawWindow" xreflabel="redrawWindow"><title>redrawWindow</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthRedrawWindow"/>
+<para>DialogExtensions::<xref linkend="mthRedrawWindow"/></para>
 
-<![CDATA[
->>--redrawWindow(--hwnd--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deredrawwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deRedrawWindowRect" xreflabel="redrawWindowRect"><title>redrawWindowRect</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthRedrawWindowRect"/>
+<para>DialogExtensions::<xref linkend="mthRedrawWindowRect"/></para>
 
-<![CDATA[
->>--redrawWindowRect(--+--------+--+------------+--)---------------------------><
-                       +--hwnd--+  +-,-erasebkg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_deredrawwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deScrollInControl" xreflabel="scrollInControl"><title>scrollInControl</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthScrollInControl"/>
+<para>DialogExtensions::<xref linkend="mthScrollInControl"/></para>
 
-<![CDATA[
->>--scrollInControl(--id-,-text--+--------+--+--------+--+--------+--+-----+--->
-                                 +-,-font-+  +-,-size-+  +-,-opts-+  +-,-y-+
-
->--+--------+--+---------+--+---------+----------------------------------------><
-   +-,-step-+  +-,-sleep-+  +-,-color-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_descrollincontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deScrollText" xreflabel="scrollText"><title>scrollText</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthScrollText"/>
+<para>DialogExtensions::<xref linkend="mthScrollText"/></para>
 
-<![CDATA[
->>--scrollText(--hwnd-,-text--+--------+--+--------+--+--------+--+-----+------>
-                              +-,-font-+  +-,-size-+  +-,-opts-+  +-,-y-+
-
->--+--------+--+---------+--+---------+----------------------------------------><
-   +-,-step-+  +-,-sleep-+  +-,-color-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_descrolltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deWriteToWindow" xreflabel="writeToWindow"><title>writeToWindow</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthWriteToWindow"/>
+<para>DialogExtensions::<xref linkend="mthWriteToWindow"/></para>
 
-<![CDATA[
->>--writeToWindow(-h-,-x-,-y-,-txt-+-------+-+------+-+--------+-+------+-+------+-)--><
-                                   +-,-fnt-+ +-,-fs-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dewritetowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="deWriteToControl" xreflabel="writeToControl"><title>writeToControl</title>
-<programlisting>
-DialogExtensions::<xref linkend="mthWriteToControl"/>
+<para>DialogExtensions::<xref linkend="mthWriteToControl"/></para>
 
-<![CDATA[
->>--writeToControl(-id-,-x-,-y-,-txt-+-------+-+------+-+--------+-+------+-+------+-)-><
-                                     +-,-fnt-+ +-,-fs-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_dewritetocontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section>  <!-- End Section: Window Draw Methods -->

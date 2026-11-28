@@ -308,14 +308,11 @@
 
 <section id="mthAddAutoStartMethod" xreflabel="addAutoStartMethod"><title>addAutoStartMethod</title>
 <indexterm><primary>addAutoStartMethod</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--addAutoStartMethod(--+---------+--,--methodName--+---------------+--)------><
-                         +-inClass-+                 +-,--parameters-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthaddautostartmethod.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The addAutoStartMethod method adds a method name
 and parameters to a special internal queue. All methods in this queue will
@@ -361,14 +358,11 @@ MyDialog~addAutoStartMethod("MyAnimatedButton", "ExecuteB")
 <section id="mthChangeBitmapButton" xreflabel="changeBitmapButton"><title>changeBitmapButton</title>
 <indexterm><primary>changeBitmapButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>changeBitmapButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--changeBitmapButton(--id-,-bN--+------+--+------+--+------+--+--------+--)--><
-                                  +-,-bF-+  +-,-bS-+  +-,-bD-+  +-,-opts-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthchangebitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the bitmaps for an already <xref linkend="mthInstallBitmapButton"/> bitmap button and
@@ -534,12 +528,11 @@ MyDialog~addAutoStartMethod("MyAnimatedButton", "ExecuteB")
 <indexterm><primary>clearControlRect</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>clearControlRect</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>clearControlRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clearControlRect(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearcontrolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">clearControlRect</emphasis> clears the client area of the specified dialog control by
@@ -591,30 +584,37 @@ MyDialog~addAutoStartMethod("MyAnimatedButton", "ExecuteB")
 <indexterm><primary>clearRect</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>clearRect</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>clearRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--clearRect(--hwnd--,--rectangle--)------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearrectclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearrectclsdialogextensions2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clearRect(--hwnd--,--pt1--,--pt2--)----------><
+<para>Form 3:</para>
 
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearrectclsdialogextensions3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Generic form:</para>
 
->>--clearRect(--hwnd--,--x--,--y--,--x1--,--y1--)---------------><
-
-
-Generic form:
-
->>--clearRect(--hwnd--,--rectCoordinates--)------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearrectclsdialogextensions4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">clearRect</emphasis> method clears the specified bounding <xref
@@ -753,13 +753,11 @@ Generic form:
 
 <section id="mthClearWindowRect" xreflabel="clearWindowRect"><title>clearWindowRect</title>
 <indexterm><primary>clearWindowRect</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--clearWindowRect(--hwnd--)--------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthclearwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The clearWindowRect method erases the client area
 of the given window. </para>
@@ -790,13 +788,11 @@ MyDialog~clearWindowRect(hwnd)
 <indexterm><primary>createBrush</primary><secondary>DialogExtensions</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>createBrush</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>createBrush</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--createBrush(--+---------+--+-------------------+--)------------------------><
-                  +--color--+  +-,-brushSpecifier--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthcreatebrushclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">createBrush</emphasis> method creates a logical brush that has the specified style, color,
@@ -922,13 +918,11 @@ MyDialog~clearWindowRect(hwnd)
 
 <section id="mthDetermineSBPosition" xreflabel="determineSBPosition"><title>determineSBPosition</title>
 <indexterm><primary>determineSBPosition</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--determineSBPosition(--id--,--posdata--+-----------+--+---------+--)--------><
-                                          +-,-single--+  +-,-page--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthdeterminesbposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The determineSBPosition method calculates and sets
 the new scroll bar position based on the position data retrieved from the
@@ -981,13 +975,11 @@ sent along with the scroll bar event.
 <section id="mthDimBitmap" xreflabel="dimBitmap"><title>dimBitmap</title>
 <indexterm><primary>dimBitmap</primary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>dimBitmap</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dimBitmap(--id-,-bmp-,-cx-,-cy--+---------+--+---------+--+---------+--)---><
-                                    +-,-stepX-+  +-,-stepY-+  +-,-steps-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthdimbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Draws a bitmap on the client area of a button control step by step.
@@ -1064,12 +1056,11 @@ sent along with the scroll bar event.
 <section id="mthDisplaceBitmap" xreflabel="displaceBitmap"><title>displaceBitmap</title>
 <indexterm><primary>displaceBitmap</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>displaceBitmap</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--displaceBitmap(--id--,--x--,--y--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthdisplacebitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">displaceBitmap</emphasis> method sets the position of a bitmap within the
@@ -1139,17 +1130,11 @@ sent along with the scroll bar event.
 <indexterm><primary>drawBitmap</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>drawBitmap</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>drawBitmap</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--drawBitmap(--+--------+--,--id--+------+--+------+--+---------+------------>
-                 +--hwnd--+         +-,-x--+ -+-,-y--+ -+-,-bmpX--+
-
->--+---------+--+----------+--+-----------+--)---------------------------------><
-   +-,-bmpY--+  +-,-width--+  +-,-height--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthdrawbitmap.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Draws all, or part of, the bitmap for a bitmap button at the specified position.
@@ -1249,13 +1234,11 @@ sent along with the scroll bar event.
 
 <section id="mthDrawButton" xreflabel="drawButton"><title>drawButton</title>
 <indexterm><primary>drawButton</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawButton(--id--)---------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthdrawbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The drawButton method draws the given button. </para>
 <variablelist>
@@ -1275,12 +1258,11 @@ sent along with the scroll bar event.
 <indexterm><primary>endAsyncExecution</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>endAsyncExecution</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>endAsyncExecution</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endAsyncExecution----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthendasyncexecution.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">endAsyncExecution</emphasis> method is used to end the asynchronous execution of a dialog
@@ -1344,12 +1326,11 @@ sent along with the scroll bar event.
 <indexterm><primary>executeAsync</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>executeAsync</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>executeAsync</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--executeAsync(--+-----------+--+----------------+--+----------+--)----------><
-                   +--ignored--+  +-,--showOption--+  +-,--icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthexecuteasync.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">executeAsync</emphasis> method creates the <xref linkend="ovvUnderlying"/>
@@ -1511,13 +1492,11 @@ sent along with the scroll bar event.
 
 <section id="mthFreeControlDC" xreflabel="freeControlDC"><title>freeControlDC</title>
 <indexterm><primary>freeControlDC</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--freeControlDC(--id--,--dc--)-----------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthfreecontroldc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The freeControlDC method releases the device context
 of a control. </para>
@@ -1539,12 +1518,11 @@ of a control. </para>
 
 <section id="mthFreeWindowDC" xreflabel="freeWindowDC"><title>freeWindowDC</title>
 <indexterm><primary>freeWindowDC</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--freeWindowDC(--hwnd--,--dc--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthfreewindowdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The freeWindowDC method frees the device context
 of a window. </para>
@@ -1568,12 +1546,11 @@ of a window. </para>
 <indexterm><primary>getBitmapPosition</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getBitmapPosition</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>getBitmapPosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBitmapPosition(--id--,--pos--)------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetbitmapposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the position in client <xref linkend="defScreenCoordinates"/>  of the upper left corner of a
@@ -1637,12 +1614,11 @@ of a window. </para>
 <indexterm><primary>getBitmapSize</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getBitmapSize</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>getBitmapSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBitmapSize(--id--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetbitmapsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the size of the bitmap for a bitmap button as a <xref linkend="clsSize"/> object.
@@ -1709,12 +1685,11 @@ of a window. </para>
 <indexterm><primary>getBitmapSizeX</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getBitmapSizeX</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>getBitmapSizeX</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBitmapSizeX(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetbitmapsizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the width of the bitmap assigned to this bitmap button in pixels.
@@ -1765,12 +1740,11 @@ of a window. </para>
 <indexterm><primary>getBitmapSizeY</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getBitmapSizeY</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>getBitmapSizeY</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBitmapSizeY(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetbitmapsizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the height of the bitmap assigned to this bitmap button in pixels.
@@ -1821,12 +1795,11 @@ of a window. </para>
 <indexterm><primary>getBmpDisplacement</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getBmpDisplacement</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>getBmpDisplacement</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getBmpDisplacement(--id--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetbmpdisplacement.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a string containing the <xref linkend="defClientArea"/> coordinates of the bitmap in a bitmap
@@ -1892,13 +1865,11 @@ of a window. </para>
 
 <section id="mthGetControlDC" xreflabel="getControlDC"><title>getControlDC</title>
 <indexterm><primary>getControlDC</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlDC(--id--)-------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetcontroldc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getControlDC method returns the device context
 of a dialog control. Do not forget to free the device context after you have completed
@@ -1918,13 +1889,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 
 <section id="mthGetControlRect" xreflabel="getControlRect"><title>getControlRect</title>
 <indexterm><primary>getControlRect</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlRect(--id--)-----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetcontrolrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getControlRect method returns the size and position rectangle of the given dialog control. The four values
 (left, top, right, bottom) are returned in one string separated by blanks.
@@ -1944,12 +1913,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 
 <section id="mthGetListItemHeight" xreflabel="getListItemHeight"><title>getListItemHeight</title>
 <indexterm><primary>getListItemHeight</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListItemHeight(--id--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetlistitemheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getListItemHeight</emphasis> method returns the height of the items in a list box, in
@@ -1980,12 +1948,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 <indexterm><primary>getListItemHeightPx</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>getListItemHeightPx</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>getListItemHeightPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListItemHeightPx(--id--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetlistitemheightpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the height, in pixels, of an individual item in a <xref linkend="clsListBox"/> control.
@@ -2017,12 +1984,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 
 <section id="mthGetListWidth" xreflabel="getListWidth"><title>getListWidth</title>
 <indexterm><primary>getListWidth</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListWidth(--id--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetlistwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The getListWidth method returns the scrollable width of a list box, in dialog units.
@@ -2051,12 +2017,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 <section id="mthGetListWidthPx" xreflabel="getListWidthPx"><title>getListWidthPx</title>
 <indexterm><primary>getListWidthPx</primary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>getListWidthPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getListWidthPx(--id--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetlistwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the width, in pixels, that a list box can be scrolled horizontally, if the list box has a horizontal scroll
@@ -2089,12 +2054,11 @@ the operations (see <xref linkend="mthFreeControlDC"/>). </para>
 
 <section id="mthGetSBPos" xreflabel="getSBPos"><title>getSBPos</title>
 <indexterm><primary>getSBPos</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSBPos(--id--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetsbpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getSBPos method returns the current position of
 a scroll bar control. </para>
@@ -2113,12 +2077,11 @@ a scroll bar control. </para>
 
 <section id="mthGetSBRange" xreflabel="getSBRange"><title>getSBRange</title>
 <indexterm><primary>getSBRange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSBRange(--id--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetsbrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getSBRange method returns the range of a scroll
 bar control. It returns the two values (minimum and maximum) in one string,
@@ -2157,13 +2120,11 @@ values of the scroll bar:
 
 <section id="mthGetWindowDC" xreflabel="getWindowDC"><title>getWindowDC</title>
 <indexterm><primary>getWindowDC</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--getWindowDC(--hwnd--)------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthgetwindowdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The getWindowDC method returns the device context
 of a window. Do not forget to free the device context after you have completed
@@ -2183,17 +2144,11 @@ the operations (see <xref linkend="mthFreeWindowDC"/>). </para>
 
 <section id="mthInstallAnimatedButton" xreflabel="installAnimatedButton"><title>installAnimatedButton</title>
 <indexterm><primary>installAnimatedButton</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--installAnimatedButton(--id-,-+--------+-+--------+-,-bmpF-+--------+-,--mX->
-                                 +-,-mth--+ +-,-cls--+        +-,-bmpT-+
-
->--,-mY--+---------+--+---------+--,--delay---+--------+--+--------+--)--------><
-         +-,-sizeX-+  +-,-sizeY-+             +-,-xNow-+  +-,-yNow-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthinstallanimatedbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The installAnimatedButton method installs an animated
 button and runs it concurrently with the main activity. </para>
@@ -2284,13 +2239,11 @@ end
 <indexterm><primary>installBitmapButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>installBitmapButton</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>installBitmapButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--installBitmapButton(-id-+-------+-,-bN--+------+-+------+-+-------+-+--------+-)-><
-                            +-,-mth-+       +-,-bF-+ +-,-bS-+ +-,-bD--+ +-,-opts-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthinstallbitmapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">installBitmapButton</emphasis> method installs the bitmaps for a bitmap push button and
@@ -2461,13 +2414,11 @@ end
 <section id="mthMoveControl" xreflabel="moveControl"><title>moveControl</title>
 <indexterm><primary>moveControl</primary>
 <secondary>dialog object</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--moveControl(--id--,--xPos--,--yPos--+------------+--)-------><
-                                        +-,-showOpt--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthmovecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The moveControl method moves a dialog control to another
 position within the dialog window. </para>
@@ -2505,12 +2456,11 @@ method to manually update the display.
 <indexterm><primary>popup</primary><secondary>dialog object class</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>popup</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>popup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--popup(--+--------------+--+------------+--+--------+--)-----><
-            +--showOption--+  +-,-ignored--+  +-,-icon-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthpopup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">popup</emphasis> method starts a <link linkend="defModalModeless">modeless</link> dialog
@@ -2673,12 +2623,11 @@ method to manually update the display.
 <indexterm><primary>popupAsChild</primary><secondary>DialogExtensions class</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>popupAsChild</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>popupAsChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--popupAsChild(--parent--+---------------+--+------------+--+---------+--)---><
-                           +-,-showOption--+  +-,-ignored--+  +-,-icon--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthpopupaschild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">popupAsChild</emphasis> method starts a <link linkend="defModalModeless">modeless</link>
@@ -2883,12 +2832,11 @@ method to manually update the display.
 
 <section id="mthRedrawControl" xreflabel="redrawControl"><title>redrawControl</title>
 <indexterm><primary>redrawControl</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--redrawControl(--id--+-------------+--)-------><
-                       +-,--erasebkg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The redrawControl method redraws the specified dialog control.</para>
 <variablelist>
@@ -2912,30 +2860,37 @@ should be erased before redrawing. The default is 0.
 <indexterm><primary>redrawRect</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object </primary><secondary>redrawRect</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>redrawRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--redrawRect(--+--------+-,--rectangle--+---------+--)-----------------------><
-                 +--hwnd--+              +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawrectclsdialogextensions.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--redrawRect(--+--------+-,--pt1--,--pt2--+---------+--)---------------------><
-                 +--hwnd--+            +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawrectclsdialogextensions2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--redrawRect(--+--------+-,--x-,--y-,--x1-,--y1--+---------+--)--------------><
-                 +--hwnd--+                   +-,-erase-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawrectclsdialogextensions3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--redrawRect(--+--------+-,--rectCoordinates--+---------+--)-----------------><
-                 +--hwnd--+                +-,-erase-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawrectclsdialogextensions4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">redrawRect</emphasis> method redraws the specified
@@ -3049,12 +3004,11 @@ Generic form:
 
 <section id="mthRedrawWindow" xreflabel="redrawWindow"><title>redrawWindow</title>
 <indexterm><primary>redrawWindow</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--redrawWindow(--hwnd--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The redrawWindow method redraws a specific dialog. </para>
 <variablelist>
@@ -3085,12 +3039,11 @@ Generic form:
 <indexterm><primary>redrawWindowRect</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>redrawWindowRect</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>redrawWindowRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--redrawWindowRect(--+--------+--+------------+--)------------><
-                       +--hwnd--+  +-,-erasebkg-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthredrawwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">redrawWindowRect</emphasis> method, by default, forces this dialog to completely
@@ -3139,13 +3092,11 @@ Generic form:
 
 <section id="mthResizeControl" xreflabel="resizeControl"><title>resizeControl</title>
 <indexterm><primary>resizeControl</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--resizeControl(--id--,--width--,--height--+------------+--)-----------------><
-                                             +-,-showOpt--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthresizecontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The resizeControl method changes the size of a dialog control. </para>
 <variablelist>
@@ -3189,16 +3140,11 @@ self~resizeControl(IDC_PB_NEXT, 40, 30, "SHOWWINDOW")
 <indexterm><primary>scrollBitmapFromTo</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>scrollBitmapFromTo</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>scrollBitmapFromTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--scrollBitmapFromTo(--id--,--fromX--,--fromY--,--toX--,--toY---------------->
-
-
->--+---------+--+---------+--+---------+--+------------+--)--------------------><
-   +-,-stepX-+  +-,-stepY-+  +-,-delay-+  +-,-displace-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthscrollbitmapfromto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls, (moves,) a bitmap from one position to another within a bitmap button.
@@ -3285,12 +3231,11 @@ self~resizeControl(IDC_PB_NEXT, 40, 30, "SHOWWINDOW")
 <indexterm><primary>scrollButton</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>scrollButton</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>scrollButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--scrollButton(--id--,--xPos--,--yPos--,--lft--,--top--,--rght--,--bttm--)---><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthscrollbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Moves the specified rectangle within the button and redraws the uncovered area with the button background color. This
@@ -3358,16 +3303,11 @@ self~resizeControl(IDC_PB_NEXT, 40, 30, "SHOWWINDOW")
 <indexterm><primary>scrollInControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>scrollInControl</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>scrollInControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--scrollInControl(--id-,-text--+--------+--+--------+--+--------+--+-----+--->
-                                 +-,-font-+  +-,-size-+  +-,-opts-+  +-,-y-+
-
->--+--------+--+---------+--+---------+----------------------------------------><
-   +-,-step-+  +-,-sleep-+  +-,-color-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthscrollincontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls text in a dialog control using the specified font.
@@ -3569,16 +3509,11 @@ self~start(scrollInControl, IDC_PB_SCROLLER, "Hello world!", "Arial", 36,   -
 <indexterm><primary>scrollText</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>scrollText</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>scrollText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--scrollText(--hwnd-,-text--+--------+--+--------+--+--------+--+-----+------>
-                              +-,-font-+  +-,-size-+  +-,-opts-+  +-,-y-+
-
->--+--------+--+---------+--+---------+----------------------------------------><
-   +-,-step-+  +-,-sleep-+  +-,-color-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthscrolltext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Scrolls text in the window using the specified font.
@@ -3781,23 +3716,29 @@ self~start(scrollText, hwnd, "Hello world!", "Arial", 36,   -
 <indexterm><primary>setBitmapPosition</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setBitmapPosition</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setBitmapPosition</secondary></indexterm>
-<programlisting>
-<![CDATA[
+<para>Form 1:</para>
 
-Form 1:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetbitmapposition.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setBitmapPosition(--id--,--point--)----------><
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetbitmapposition2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setBitmapPosition(--id--,--x--,--y--)--------><
+<para>Generic form:</para>
 
-Generic form:
-
->>--setBitmapPosition(--id--,--newPosition--)----><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetbitmapposition3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the position of the upper left corner of the bitmap within the <xref linkend="defClientArea"/>
@@ -3884,12 +3825,11 @@ Generic form:
 <indexterm><primary>setControlColor</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setControlColor</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setControlColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlColor(--id--,--+------+--+-------+--+---------+--)---------------><
-                             +-,-bk-+  +-,-fg--+  +-,-isClr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetcontrolcolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color or the text color, or both, for the specified dialog control.
@@ -3973,13 +3913,11 @@ self~setControlColor(IDC_ST_EDIT_LABEL, 2, 4)
 
 <section id="mthSetControlFont" xreflabel="setControlFont"><title>setControlFont</title>
 <indexterm><primary>setControlFont</primary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--setControlFont(--id--,--fonthandle--+-----------+--)--------><
-                                        +-.-redraw--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetcontrolfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The setControlFont method changes the font for a particular dialog control.
@@ -4032,12 +3970,11 @@ self~setControlColor(IDC_ST_EDIT_LABEL, 2, 4)
 <indexterm><primary>setControlSysColor</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setControlSysColor</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setControlSysColor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlSysColor(--id--,--+------+--+-------+--)----------><
-                                +-,-bk-+  +-,-fg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetcontrolsyscolor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the background color or foreground color, or both, for the specified dialog control using the specified system <link
@@ -4112,12 +4049,11 @@ self~setControlSysColor(IDC_ST_STATES, 'MENU')
 <indexterm><primary>setForegroundWindow</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setForegroundWindow</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setForegroundWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setForegroundWindow(--hwnd--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetforegroundwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Brings the specified window to the foreground.
@@ -4206,12 +4142,11 @@ self~setControlSysColor(IDC_ST_STATES, 'MENU')
 <indexterm><primary>setListColumnWidth</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListColumnWidth</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setListColumnWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListColumnWidth(--id--,--width--)---------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistcolumnwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListColumnWidth</emphasis> method sets the width of all columns in a list box, in
@@ -4256,12 +4191,11 @@ self~setControlSysColor(IDC_ST_STATES, 'MENU')
 <indexterm><primary>setListColumnWidthPx</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListColumnWidthPx</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setListColumnWidthPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListColumnWidthPx(--id--,--width--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistcolumnwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListColumnWidthPx</emphasis> method sets the width of all columns in a list box, in
@@ -4299,12 +4233,11 @@ self~setControlSysColor(IDC_ST_STATES, 'MENU')
 
 <section id="mthSetListItemHeight" xreflabel="setListItemHeight"><title>setListItemHeight</title>
 <indexterm><primary>setListItemHeight</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListItemHeight(--id--,--height--)---------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistitemheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListItemHeight</emphasis> method sets the height for all items in a list box, in dialog
@@ -4351,12 +4284,11 @@ units.
 <indexterm><primary>setListItemHeightPx</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListItemHeightPx</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setListItemHeightPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListItemHeightPx(--id--,--height--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistitemheightpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListItemHeightPx</emphasis> method sets the height for all items in a list box, in
@@ -4398,12 +4330,11 @@ units.
 <indexterm><primary>setListWidth</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListWidth</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setListWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListWidth(--id--,--scrollwidth--)---------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListWidth</emphasis> method sets the scrollable width of a list box, in dialog units.
@@ -4464,12 +4395,11 @@ units.
 <indexterm><primary>setListWidthPx</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setListWidthPx</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setListWidthPx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setListWidthPx(--id--,--scrollwidth--)-------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetlistwidthpx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setListWidthPx</emphasis> method sets the scrollable width of a list box, in pixels.
@@ -4525,13 +4455,11 @@ units.
 <indexterm><primary>setSBPos</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setSBPos</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>setSBPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSBPos(--id--,--pos--+----------+--)-------><
-                           +-,-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetsbpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setSBPos</emphasis> method sets the current position of a
@@ -4572,13 +4500,11 @@ units.
 
 <section id="mthSetSBRange" xreflabel="setSBRange"><title>setSBRange</title>
 <indexterm><primary>setSBRange</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSBRange(--id--,--min--,--max--,--+--------+--)-----------><
-                                        +-redraw-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetsbrange.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The setSBRange method sets the range of a scroll
 bar control. It sets the minimum and maximum values. </para>
@@ -4619,30 +4545,37 @@ MyDialog~setSBRange(234, 1, 10, 1)
 <indexterm><primary>setWindowRect</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>setWindowRect</secondary></indexterm>
 <indexterm><primary>DialogExtensions class</primary><secondary>setWindowRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setWindowRect(--hwnd--,--rectangle--+---------+--)-------------------------><
-                                        +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setWindowRect(--hwnd--,--pt--,--size--+---------+--)-----------------------><
-                                          +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetwindowrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setWindowRect(--hwnd--,--x-,--y-,--cx-,--cy--+---------+--)----------------><
-                                                 +-,-opts--+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetwindowrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setWindowRect(--hwnd--,--rectCoordinates--+---------+--)-------------------><
-                                              +-,-opts--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthsetwindowrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Changes the size and position of the specified window. By specifying either the NOSIZE or NOMOVE options the
@@ -4790,12 +4723,11 @@ Generic form:
 <indexterm><primary>writeToWindow</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>writeToWindow</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>writeToWindow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--writeToWindow(-h-,-x-,-y-,-txt-+-------+-+------+-+--------+-+------+-+------+-)--><
-                                   +-,-fnt-+ +-,-fs-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthwritetowindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">writeToWindow</emphasis> method writes text to the specified dialog or dialog control
@@ -5023,13 +4955,11 @@ self~writeToWindow(hwnd, 3, 3, "Hello world!", "Arial", 24, "BOLD ITALIC CLIENT"
 <indexterm><primary>writeToControl</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>writeToControl</secondary></indexterm>
 <indexterm><primary>DialogExtensions</primary><secondary>writeToControl</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--writeToControl(-id-,-x-,-y-,-txt-+-------+-+------+-+--------+-+------+-+------+-)-><
-                                     +-,-fnt-+ +-,-fs-+ +-,-opts-+ +-,-fg-+ +-,-bk-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogextensions/dialogextensions_mthwritetocontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">writeToControl</emphasis> method writes text to the specified dialog control in the given

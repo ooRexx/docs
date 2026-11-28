@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="687" height="1021">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 33 1 29 1 37"/>
+         <polygon points="17 33 9 29 9 37"/>
+         <rect x="31" y="19" width="110" height="32" rx="10"/>
+         <rect x="29" y="17" width="110" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="37">replaceStyle(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#oldStyle" xlink:title="oldStyle">
+            <rect x="161" y="19" width="70" height="32"/>
+            <rect x="159" y="17" width="70" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="169" y="37">oldStyle</text></a>
+         <rect x="251" y="19" width="24" height="32" rx="10"/>
+         <rect x="249" y="17" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="259" y="37">,</text>
+         <rect x="295" y="19" width="26" height="32" rx="10"/>
+         <rect x="293" y="17" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="303" y="37">&quot;</text>
+         <rect x="381" y="19" width="56" height="32" rx="10"/>
+         <rect x="379" y="17" width="56" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="37">ICON</text>
+         <rect x="381" y="63" width="102" height="32" rx="10"/>
+         <rect x="379" y="61" width="102" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="81">SMALLICON</text>
+         <rect x="381" y="107" width="52" height="32" rx="10"/>
+         <rect x="379" y="105" width="52" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="125">LIST</text>
+         <rect x="381" y="151" width="74" height="32" rx="10"/>
+         <rect x="379" y="149" width="74" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="169">REPORT</text>
+         <rect x="381" y="195" width="96" height="32" rx="10"/>
+         <rect x="379" y="193" width="96" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="213">ALIGNLEFT</text>
+         <rect x="381" y="239" width="92" height="32" rx="10"/>
+         <rect x="379" y="237" width="92" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="257">ALIGNTOP</text>
+         <rect x="381" y="283" width="122" height="32" rx="10"/>
+         <rect x="379" y="281" width="122" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="301">AUTOARRANGE</text>
+         <rect x="381" y="327" width="102" height="32" rx="10"/>
+         <rect x="379" y="325" width="102" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="345">ASCENDING</text>
+         <rect x="381" y="371" width="110" height="32" rx="10"/>
+         <rect x="379" y="369" width="110" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="389">DESCENDING</text>
+         <rect x="381" y="415" width="52" height="32" rx="10"/>
+         <rect x="379" y="413" width="52" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="433">EDIT</text>
+         <rect x="381" y="459" width="84" height="32" rx="10"/>
+         <rect x="379" y="457" width="84" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="477">HSCROLL</text>
+         <rect x="381" y="503" width="84" height="32" rx="10"/>
+         <rect x="379" y="501" width="84" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="521">VSCROLL</text>
+         <rect x="381" y="547" width="94" height="32" rx="10"/>
+         <rect x="379" y="545" width="94" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="565">NOSCROLL</text>
+         <rect x="381" y="591" width="96" height="32" rx="10"/>
+         <rect x="379" y="589" width="96" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="609">NOHEADER</text>
+         <rect x="381" y="635" width="132" height="32" rx="10"/>
+         <rect x="379" y="633" width="132" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="653">NOSORTHEADER</text>
+         <rect x="381" y="679" width="82" height="32" rx="10"/>
+         <rect x="379" y="677" width="82" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="697">NOWRAP</text>
+         <rect x="381" y="723" width="96" height="32" rx="10"/>
+         <rect x="379" y="721" width="96" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="741">SINGLESEL</text>
+         <rect x="381" y="767" width="146" height="32" rx="10"/>
+         <rect x="379" y="765" width="146" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="785">SHOWSELALWAYS</text>
+         <rect x="381" y="811" width="120" height="32" rx="10"/>
+         <rect x="379" y="809" width="120" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="829">SHAREIMAGES</text>
+         <rect x="381" y="855" width="68" height="32" rx="10"/>
+         <rect x="379" y="853" width="68" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="873">GROUP</text>
+         <rect x="381" y="899" width="74" height="32" rx="10"/>
+         <rect x="379" y="897" width="74" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="917">HIDDEN</text>
+         <rect x="381" y="943" width="68" height="32" rx="10"/>
+         <rect x="379" y="941" width="68" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="961">NOTAB</text>
+         <rect x="381" y="987" width="98" height="32" rx="10"/>
+         <rect x="379" y="985" width="98" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="389" y="1005">NOBORDER</text>
+         <rect x="587" y="19" width="26" height="32" rx="10"/>
+         <rect x="585" y="17" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="595" y="37">&quot;</text>
+         <rect x="633" y="19" width="26" height="32" rx="10"/>
+         <rect x="631" y="17" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="641" y="37">)</text>
+         <polygon points="677 33 685 29 685 37"/>
+         <polygon points="677 33 669 29 669 37"/>
+         <path class="line" d="M17 33 h2 M19 33 h10 M139 33 h10 M149 33 h10 M229 33 h10 M239 33 h10
+            M273 33 h10 M283 33 h10 M319 33 h10 M329 33 h20 M349 33 h20 M369 33 h10 M435 33 h10
+            M445 33 h110 M349 33 q10 0 10 10 v24 q0 10 10 10 M369 77 h10 M481 77 h10 M491 77 h44
+            M535 77 q10 0 10 -10 v-24 q0 -10 10 -10 M349 33 q10 0 10 10 v68 q0 10 10 10 M369 121 h10
+            M431 121 h10 M441 121 h94 M535 121 q10 0 10 -10 v-68 q0 -10 10 -10
+            M349 33 q10 0 10 10 v112 q0 10 10 10 M369 165 h10 M453 165 h10 M463 165 h72
+            M535 165 q10 0 10 -10 v-112 q0 -10 10 -10 M349 33 q10 0 10 10 v156 q0 10 10 10
+            M369 209 h10 M475 209 h10 M485 209 h50 M535 209 q10 0 10 -10 v-156 q0 -10 10 -10
+            M349 33 q10 0 10 10 v200 q0 10 10 10 M369 253 h10 M471 253 h10 M481 253 h54
+            M535 253 q10 0 10 -10 v-200 q0 -10 10 -10 M349 33 q10 0 10 10 v244 q0 10 10 10
+            M369 297 h10 M501 297 h10 M511 297 h24 M535 297 q10 0 10 -10 v-244 q0 -10 10 -10
+            M349 33 q10 0 10 10 v288 q0 10 10 10 M369 341 h10 M481 341 h10 M491 341 h44
+            M535 341 q10 0 10 -10 v-288 q0 -10 10 -10 M349 33 q10 0 10 10 v332 q0 10 10 10
+            M369 385 h10 M489 385 h10 M499 385 h36 M535 385 q10 0 10 -10 v-332 q0 -10 10 -10
+            M349 33 q10 0 10 10 v376 q0 10 10 10 M369 429 h10 M431 429 h10 M441 429 h94
+            M535 429 q10 0 10 -10 v-376 q0 -10 10 -10 M349 33 q10 0 10 10 v420 q0 10 10 10
+            M369 473 h10 M463 473 h10 M473 473 h62 M535 473 q10 0 10 -10 v-420 q0 -10 10 -10
+            M349 33 q10 0 10 10 v464 q0 10 10 10 M369 517 h10 M463 517 h10 M473 517 h62
+            M535 517 q10 0 10 -10 v-464 q0 -10 10 -10 M349 33 q10 0 10 10 v508 q0 10 10 10
+            M369 561 h10 M473 561 h10 M483 561 h52 M535 561 q10 0 10 -10 v-508 q0 -10 10 -10
+            M349 33 q10 0 10 10 v552 q0 10 10 10 M369 605 h10 M475 605 h10 M485 605 h50
+            M535 605 q10 0 10 -10 v-552 q0 -10 10 -10 M349 33 q10 0 10 10 v596 q0 10 10 10
+            M369 649 h10 M511 649 h10 M521 649 h14 M535 649 q10 0 10 -10 v-596 q0 -10 10 -10
+            M349 33 q10 0 10 10 v640 q0 10 10 10 M369 693 h10 M461 693 h10 M471 693 h64
+            M535 693 q10 0 10 -10 v-640 q0 -10 10 -10 M349 33 q10 0 10 10 v684 q0 10 10 10
+            M369 737 h10 M475 737 h10 M485 737 h50 M535 737 q10 0 10 -10 v-684 q0 -10 10 -10
+            M349 33 q10 0 10 10 v728 q0 10 10 10 M369 781 h10 M525 781 h10
+            M535 781 q10 0 10 -10 v-728 q0 -10 10 -10 M349 33 q10 0 10 10 v772 q0 10 10 10
+            M369 825 h10 M499 825 h10 M509 825 h26 M535 825 q10 0 10 -10 v-772 q0 -10 10 -10
+            M349 33 q10 0 10 10 v816 q0 10 10 10 M369 869 h10 M447 869 h10 M457 869 h78
+            M535 869 q10 0 10 -10 v-816 q0 -10 10 -10 M349 33 q10 0 10 10 v860 q0 10 10 10
+            M369 913 h10 M453 913 h10 M463 913 h72 M535 913 q10 0 10 -10 v-860 q0 -10 10 -10
+            M349 33 q10 0 10 10 v904 q0 10 10 10 M369 957 h10 M447 957 h10 M457 957 h78
+            M535 957 q10 0 10 -10 v-904 q0 -10 10 -10 M349 33 q10 0 10 10 v948 q0 10 10 10
+            M369 1001 h10 M477 1001 h10 M487 1001 h48 M535 1001 q10 0 10 -10 v-948 q0 -10 10 -10
+            M555 33 h20 M555 33 q10 0 10 -10 v-12 q0 -10 -10 -10 M349 1 h206
+            M349 1 q-10 0 -10 10 v12 q0 10 10 10 M575 33 h10 M611 33 h10 M621 33 h10 M657 33 h10
+            M667 33 h3"/>
+</svg>

@@ -325,12 +325,11 @@
   Tree-view objects can not be instantiated by the programmer from Rexx code. Rather a tree-view object is obtained by
   using the <xref linkend="mthNewTreeView"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
 
-<programlisting>
-<![CDATA[
->>--newTreeView(--id--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_tmthnewtreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newTreeView() [PlainBaseDialog method] -->
 
@@ -339,13 +338,11 @@
 <para>
   A tree-view object can be created in the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateTreeView"/> method. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createTreeView(-id-,--x-,--y-,--cx-,--cy-+---------+--+------------+--)----><
-                                             +-,-style-+  +-,-attrName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_tmthcreatetreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createTreeView() [UserDialog method] -->
 
@@ -355,26 +352,22 @@
   To connect event notifications from a tree-view object use the <xref linkend="mthConnectTreeViewEvent"/> method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>--connectTreeViewEvent(--id--,--event--+---------------+--)------------------><
-                                         +-,--methodName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_tmthconnecttreeviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectTreeViewEvent() [EventNotification method] -->
 
 <section id="mthAddClsTreeView" xreflabel="add"><title>add</title>
 <indexterm><primary>add</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>add</secondary></indexterm>
-<programlisting>
-<![CDATA[
-          +---+
-          V   |
->>--add(--+---+-+-------+-+-------+-+----------+-+-------+-+---------+-+-------+--)---><
-          +-,-+ +-,-txt-+ +-,-img-+ +-,-selImg-+ +-,-opt-+ +-,-child-+ +-,-usr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthaddclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds an item with all its attributes to a tree-view control.
@@ -556,13 +549,11 @@
 
 <section id="child" xreflabel="child"><title>Child</title>
 <indexterm><primary>Child</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--child(--hItem--)-----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_child.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Child method retrieves the first child item
 of <emphasis role="italic">hItem</emphasis>.</para>
@@ -594,13 +585,11 @@ retrieved.
 
 <section id="collapse" xreflabel="collapse"><title>Collapse</title>
 <indexterm><primary>Collapse</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--collapse(--hItem--)--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_collapse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Collapse method collapses the list of child
 items associated with the specified parent item.</para>
@@ -640,13 +629,11 @@ items associated with the specified parent item.</para>
 
 <section id="collapseandreset" xreflabel="collapseAndReset"><title>CollapseAndReset</title>
 <indexterm><primary>CollapseAndReset</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--collapseAndReset(--hItem--)------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_collapseandreset.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The CollapseAndReset method collapses the list
 of child items associated with the specified parent item and removes the child
@@ -690,13 +677,11 @@ all its child items:
 <section id="deletetrc" xreflabel="delete"><title>delete</title>
 <indexterm><primary>delete</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delete(--hItem--)----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_deletetrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The delete method removes an item from a tree-view
 control.</para>
@@ -739,13 +724,11 @@ if any:
 <section id="deletealltrc" xreflabel="deleteAll"><title>deleteAll</title>
 <indexterm><primary>deleteAll</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteAll------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_deletealltrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteAll method removes all items from a tree
 view control.</para>
@@ -766,13 +749,11 @@ view control.</para>
 
 <section id="drophighlight" xreflabel="dropHighlight"><title>DropHighlight</title>
 <indexterm><primary>DropHighlight</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--dropHighlight(--hItem--)---------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_drophighlight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The DropHighlight method redraws <emphasis role="italic">hItem</emphasis>
 in the style used to indicate the target of a drag-and-drop operation.</para>
@@ -806,13 +787,11 @@ was not specified or is 0.
 <section id="drophighlightedtrc" xreflabel="dropHighlighted"><title>dropHighlighted</title>
 <indexterm><primary>dropHighlighted</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dropHighlighted------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_drophighlightedtrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The dropHighlighted method retrieves the item that
 is the target of a drag-and-drop operation.</para>
@@ -826,11 +805,11 @@ is the target of a drag-and-drop operation.</para>
 <section id="mthEditClsTreeview" xreflabel="edit"><title>edit</title>
 <indexterm><primary>edit</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--edit(--hItem--)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mtheditclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">edit</emphasis> method starts editing the text of the specified item by replacing the text with
@@ -859,14 +838,11 @@ is the target of a drag-and-drop operation.</para>
 <section id="mthEndEditClsTreeView" xreflabel="endEdit"><title>endEdit</title>
 <indexterm><primary>endEdit</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endEdit(--+--------+--)----------------------><
-              +-cancel-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthendeditclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The endEdit method ends the editing of the item
 label of the tree view.</para>
@@ -898,13 +874,11 @@ the changes are saved to the label, which is the default.
 <section id="mthEnsureVisibleClsTreeView" xreflabel="ensureVisible"><title>ensureVisible</title>
 <indexterm><primary>ensureVisible</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--ensureVisible(--hItem--)---------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthensurevisibleclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The ensureVisible method ensures that a tree-view
 item is visible, expanding the parent item or scrolling the tree-view control,
@@ -938,13 +912,11 @@ specified item is visible.
 
 <section id="expand" xreflabel="expand"><title>Expand</title>
 <indexterm><primary>Expand</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--expand(--hItem--)----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_expand.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Expand method expands the list of child items
 associated with the specified parent item.</para>
@@ -985,12 +957,11 @@ associated with the specified parent item.</para>
 <section id="mthFind" xreflabel="find"><title>find</title>
 <indexterm><primary>find</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>find</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--find(--text--+-------------+--+----------+--)---------------><
-                 +-,-startItem-+  +-,-abbrev-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthfind.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Finds the first tree-view item whose label matches the text specified.  The search is case insensitive.
@@ -1069,11 +1040,11 @@ associated with the specified parent item.</para>
 <section id="firstvisibletrc" xreflabel="firstVisible"><title>firstVisible</title>
 <indexterm><primary>firstVisible</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--firstVisible---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_firstvisibletrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The firstVisible method retrieves the first visible
 item in the client window of a tree-view control.</para>
@@ -1184,12 +1155,11 @@ item in the client window of a tree-view control.</para>
 <section id="mthGetItemDataClsTreeView" xreflabel="getItemData"><title>getItemData</title>
 <indexterm><primary>getItemData</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>getItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemData(--hItem--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthgetitemdataclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the item data associated with the specified tree-view item.
@@ -1238,11 +1208,11 @@ item in the client window of a tree-view control.</para>
 <section id="mthGetItemItemClsTreeView" xreflabel="getItemHeight"><title>getItemHeight</title>
 <indexterm><primary>getItemHeight</primary><secondary>TreeViewClass</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>getItemHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemHeight---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthgetitemitemclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the current height of the tree-view items.
@@ -1273,12 +1243,11 @@ item in the client window of a tree-view control.</para>
 <section id="mthGetItemRectClsTreeView" xreflabel="getItemRect"><title>getItemRect</title>
 <indexterm><primary>getItemRect</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>getItemRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemRect(--hItem--,--rect--+-------------+--)------------><
-                                  +-,-textOnly--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthgetitemrectclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the bounding rectangle for a tree-view item and indicates whether the item is visible.
@@ -1367,11 +1336,11 @@ item in the client window of a tree-view control.</para>
 <section id="mthGetStateImage" xreflabel="getStateImage"><title>getStateImage</title>
 <indexterm><primary>getStateImage</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>getStateImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getStateImage(--hItem--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthgetstateimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the index in the image list of the state image for the specified tree-view item.
@@ -1418,11 +1387,11 @@ item in the client window of a tree-view control.</para>
 <section id="mthGetToolTipsClsTreeView" xreflabel="getToolTips"><title>getToolTips</title>
 <indexterm><primary>getToolTips</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>getToolTips</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getToolTips----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthgettooltipsclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the child <link linkend="clsToolTip">ToolTip</link> control used by this tree-view.
@@ -1447,23 +1416,29 @@ item in the client window of a tree-view control.</para>
 <section id="mthHitTestInfoClsTreeView" xreflabel="hitTestInfo"><title>hitTestInfo</title>
 <indexterm><primary>hitTestInfo</primary><secondary>TreeViewClass</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>hitTestInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--hitTestInfo(--pt--)--------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthhittestinfoclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--hitTestInfo(--x,--y--)-----------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthhittestinfoclstreeview2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Generic form:</para>
 
-Generic form:
-
->>--hitTestInfo(--pointToTest--)-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthhittestinfoclstreeview3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the location of a point relative to the <xref linkend="defClientArea"/> of the tree-view control.
@@ -1623,13 +1598,11 @@ Generic form:
 
 <section id="indent" xreflabel="indent"><title>Indent</title>
 <indexterm><primary>Indent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--indent---------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_indent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Indent method retrieves the amount, in pixels,
 by which the child items are indented relative to their parent item.</para>
@@ -1642,13 +1615,11 @@ by which the child items are indented relative to their parent item.</para>
 
 <section id="indentnew" xreflabel="indent="><title>Indent=</title>
 <indexterm><primary>Indent=</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--indent=indent--------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_indentnew_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Indent= method sets the width of indentation
 for a tree-view control and redraws the control to reflect the new width.</para>
@@ -1672,15 +1643,11 @@ minimum.
 <section id="mthInsertClsTreeView" xreflabel="insert"><title>insert</title>
 <indexterm><primary>insert</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>insert</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insert(--+----------+-+---------+-+-------+-+-------+-+----------+--------->
-             +--parent--+ +-,-after-+ +-,-txt-+ +-,-img-+ +-,-selImg-+
-
->------------+---------+-+------------+-+------------+-------------------------><
-             +-,-state-+ +-,-children-+ +-,-itemData-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthinsertclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new item into the tree-view control.
@@ -1849,13 +1816,11 @@ minimum.
 
 <section id="isancestor" xreflabel="isAncestor"><title>IsAncestor</title>
 <indexterm><primary>IsAncestor</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--isAncestor(--hParent--,--hItem--)------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_isancestor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The IsAncestor method checks if an item is an ancestor
 of another item.</para>
@@ -1881,11 +1846,11 @@ of <emphasis role="italic">hItem</emphasis>.
 <section id="mthItemInfoClsTreeView" xreflabel="itemInfo"><title>itemInfo</title>
 <indexterm><primary>itemInfo</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>itemInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemInfo(--hItem--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthiteminfoclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">itemInfo</emphasis> method returns the attributes of the specified item as a stem.
@@ -2028,13 +1993,11 @@ of <emphasis role="italic">hItem</emphasis>.
 <section id="itemstrc" xreflabel="items"><title>items</title>
 <indexterm><primary>items</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--items----------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_itemstrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The items method retrieves the number of items
 in a tree-view control.</para>
@@ -2056,11 +2019,11 @@ in a tree-view control.</para>
 <section id="mthItemTextClsTreeView" xreflabel="itemText"><title>itemText</title>
 <indexterm><primary>itemText</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>itemText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemText(--hItem--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthitemtextclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text of the specified tree-view item.
@@ -2112,13 +2075,11 @@ in a tree-view control.</para>
 <section id="makefirstvisibletrc" xreflabel="makeFirstVisible"><title>MakeFirstVisible</title>
 <indexterm><primary>MakeFirstVisible</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeFirstVisible(--hItem--)------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_makefirstvisibletrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The MakeFirstVisible method ensures that
 <emphasis role="italic">hItem</emphasis> is visible and displays
@@ -2155,15 +2116,11 @@ items fit in the dialog.</para>
 <section id="mthModifyClsTreeView" xreflabel="modify"><title>modify</title>
 <indexterm><primary>modify</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>modify</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modify(--+---------+-+-------+-+-------+-+----------+---------------------->
-             +--hItem--+ +-,-txt-+ +-,-img-+ +-,-selImg-+
-
->------------+---------+-+------------+-+------------+-------------------------><
-             +-,-state-+ +-,-children-+ +-,-itemData-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthmodifyclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Modifies some or all of an item's attributes.
@@ -2379,15 +2336,11 @@ items fit in the dialog.</para>
 <section id="moveitem" xreflabel="moveItem"><title>moveItem</title>
 <indexterm><primary>moveItem</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--moveItem(--hItem--,--hNewParent--,--redraw--+---------------+--)-----------><
-                                                +-,--"NODELETE"-+
-                                                +-,--"SIBLINGS"-+
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_moveitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The moveItem method moves an item to a new location.</para>
 <variablelist>
@@ -2426,13 +2379,11 @@ items fit in the dialog.</para>
 <section id="nexttrc" xreflabel="next"><title>next</title>
 <indexterm><primary>next</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--next(--hItem--)------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_nexttrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The next method retrieves the sibling item next
 to <emphasis role="italic">hItem</emphasis>.</para>
@@ -2468,13 +2419,11 @@ siblings:
 
 <section id="nextvisible" xreflabel="nextVisible"><title>NextVisible</title>
 <indexterm><primary>NextVisible</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--nextVisible(--hItem--)-----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_nextvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The NextVisible method retrieves the visible item
 following <emphasis role="italic">hItem</emphasis>.</para>
@@ -2498,13 +2447,11 @@ retrieved. <emphasis role="italic">hItem</emphasis> must also be visible.
 
 <section id="parent" xreflabel="parent"><title>Parent</title>
 <indexterm><primary>Parent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--parent(--hItem--)----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_parent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Parent method retrieves the parent of the specified
 item.</para>
@@ -2537,13 +2484,11 @@ specified or is 0, or 0 in all other cases.
 <section id="previoustrc" xreflabel="previous"><title>previous</title>
 <indexterm><primary>previous</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--previous(--hItem--)--------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_previoustrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The previous method retrieves the sibling item
 preceding <emphasis role="italic">hItem</emphasis>.</para>
@@ -2566,13 +2511,11 @@ is not specified or is 0, or 0 in all other cases.
 
 <section id="previousvisible" xreflabel="previousVisible"><title>PreviousVisible</title>
 <indexterm><primary>PreviousVisible</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--previousVisible(--hItem--)-------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_previousvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The PreviousVisible method retrieves the visible
 item preceding <emphasis role="italic">hItem</emphasis>.</para>
@@ -2597,12 +2540,11 @@ in all other cases.
 <section id="mthRemoveItemDataClsTreeView" xreflabel="removeItemData"><title>removeItemData</title>
 <indexterm><primary>removeItemData</primary><secondary>TreeViewClass</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>removeItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeItemData(--hItem--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthremoveitemdataclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes and returns the item data associated with the specified tree-view item.
@@ -2651,11 +2593,11 @@ in all other cases.
 <section id="mthRoot" xreflabel="root"><title>root</title>
 <indexterm><primary>root</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>root</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--root-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthroot.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">root</emphasis> method retrieves item handle of the first or topmost item of the tree-view
@@ -2691,13 +2633,11 @@ in all other cases.
 <section id="selecttrc" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--select(--hItem--)----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_selecttrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The select method selects a specific item.</para>
 <variablelist>
@@ -2729,13 +2669,11 @@ in all other cases.
 <section id="selectedtrc" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selected-------------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_selectedtrc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selected method retrieves the currently selected
 item.</para>
@@ -2758,12 +2696,11 @@ item.</para>
 <section id="mthSetImageListClsTreeView" xreflabel="setImageList"><title>setImageList</title>
 <indexterm><primary>setImageList</primary>
 <secondary>TreeView class</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImageList(--+----------------+--+-----------+--)---------><
-                   +--newImageList--+  +--,--type--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsetimagelistclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns, or removes, an image list for the tree-view control.
@@ -2863,12 +2800,11 @@ item.</para>
 <section id="mthSetItemDataClsTreeView" xreflabel="setItemData"><title>setItemData</title>
 <indexterm><primary>setItemData</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>setItemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemData(--hItem,--+--------+--)----------><
-                          +-,-data-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsetitemdataclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the item data associated with the specified tree-view item.
@@ -2938,11 +2874,11 @@ item.</para>
 <section id="mthSetItemHeightClsTreeView" xreflabel="setItemHeight"><title>setItemHeight</title>
 <indexterm><primary>setItemHeight</primary><secondary>TreeViewClass</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>setItemHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setItemHeight(--cyItem--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsetitemheightclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the height of the tree-view items.
@@ -3004,11 +2940,11 @@ item.</para>
 <section id="mthSetStateImage" xreflabel="setStateImage"><title>setStateImage</title>
 <indexterm><primary>setStateImage</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>setStateImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setStateImage(--hItem--,--index--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsetstateimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns the index in the <link linkend="mthSetImageListClsTreeView">image</link> list of the state image for the specified
@@ -3088,11 +3024,11 @@ item.</para>
 <section id="mthSetToolTipsClsTreeView" xreflabel="setToolTips"><title>setToolTips</title>
 <indexterm><primary>setToolTips</primary><secondary>TreeView class</secondary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>setToolTips</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setToolTips(--toolTip--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsettooltipsclstreeview.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the child <link linkend="clsToolTip">ToolTip</link> control used by this tree-view.
@@ -3132,13 +3068,11 @@ item.</para>
 
 <section id="sortchildren" xreflabel="sortChildren"><title>SortChildren</title>
 <indexterm><primary>SortChildren</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--sortChildren(--hItem--)----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_sortchildren.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The SortChildren method sorts the child items of
 the specified parent item in a tree-view control.</para>
@@ -3173,12 +3107,11 @@ was not specified or is 0.
 <section id="mthSortChildrenCB" xreflabel="sortChildrenCB"><title>sortChildrenCB</title>
 <indexterm><primary>sortChildrenCB</primary></indexterm>
 <indexterm><primary>TreeView class</primary><secondary>sortChildrenCB</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sortChildrenCB(--+---------+--+-----------+--+---------+--)----------------><
-                     +--hItem--+  +-,-mthName-+  +-,-param-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthsortchildrencb.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">sortChildrenCB</emphasis> method causes the tree-view to sort the children of the specified
@@ -3333,13 +3266,11 @@ was not specified or is 0.
 
 <section id="toggle" xreflabel="toggle"><title>Toggle</title>
 <indexterm><primary>Toggle</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--toggle(--hItem--)----------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_toggle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The Toggle method collapses the list of the specified
 item if it was expanded, or expands it if it was collapsed.</para>
@@ -3381,13 +3312,11 @@ collapsing a selected item:
 
 <section id="visibleitems" xreflabel="visibleItems"><title>VisibleItems</title>
 <indexterm><primary>VisibleItems</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--visibleItems---------------------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_visibleitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The VisibleItems method obtains the number of items
 that can be fully visible in a tree-view control. This number can be greater
@@ -3600,12 +3529,11 @@ visible:
 <section id="mthNewClsTvCustomDrawSimple" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>TvCustomDrawSimple class</secondary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_mthnewclstvcustomdrawsimple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <computeroutput>TvCustomDrawSimple</computeroutput> class can not be instantiated by the Rexx program. When
@@ -3617,14 +3545,17 @@ visible:
 <section id="atrClrTextTV" xreflabel="clrText"><title>clrText (Attribute)</title>
 <indexterm><primary>clrText</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>clrText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrText-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrclrtexttv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrText-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrclrtexttv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom color that the text of the tree-view item should be drawn with. This attribute is information sent back
@@ -3676,14 +3607,17 @@ visible:
 <section id="atrClrTextBkTV" xreflabel="clrTextBk"><title>clrTextBk (Attribute)</title>
 <indexterm><primary>clrTextBk</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>clrTextBk</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrTextBk-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrclrtextbktv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrTextBk-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrclrtextbktv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom color that the text background of the tree-view item should be drawn with. This attribute is information
@@ -3735,14 +3669,17 @@ visible:
 <section id="atrDrawStageTV" xreflabel="drawStage"><title>drawStage (Attribute)</title>
 <indexterm><primary>drawStage</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>drawStage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--drawStage-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrdrawstagetv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--drawStage-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrdrawstagetv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the draw <link linkend="sctCustomDrawOverview">stage</link> of the current paint cycle. This attribute is
@@ -3781,14 +3718,17 @@ visible:
 <section id="atrFontTV" xreflabel="font"><title>font (Attribute)</title>
 <indexterm><primary>font</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>font</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--font-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrfonttv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--font-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrfonttv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a custom font that the tree-view should use for the text. This attribute is information sent back to the tree-view
@@ -3831,14 +3771,17 @@ visible:
 <section id="atrIDTV" xreflabel="id"><title>id (Attribute)</title>
 <indexterm><primary>id</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>id</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--id-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atridtv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--id-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atridtv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the resource ID of the tree-view control sending the custom draw event notification message. This attribute is
@@ -3895,14 +3838,17 @@ visible:
 <section id="atrItemTV" xreflabel="item"><title>item (Attribute)</title>
 <indexterm><primary>item</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>item</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--item-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atritemtv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--item-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atritemtv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the <xref linkend="defHandle"/> of the tree-view item that needs to be drawn. This attribute is information sent
@@ -3972,14 +3918,17 @@ visible:
 <section id="atrItemDataClsTvCustomDrawSimple" xreflabel="itemData"><title>itemData (Attribute)</title>
 <indexterm><primary>itemData</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>itemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemData-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atritemdataclstvcustomdrawsimple.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemData-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atritemdataclstvcustomdrawsimple_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the item <emphasis role="italic">data</emphasis> for the tree-view item that needs to be drawn. This attribute is
@@ -4045,14 +3994,17 @@ visible:
 <section id="atrLevel" xreflabel="level"><title>level (Attribute)</title>
 <indexterm><primary>level</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>level</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--level-------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrlevel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--level= varName---------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrlevel_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the level in the tree of the item that needs to be drawn. This attribute is information sent from the tree-view
@@ -4107,14 +4059,17 @@ visible:
 <section id="atrReplyTV" xreflabel="reply"><title>reply (Attribute)</title>
 <indexterm><primary>reply</primary></indexterm>
 <indexterm><primary>TvCustomDrawSimple class</primary><secondary>reply</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--reply-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrreplytv.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--reply-=-varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/treeview/treeview_atrreplytv_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the <link linkend="sctConstantsClsCustomDraw">CDRF_*</link> response value that is used to reply to the event

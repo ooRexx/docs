@@ -139,12 +139,11 @@
 <para>
   ToolBar objects can not be instantiated by the programmer from Rexx code. Rather a ToolBar object is obtained by using
   the <xref linkend="mthNewToolBar"/>() method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>-newToolBar(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_tmthnewtoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newToolBar() [PlainBaseDialog method] -->
 
@@ -153,12 +152,11 @@
 <para>
   A toolbar control can be added to the dialog template for a <xref linkend="clsUserDialog"/> dialog through the <xref
   linkend="mthCreateToolBar"/>() method. The basic syntax is:
-<programlisting> <![CDATA[
->>--createToolBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)---><
-                                            +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_tmthcreatetoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createToolBar() [UserDialog method] -->
 
@@ -169,12 +167,11 @@
  <xref linkend="mthConnectToolBarEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectToolBarEvent(--id--,--event--+----------------+--+--------------+--)----><
-                                       +--,-methodName--+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_tmthconnecttoolbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectToolBarEvent() [EventNotification method] -->
 
@@ -2466,14 +2463,17 @@
 <section id="atrBitmapID" xreflabel="bitmapID"><title>bitmapID (Attribute)</title>
 <indexterm><primary>bitmapID</primary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>bitmapID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--bitmapID-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrbitmapid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--bitmapID = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrbitmapid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2521,14 +2521,17 @@
 <section id="atrCmdID" xreflabel="cmdID"><title>cmdID (Attribute)</title>
 <indexterm><primary>cmdID</primary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>cmdID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cmdID-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrcmdid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cmdID = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrcmdid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2576,14 +2579,17 @@
 <section id="atrItemDataClsToolBar" xreflabel="itemData"><title>itemData (Attribute)</title>
 <indexterm><primary>itemData</primary><secondary>TbButton class</secondary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>itemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemData-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atritemdataclstoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemData = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atritemdataclstoolbar_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2631,14 +2637,17 @@
 <section id="atrState" xreflabel="state"><title>state (Attribute)</title>
 <indexterm><primary>state</primary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>state</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--state-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--state = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrstate_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2686,14 +2695,17 @@
 <section id="atrStyleClsTbButton" xreflabel="style"><title>style (Attribute)</title>
 <indexterm><primary>style</primary><secondary>TbButton class</secondary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>style</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--style-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrstyleclstbbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--style = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrstyleclstbbutton_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2741,14 +2753,17 @@
 <section id="atrTextClsToolBar" xreflabel="text"><title>text (Attribute)</title>
 <indexterm><primary>text</primary><secondary>TbButton class</secondary></indexterm>
 <indexterm><primary>TbButton class</primary><secondary>text</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--text-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrtextclstoolbar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/toolbar/toolbar_atrtextclstoolbar_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx

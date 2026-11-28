@@ -221,12 +221,11 @@
   in the dialog template. The rectangle is drawn with the current window frame color, which is black in the default color
   scheme. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createBlackFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreateblackframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createBlackFrame() [UserDialog method] -->
@@ -238,12 +237,11 @@
   control in the dialog template. The rectangle is filled with the current window frame color, which is black in the default
   color scheme. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createBlackRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreateblackrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createBlackRect() [UserDialog method] -->
@@ -254,12 +252,11 @@
   The <xref linkend="mthCreateEtchedFrame"/> method adds an etched <link linkend="figFramesRects">frame</link> static control
   to the dialog template. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createEtchedFrame(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)------------><
-                        +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreateetchedframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createEtchedFrame() [UserDialog method] -->
@@ -271,12 +268,11 @@
   The <xref linkend="mthCreateEtchedHorizontal"/> method adds an etched horizontal <link linkend="figFramesRects">line</link>
   static control to the dialog.
 
-<programlisting>
-<![CDATA[
->>--createEtchedHorizontal(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)-------><
-                             +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreateetchedhorizontal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createEtchedHorizontal() [UserDialog method] -->
@@ -288,12 +284,11 @@
   The <xref linkend="mthCreateEtchedVertical"/> method adds an etched vertical <link linkend="figFramesRects">line</link>
   static control to the dialog.
 
-<programlisting>
-<![CDATA[
->>--createEtchedVertical(--+-------+--x-,-y-,-cx-,-cy--+-----------+-)---------><
-                           +--id-,-+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreateetchedvertical.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createEtchedVertical() [UserDialog method] -->
@@ -305,12 +300,11 @@
   in the dialog template. The frame is drawn with the same color as the screen background (desktop), which is gray in the
   default color scheme. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createGrayFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreategrayframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createGrayFrame() [UserDialog method] -->
@@ -322,12 +316,11 @@
   control in the dialog template. The rectangle is filled with the same color as the screen background (desktop), which is
   gray in the default color scheme. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createGrayRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)----------------><
-                     +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreategrayrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 </para>
 </section>  <!-- End UserDialog::createGrayRect() [UserDialog method] -->
@@ -339,13 +332,11 @@
   through the <xref linkend="mthCreateStatic"/>() method. This method uses the <emphasis
   role="italic">style</emphasis> argument to specify any type and style of static control. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createStatic(--+----+--,-x-,-y-,-cx-,-cy--+----------+--+---------+--)-----><
-                   +-id-+                     +-,-style--+  +-,-text--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreatestatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createStatic() [UserDialog method] -->
 
@@ -354,13 +345,11 @@
 <para>
   The <xref linkend="mthCreateStaticImage"/> method creates a static control that displays images
   in the dialog template. The basic syntax is:
-<programlisting>
-<![CDATA[
->>--createStaticImage(--id--,-x--,-y--,-cx--,-cy--+----------+--)--------------><
-                                                  +-,-style--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreatestaticimage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createStaticImage() [UserDialog method] -->
 
@@ -369,13 +358,11 @@
 <para>
   The <xref linkend="mthCreateStaticText"/> method creates a static text control in the dialog
   template. The basic syntax is:
-<programlisting>
-<![CDATA[
-
->>-createStaticText(-+------+--x-,--y-+------+-+------+-+----------+-+--------+-)-><
-                     +-id-,-+         +-,-cx-+ +-,-cy-+ +-,-style--+ +-,-text-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreatestatictext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createStaticText() [UserDialog method] -->
 
@@ -386,12 +373,11 @@
   in the dialog template. The frame is drawn with the current window background color, which is white in the default color
   scheme. This is the basic syntax:
 
-<programlisting>
-<![CDATA[
->>--createWhiteFrame(--+------+--x-,-y-,-cx-,-cy--+-----------+-)--------------><
-                       +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreatewhiteframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createWhiteFrame() [UserDialog method] -->
 
@@ -402,12 +388,11 @@
   control in the dialog template. The rectangle is filled with the current window background color, which is white in the
   default color scheme. The basic syntax is:
 
-<programlisting>
-<![CDATA[
->>--createWhiteRect(--+------+--x-,-y-,-cx-,-cy--+-----------+-)---------------><
-                      +--id--+                   +-,--style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthcreatewhiterect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createWhiteRect() [UserDialog method] -->
 
@@ -417,12 +402,11 @@
   To connect event notifications from an static control use the <xref linkend="mthConnectStaticEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>--connectStaticEvent(--id--,--event--+----------------+--)-------------------><
-                                      +--,-methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthconnectstaticevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectStaticEvent() [EventNotification method] -->
 
@@ -431,12 +415,11 @@
 <para>
   Static objects can not be instantiated by the programmer from Rexx code. Rather an Static object is obtained
   by using the <xref linkend="mthNewStatic"/> method of the <xref linkend="chpDialogObject"/> object. The syntax is:
-<programlisting>
-<![CDATA[
->>--newStatic(--id--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_tmthnewstatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newStatic() [PlainBaseDialog method] -->
 
@@ -444,12 +427,11 @@
 <section id="mthGetIconClsStatic" xreflabel="getIcon"><title>getIcon</title>
 <indexterm><primary>getIcon</primary><secondary>Static class</secondary></indexterm>
 <indexterm><primary>Static class</primary><secondary>getIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getIcon--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_mthgeticonclsstatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the static control's icon image, if there is one. Only the image type of static control can have
@@ -578,12 +560,11 @@ end
 <section id="mthSetIconClsStatic" xreflabel="setIcon"><title>setIcon</title>
 <indexterm><primary>setIcon</primary><secondary>StatiC class</secondary></indexterm>
 <indexterm><primary>Static class</primary><secondary>setIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setIcon(--newImage--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_mthseticonclsstatic.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets or removes the icon image for this static control. This method only effects the image type static control. For
@@ -644,12 +625,11 @@ end
 <section id="mthSetImageClsStaticControl" xreflabel="setImage"><title>setImage</title>
 <indexterm><primary>setImage</primary><secondary>Static class</secondary></indexterm>
 <indexterm><primary>Static class</primary><secondary>setImage</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImage(--imageObject--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/static/static_mthsetimageclsstaticcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets or removes the image for the static control. An image can only be set with the image type static

@@ -1,0 +1,69 @@
+tab_tmthnewtab ::= 'newTab(' id ')'
+
+tab_tmthcreatetab ::= 'createTab(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+tab_tmthconnecttabevent ::= 'connectTabEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+tab_mthaddfullseq ::= 'addFullSeq(' text1 ',' icon1? ',' user1? ( ',' '...' ( ',' textN )? '..'? )? ')'
+
+tab_mthaddsequence ::= 'addSequence(' text1 ( ',' '...' ( ',' textN )? )? ')'
+
+tab_mthadjusttorectangle ::= 'adjustToRectangle(' left ',' top ',' right ',' bottom ')'
+
+tab_mthcalcwindowrect ::= 'calcWindowRect(' rect ')'
+
+tab_mthdeletetab ::= 'delete(' index ')'
+
+tab_mthdeletealltab ::= 'deleteAll'
+
+tab_mthfocustab ::= 'focus(' index ')'
+
+tab_mthfocusedtab ::= 'focused'
+
+tab_mthgetimagelisttab ::= 'getImageList'
+
+tab_mthgetitemrectclstab ::= 'getItemRect(' index ',' rect ')'
+
+tab_mthinserttab ::= 'insert(' tab? ( ',' text )? ( ',' icon )? ( ',' userData )? ')'
+
+tab_mthiteminfotab ::= 'itemInfo(' index ')'
+
+tab_mthitemstab ::= 'items'
+
+tab_mthlasttab ::= 'last'
+
+tab_mthmodifytab ::= 'modify(' index ( ',' text )? ( ',' icon )? ( ',' userData )? ')'
+
+tab_mthposrectangle ::= 'posRectangle(' index ')'
+
+tab_mthrequiredwindowsize ::= 'requiredWindowSize(' left ',' top ',' right ',' bottom ')'
+
+tab_mthrows ::= 'rows'
+
+tab_mthselecttab ::= 'select(' text ')'
+
+tab_mthselectedtab ::= 'selected'
+
+tab_mthselectedindextab ::= 'selectedIndex'
+
+tab_mthselectindextab ::= 'selectIndex(' index ')'
+
+tab_mthsetimagelistclstabcontrol ::= 'setImageList(' newImageList ')'
+
+tab_mthsetitemsize ::= 'setItemSize(' sizeObj ')'
+
+tab_mthsetitemsize2 ::= 'setItemSize(' cx ',' cy ')'
+
+tab_mthsetitemsize3 ::= 'setItemSize(' newSize ')'
+
+tab_mthsetpadding ::= 'setPadding(' sizeObj ')'
+
+tab_mthsetpadding2 ::= 'setPadding(' cx ',' cy ')'
+
+tab_mthsetpadding3 ::= 'setPadding(' padding ')'
+
+tab_mthsetsize ::= 'setSize(' sizeObj ')'
+
+tab_mthsetsize2 ::= 'setSize(' cx ',' cy ')'
+
+tab_mthsetsize3 ::= 'setSize(' newSize ')'

@@ -1,0 +1,179 @@
+shellobjects_mthnewclsbrowseforfolder ::= 'new(' title? ( ',' banner )? ( ',' hint )? ( ',' startDir )? ')'
+
+shellobjects_atrbanner ::= 'banner'
+
+shellobjects_atrbanner_eq ::= 'banner' '=' text
+
+shellobjects_atrdlgtitle ::= 'dlgTitle'
+
+shellobjects_atrdlgtitle_eq ::= 'dlgTitle' '=' title
+
+shellobjects_atrhint ::= 'hint'
+
+shellobjects_atrhint_eq ::= 'hint' '=' hint
+
+shellobjects_atrinitialthread ::= 'initialThread'
+
+shellobjects_atroptionsbff ::= 'options'
+
+shellobjects_atroptionsbff_eq ::= 'options' '=' keywords
+
+shellobjects_atrowner ::= 'owner'
+
+shellobjects_atrowner_eq ::= 'owner' '=' ownerDlg
+
+shellobjects_atrroot ::= 'root'
+
+shellobjects_atrroot_eq ::= 'root' '=' rootFolder
+
+shellobjects_atrstartdir ::= 'startDir'
+
+shellobjects_atrstartdir_eq ::= 'startDir' '=' initialFolder
+
+shellobjects_atrusepathforhint ::= 'usePathForHint'
+
+shellobjects_atrusepathforhint_eq ::= 'usePathForHint' '=' trueOrFalse
+
+shellobjects_mthgetfolderbff ::= 'getFolder(' reuse? ')'
+
+shellobjects_mthgetitemidlist ::= 'getItemIDList(' reuse? ')'
+
+shellobjects_mthinitcombff ::= 'initCOM'
+
+shellobjects_mthreleasecombff ::= 'releaseCOM'
+
+shellobjects_mthreleaseitemidlist ::= 'releaseItemIDList(' itemIDList ')'
+
+shellobjects_mthaddcheckbutton ::= 'addCheckButton(' id ',' label ( ',' checked )? ')'
+
+shellobjects_mthaddcombobox ::= 'addComboBox(' id ')'
+
+shellobjects_mthaddcontrolitem ::= 'addControlItem(' containerID ',' label ',' itemID ')'
+
+shellobjects_mthaddeditbox ::= 'addEditBox(' id ',' ( ',' text )? ')'
+
+shellobjects_mthaddmenu ::= 'addMenu(' id ',' label ')'
+
+shellobjects_mthaddpushbutton ::= 'addPushButton(' id ',' label ')'
+
+shellobjects_mthaddradiobuttonlist ::= 'addRadioButtonList(' id ')'
+
+shellobjects_mthaddseparatorcdc ::= 'addSeparator(' id ')'
+
+shellobjects_mthaddtext ::= 'addText(' id ',' text ')'
+
+shellobjects_mthcheckcdc ::= 'check(' id ')'
+
+shellobjects_mthenableopendropdown ::= 'enableOpenDropDown(' id ')'
+
+shellobjects_mthendvisualgroup ::= 'endVisualGroup'
+
+shellobjects_mthgetcheckbuttonstate ::= 'getCheckButtonState(' id ')'
+
+shellobjects_mthgetcontrolitemstate ::= 'getControlItemState(' containerID ',' itemID ')'
+
+shellobjects_mthgetcontrolstate ::= 'getControlState(' id ')'
+
+shellobjects_mthgeteditboxtext ::= 'getEditBoxText(' id ')'
+
+shellobjects_mthgetselectedcontrolitem ::= 'getSelectedControlItem(' idContainer ')'
+
+shellobjects_mthischeckedcdc ::= 'isChecked(' id ')'
+
+shellobjects_mthmakeprominent ::= 'makeProminent(' id ')'
+
+shellobjects_mthremoveallcontrolitems ::= 'removeAllControlItems(' idContainer ')'
+
+shellobjects_mthremovecontrolitem ::= 'removeControlItem(' containerID ',' itemID ')'
+
+shellobjects_mthsetcheckbuttonstate ::= 'setCheckButtonState(' id ',' checked ')'
+
+shellobjects_mthsetcontrolitemstate ::= 'setControlItemState(' containerID ',' itemID ',' state ')'
+
+shellobjects_mthsetcontrolitemtext ::= 'setControlItemText(' containerID ',' itemID ',' text ')'
+
+shellobjects_mthsetcontrollabel ::= 'setControlLabel(' id ',' text ')'
+
+shellobjects_mthsetcontrolstate ::= 'setControlState(' id ',' state ')'
+
+shellobjects_mthseteditboxtext ::= 'setEditBoxText(' id ',' text ')'
+
+shellobjects_mthsetselectedcontrolitem ::= 'setSelectedControlItem(' containerID ',' itemID ')'
+
+shellobjects_mthstartvisualgroup ::= 'startVisualGroup(' id ',' label ')'
+
+shellobjects_mthuncheckcdc ::= 'uncheck(' id ')'
+
+shellobjects_mthnewclscommonitemdialog ::= 'new'
+
+shellobjects_atroptionscid ::= 'options'
+
+shellobjects_atroptionscid_eq ::= 'options' '=' varName
+
+shellobjects_mthaddplace ::= 'addPlace(' folder ( '.' where )? ')'
+
+shellobjects_mthadvise ::= 'advise(' eventHandler ')'
+
+shellobjects_mthclearclientdata ::= 'clearClientData'
+
+shellobjects_mthclose ::= 'close(' hResult? ')'
+
+shellobjects_mthgetfilename ::= 'getFileName'
+
+shellobjects_mthgetfiletypeindex ::= 'getFileTypeIndex'
+
+shellobjects_mthgetfoldercid ::= 'getFolder(' sigdn? ')'
+
+shellobjects_mthgetresultcid ::= 'getResult(' sigdn? ')'
+
+shellobjects_mthinitcomcid ::= 'initCOM'
+
+shellobjects_mthisreleased ::= 'isReleased'
+
+shellobjects_mthrelease ::= 'release'
+
+shellobjects_mthreleasecomcid ::= 'releaseCOM'
+
+shellobjects_mthsetcancelbuttonlabel ::= 'setCancelButtonLabel(' label ')'
+
+shellobjects_mthsetclientguid ::= 'setClientGuid(' guid ')'
+
+shellobjects_mthsetdefaultextension ::= 'setDefaultExtension(' extension ')'
+
+shellobjects_mthsetdefaultfolder ::= 'setDefaultFolder(' folder ')'
+
+shellobjects_mthsetfilename ::= 'setFileName(' fileName ')'
+
+shellobjects_mthsetfilenamelabel ::= 'setFileNameLabel(' label ')'
+
+shellobjects_mthsetfiletypeindex ::= 'setFileTypeIndex(' index ')'
+
+shellobjects_mthsetfiletypes ::= 'setFileTypes(' fileTypes ')'
+
+shellobjects_mthsetfilter ::= 'setFilter(' filter ')'
+
+shellobjects_mthsetfolder ::= 'setFolder(' folder ')'
+
+shellobjects_mthsetokbuttonlabel ::= 'setOkButtonLabel(' label ')'
+
+shellobjects_mthsettitle ::= 'setTitle(' title ')'
+
+shellobjects_mthshow ::= 'show(' owner? ')'
+
+shellobjects_mthunadvise ::= 'unadvise'
+
+shellobjects_mthnewclscommondialogevents ::= 'new'
+
+shellobjects_mthnewclsopenfiledialog ::= 'new'
+
+shellobjects_mthgetresults ::= 'getResults(' sigdn? ')'
+
+shellobjects_mthnewclssavefiledialog ::= 'new'
+
+shellobjects_mthsetsaveasitem ::= 'setSaveAsItem(' filePathName ')'
+
+shellobjects_mthnewclsshellitemfilter ::= 'new'
+
+shellobjects_mthgetfolderclssimplefolderbrowse ::= 'getFolder(' capt? ( ',' bnr )? ( ',' hnt )? ( ',' start )? ( ',' root )? ( ',' owner )? ')'
+
+shellobjects_rtnsimplefolderbrowse ::= 'SimpleFolderBrowse(' capt? ( ',' bnr )? ( ',' hnt )? ( ',' strt )? ( ',' rt )? ( ',' ownr )? ')'

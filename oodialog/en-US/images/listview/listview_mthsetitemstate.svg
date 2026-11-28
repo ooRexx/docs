@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="681" height="389">
+         <defs>
+            <style type="text/css">
+               @namespace "http://www.w3.org/2000/svg";
+               .line                 {fill: none; stroke: #1F1F1F;}
+               .bold-line            {stroke: #0A0A0A; shape-rendering: crispEdges; stroke-width:
+               2; }
+               .thin-line            {stroke: #0F0F0F; shape-rendering: crispEdges}
+               .filled               {fill: #1F1F1F; stroke: none;}
+               text.terminal         {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0A0A0A;
+               font-weight: bold;
+               }
+               text.nonterminal      {font-family: Verdana, Sans-serif; font-style: italic;
+               font-size: 12px;
+               fill: #0D0D0D;
+               }
+               text.regexp           {font-family: Verdana, Sans-serif;
+               font-size: 12px;
+               fill: #0F0F0F;
+               }
+               rect, circle, polygon {fill: #1F1F1F; stroke: #1F1F1F;}
+               rect.terminal         {fill: #CCCCCC; stroke: #1F1F1F;}
+               rect.nonterminal      {fill: #E3E3E3; stroke: #1F1F1F;}
+               rect.text             {fill: none; stroke: none;}
+               polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
+
+            </style>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="114" height="32" rx="10"/>
+         <rect x="29" y="1" width="114" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">setItemState(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#item" xlink:title="item">
+            <rect x="165" y="3" width="48" height="32"/>
+            <rect x="163" y="1" width="48" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="173" y="21">item</text></a>
+         <rect x="253" y="47" width="24" height="32" rx="10"/>
+         <rect x="251" y="45" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="261" y="65">,</text>
+         <rect x="297" y="47" width="26" height="32" rx="10"/>
+         <rect x="295" y="45" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="305" y="65">&quot;</text>
+         <rect x="383" y="47" width="48" height="32" rx="10"/>
+         <rect x="381" y="45" width="48" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="65">CUT</text>
+         <rect x="383" y="91" width="76" height="32" rx="10"/>
+         <rect x="381" y="89" width="76" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="109">NOTCUT</text>
+         <rect x="383" y="135" width="60" height="32" rx="10"/>
+         <rect x="381" y="133" width="60" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="153">DROP</text>
+         <rect x="383" y="179" width="88" height="32" rx="10"/>
+         <rect x="381" y="177" width="88" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="197">NOTDROP</text>
+         <rect x="383" y="223" width="84" height="32" rx="10"/>
+         <rect x="381" y="221" width="84" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="241">FOCUSED</text>
+         <rect x="383" y="267" width="114" height="32" rx="10"/>
+         <rect x="381" y="265" width="114" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="285">NOTFOCUSED</text>
+         <rect x="383" y="311" width="88" height="32" rx="10"/>
+         <rect x="381" y="309" width="88" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="329">SELECTED</text>
+         <rect x="383" y="355" width="118" height="32" rx="10"/>
+         <rect x="381" y="353" width="118" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="391" y="373">NOTSELECTED</text>
+         <rect x="561" y="47" width="26" height="32" rx="10"/>
+         <rect x="559" y="45" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="569" y="65">&quot;</text>
+         <rect x="627" y="3" width="26" height="32" rx="10"/>
+         <rect x="625" y="1" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="635" y="21">)</text>
+         <polygon points="671 17 679 13 679 21"/>
+         <polygon points="671 17 663 13 663 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M143 17 h10 M153 17 h10 M211 17 h10 M221 17 h20
+            M241 17 h374 M221 17 q10 0 10 10 v24 q0 10 10 10 M241 61 h10 M275 61 h10 M285 61 h10
+            M321 61 h10 M331 61 h20 M351 61 h20 M371 61 h10 M429 61 h10 M439 61 h90
+            M351 61 q10 0 10 10 v24 q0 10 10 10 M371 105 h10 M457 105 h10 M467 105 h42
+            M509 105 q10 0 10 -10 v-24 q0 -10 10 -10 M351 61 q10 0 10 10 v68 q0 10 10 10 M371 149 h10
+            M441 149 h10 M451 149 h58 M509 149 q10 0 10 -10 v-68 q0 -10 10 -10
+            M351 61 q10 0 10 10 v112 q0 10 10 10 M371 193 h10 M469 193 h10 M479 193 h30
+            M509 193 q10 0 10 -10 v-112 q0 -10 10 -10 M351 61 q10 0 10 10 v156 q0 10 10 10
+            M371 237 h10 M465 237 h10 M475 237 h34 M509 237 q10 0 10 -10 v-156 q0 -10 10 -10
+            M351 61 q10 0 10 10 v200 q0 10 10 10 M371 281 h10 M495 281 h10 M505 281 h4
+            M509 281 q10 0 10 -10 v-200 q0 -10 10 -10 M351 61 q10 0 10 10 v244 q0 10 10 10
+            M371 325 h10 M469 325 h10 M479 325 h30 M509 325 q10 0 10 -10 v-244 q0 -10 10 -10
+            M351 61 q10 0 10 10 v288 q0 10 10 10 M371 369 h10 M499 369 h10
+            M509 369 q10 0 10 -10 v-288 q0 -10 10 -10 M529 61 h20
+            M529 61 q10 0 10 -10 v-12 q0 -10 -10 -10 M351 29 h178
+            M351 29 q-10 0 -10 10 v12 q0 10 10 10 M549 61 h10 M585 61 h10
+            M595 61 q10 0 10 -10 v-24 q0 -10 10 -10 M615 17 h10 M651 17 h10 M661 17 h3"/>
+</svg>

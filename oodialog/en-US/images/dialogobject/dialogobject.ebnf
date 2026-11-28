@@ -1,0 +1,481 @@
+dialogobject_mthclsgetfontname ::= 'getFontName'
+
+dialogobject_mthclsgetfontsize ::= 'getFontSize'
+
+dialogobject_mthnewdialogobject ::= 'new(' library? ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ')'
+
+dialogobject_mthclssetdefaultfont ::= 'setDefaultFont(' fontName ',' fontSize ')'
+
+dialogobject_atrautodetect ::= 'autoDetect'
+
+dialogobject_atrautodetect_eq ::= 'autoDetect' '=' onOff
+
+dialogobject_rudoconstdir ::= 'constDir'
+
+dialogobject_rudoconstdir2 ::= 'constDir' '[' symbol ']' '=' numericValue
+
+dialogobject_atrdlghandle ::= 'dlgHandle'
+
+dialogobject_atrdlghandle_eq ::= 'dlgHandle' '=' varName
+
+dialogobject_atrdlgid ::= 'dlgID'
+
+dialogobject_atrdlgid_eq ::= 'dlgID' '=' id
+
+dialogobject_wbdofactorx ::= 'factorX'
+
+dialogobject_wbdofactorx_eq ::= 'factorX' '=' ratio
+
+dialogobject_wbdofactory ::= 'factorY'
+
+dialogobject_wbdofactory_eq ::= 'factorY' '=' ratio
+
+dialogobject_atrfontname ::= 'fontName'
+
+dialogobject_atrfontname_eq ::= 'fontName' '=' nameVar
+
+dialogobject_atrfontsize ::= 'fontSize'
+
+dialogobject_atrfontsize_eq ::= 'fontSize' '=' sizeVar
+
+dialogobject_wbdohwnd ::= 'hwnd'
+
+dialogobject_wbdoinitcode ::= 'initCode'
+
+dialogobject_wbdoinitcode_eq ::= 'initCode' '=' code
+
+dialogobject_atrownerdialog ::= 'ownerDialog'
+
+dialogobject_atrownerdialog_eq ::= 'ownerDialog' '=' rexxDlg
+
+dialogobject_wbdopixelcx ::= 'pixelCX'
+
+dialogobject_wbdopixelcy ::= 'pixelCY'
+
+dialogobject_wbdosizex ::= 'sizeX'
+
+dialogobject_wbdosizex_eq ::= 'sizeX' '=' dialogUnits
+
+dialogobject_wbdosizey ::= 'sizeY'
+
+dialogobject_wbdosizey_eq ::= 'sizeY' '=' dialogUnits
+
+dialogobject_mthaddnewattribute ::= 'addNewAttribute(' attrName ( ',' initVal )? ( ',' unguarded )? ( ',' private )? ')'
+
+dialogobject_mthaddnewmethod ::= 'addNewMethod(' mthName ( ',' unguarded )? ( ',' private )? ')'
+
+dialogobject_deaddautostartmethod ::= 'addAutoStartMethod(' inClass? ',' methodName ( ',' parameters )? ')'
+
+dialogobject_deendasyncexecution ::= 'endAsyncExecution'
+
+dialogobject_mthexecute ::= 'execute(' showOption? ( ',' icon )? ')'
+
+dialogobject_deexecuteasync ::= 'executeAsync(' ignored? ( ',' showOption )? ( ',' icon )? ')'
+
+dialogobject_mthinitdialog ::= 'initDialog'
+
+dialogobject_mthisdialogactive ::= 'isDialogActive'
+
+dialogobject_rudoparseincludefile ::= 'parseIncludeFile(' fileName ')'
+
+dialogobject_depopup ::= 'popup(' showOption? ( ',' ignored )? ( ',' icon )? ')'
+
+dialogobject_depopupaschild ::= 'popupAsChild(' parent ( ',' showOption )? ( ',' ignored )? ( ',' icon )? ')'
+
+dialogobject_rudoresolvenumericid ::= 'resolveNumericID(' id ')'
+
+dialogobject_rudoresolvesymbolicid ::= 'resolveSymbolicID(' id ')'
+
+dialogobject_mthsetdlgfont ::= 'setDlgFont(' fontName ( ',' fontSize )? ')'
+
+dialogobject_mthcreatetooltip ::= 'createToolTip(' id ( ',' style )? ')'
+
+dialogobject_mthnewcheckbox ::= 'newCheckBox(' id ')'
+
+dialogobject_mthnewcombobox ::= 'newComboBox(' id ')'
+
+dialogobject_mthnewdatetimepicker ::= 'newDateTimePicker(' id ')'
+
+dialogobject_mthnewedit ::= 'newEdit(' id ')'
+
+dialogobject_mthnewgroupbox ::= 'newGroupBox(' id ')'
+
+dialogobject_mthnewlistbox ::= 'newListBox(' id ')'
+
+dialogobject_mthnewlistview ::= 'newListView(' id ')'
+
+dialogobject_mthnewmonthcalendar ::= 'newMonthCalendar(' id ')'
+
+dialogobject_mthnewprogressbar ::= 'newProgressBar(' id ')'
+
+dialogobject_mthnewpushbutton ::= 'newPushButton(' id ')'
+
+dialogobject_mthnewradiobutton ::= 'newRadioButton(' id ')'
+
+dialogobject_mthnewrebar ::= 'newReBar(' id ')'
+
+dialogobject_mthnewscrollbar ::= 'newScrollBar(' id ')'
+
+dialogobject_mthnewstatic ::= 'newStatic(' id ')'
+
+dialogobject_mthnewstatusbar ::= 'newStatusBar(' id ')'
+
+dialogobject_mthnewtab ::= 'newTab(' id ')'
+
+dialogobject_mthnewtoolbar ::= 'newToolBar(' id ')'
+
+dialogobject_mthnewtooltip ::= 'newToolTip(' id ')'
+
+dialogobject_mthnewtrackbar ::= 'newTrackBar(' id ')'
+
+dialogobject_mthnewtreeview ::= 'newTreeView(' id ')'
+
+dialogobject_mthnewupdown ::= 'newUpDown(' id ')'
+
+dialogobject_enaddusermsg ::= 'addUserMsg(' methodName ',' winMsg ( ',' f1 )? ( ',' wParam )? ( ',' f2 )? ( ',' lParam )? ( ',' f3 )? ')'
+
+dialogobject_enconnectactivate ::= 'connectActivate(' methodName? ')'
+
+dialogobject_enconnectallsbevents ::= 'connectAllSBEvents(' id ',' methodName ( ',' min )? ( ',' max )? ( ',' pos )? ')'
+
+dialogobject_enconnectbuttonevent ::= 'connectButtonEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectcomboboxevent ::= 'connectComboBoxEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectcommandevents ::= 'connectCommandEvents(' id ',' methodName ')'
+
+dialogobject_enconnectdatetimepickerevent ::= 'connectDateTimePickerEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+dialogobject_enconnectdraw ::= 'connectDraw' '(' id? ( ',' methodName )? ')'
+
+dialogobject_enconnecteachsbevent ::= 'connectEachSBEvent(' id ',' mthWhenUp ',' mthWhenDown ( ',' mthWhenDrag )? ( ',' min )? ( ',' max )? ( ',' pos )? ( ',' mthPgUp )? ( ',' mthPgDn )? ( ',' mthTop )? ( ',' mthBottom )? ( ',' mthTrack )? ( ',' mthEndSc )? ( ',' willReply )? ')'
+
+dialogobject_enconnecteditevent ::= 'connectEditEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectfkeypress ::= 'connectFKeyPress(' methodName ')'
+
+dialogobject_enconnecthelp ::= 'connectHelp(' methodname ')'
+
+dialogobject_enconnectkeypress ::= 'connectKeyPress(' methodName ',' keys ( ',' filter )? ')'
+
+dialogobject_enconnectlistboxevent ::= 'connectListBoxEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectlistviewevent ::= 'connectListviewEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectmonthcalendarevent ::= 'connectMonthCalendarEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+dialogobject_enconnectmove ::= 'connectMove(' methodName ')'
+
+dialogobject_enconnectnotifyevent ::= 'connectNotifyEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectposchanged ::= 'connectPosChanged(' methodName ')'
+
+dialogobject_enconnectresize ::= 'connectResize(' methodName ')'
+
+dialogobject_enconnectresizing ::= 'connectResizing(' methodName ')'
+
+dialogobject_enconnectscrollbarevent ::= 'connectScrollBarEvent(' id ',' event ( ',' methodName '=' )? ')'
+
+dialogobject_enconnectsizemoveended ::= 'connectSizeMoveEnded(' methodName ( ',' willReply )? ')'
+
+dialogobject_enconnectstaticevent ::= 'connectStaticNotify(' id ',' event ',' ( ',' methodName )? ')'
+
+dialogobject_enconnecttabevent ::= 'connectTabEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+dialogobject_enconnecttoolbarevent ::= 'connectToolBarEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+dialogobject_enconnecttooltipevent ::= 'connectToolTipEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+dialogobject_enconnecttrackbarevent ::= 'connectTrackBarEvent(' id ',' event ( ',' methodName )? ')'
+
+dialogobject_enconnecttreeviewevent ::= 'connectTreeViewEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+dialogobject_enconnectupdownevent ::= 'connectUpDownEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+dialogobject_endeflistdraghandler ::= 'defListDragHandler(' id ',' item ',' point ')'
+
+dialogobject_endeftreedraghandler ::= 'defTreeDragHandler(' id ',' item ',' point ')'
+
+dialogobject_endisconnectkeypress ::= 'disconnectKeyPress(' methodName? ')'
+
+dialogobject_enhaskeypressconnection ::= 'hasKeyPressConnection(' methodName? ')'
+
+dialogobject_mthcancel ::= 'cancel'
+
+dialogobject_mthhelp ::= 'help'
+
+dialogobject_mthok ::= 'ok'
+
+dialogobject_mthleaving ::= 'leaving'
+
+dialogobject_mthvalidate ::= 'validate'
+
+dialogobject_mthbackgroundcolor ::= 'backgroundColor(' color isClr? ')'
+
+dialogobject_mthbackgroundsyscolor ::= 'backgroundSysColor(' color ')'
+
+dialogobject_mthcenter ::= 'center(' showOpts? ')'
+
+dialogobject_mthdisablecontrol ::= 'disableControl(' id ')'
+
+dialogobject_mthenablecontrol ::= 'enableControl(' id ')'
+
+dialogobject_mthensurevisibleclsplainbasedialog ::= 'ensureVisible'
+
+dialogobject_mthfocuscontrol ::= 'focusControl(' id ')'
+
+dialogobject_degetcontrolrect ::= 'getControlRect(' id ')'
+
+dialogobject_mthgetcontroltext ::= 'getControlText(' id ')'
+
+dialogobject_mthgetfocus ::= 'getFocus'
+
+dialogobject_mthgetwindowtext ::= 'getWindowText(' hwnd ')'
+
+dialogobject_mthhidecontrol ::= 'hideControl(' id ')'
+
+dialogobject_mthhidecontrolfast ::= 'hideControlFast(' id ')'
+
+dialogobject_mthhidewindow ::= 'hideWindow(' hwnd ')'
+
+dialogobject_mthhidewindowfast ::= 'hideWindowFast(' hwnd ')'
+
+dialogobject_mthismaximized ::= 'isMaximized'
+
+dialogobject_mthisminimized ::= 'isMinimized'
+
+dialogobject_mthmaximize ::= 'maximize'
+
+dialogobject_mthminimize ::= 'minimize'
+
+dialogobject_demovecontrol ::= 'moveControl(' id ',' xPos ',' yPos ( ',' showOpt )? ')'
+
+dialogobject_deresizecontrol ::= 'resizeControl(' id ',' width ',' height ( ',' showOpt )? ')'
+
+dialogobject_mthrestore ::= 'restore'
+
+dialogobject_desetcontrolcolor ::= 'setControlColor(' id ',' bk ( ',' fg )? ')'
+
+dialogobject_desetcontrolfont ::= 'setControlFont(' id ',' fonthandle ( '.' redraw )? ')'
+
+dialogobject_desetcontrolsyscolor ::= 'setControlSysColor(' id ',' bk ( ',' fg )? ')'
+
+dialogobject_mthsetcontroltext ::= 'setControlText(' id ',' text ')'
+
+dialogobject_mthsetfocus ::= 'setFocus(' hwnd ')'
+
+dialogobject_mthsetfocustowindow ::= 'setFocusToWindow(' hwnd ')'
+
+dialogobject_desetforegroundwindow ::= 'setForegroundWindow(' hwnd ')'
+
+dialogobject_mthsetgroup ::= 'setGroup(' id wantStyle? ')'
+
+dialogobject_mthsettabstop ::= 'setTabStop(' id ',' wantStyle? ')'
+
+dialogobject_desetwindowrect ::= 'setWindowRect(' hwnd ',' rectangle ( ',' opts )? ')'
+
+dialogobject_desetwindowrect2 ::= 'setWindowRect(' hwnd ',' pt ',' size ( ',' opts )? ')'
+
+dialogobject_desetwindowrect3 ::= 'setWindowRect(' hwnd ',' x ',' y ',' cx ',' cy ( ',' opts )? ')'
+
+dialogobject_desetwindowrect4 ::= 'setWindowRect(' hwnd ',' rectCoordinates ( ',' opts )? ')'
+
+dialogobject_mthsetwindowtext ::= 'setWindowText(' hwnd ',' text ')'
+
+dialogobject_mthshowclsplainbasedialog ::= 'show(' opts? ')'
+
+dialogobject_mthshowcontrol ::= 'showControl(' id ')'
+
+dialogobject_mthshowcontrolfast ::= 'showItemFast(' id ')'
+
+dialogobject_mthshowwindow ::= 'showWindow(' hwnd ')'
+
+dialogobject_mthshowwindowfast ::= 'showWindowFast(' hwnd ')'
+
+dialogobject_mthtabtonext ::= 'tabToNext'
+
+dialogobject_mthtabtoprevious ::= 'tabToPrevious'
+
+dialogobject_mthtothetop ::= 'toTheTop'
+
+dialogobject_mthbackgroundbitmap ::= 'backgroundBitmap(' bmpFilename ( ',' '"USEPAL"' )? ')'
+
+dialogobject_dechangebitmapbutton ::= 'changeBitmapButton(' id ',' normal ( ',' focused )? ( ',' selected )? ( ',' disabled )? ( ',' style )? ')'
+
+dialogobject_dedimbitmap ::= 'dimBitmap(' id ',' bmp ',' cx ',' cy ( ',' stepX )? ( ',' stepY )? ( ',' steps )? ')'
+
+dialogobject_dedisplacebitmap ::= 'displaceBitmap(' id ',' x ',' y ')'
+
+dialogobject_dedrawbitmap ::= 'drawBitmap(' hwnd? ',' id ( ',' x )? ( ',' y )? ( ',' bmpX )? ( ',' bmpY )? ( ',' width )? ( ',' height )? ')'
+
+dialogobject_degetbitmapposition ::= 'getBitmapPosition(' id ',' pos ')'
+
+dialogobject_degetbitmapsize ::= 'getBitmapSize(' id ')'
+
+dialogobject_degetbitmapsizex ::= 'getBitmapSizeX(' id ')'
+
+dialogobject_degetbitmapsizey ::= 'getBitmapSizeX(' id ')'
+
+dialogobject_degetbmpdisplacement ::= 'getBmpDisplacement(' id ')'
+
+dialogobject_deinstallanimatedbutton ::= 'installAnimatedButton(' id ',' ( ',' mth )? ( ',' cls )? ',' bmpF ( ',' bmpT )? ',' mX ',' mY ( ',' sizeX )? ( ',' sizeY )? ',' delay ( ',' xNow )? ( ',' yNow )? ')'
+
+dialogobject_deinstallbitmapbutton ::= 'installBitmapButton(' id ( ',' mth )? ',' bN ( ',' bF )? ( ',' bS )? ( ',' bD )? ( ',' opts )? ')'
+
+dialogobject_descrollbitmapfromto ::= 'scrollBitmapFromTo(' id ',' fromX ',' fromY ',' toX ',' toY ( ',' stepX )? ( ',' stepY )? ( ',' delay )? ( ',' displace )? ')'
+
+dialogobject_descrollbutton ::= 'scrollButton(' id ',' xPos ',' yPos ',' lft ',' top ',' rght ',' bttm ')'
+
+dialogobject_desetbitmapposition ::= 'setBitmapPosition(' id ',' point ')'
+
+dialogobject_desetbitmapposition2 ::= 'setBitmapPosition(' id ',' x ',' y ')'
+
+dialogobject_desetbitmapposition3 ::= 'setBitmapPosition(' id ',' newPosition ')'
+
+dialogobject_mthtiledbackgroundbitmap ::= 'tiledBackgroundBitmap(' bmpFilename ')'
+
+dialogobject_mthaddcomboentry ::= 'addComboEntry(' id ',' aString ')'
+
+dialogobject_mthchangecomboentry ::= 'changeComboEntry(' id ',' index? ',' aString ')'
+
+dialogobject_mthcomboadddirectory ::= 'comboAddDirectory(' id ',' drvpath ',' fileAtrs ')'
+
+dialogobject_mthcombodrop ::= 'comboDrop(' id ')'
+
+dialogobject_mthdeletecomboentry ::= 'deleteComboEntry(' id ',' index ')'
+
+dialogobject_mthfindcomboentry ::= 'findComboEntry(' id ',' aString ')'
+
+dialogobject_mthgetcomboentry ::= 'getComboEntry(' id ',' index ')'
+
+dialogobject_mthgetcomboitems ::= 'getComboItems(' id ')'
+
+dialogobject_mthgetcurrentcomboindex ::= 'getCurrentComboIndex(' id ')'
+
+dialogobject_mthinsertcomboentry ::= 'insertComboEntry(' id ',' index? ',' string ')'
+
+dialogobject_mthsetcurrentcomboindex ::= 'setCurrentComboIndex(' id ( ',' index )? ')'
+
+dialogobject_mthaddlistentry ::= 'addListEntry(' id ',' aString ')'
+
+dialogobject_mthchangelistentry ::= 'changeListEntry(' id ',' index? ',' aString ')'
+
+dialogobject_mthdeletelistentry ::= 'deleteListEntry(' id ',' index ')'
+
+dialogobject_mthfindlistentry ::= 'findListEntry(' id ',' aString ')'
+
+dialogobject_mthgetcurrentlistindex ::= 'getCurrentListIndex(' id ')'
+
+dialogobject_mthgetlistentry ::= 'getListEntry(' id ',' index ')'
+
+dialogobject_degetlistitemheight ::= 'getListItemHeight(' id ')'
+
+dialogobject_degetlistitemheightpx ::= 'getListItemHeightPx(' id ')'
+
+dialogobject_mthgetlistitems ::= 'getListItems(' id ')'
+
+dialogobject_degetlistwidth ::= 'getListWidth(' id ')'
+
+dialogobject_degetlistwidthpx ::= 'getListWidthPx(' id ')'
+
+dialogobject_mthinsertlistentry ::= 'insertListEntry(' id ',' index? ',' aString ')'
+
+dialogobject_mthlistadddirectory ::= 'listAddDirectory(' id ',' drvPath ',' fileAtrs ')'
+
+dialogobject_mthlistdrop ::= 'listDrop(' id ')'
+
+dialogobject_mthsetcurrentlistindex ::= 'setCurrentListIndex(' id ( ',' index )? ')'
+
+dialogobject_desetlistcolumnwidth ::= 'setListColumnWidth(' id ',' width ')'
+
+dialogobject_desetlistcolumnwidthpx ::= 'setListColumnWidthPx(' id ',' width ')'
+
+dialogobject_desetlistitemheight ::= 'setListItemHeight(' id ',' height ')'
+
+dialogobject_desetlistitemheightpx ::= 'setListItemHeightPx(' id ',' height ')'
+
+dialogobject_desetlistwidth ::= 'setListWidth(' id ',' scrollwidth ')'
+
+dialogobject_desetlistwidthpx ::= 'setListWidthPx(' id ',' scrollwidth ')'
+
+dialogobject_mthsetlisttabulators ::= 'setListTabulators(' id ',' tab ( ',' tab )* ')'
+
+dialogobject_mthgetmenubar ::= 'getMenuBar'
+
+dialogobject_mthhasmenubar ::= 'hasMenuBar'
+
+dialogobject_mthdlgunit2pixel ::= 'dlgUnit2pixel(' du ')'
+
+dialogobject_mthgetself ::= 'getSelf'
+
+dialogobject_mthget ::= 'get'
+
+dialogobject_mthgetcontrolhandle ::= 'getControlHandle(' id ( ',' hDlg )? ')'
+
+dialogobject_mthgetcontrolid ::= 'getControlID(' hwnd ')'
+
+dialogobject_mthgettextsizedu ::= 'getTextSizeDu(' text ')'
+
+dialogobject_mthgettextsizedlgclsplainbasedialog ::= 'getTextSizeDlg(' text ( ',' fontname )? ( ',' fontSize )? ( ',' hwnd )? ')'
+
+dialogobject_mthgettextsizetitlebar ::= 'getTextSizeTitleBar(' text ')'
+
+dialogobject_mthpixel2dlgunit ::= 'pixel2dlgUnit(' pixels ')'
+
+dialogobject_dedeterminesbposition ::= 'determineSBPosition(' id ',' posdata ( ',' single )? ( ',' page )? ')'
+
+dialogobject_degetsbpos ::= 'getSBPos(' id ')'
+
+dialogobject_degetsbrange ::= 'getSBRange(' id ')'
+
+dialogobject_desetsbpos ::= 'setSBPos(' id ',' pos ( ',' redraw )? ')'
+
+dialogobject_desetsbrange ::= 'setSBRange(' id ',' min ',' max ',' redraw? ')'
+
+dialogobject_mthsendmessagetocontrol ::= 'sendMessageToControl(' id ',' msg ',' wParam ',' lParam ')'
+
+dialogobject_mthsendmessagetocontrolh ::= 'sendMessageToControlH(' id ',' msg ',' wParam ',' lParam ')'
+
+dialogobject_mthsendmessagetowindow ::= 'sendMessageToWindow(' hwnd ',' msg ',' wParam ',' lParam ')'
+
+dialogobject_mthsendmessagetowindowh ::= 'sendMessageToWindowH(' hwnd ',' msg ',' wParam ',' lParam ')'
+
+dialogobject_declearcontrolrect ::= 'clearControlRect(' id ')'
+
+dialogobject_declearrectclsdialogextensions ::= 'clearRect(' hwnd ',' rectangle ')'
+
+dialogobject_declearrectclsdialogextensions2 ::= 'clearRect(' hwnd ',' pt1 ',' pt2 ')'
+
+dialogobject_declearrectclsdialogextensions3 ::= 'clearRect(' hwnd ',' x ',' y ',' cx ',' cy ')'
+
+dialogobject_declearrectclsdialogextensions4 ::= 'clearRect(' hwnd ',' rectCoordinates ')'
+
+dialogobject_declearwindowrect ::= 'clearWindowRect(' hwnd ')'
+
+dialogobject_decreatebrushclsdialogextensions ::= 'createBrush(' color? ( ',' brushSpecifier )? ')'
+
+dialogobject_dedrawbutton ::= 'drawButton(' id ')'
+
+dialogobject_defreecontroldc ::= 'freeControlDC(' id ',' dc ')'
+
+dialogobject_defreewindowdc ::= 'freeWindowDC(' hwnd ',' dc ')'
+
+dialogobject_degetcontroldc ::= 'getControlDC(' id ')'
+
+dialogobject_degetwindowdc ::= 'getWindowDC(' hwnd ')'
+
+dialogobject_deredrawcontrol ::= 'redrawControl(' id ( ',' erasebkg )? ')'
+
+dialogobject_deredrawrectclsdialogextensions ::= 'redrawRect(' hwnd? ',' left ',' top ',' right ',' bottom ',' erase? ')'
+
+dialogobject_deredrawwindow ::= 'redrawWindow(' hwnd ')'
+
+dialogobject_deredrawwindowrect ::= 'redrawWindowRect(' hwnd? ( ',' erasebkg )? ')'
+
+dialogobject_descrollincontrol ::= 'scrollInControl(' id ',' text ( ',' font )? ( ',' size )? ( ',' opts )? ( ',' y )? ( ',' step )? ( ',' sleep )? ( ',' color )?
+
+dialogobject_descrolltext ::= 'scrollText(' hwnd ',' text ( ',' font )? ( ',' size )? ( ',' opts )? ( ',' y )? ( ',' step )? ( ',' sleep )? ( ',' color )?
+
+dialogobject_dewritetowindow ::= 'writeToWindow(' h ',' x ',' y ',' txt ( ',' fnt )? ( ',' fs )? ( ',' opts )? ( ',' fg )? ( ',' bk )? ')'
+
+dialogobject_dewritetocontrol ::= 'writeToControl(' id ',' x ',' y ',' txt ( ',' fnt )? ( ',' fs )? ( ',' opts )? ( ',' fg )? ( ',' bk )? ')'

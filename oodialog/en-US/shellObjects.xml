@@ -812,12 +812,11 @@ Error code 0 (0x00000000): The operation completed successfully.
 <section id="mthNewClsBrowseForFolder" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>BrowseForFolder class</secondary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--+---------+--+----------+--+--------+--+------------+--)-------------><
-          +--title--+  +-,-banner-+  +-,-hint-+  +-,-startDir-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclsbrowseforfolder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>BrowseForFolder</computeroutput> object.
@@ -932,13 +931,17 @@ Error code 0 (0x00000000): The operation completed successfully.
 <section id="atrBanner" xreflabel="banner"><title>banner (Attribute)</title>
 <indexterm><primary>banner</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>banner</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--banner---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrbanner.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--banner = text--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrbanner_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the banner text for this browse for folder object. The <emphasis role="italic">banner</emphasis> is an area above
@@ -994,13 +997,17 @@ Error code 0 (0x00000000): The operation completed successfully.
 <section id="atrDlgTitle" xreflabel="dlgTitle"><title>dlgTitle (Attribute)</title>
 <indexterm><primary>dlgTitle</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>dlgTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dlgTitle-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrdlgtitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--dlgTitle = title-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrdlgtitle_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the title to be used in the browse for folder dialog.
@@ -1052,13 +1059,17 @@ Error code 0 (0x00000000): The operation completed successfully.
 <section id="atrHint" xreflabel="hint"><title>hint (Attribute)</title>
 <indexterm><primary>hint</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>hint</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hint-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrhint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--hint = hint----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrhint_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the hint text to be used in the browse for folder dialog. The <emphasis role="italic">hint</emphasis> is an area
@@ -1112,11 +1123,11 @@ Error code 0 (0x00000000): The operation completed successfully.
 <section id="atrInitialThread" xreflabel="initialThread"><title>initialThread (Attribute)</title>
 <indexterm><primary>initialThread</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>initialThread</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initialThread--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrinitialthread.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the thread ID of the thread this browse for folder object was instantiated on.
@@ -1317,14 +1328,17 @@ leaving() thread ID 3580
 <section id="atrOptionsBff" xreflabel="options"><title>options (Attribute)</title>
 <indexterm><primary>options</primary><secondary>BrowseForFolder class</secondary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>options</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--options--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atroptionsbff.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--options = keywords---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atroptionsbff_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the Browse For Folder dialog options set for this object.
@@ -1494,14 +1508,17 @@ leaving() thread ID 3580
 <section id="atrOwner" xreflabel="owner"><title>owner (Attribute)</title>
 <indexterm><primary>owner</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>owner</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--owner----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrowner.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--owner = ownerDlg-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrowner_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the Rexx dialog that is the owner of this browse for folder dialog. By default there is no owner.
@@ -1561,14 +1578,17 @@ leaving() thread ID 3580
 <section id="atrRoot" xreflabel="root"><title>root (Attribute)</title>
 <indexterm><primary>root</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>root</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--root-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrroot.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--root = rootFolder----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrroot_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the folder that will be set as the root folder of the tree-view control in the browse for folder dialog. It is not
@@ -1633,14 +1653,17 @@ leaving() thread ID 3580
 <section id="atrStartDir" xreflabel="startDir"><title>startDir (Attribute)</title>
 <indexterm><primary>startDir</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>startDir</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--startDir-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrstartdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--startDir = initialFolder---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrstartdir_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects a directory, a folder, that should be pre-selected when the browse for folder dialog first opens. The tree-view
@@ -1699,14 +1722,17 @@ leaving() thread ID 3580
 <section id="atrUsePathForHint" xreflabel="usePathForHint"><title>usePathForHint (Attribute)</title>
 <indexterm><primary>usePathForHint</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>usePathForHint</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--usePathForHint-------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrusepathforhint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--usePathForHint = trueOrFalse-----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atrusepathforhint_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the status of the internal flag controlling whether the hint text should be set to the selected folder's path. By
@@ -1855,12 +1881,11 @@ $Recycle.Bin
 <section id="mthGetFolderBff" xreflabel="getFolder"><title>getFolder</title>
 <indexterm><primary>getFolder</primary><secondary>BrowseForFolder class</secondary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>getFolder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFolder(--+---------+--)-------------------><
-                +--reuse--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetfolderbff.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Shows the browse for folder dialog configured as defined by the current values of the attributes of this object.
@@ -1936,12 +1961,11 @@ $Recycle.Bin
 <section id="mthGetItemIDList" xreflabel="getItemIDList"><title>getItemIDList</title>
 <indexterm><primary>getItemIDList</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>getItemIDList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemIDList(--+---------+--)---------------><
-                    +--reuse--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetitemidlist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Shows the browse for folder dialog and retrieves the item <link linkend="varItemIDList">ID</link> list the user picks.
@@ -2072,11 +2096,11 @@ $Recycle.Bin
 <section id="mthInitCOMBff" xreflabel="initCOM"><title>initCOM</title>
 <indexterm><primary>initCOM</primary><secondary>BrowseForFolder class</secondary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>initCOM</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initCOM--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthinitcombff.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Initializes the COM <link linkend="varCOMLibrary">library</link> on the current thread.
@@ -2222,11 +2246,11 @@ leaving() thread ID 4032
 <section id="mthReleaseCOMBff" xreflabel="releaseCOM"><title>releaseCOM</title>
 <indexterm><primary>releaseCOM</primary><secondary>BrowseForFolder class</secondary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>releaseCOM</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseCOM-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthreleasecombff.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the COM <link linkend="varCOMLibrary">library</link> on the current thread.
@@ -2370,11 +2394,11 @@ leaving() thread ID 4032
 <section id="mthReleaseItemIDList" xreflabel="releaseItemIDList"><title>releaseItemIDList</title>
 <indexterm><primary>releaseItemIDList</primary></indexterm>
 <indexterm><primary>BrowseForFolder class</primary><secondary>releaseItemIDList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseItemIDList(--itemIDList--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthreleaseitemidlist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the system resources used by an item <link linkend="varItemIDList">ID</link> list.
@@ -2714,12 +2738,11 @@ leaving() thread ID 4032
 <section id="mthAddCheckButton" xreflabel="addCheckButton"><title>addCheckButton</title>
 <indexterm><primary>addCheckButton</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addCheckButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addCheckButton(--id--,--label--+------------+--)------------><
-                                   +-,-checked--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddcheckbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a check box to the dialog.
@@ -2796,11 +2819,11 @@ leaving() thread ID 4032
 <section id="mthAddComboBox" xreflabel="addComboBox"><title>addComboBox</title>
 <indexterm><primary>addComboBox</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addComboBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addComboBox(--id--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddcombobox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a combo box to the dialog.
@@ -2862,11 +2885,11 @@ leaving() thread ID 4032
 <section id="mthAddControlItem" xreflabel="addControlItem"><title>addControlItem</title>
 <indexterm><primary>addControlItem</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addControlItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addControlItem(--containerID--,--label--,--itemID--)--------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddcontrolitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a control item to a container control in the dialog.
@@ -2947,12 +2970,11 @@ leaving() thread ID 4032
 <section id="mthAddEditBox" xreflabel="addEditBox"><title>addEditBox</title>
 <indexterm><primary>addEditBox</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addEditBox</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addEditBox(--id--,--+---------+-)------------><
-                        +-,-text--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddeditbox.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds an edit box control to the dialog.
@@ -3040,11 +3062,11 @@ leaving() thread ID 4032
 <section id="mthAddMenu" xreflabel="addMenu"><title>addMenu</title>
 <indexterm><primary>addMenu</primary></indexterm>
 <indexterm><primary>CommonDialogCustomization class</primary><secondary>addMenu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addMenu(--id--,--label--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddmenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a menu to the dialog.
@@ -3116,11 +3138,11 @@ leaving() thread ID 4032
 <section id="mthAddPushButton" xreflabel="addPushButton"><title>addPushButton</title>
 <indexterm><primary>addPushButton</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addPushButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addPushButton(--id--,--label--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddpushbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a push button to the dialog.
@@ -3189,11 +3211,11 @@ leaving() thread ID 4032
 <section id="mthAddRadioButtonList" xreflabel="addRadioButtonList"><title>addRadioButtonList</title>
 <indexterm><primary>addRadioButtonList</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addRadioButtonList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addRadioButtonList(--id--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddradiobuttonlist.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a radio button group to the dialog.
@@ -3262,11 +3284,11 @@ leaving() thread ID 4032
 <section id="mthAddSeparatorCdc" xreflabel="addSeparator"><title>addSeparator</title>
 <indexterm><primary>addSeparator</primary><secondary>CommonDialogCustomizations class</secondary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addSeparator</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addSeparator(--id--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddseparatorcdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a separator to the dialog, allowing a visual separation of controls.
@@ -3334,11 +3356,11 @@ leaving() thread ID 4032
 <section id="mthAddText" xreflabel="addText"><title>addText</title>
 <indexterm><primary>addText</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>addText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addText(--id--,--text--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds text content, ie. a static text control, to the dialog.
@@ -3408,11 +3430,11 @@ leaving() thread ID 4032
 <section id="mthCheckCdc" xreflabel="check"><title>check</title>
 <indexterm><primary>check</primary><secondary>CommonDialogCustomizations class</secondary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>check</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--check(--id--)--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthcheckcdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the state of the specified check box to <emphasis role="italic">checked</emphasis>.
@@ -3460,11 +3482,11 @@ leaving() thread ID 4032
 <section id="mthEnableOpenDropDown" xreflabel="enableOpenDropDown"><title>enableOpenDropDown</title>
 <indexterm><primary>enableOpenDropDown</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>enableOpenDropDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--enableOpenDropDown(--id--)-------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthenableopendropdown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Enables a drop-down list on the Open or Save button in the dialog.
@@ -3532,11 +3554,11 @@ leaving() thread ID 4032
 <section id="mthEndVisualGroup" xreflabel="endVisualGroup"><title>endVisualGroup</title>
 <indexterm><primary>endVisualGroup</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>endVisualGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--endVisualGroup-------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthendvisualgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Stops the addition of elements to a visual group in the dialog.
@@ -3597,11 +3619,11 @@ leaving() thread ID 4032
 <section id="mthGetCheckButtonState" xreflabel="getCheckButtonState"><title>getCheckButtonState</title>
 <indexterm><primary>getCheckButtonState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>getCheckButtonState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCheckButtonState(--id--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetcheckbuttonstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Determines the state of the specified check box, checked or not checked.
@@ -3649,11 +3671,11 @@ leaving() thread ID 4032
 <section id="mthGetControlItemState" xreflabel="getControlItemState"><title>getControlItemState</title>
 <indexterm><primary>getControlItemState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>getControlItemState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlItemState(--containerID--,--itemID--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetcontrolitemstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current state of an item in a container control found in the dialog.
@@ -3762,11 +3784,11 @@ leaving() thread ID 4032
 <section id="mthGetControlState" xreflabel="getControlState"><title>getControlState</title>
 <indexterm><primary>getControlState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>getControlState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getControlState(--id--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetcontrolstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current visibility and enabled states of the specified control.
@@ -3841,11 +3863,11 @@ leaving() thread ID 4032
 <section id="mthGetEditBoxText" xreflabel="getEditBoxText"><title>getEditBoxText</title>
 <indexterm><primary>getEditBoxText</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>getEditBoxText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getEditBoxText(--id--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgeteditboxtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the current text in an edit box control.
@@ -3912,11 +3934,11 @@ leaving() thread ID 4032
 <section id="mthGetSelectedControlItem" xreflabel="getSelectedControlItem"><title>getSelectedControlItem</title>
 <indexterm><primary>getSelectedControlItem</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>getSelectedControlItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSelectedControlItem(--idContainer--)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetselectedcontrolitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the ID of the selected item in the specified specified container control in the dialog.
@@ -3992,11 +4014,11 @@ leaving() thread ID 4032
 <section id="mthIsCheckedCdc" xreflabel="isChecked"><title>isChecked</title>
 <indexterm><primary>isChecked</primary><secondary>CommonDialogCustomizations class</secondary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>isChecked</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isChecked(--id--)----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthischeckedcdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the specified check box is checked and false if it is not checked.
@@ -4044,11 +4066,11 @@ leaving() thread ID 4032
 <section id="mthMakeProminent" xreflabel="makeProminent"><title>makeProminent</title>
 <indexterm><primary>makeProminent</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>makeProminent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeProminent(--id--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthmakeprominent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Places a control in the dialog so that it stands out compared to other added controls.
@@ -4140,11 +4162,11 @@ leaving() thread ID 4032
 <section id="mthRemoveAllControlItems" xreflabel="removeAllControlItems"><title>removeAllControlItems</title>
 <indexterm><primary>removeAllControlItems</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>removeAllControlItems</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeAllControlItems(--idContainer--)-------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthremoveallcontrolitems.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes all items from a container control in the dialog.
@@ -4193,11 +4215,11 @@ leaving() thread ID 4032
 <section id="mthRemoveControlItem" xreflabel="removeControlItem"><title>removeControlItem</title>
 <indexterm><primary>removeControlItem</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>removeControlItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--removeControlItem(--containerID--,--itemID--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthremovecontrolitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes an item from a container control in the dialog.
@@ -4266,11 +4288,11 @@ leaving() thread ID 4032
 <section id="mthSetCheckButtonState" xreflabel="setCheckButtonState"><title>setCheckButtonState</title>
 <indexterm><primary>setCheckButtonState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setCheckButtonState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCheckButtonState(--id--,--checked--)------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcheckbuttonstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the state of a check box, checked or not checked, in the dialog.
@@ -4324,11 +4346,11 @@ leaving() thread ID 4032
 <section id="mthSetControlItemState" xreflabel="setControlItemState"><title>setControlItemState</title>
 <indexterm><primary>setControlItemState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setControlItemState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlItemState(--containerID--,--itemID--,--state--)---><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcontrolitemstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the current state of an item in a container control found in the dialog.
@@ -4434,11 +4456,11 @@ leaving() thread ID 4032
 <section id="mthSetControlItemText" xreflabel="setControlItemText"><title>setControlItemText</title>
 <indexterm><primary>setControlItemText</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setControlItemText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlItemText(--containerID--,--itemID--,--text--)-----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcontrolitemtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text, the label, of a control item. For example, the text that accompanies a radio button or an item in a menu.
@@ -4503,11 +4525,11 @@ leaving() thread ID 4032
 <section id="mthSetControlLabel" xreflabel="setControlLabel"><title>setControlLabel</title>
 <indexterm><primary>setControlLabel</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setControlLabel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlLabel(--id--,--text--)-------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcontrollabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text associated with a control, such as button label or a static text label.
@@ -4571,11 +4593,11 @@ leaving() thread ID 4032
 <section id="mthSetControlState" xreflabel="setControlState"><title>setControlState</title>
 <indexterm><primary>setControlState</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setControlState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setControlState(--id--,--state--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcontrolstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the current visibility and enabled states of a given control.
@@ -4673,11 +4695,11 @@ leaving() thread ID 4032
 <section id="mthSetEditBoxText" xreflabel="setEditBoxText"><title>setEditBoxText</title>
 <indexterm><primary>setEditBoxText</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setEditBoxText</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setEditBoxText(--id--,--text--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthseteditboxtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text in an edit box control found in the dialog.
@@ -4736,11 +4758,11 @@ leaving() thread ID 4032
 <section id="mthSetSelectedControlItem" xreflabel="setSelectedControlItem"><title>setSelectedControlItem</title>
 <indexterm><primary>setSelectedControlItem</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>setSelectedControlItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSelectedControlItem(--containerID--,--itemID--)----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetselectedcontrolitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the specified item as the selected item in a radio button group or a combo box found in the dialog.
@@ -4818,11 +4840,11 @@ leaving() thread ID 4032
 <section id="mthStartVisualGroup" xreflabel="startVisualGroup"><title>startVisualGroup</title>
 <indexterm><primary>startVisualGroup</primary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>startVisualGroup</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--startVisualGroup(--id--,--label--)--------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthstartvisualgroup.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Declares a visual group in the dialog. Subsequent calls to any <emphasis role="italic">add</emphasis> methods adds those
@@ -4903,11 +4925,11 @@ leaving() thread ID 4032
 <section id="mthUncheckCdc" xreflabel="uncheck"><title>uncheck</title>
 <indexterm><primary>uncheck</primary><secondary>CommonDialogCustomizations class</secondary></indexterm>
 <indexterm><primary>CommonDialogCustomizations class</primary><secondary>uncheck</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--uncheck(--id--)------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthuncheckcdc.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the state of the specified check box to <emphasis role="italic">unchecked</emphasis>.
@@ -5139,11 +5161,11 @@ leaving() thread ID 4032
 <section id="mthNewClsCommonItemDialog" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclscommonitemdialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Rexx programmer can not instantiate a <computeroutput>CommonItemDialog</computeroutput> directly. Rather the programmer
@@ -5155,14 +5177,17 @@ leaving() thread ID 4032
 <section id="atrOptionsCid" xreflabel="options"><title>options (Attribute)</title>
 <indexterm><primary>options</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>options</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--options-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atroptionscid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--options = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_atroptionscid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the options in effect for the common item dialog.
@@ -5396,12 +5421,11 @@ options: ALLOWMULTISELECT FILEMUSTEXIST NOCHANGEDIR PATHMUSTEXIST
 <section id="mthAddPlace" xreflabel="addPlace"><title>addPlace</title>
 <indexterm><primary>addPlace</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>addPlace</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addPlace(--folder--+----------+--)-----------><
-                       +-.-where--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthaddplace.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Adds a folder to the list of places available for the user to open or save items.
@@ -5472,11 +5496,11 @@ options: ALLOWMULTISELECT FILEMUSTEXIST NOCHANGEDIR PATHMUSTEXIST
 <section id="mthAdvise" xreflabel="advise"><title>advise</title>
 <indexterm><primary>advise</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>advise</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--advise(--eventHandler--)---------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthadvise.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns an event handler object that invokes methods in the ooDialog program for event notificationss coming from the
@@ -5568,11 +5592,11 @@ options: ALLOWMULTISELECT FILEMUSTEXIST NOCHANGEDIR PATHMUSTEXIST
 <section id="mthClearClientData" xreflabel="clearClientData"><title>clearClientData</title>
 <indexterm><primary>clearClientData</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>clearClientData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clearClientData------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthclearclientdata.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instructs the file dialog to clear all persistent state information.
@@ -5621,12 +5645,11 @@ options: ALLOWMULTISELECT FILEMUSTEXIST NOCHANGEDIR PATHMUSTEXIST
 <section id="mthClose" xreflabel="close"><title>close</title>
 <indexterm><primary>close</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>close</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--close(--+-----------+--)---------------------><
-            +--hResult--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthclose.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Closes the dialog.
@@ -5834,11 +5857,11 @@ getResult:   The NIL object Error code 2147549183 (0x8000ffff): Catastrophic fai
 <section id="mthGetFileName" xreflabel="getFileName"><title>getFileName</title>
 <indexterm><primary>getFileName</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>getFileName</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFileName----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetfilename.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the text currently entered in the dialog's File name edit box.
@@ -5920,11 +5943,11 @@ getResult:           C:\Users\Public\Pictures\Sample Pictures\Jellyfish.jpg
 <section id="mthGetFileTypeIndex" xreflabel="getFileTypeIndex"><title>getFileTypeIndex</title>
 <indexterm><primary>getFileTypeIndex</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>getFileTypeIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFileTypeIndex-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetfiletypeindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the one-based index of the currently selected file type.
@@ -5964,12 +5987,11 @@ getResult:           C:\Users\Public\Pictures\Sample Pictures\Jellyfish.jpg
 <section id="mthGetFolderCid" xreflabel="getFolder"><title>getFolder</title>
 <indexterm><primary>getFolder</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>getFolder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFolder(--+---------+--)-------------------><
-                +--sigdn--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetfoldercid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves either the folder currently selected in the dialog, or, if the dialog is not currently displayed, the folder that
@@ -6043,12 +6065,11 @@ getFolder:           C:\Rexx\ooRexx
 <section id="mthGetResultCid" xreflabel="getResult"><title>getResult</title>
 <indexterm><primary>getResult</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>getResult</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getResult(--+---------+--)-------------------><
-                +--sigdn--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetresultcid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the choice that the user made in the dialog.
@@ -6135,11 +6156,11 @@ getFolder:           C:\Rexx\ooRexx
 <section id="mthInitCOMCid" xreflabel="initCOM"><title>initCOM</title>
 <indexterm><primary>initCOM</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>initCOM</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--initCOM--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthinitcomcid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Initializes the COM <link linkend="varCOMLibrary">library</link> on the current thread.
@@ -6257,11 +6278,11 @@ ofd~releaseCom
 <section id="mthIsReleased" xreflabel="isReleased"><title>isReleased</title>
 <indexterm><primary>isReleased</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>isReleased</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isReleased-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthisreleased.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if the file dialog object has been <link linkend="mthRelease">released</link>.
@@ -6305,11 +6326,11 @@ ofd~releaseCom
 <section id="mthRelease" xreflabel="release"><title>release</title>
 <indexterm><primary>release</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>release</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--release--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthrelease.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the system resources used by the underlying COM object that this Rexx object represents. Each instantiated common
@@ -6445,11 +6466,11 @@ ofd~releaseCom
 <section id="mthReleaseCOMCid" xreflabel="releaseCOM"><title>releaseCOM</title>
 <indexterm><primary>releaseCOM</primary><secondary>CommonItemDialog class</secondary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>releaseCOM</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseCOM-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthreleasecomcid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the COM library on the current thread.
@@ -6522,11 +6543,11 @@ ofd~releaseCom
 <section id="mthSetCancelButtonLabel" xreflabel="setCancelButtonLabel"><title>setCancelButtonLabel</title>
 <indexterm><primary>setCancelButtonLabel</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setCancelButtonLabel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCancelButtonLabel(--label--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetcancelbuttonlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the label of the Cancel button in the dialog.
@@ -6622,11 +6643,11 @@ ofd~releaseCom
 <section id="mthSetClientGuid" xreflabel="setClientGuid"><title>setClientGuid</title>
 <indexterm><primary>setClientGuid</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setClientGuid</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setClientGuid(--guid--)----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetclientguid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Allows the calling application to associate a GUID with a dialog's persistent state.
@@ -6708,11 +6729,11 @@ ofd~releaseCom
 <section id="mthSetDefaultExtension" xreflabel="setDefaultExtension"><title>setDefaultExtension</title>
 <indexterm><primary>setDefaultExtension</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setDefaultExtension</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDefaultExtension(--extension--)------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetdefaultextension.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the default extension to be added to file names.
@@ -6791,11 +6812,11 @@ ofd~releaseCom
 <section id="mthSetDefaultFolder" xreflabel="setDefaultFolder"><title>setDefaultFolder</title>
 <indexterm><primary>setDefaultFolder</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setDefaultFolder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDefaultFolder(--folder--)-----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetdefaultfolder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the folder used as a default if there is not a recently used folder value available.
@@ -6873,11 +6894,11 @@ ofd~releaseCom
 <section id="mthSetFileName" xreflabel="setFileName"><title>setFileName</title>
 <indexterm><primary>setFileName</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFileName</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFileName(--fileName--)--------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfilename.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the file name initially placed in the file name edit box of the dialog
@@ -6924,11 +6945,11 @@ ofd~releaseCom
 <section id="mthSetFileNameLabel" xreflabel="setFileNameLabel"><title>setFileNameLabel</title>
 <indexterm><primary>setFileNameLabel</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFileNameLabel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFileNameLabel(--label--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfilenamelabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the text of the label next to the file name edit box
@@ -6999,11 +7020,11 @@ ofd~releaseCom
 <section id="mthSetFileTypeIndex" xreflabel="setFileTypeIndex"><title>setFileTypeIndex</title>
 <indexterm><primary>setFileTypeIndex</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFileTypeIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFileTypeIndex(--index--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfiletypeindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the file type that appears as selected in the dialog.
@@ -7078,11 +7099,11 @@ ofd~releaseCom
 <section id="mthSetFileTypes" xreflabel="setFileTypes"><title>setFileTypes</title>
 <indexterm><primary>setFileTypes</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFileTypes</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFileTypes(--fileTypes--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfiletypes.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the file types filter.
@@ -7161,11 +7182,11 @@ ofd~releaseCom
 <section id="mthSetFilter" xreflabel="setFilter"><title>setFilter</title>
 <indexterm><primary>setFilter</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFilter</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFilter(--filter--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfilter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets a special filter that can be used to remove some items from the dialogs view.
@@ -7236,11 +7257,11 @@ ofd~releaseCom
 <section id="mthSetFolder" xreflabel="setFolder"><title>setFolder</title>
 <indexterm><primary>setFolder</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setFolder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setFolder(--folder--)---------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetfolder.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the folder that is selected when the dialog is opened.
@@ -7319,11 +7340,11 @@ ofd~releaseCom
 <section id="mthSetOkButtonLabel" xreflabel="setOkButtonLabel"><title>setOkButtonLabel</title>
 <indexterm><primary>setOkButtonLabel</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setOkButtonLabel</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setOkButtonLabel(--label--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetokbuttonlabel.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the label of the Ok button in the dialog.
@@ -7388,11 +7409,11 @@ ofd~releaseCom
 <section id="mthSetTitle" xreflabel="setTitle"><title>setTitle</title>
 <indexterm><primary>setTitle</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>setTitle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setTitle(--title--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the title of the common item dialog.
@@ -7456,12 +7477,11 @@ ofd~releaseCom
 <section id="mthShow" xreflabel="show"><title>show</title>
 <indexterm><primary>show</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>show</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--show(--+---------+--)------------------------><
-           +--owner--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthshow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Launches the modal dialog window.
@@ -7528,11 +7548,11 @@ ofd~releaseCom
 <section id="mthUnadvise" xreflabel="unadvise"><title>unadvise</title>
 <indexterm><primary>unadvise</primary></indexterm>
 <indexterm><primary>CommonItemDialog class</primary><secondary>unadvise</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--unadvise-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthunadvise.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Removes the event handler that was attached through the <xref linkend="mthAdvise"/> method.
@@ -7722,11 +7742,11 @@ ofd~releaseCom
 <section id="mthNewClsCommonDialogEvents" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>CommonDialogEvents class</secondary></indexterm>
 <indexterm><primary>CommonDialogEvents class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclscommondialogevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>CommonDialogEvents</computeroutput> object.
@@ -8896,11 +8916,11 @@ ofd~releaseCom
 <section id="mthNewClsOpenFileDialog" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>OpenFileDialog class</secondary></indexterm>
 <indexterm><primary>OpenFileDialog class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclsopenfiledialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new open file dialog.
@@ -8953,12 +8973,11 @@ ofd~releaseCom
 <section id="mthGetResults" xreflabel="getResults"><title>getResults</title>
 <indexterm><primary>getResults</primary></indexterm>
 <indexterm><primary>OpenFileDialog class</primary><secondary>getResults</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getResults(--+--------+--)---------------------------------------------><
-                 +--sigdn--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetresults.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the files selected by the user when multi selection is enabled.
@@ -9203,11 +9222,11 @@ ofd~releaseCom
 <section id="mthNewClsSaveFileDialog" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>SaveFileDialog class</secondary></indexterm>
 <indexterm><primary>SaveFileDialog class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclssavefiledialog.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new save file dialog object.
@@ -9260,11 +9279,11 @@ ofd~releaseCom
 <section id="mthSetSaveAsItem" xreflabel="setSaveAsItem"><title>setSaveAsItem</title>
 <indexterm><primary>setSaveAsItem</primary></indexterm>
 <indexterm><primary>SaveFileDialog class</primary><secondary>setSaveAsItem</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setSaveAsItem(--filePathName--)--------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthsetsaveasitem.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the item to be used as the initial entry in the save file dialog.
@@ -9407,11 +9426,11 @@ ofd~releaseCom
 <section id="mthNewClsShellItemFilter" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>ShellItemFilter class</secondary></indexterm>
 <indexterm><primary>ShellItemFilter class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthnewclsshellitemfilter.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>ShellItemFilter</computeroutput> object.
@@ -9590,12 +9609,11 @@ ofd~releaseCom
 <section id="mthGetFolderClsSimpleFolderBrowse" xreflabel="getFolder"><title>getFolder (Class Method)</title>
 <indexterm><primary>getFolder</primary><secondary>SimpleFolderBrowse class</secondary></indexterm>
 <indexterm><primary>SimpleFolderBrowse class</primary><secondary>getFolder</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getFolder(--+-------+-+-------+-+------ +-+---------+-+--------+-+---------+--)--><
-                +--capt-+ +-,-bnr-+ +-,-hnt-+ +-,-start-+ +-,-root-+ +-,-owner-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_mthgetfolderclssimplefolderbrowse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates the Rexx SimpleFolderBrowse object, pops up the Windows Browse For Folder dialog, and returns the user's
@@ -9718,12 +9736,11 @@ ofd~releaseCom
 <section id="rtnSimpleFolderBrowse" xreflabel="SimpleFolderBrowse"><title>SimpleFolderBrowse Routine</title>
 <indexterm><primary>SimpleFolderBrowse routine</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>SimpleFolderBrowse</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>-SimpleFolderBrowse(-+-------+-+-------+-+-------+-+--------+-+------+-+--------+-)-><
-                       +--capt-+ +-,-bnr-+ +-,-hnt-+ +-,-strt-+ +-,-rt-+ +-,-ownr-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/shellobjects/shellobjects_rtnsimplefolderbrowse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Brings up the Windows <emphasis role="italic">Browse For Folder</emphasis> dialog, allowing the user to select a folder in

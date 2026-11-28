@@ -716,13 +716,11 @@
 <indexterm><primary>addUserMsg</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>addUserMsg</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>addUserMsg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addUserMsg(mth-,-winMsg-+------+-+------+-+------+-+------+-+------+-+----------+)--><
-                            +-,-f1-+ +-,-wP-+ +-,-f2-+ +-,-lP-+ +-,-f3-+ +-,-wlRply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthaddusermsg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addUserMsg</emphasis> method connects a Windows window <xref linkend="ovvWindowMessages"/>,
@@ -1426,12 +1424,11 @@ rexxControl: a Button
 <indexterm><primary>connectActivate</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectActivate</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectActivate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectActivate(--+--------------+--+--------------+)-------><
-                      +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectactivate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects an <emphasis role="italic">activate</emphasis> <xref linkend="ovvEvents"/> notification sent to
@@ -1654,12 +1651,11 @@ rexxControl: a Button
 <indexterm><primary>connectButtonEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectButtonEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectButtonEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectButtonEvent(--id--,--event--+-----------+--+--------------+--)------><
-                                       +-,--mName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectbuttonevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a method in the Rexx dialog to the Windows <xref linkend="ovvEvents"/> notification from a
@@ -2116,13 +2112,11 @@ rexxControl: a Button
 <indexterm><primary>connectComboBoxEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectComboBoxEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectComboBoxEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectComboBoxEvent(--id--,--event--+----------+--+--------------+--)-----><
-                                         +-,--mName-+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectcomboboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a method in the Rexx dialog to the Windows <xref linkend="ovvEvents"/> notification from a
@@ -2403,12 +2397,11 @@ rexxControl: a Button
 <indexterm><primary>dialog object</primary><secondary>connectCommandEvents</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectCommandEvents</secondary></indexterm>
 
-<programlisting>
-<![CDATA[
->>--connectCommandEvents(--id--,--methodName--+--------------+--)--------------><
-                                              +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectcommandevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectCommandEvents</emphasis> method connects a Rexx dialog method to the command
@@ -2759,13 +2752,11 @@ The drop down combo box sent a selection ended cancel notification message.
 <indexterm><primary>connectDateTimePickerEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectDateTimePickerEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectDateTimePickerEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectDateTimePickerEvent(--id-,-evt--+----------+-+-------------+-)-------><
-                                           +-,--mName-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectdatetimepickerevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectDateTimePickerEvent</emphasis> method connects an <xref linkend="ovvEvents"/>
@@ -3937,13 +3928,11 @@ The drop down combo box sent a selection ended cancel notification message.
 <indexterm><primary>connectDraw</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectDraw</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectDraw</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectDraw--(--+-----+--+---------------+--+--------------+--)--------------><
-                    +--id-+  +-,-methodName--+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectDraw</emphasis> method connects the draw control event notification with a method
@@ -4426,12 +4415,11 @@ return 0
 
 <section id="mthConnectEditEvent" xreflabel="connectEditEvent"><title>connectEditEvent</title>
 <indexterm><primary>connectEditEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectEditEvent(--id--,--event--+----------+--+--------------+--)---------><
-                                     +-,-mName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecteditevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a method in the Rexx dialog to the Windows <xref linkend="ovvEvents"/> notification from a
@@ -4717,12 +4705,11 @@ return 0
 <indexterm><primary>connectHelp</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectHelp</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectHelp</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectHelp(--+--------------+--+--------------+--)---------><
-                  +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecthelp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectHelp</emphasis> method connects the Windows Help event with a method in the dialog. The
@@ -4989,12 +4976,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 <section id="mthConnectFKeyPressDialogObject" xreflabel="connectFKeyPress"><title>connectFKeyPress</title>
 <indexterm><primary>connectFKeyPress</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectFKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectFKeyPress(--methodName--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectfkeypressdialogobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectFKeyPress</emphasis> method connects a function key press event notification to a
@@ -5152,13 +5138,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 <indexterm><primary>connectKeyPress</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectKeyPress</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectKeyPress(--methodName--,--keys-+------------+--)-----><
-                                          +-,--filter--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectkeypressdialogobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectKeyPress</emphasis> method connects a key press
@@ -5452,13 +5436,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 <indexterm><primary>disconnectKeyPress</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>disconnectKeyPress</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>disconnectFKeyPress</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--disconnectKeyPress(--+--------------+--)-----><
-                         +--methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthdisconnectkeypressdialogobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">disconnectKeyPress</emphasis> method disconnects a key press event from a method that was
@@ -5611,13 +5593,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 <indexterm><primary>hasKeyPressConnection</primary><secondary>dialog object</secondary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>hasKeyPressConnection</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>hasKeyPressConnection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hasKeyPressConnection(--+--------------+--)--><
-                            +--methodName--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthhaskeypressconnectiondialogobject.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This method is used to query if a connection to a key press event already exists.
@@ -5868,13 +5848,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 
 <section id="mthConnectListBoxEvent" xreflabel="connectListBoxEvent"><title>connectListBoxEvent</title>
 <indexterm><primary>connectListBoxEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectListBoxEvent(--id--,--event--+----------+--+--------------+--)------><
-                                        +-,--mName-+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectlistboxevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a method in the Rexx dialog to the Windows <xref linkend="ovvEvents"/> notification from a <xref
@@ -6132,13 +6110,11 @@ id: 1003 type: WINDOW x: 473 y: 347 cntxID: 0 helpObj: a RadioButton
 
 <section id="mthConnectListViewEvent" xreflabel="connectListViewEvent"><title>connectListViewEvent</title>
 <indexterm><primary>connectListViewEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-connectListViewEvent(--id--,--event--+---------------+--+-------------+--)--><
-                                        +-,--methodName-+  +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectlistviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectListViewEvent</emphasis> method connects a particular
@@ -8058,13 +8034,11 @@ return
 <indexterm><primary>connectMonthCalendarEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectMonthCalendarEvent</secondary></indexterm>
 <indexterm><primary>EventNotification</primary><secondary>connectMonthCalendarEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectMonthCalendarEvent(--id-,-event-+---------+-+-------------+--)-------><
-                                           +-,-mName-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectmonthcalendarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectMonthCalendarEvent</emphasis> method connects an <xref linkend="ovvEvents"/>
@@ -8573,12 +8547,11 @@ return
 <indexterm><primary>connectMove</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectMove</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectMove</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectMove(--+--------------+--+--------------+--)---------><
-                  +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectmove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectMove</emphasis> method connects a dialog move event notification with a method in
@@ -8768,13 +8741,11 @@ return
 <indexterm><primary>connectNotifyEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectNotifyEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectNotifyEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectNotifyEvent(--id--,--event--+---------------+--+--------------+--)--><
-                                       +-,--methodName-+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectnotifyevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectNotifyEvent</emphasis> method connects one of the generic event notifications from
@@ -9038,12 +9009,11 @@ return
 <indexterm><primary>connectPosChanged</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectPosChanged</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectPosChanged</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectPosChanged(--+--------------+--+--------------+--)---><
-                        +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectposchanged.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectPosChanged</emphasis> method connects the position changed event notification sent
@@ -9187,12 +9157,11 @@ return
 <indexterm><primary>connectReBarEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectReBarEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectReBarEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectReBarEvent(--id--,--event--+-----------+--+-------------+--)--------><
-                                      +-,-mthName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectrebarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects an event notification message from a rebar control to a method in the Rexx dialog object.
@@ -9615,12 +9584,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectResize</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectResize</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectResize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectResize(--+--------------+--+--------------+--)-------><
-                    +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectResize</emphasis> method connects a size event notification to the underlying
@@ -9850,12 +9818,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectResizing</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectResizing</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectResizing</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectResizing(--+--------------+--+--------------+--)-----><
-                      +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectresizing.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a <emphasis role="italic">sizing</emphasis> <xref linkend="ovvEvents"/> notification sent to the
@@ -10221,13 +10188,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectAllSBEvents</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectAllSBEvents</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectAllSBEvents</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectAllSBEvents(-id-,-mName-+------+-+------+-+-----+-+--------------+-)--><
-                                   +-,-mn-+ +-,-mx-+ +-,-p-+ +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectallsbevents.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects all scroll bar events to one method.
@@ -10309,19 +10274,11 @@ onRelease() id: 1003 reBar: a ReBar
 
 <section id="mthConnectEachSBEvent" xreflabel="connectEachSBEvent"><title>connectEachSBEvent</title>
 <indexterm><primary>connectEachSBEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectEachSBEvent(-id-,-mthWhenUp-,-mthWhenDown-+---------------+--------->
-                                                     +-,-mthWhenDrag-+
-
->--+-------+-+-------+-+-------+--+-----------+-+-----------+-+----------+----->
-   +-,-min-+-+-,-max-+ +-,-pos-+  +-,-mthPgUp-+ +-,-mthPgDn-+ +-,-mthTop-+
-
->--+-------------+-+------------+-+------------+-+-------------+--)------------><
-   +-,-mthBottom-+ +-,-mthTrack-+ +-,-mthEndSc-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecteachsbevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectEachSBEvent</emphasis> method connects an <xref linkend="ovvEvents"/> notification
@@ -10472,13 +10429,11 @@ onRelease() id: 1003 reBar: a ReBar
 
 <section id="mthConnectScrollBarEvent" xreflabel="connectScrollBarEvent"><title>connectScrollBarEvent</title>
 <indexterm><primary>connectScrollBarEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectScrollBarEvent(--id--,--event--+---------+-+-------------+--)-------><
-                                          +-,-mName-+ +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectscrollbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects a method in the Rexx dialog to the Windows <xref linkend="ovvEvents"/> notification from a
@@ -10820,12 +10775,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectSizeMoveEnded</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectSizeMoveEnded</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectSizeMoveEnded</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectSizeMoveEnded(--+--------------+--+--------------+--)---------------><
-                           +--methodName--+  +-,-willReply--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectsizemoveended.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectSizeMoveEnded</emphasis> method connects the Windows exit size / move
@@ -11036,13 +10990,11 @@ onRelease() id: 1003 reBar: a ReBar
 <section id="mthConnectStaticEvent" xreflabel="connectStaticEvent"><title>connectStaticEvent</title>
 <indexterm><primary>connectStaticEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectStaticEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectStaticNotify(--id--,--event--,-+----------+--+--------------+--)----><
-                                          +-,--mName-+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectstaticevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   <emphasis role="italic">connectStaticEvent</emphasis> connects a notification message from a static control to a
@@ -11299,12 +11251,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectStatusBarEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectStatusBarEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectStatusBarEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectStatusBarEvent(--id--,--event--+-----------+--+-------------+--)----><
-                                          +-,-mthName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectstatusbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects an event notification message from a status bar control to a method in the Rexx dialog object.
@@ -11646,13 +11597,11 @@ onRelease() id: 1003 reBar: a ReBar
 
 <section id="mthConnectTabEvent" xreflabel="connectTabEvent"><title>connectTabEvent</title>
 <indexterm><primary>connectTabEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectTabEvent(--id--,--event--+---------------+--+--------------+--)-----><
-                                    +-,--methodName-+  +-,--willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecttabevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTabEvent</emphasis> method connects a specific
@@ -12028,12 +11977,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectToolBarEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectToolBarEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectToolBarEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectToolBarEvent(--id--,--event--+-----------+--+-------------+--)------><
-                                        +-,-mthName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecttoolbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects an event notification message from a toolbar control to a method in the Rexx dialog object.
@@ -12569,12 +12517,11 @@ onRelease() id: 1003 reBar: a ReBar
 <indexterm><primary>connectToolTipEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectToolTipEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectToolTipEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectToolTipEvent(--id--,--event--+-----------+--+-------------+--)------><
-                                        +-,-mthName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecttooltipevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectToolTipEvent</emphasis> method connects an <xref linkend="ovvEvents"/> notification
@@ -13080,12 +13027,11 @@ onRelease() id: 1003 reBar: a ReBar
 
 <section id="mthConnectTrackBarEvent" xreflabel="connectTrackBarEvent"><title>connectTrackBarEvent</title>
 <indexterm><primary>connectTrackBarEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectTrackBarEvent(--id--,--event--+----------+--+-------------+--)------><
-                                         +-,--mName-+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecttrackbarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTrackBarEvent</emphasis> method connects a particular trackbar POSITION event
@@ -13363,13 +13309,11 @@ Verify event code (should be 4): 4
 
 <section id="mthConnectTreeViewEvent" xreflabel="connectTreeViewEvent"><title>connectTreeViewEvent</title>
 <indexterm><primary>connectTreeViewEvent</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-connectTreeViewEvent(--id--,--event--+-------------+--+-------------+--)----><
-                                        +-,--mthName--+  +-,-willReply-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnecttreeviewevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectTreeViewEvent</emphasis> method connects a method in a Rexx dialog to a particular
@@ -15355,12 +15299,11 @@ Verify event code (should be 4): 4
 <indexterm><primary>connectUpDownEvent</primary></indexterm>
 <indexterm><primary>dialog object</primary><secondary>connectUpDownEvent</secondary></indexterm>
 <indexterm><primary>EventNotification class</primary><secondary>connectUpDownEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectUpDownEvent(--id--,--event--+---------------+--+-------------+--)---><
-                                       +-,-methodName--+  +-,-willReply-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectupdownevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">connectUpDownEvent</emphasis> method connects an <xref linkend="ovvEvents"/>
@@ -15567,12 +15510,11 @@ Verify event code (should be 4): 4
 
 <section id="mthDefListDragHandler" xreflabel="defListDragHandler"><title>defListDragHandler</title>
 <indexterm><primary>defListDragHandler</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-defListDragHandler(--id--,--item--,--point--,--isLMB--,--listView--)--------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthdeflistdraghandler.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A list-view control does not handle a drag-and-drop operation itself. It defers that handling to the programmer by
@@ -15613,12 +15555,11 @@ Verify event code (should be 4): 4
 
 <section id="mthDefTreeDragHandler" xreflabel="defTreeDragHandler"><title>defTreeDragHandler</title>
 <indexterm><primary>defTreeDragHandler</primary></indexterm>
-<programlisting>
-<![CDATA[
->>-defTreeDragHandler(--id--,--item--,--point--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthdeftreedraghandler.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A tree view control does not handle a drag-and-drop operation itself. It defers that handling to the programmer by

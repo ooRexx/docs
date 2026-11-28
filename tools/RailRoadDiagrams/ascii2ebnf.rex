@@ -597,6 +597,11 @@ syntax:
       items~append(.Term~new(t))
       iterate
     end
+    -- "-txt- -id-": a blank between two dashes, for words that are written
+    -- separated by blanks; it is part of the path
+    if ch == " ", g~at(r, c - 1) == "-", g~at(r, c + 1) == "-" then do
+      g~mark(r, c); c += 1; iterate
+    end
     if ch == " " then return self~fail("gap in the path at row" (r - 1) "column" (c - 1))
     if ch == "+" then do
       res = self~group(r, c, b)
@@ -605,8 +610,23 @@ syntax:
       iterate
     end
     -- A token runs to the next "-" or "+"; it may have single blanks
-    -- inside it, as in "set_text(text)" or "new(min, max)"
+    -- inside it, as in "set_text(text)" or "new(min, max)".  A quoted
+    -- string is read whole, so that a "+" or "-" inside it is text.
     t = ""
+    if ch == '"' | ch == "'" then do
+      e = c + 1
+      do while g~at(r, e) \== ch & e <= b
+        e += 1
+      end
+      inside = ""
+      if e <= b then inside = g~row(r)~substr(c + 1, e - c - 1)
+      if e <= b, inside~pos("--") = 0, inside~pos("-+") = 0, inside~pos("+-") = 0 then do
+        do k = c to e
+          t ||= g~at(r, k); g~mark(r, k)
+        end
+        c = e + 1
+      end
+    end
     do while c <= b
       ch = g~at(r, c)
       if ch == " " then do
@@ -736,6 +756,7 @@ syntax:
     if ch == '"' | ch == "'" then do
       j = t~pos(ch, i + 1)
       if j = 0 then j = t~length
+      dummy = diagram~isFirst              -- a quoted string can be the first item
       out~append(.Term~new(t~substr(i, j - i + 1)))
       i = j + 1
       iterate

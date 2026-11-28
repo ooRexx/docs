@@ -1,0 +1,55 @@
+mouse_mthnewclsmouse ::= 'new(' windowObj ')'
+
+mouse_mthdoubleclicktime ::= 'doubleClickTime'
+
+mouse_mthloadcursor ::= 'loadCursor(' cursorName ')'
+
+mouse_mthloadcursorfromfile ::= 'loadCursorFromFile(' fileName ')'
+
+mouse_mthsetdoubleclicktime ::= 'setDoubleClickTime(' ( ',' interval )? ')'
+
+mouse_mthswapbutton ::= 'swapButton(' swap? ')'
+
+mouse_mthappstarting ::= 'appStarting'
+
+mouse_mtharrow ::= 'arrow'
+
+mouse_mthcapture ::= 'capture'
+
+mouse_mthclipcursor ::= 'clipCursor(' rect ')'
+
+mouse_mthconnectevent ::= 'connectEvent(' event ( ',' methName )? ( ',' willReply )? ( ',' opts )? ')'
+
+mouse_mthcross ::= 'cross'
+
+mouse_mthdragdetect ::= 'dragDetect(' point ')'
+
+mouse_mthgetcapture ::= 'getCapture'
+
+mouse_mthgetclipcursor ::= 'getClipCursor(' rect ')'
+
+mouse_mthgetcursorpos ::= 'getCursorPos'
+
+mouse_mthisbuttondown ::= 'isMouseButtonDown(' whichButton? ')'
+
+mouse_mthno ::= 'no'
+
+mouse_mthreleasecapture ::= 'releaseMouseCapture'
+
+mouse_mthreleaseclipcursor ::= 'releaseClipCursor'
+
+mouse_mthrestorecursor ::= 'restoreCursor(' cursor? ')'
+
+mouse_mthsetcursor ::= 'setCursor(' cursor ')'
+
+mouse_mthsetcursorpos ::= 'setCursorPos(' point ')'
+
+mouse_mthsetcursorpos2 ::= 'setCursorPos(' x ',' y ')'
+
+mouse_mthsetcursorpos3 ::= 'setCursorPos(' newPosition ')'
+
+mouse_mthshowcursor ::= 'showCursor(' show? ')'
+
+mouse_mthtrackevent ::= 'trackEvent(' event? ( ',' hoverTime )? ( ',' answer )? ')'
+
+mouse_mthwait ::= 'wait'

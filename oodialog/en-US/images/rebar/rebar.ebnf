@@ -1,0 +1,87 @@
+rebar_tmthnewrebar ::= 'newReBar(' id ')'
+
+rebar_tmthcreaterebar ::= 'createReBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+rebar_tmthcreaterebarwindow ::= 'createReBarWindow(' id ( ',' style )? ')'
+
+rebar_tmthconnectrebarevent ::= 'connectReBarEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+rebar_atrbitmapback ::= 'bitmapBack'
+
+rebar_atrbitmapback_eq ::= 'bitmapBack' '=' varName
+
+rebar_atrchevronlocation ::= 'chevronLocation'
+
+rebar_atrchevronlocation_eq ::= 'chevronLocation' '=' varName
+
+rebar_atrchevronstate ::= 'chevronState'
+
+rebar_atrchevronstate_eq ::= 'chevronState' '=' varName
+
+rebar_atrchild ::= 'child'
+
+rebar_atrchild_eq ::= 'child' '=' varName
+
+rebar_atrclrback ::= 'clrBack'
+
+rebar_atrclrback_eq ::= 'clrBack' '=' varName
+
+rebar_atrclrfore ::= 'clrFore'
+
+rebar_atrclrfore_eq ::= 'clrFore' '=' varName
+
+rebar_atrcx ::= 'cx'
+
+rebar_atrcx_eq ::= 'cx' '=' varName
+
+rebar_atrcxheader ::= 'cxHeader'
+
+rebar_atrcxheader_eq ::= 'cxHeader' '=' varName
+
+rebar_atrcxideal ::= 'cxIdeal'
+
+rebar_atrcxideal_eq ::= 'cxIdeal' '=' varName
+
+rebar_atrcxminchild ::= 'cxMinChild'
+
+rebar_atrcxminchild_eq ::= 'cxMinChild' '=' varName
+
+rebar_atrcychild ::= 'cyChild'
+
+rebar_atrcychild_eq ::= 'cyChild' '=' varName
+
+rebar_atrcyintegral ::= 'cyIntegral'
+
+rebar_atrcyintegral_eq ::= 'cyIntegral' '=' varName
+
+rebar_atrcymaxchild ::= 'cyMaxChild'
+
+rebar_atrcymaxchild_eq ::= 'cyMaxChild' '=' varName
+
+rebar_atrcyminchild ::= 'cyMinChild'
+
+rebar_atrcyminchild_eq ::= 'cyMinChild' '=' varName
+
+rebar_atrid ::= 'id'
+
+rebar_atrid_eq ::= 'id' '=' varName
+
+rebar_atrimageindex ::= 'imageIndex'
+
+rebar_atrimageindex_eq ::= 'imageIndex' '=' varName
+
+rebar_atritemdataclsrebarbandinfo ::= 'itemData'
+
+rebar_atritemdataclsrebarbandinfo_eq ::= 'itemData' '=' varName
+
+rebar_atrmask ::= 'mask'
+
+rebar_atrmask_eq ::= 'mask' '=' varName
+
+rebar_atrstyleclsrebarbandinfo ::= 'style'
+
+rebar_atrstyleclsrebarbandinfo_eq ::= 'style' '=' varName
+
+rebar_atrtext ::= 'text'
+
+rebar_atrtext_eq ::= 'text' '=' varName

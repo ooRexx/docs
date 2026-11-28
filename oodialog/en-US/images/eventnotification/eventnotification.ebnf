@@ -1,0 +1,71 @@
+eventnotification_mthaddusermsg ::= 'addUserMsg(' mth ',' winMsg ( ',' f1 )? ( ',' wP )? ( ',' f2 )? ( ',' lP )? ( ',' f3 )? ( ',' wlRply )? ')'
+
+eventnotification_mthconnectactivate ::= 'connectActivate(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectbuttonevent ::= 'connectButtonEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectcomboboxevent ::= 'connectComboBoxEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectcommandevents ::= 'connectCommandEvents(' id ',' methodName ( ',' willReply )? ')'
+
+eventnotification_mthconnectdatetimepickerevent ::= 'connectDateTimePickerEvent(' id ',' evt ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectdraw ::= 'connectDraw' '(' id? ( ',' methodName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecteditevent ::= 'connectEditEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecthelp ::= 'connectHelp(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectfkeypressdialogobject ::= 'connectFKeyPress(' methodName ')'
+
+eventnotification_mthconnectkeypressdialogobject ::= 'connectKeyPress(' methodName ',' keys ( ',' filter )? ')'
+
+eventnotification_mthdisconnectkeypressdialogobject ::= 'disconnectKeyPress(' methodName? ')'
+
+eventnotification_mthhaskeypressconnectiondialogobject ::= 'hasKeyPressConnection(' methodName? ')'
+
+eventnotification_mthconnectlistboxevent ::= 'connectListBoxEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectlistviewevent ::= 'connectListViewEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectmonthcalendarevent ::= 'connectMonthCalendarEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectmove ::= 'connectMove(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectnotifyevent ::= 'connectNotifyEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectposchanged ::= 'connectPosChanged(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectrebarevent ::= 'connectReBarEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectresize ::= 'connectResize(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectresizing ::= 'connectResizing(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectallsbevents ::= 'connectAllSBEvents(' id ',' mName ( ',' mn )? ( ',' mx )? ( ',' p )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecteachsbevent ::= 'connectEachSBEvent(' id ',' mthWhenUp ',' mthWhenDown ( ',' mthWhenDrag )? ( ',' min )? ( ',' max )? ( ',' pos )? ( ',' mthPgUp )? ( ',' mthPgDn )? ( ',' mthTop )? ( ',' mthBottom )? ( ',' mthTrack )? ( ',' mthEndSc )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectscrollbarevent ::= 'connectScrollBarEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectsizemoveended ::= 'connectSizeMoveEnded(' methodName? ( ',' willReply )? ')'
+
+eventnotification_mthconnectstaticevent ::= 'connectStaticNotify(' id ',' event ',' ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectstatusbarevent ::= 'connectStatusBarEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecttabevent ::= 'connectTabEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecttoolbarevent ::= 'connectToolBarEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecttooltipevent ::= 'connectToolTipEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecttrackbarevent ::= 'connectTrackBarEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnecttreeviewevent ::= 'connectTreeViewEvent(' id ',' event ( ',' mthName )? ( ',' willReply )? ')'
+
+eventnotification_mthconnectupdownevent ::= 'connectUpDownEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+eventnotification_mthdeflistdraghandler ::= 'defListDragHandler(' id ',' item ',' point ',' isLMB ',' listView ')'
+
+eventnotification_mthdeftreedraghandler ::= 'defTreeDragHandler(' id ',' item ',' point ')'

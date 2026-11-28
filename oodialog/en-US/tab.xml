@@ -252,12 +252,11 @@
   Tab objects can not be instantiated by the programmer from Rexx code. Rather a Tab object is obtained by using the
  <xref linkend="mthNewTab"/>() method of the <xref linkend="chpDialogObject"/> object. The
   syntax is:
-<programlisting>
-<![CDATA[
->>-newTab(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_tmthnewtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newTab() [PlainBaseDialog method] -->
 
@@ -266,12 +265,11 @@
 <para>
   A tab control can be added to the dialog template for a <xref linkend="clsUserDialog"/>
   dialog through the <xref linkend="mthCreateTab"/>() method. The basic syntax is:
-<programlisting> <![CDATA[
->>--createTab(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)---><
-                                        +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_tmthcreatetab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createTab() [UserDialog method] -->
 
@@ -282,26 +280,22 @@
  <xref linkend="mthConnectTabEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectTabEvent(--id--,--event--+----------------+--+--------------+--)-----><
-                                   +--,-methodName--+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_tmthconnecttabevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectTabEvent() [EventNotification method] -->
 
 <section id="mthAddFullSeq" xreflabel="addFullSeq"><title>addFullSeq</title>
 <indexterm><primary>addFullSeq</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>addFullSeq</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addFullSeq(--text1--,-+-------+-,-+-------+-+--------------------------+--)--><
-                          +-icon1-+   +-user1-+ +-,-...-+-----------+-+----+
-                                                        +--,-textN--+ +-..-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthaddfullseq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addFullSeq</emphasis> method inserts a sequence of 1 through N tabs into a tab control.
@@ -389,14 +383,11 @@
 <section id="mthAddSequence" xreflabel="addSequence"><title>addSequence</title>
 <indexterm><primary>addSequence</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>addSequence</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addSequence(--text1--+---------------------+--)----------------------------><
-                         +--,-...--+-----------+
-                                   +--,-textN--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthaddsequence.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addSequence</emphasis> method inserts a sequence of one through N tabs in a tab control.
@@ -459,12 +450,11 @@
 <section id="mthAdjustToRectangle" xreflabel="adjustToRectangle"><title>adjustToRectangle</title>
 <indexterm><primary>adjustToRectangle</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>adjustToRectangle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--adjustToRectangle(--left--,--top--,--right--,--bottom--)-><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthadjusttorectangle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The adjustToRectangle method calculates the window
 rectangle of a tab control that corresponds to the specified display rectangle.</para>
@@ -569,12 +559,11 @@ string. The coordinates are separated by blanks and are in the following order:
 <section id="mthCalcWindowRect" xreflabel="calcWindowRect"><title>calcWindowRect</title>
 <indexterm><primary>calcWindowRect</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>calcWindowRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--calcWindowRect(--rect--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthcalcwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Takes a display rectangle and adjusts the rectangle to be the window rect of the tab control needed for that display.
@@ -628,12 +617,11 @@ string. The coordinates are separated by blanks and are in the following order:
 <section id="mthDeleteTab" xreflabel="delete"><title>delete</title>
 <indexterm><primary>delete</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>delete</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--delete(--index--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthdeletetab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The delete method removes a tab from a tab control.</para>
 <variablelist>
@@ -666,12 +654,11 @@ or there is no tab available.
 <section id="mthDeleteAllTab" xreflabel="deleteAll"><title>deleteAll</title>
 <indexterm><primary>deleteAll</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>deleteAll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--deleteAll------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthdeletealltab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The deleteAll method removes all tabs from a tab
 control.</para>
@@ -693,12 +680,11 @@ control.</para>
 <section id="mthFocusTab" xreflabel="focus"><title>focus</title>
 <indexterm><primary>focus</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>focus</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--focus(--index--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthfocustab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The focus method sets the focus to the specified
 tab in a tab control.</para>
@@ -720,12 +706,11 @@ tab in a tab control.</para>
 <section id="mthFocusedTab" xreflabel="focused"><title>focused</title>
 <indexterm><primary>focused</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>focused</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--focused--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthfocusedtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The focused method returns the number of the tab
 that has the focus. The tab with the focus can differ from the selected tab.</para>
@@ -739,12 +724,11 @@ that has the focus. The tab with the focus can differ from the selected tab.</pa
 <section id="mthGetImageListTab" xreflabel="getImageList"><title>getImageList</title>
 <indexterm><primary>getImageList</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>getImageList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getImageList---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthgetimagelisttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current image list from the tab control, if there is one.
@@ -793,12 +777,11 @@ that has the focus. The tab with the focus can differ from the selected tab.</pa
 <section id="mthGetItemRectClsTab" xreflabel="getItemRect"><title>getItemRect</title>
 <indexterm><primary>getItemRect</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>getItemRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getItemRect(--index--,--rect--)--------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthgetitemrectclstab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the bounding rectangle for a tab in a tab control.
@@ -836,13 +819,11 @@ that has the focus. The tab with the focus can differ from the selected tab.</pa
 <section id="mthInsertTab" xreflabel="insert"><title>insert</title>
 <indexterm><primary>insert</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>insert</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--insert(--+-----+--+--------+--+--------+--+------------+--)---------------><
-             +-tab-+  +-,-text-+  +-,-icon-+  +-,-userData-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthinserttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Inserts a new tab in a tab control.
@@ -915,12 +896,11 @@ that has the focus. The tab with the focus can differ from the selected tab.</pa
 <section id="mthIteminfoTab" xreflabel="itemInfo"><title>itemInfo</title>
 <indexterm><primary>itemInfo</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>itemInfo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemInfo(--index--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthiteminfotab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The itemInfo method retrieves information about
 a tab in a tab control.</para>
@@ -968,12 +948,11 @@ if the tab does not have an image.
 <section id="mthItemsTab" xreflabel="items"><title>items</title>
 <indexterm><primary>items</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>items</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--items----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthitemstab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The items method retrieves the number of tabs in
 a tab control.</para>
@@ -997,12 +976,11 @@ a tab control.</para>
 <section id="mthLastTab" xreflabel="last"><title>last</title>
 <indexterm><primary>last</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>last</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--last-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthlasttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the index of the last tab in a tab control.
@@ -1020,13 +998,11 @@ a tab control.</para>
 <section id="mthModifyTab" xreflabel="modify"><title>modify</title>
 <indexterm><primary>modify</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>modify</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--modify(--index--+--------+--+--------+--+------------+--)-----------------><
-                    +-,-text-+  +-,-icon-+  +-,-userData-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthmodifytab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">modify</emphasis> method sets some, or all, of the attributes of a tab. It can be used to
@@ -1079,13 +1055,11 @@ a tab control.</para>
 <section id="mthPosRectangle" xreflabel="posRectangle"><title>posRectangle</title>
 <indexterm><primary>posRectangle</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>posRectangle</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--posRectangle(--index--)----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthposrectangle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The posRectangle method retrieves the rectangle
 around a tab in a tab control.</para>
@@ -1114,12 +1088,11 @@ The coordinates are separated by blanks and are in the following order:
 <section id="mthRequiredWindowSize" xreflabel="requiredWindowSize"><title>requiredWindowSize</title>
 <indexterm><primary>requiredWindowSize</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>requiredWindowSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--requiredWindowSize(--left--,--top--,--right--,--bottom--)-><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthrequiredwindowsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The requiredWindowSize method calculates the display
 rectangle of a tab control that corresponds to the specified window rectangle.</para>
@@ -1165,12 +1138,11 @@ order:
 <section id="mthRows" xreflabel="rows"><title>rows</title>
 <indexterm><primary>rows</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>rows</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--rows-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthrows.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The rows method retrieves the current number of
 rows of tabs in a tab control. Only tab controls with multiline style can
@@ -1185,12 +1157,11 @@ have several rows of tabs.</para>
 <section id="mthSelectTab" xreflabel="select"><title>select</title>
 <indexterm><primary>select</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>select</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--select(--text--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthselecttab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The select method selects the tab with the specified
 label text.</para>
@@ -1212,12 +1183,11 @@ label text.</para>
 <section id="mthSelectedTab" xreflabel="selected"><title>selected</title>
 <indexterm><primary>selected</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>selected</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selected-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthselectedtab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selected method retrieves the label text of
 the currently selected tab.</para>
@@ -1231,12 +1201,11 @@ the currently selected tab.</para>
 <section id="mthSelectedIndexTab" xreflabel="selectedIndex"><title>selectedIndex</title>
 <indexterm><primary>selectedIndex</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>selectedIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectedIndex--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthselectedindextab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>The selectedIndex method retrieves the number of
 the currently selected tab.</para>
@@ -1251,12 +1220,11 @@ the currently selected tab.</para>
 <section id="mthSelectIndexTab" xreflabel="selectIndex"><title>selectIndex</title>
 <indexterm><primary>selectIndex</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>selectIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--selectIndex(--index--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthselectindextab.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Selects a tab in the tab control.
@@ -1337,11 +1305,11 @@ the currently selected tab.</para>
 <section id="mthSetImageListClsTabControl" xreflabel="setImageList"><title>setImageList</title>
 <indexterm><primary>setImageList</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>setImageList</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setImageList(--newImageList--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetimagelistclstabcontrol.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Assigns, or removes, an image list for the tab control. Using <computeroutput>.nil</computeroutput> for the first
@@ -1426,24 +1394,29 @@ the currently selected tab.</para>
 <section id="mthSetItemSize" xreflabel="setItemSize"><title>setItemSize</title>
 <indexterm><primary>setItemSize</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>setItemSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setItemSize(--sizeObj--)---------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetitemsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetitemsize2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setItemSize(--cx--,--cy--)-------------------><
+<para>Generic form:</para>
 
-
-Generic form:
-
->>--setItemSize(--newSize--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetitemsize3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the width and height of the tabs in a fixed-width tab control.
@@ -1493,25 +1466,29 @@ Generic form:
 <section id="mthSetPadding" xreflabel="setPadding"><title>setPadding</title>
 <indexterm><primary>setPadding</primary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>setPadding</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setPadding(--sizeObj--)----------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetpadding.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetpadding2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setPadding(--cx--,--cy--)--------------------><
+<para>Generic form:</para>
 
-
-Generic form:
-
->>--setPadding(--padding--)----------------------><
-
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetpadding3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setPadding</emphasis> method sets the amount of space (padding) around the icon and the
@@ -1546,24 +1523,29 @@ Generic form:
 <section id="mthSetSize" xreflabel="setSize"><title>setSize</title>
 <indexterm><primary>setSize</primary><secondary>Tab class</secondary></indexterm>
 <indexterm><primary>Tab class</primary><secondary>setSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setSize(--sizeObj--)-------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetsize2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setSize(--cx--,--cy--)-----------------------><
+<para>Generic form:</para>
 
-
-Generic form:
-
->>--setSize(--newSize--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/tab/tab_mthsetsize3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setSize</emphasis> method sets the width and height of tabs in a fixed-width tab control.

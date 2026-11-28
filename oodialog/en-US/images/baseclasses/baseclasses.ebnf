@@ -1,0 +1,465 @@
+baseclasses_mthcreaterebarwindow ::= 'createReBarWindow(' id ( ',' style )? ')'
+
+baseclasses_mthcreatestatusbarwindow ::= 'createStatusBarWindow(' id ( ',' style )? ')'
+
+baseclasses_mthcreatetoolbarwindow ::= 'createStatusBarWindow(' id ( ',' style )? ')'
+
+baseclasses_mthcustomdraw ::= 'customDraw'
+
+baseclasses_mthcustomdrawcontrol ::= 'customDrawControl(' id ( ',' ctrlName )? ( ',' methName )? ( ',' reserved )? ')'
+
+baseclasses_mthrgb ::= 'rgb(' r? ( ',' g )? ( ',' b )? ')'
+
+baseclasses_dcoassignfocus ::= 'assignFocus'
+
+baseclasses_dcoclearrect ::= 'clearRect(' rectangle ')'
+
+baseclasses_dcoclearrect2 ::= 'clearRect(' pt1 ',' pt2 ')'
+
+baseclasses_dcoclearrect3 ::= 'clearRect(' x ',' y ',' cx ',' cy ')'
+
+baseclasses_dcoclearrect4 ::= 'clearRect(' rectCoordinates ')'
+
+baseclasses_dcoconnectcharevent ::= 'connectCharEvent(' methodName? ')'
+
+baseclasses_dcoconnectfkeypress ::= 'connectFKeyPress(' methodName ')'
+
+baseclasses_dcoconnectkeypress ::= 'connectKeyPress(' methodName ',' keys ( ',' filter )? ')'
+
+baseclasses_dcodata ::= 'data'
+
+baseclasses_dcodataequals_eq ::= 'data' '=' newData
+
+baseclasses_dcodisconnectkeypress ::= 'disconnectKeyPress(' methodName? ')'
+
+baseclasses_dcogettextsizedlg ::= 'getTextSizeDlg(' text ( ',' fontname )? ( ',' fontSize )? ( ',' hwnd )? ')'
+
+baseclasses_dcogroup ::= 'group(' wantStyle? ')'
+
+baseclasses_dcohaskeypressconnection ::= 'hasKeyPressConnection(' methodName? ')'
+
+baseclasses_dcoredrawrect ::= 'redrawRect(' rectangle ( ',' erase )? ')'
+
+baseclasses_dcoredrawrect2 ::= 'redrawRect(' pt1 ',' pt2 ( ',' erase )? ')'
+
+baseclasses_dcoredrawrect3 ::= 'redrawRect(' x ',' y ',' x1 ',' y1 ( ',' erase )? ')'
+
+baseclasses_dcoredrawrect4 ::= 'redrawRect(' rectCoordinates ( ',' erase )? ')'
+
+baseclasses_dcosetcolor ::= 'setColor(' bk ( ',' fg )? ')'
+
+baseclasses_dcosetsyscolor ::= 'setSysColor(' bk ( ',' fg )? ')'
+
+baseclasses_dcotabstop ::= 'tabStop(' wantStyle? ')'
+
+baseclasses_dcotextsize ::= 'textSize(' text ',' size ')'
+
+baseclasses_dcouseunicode ::= 'useUnicode(' use ')'
+
+baseclasses_dcousingunicode ::= 'usingUnicode'
+
+baseclasses_ddaddiconresource ::= 'addIconResource(' id ',' fileName ')'
+
+baseclasses_ddcreate ::= 'create(' x ',' y ',' cx ',' cy ',' title ( ',' options )? ( ',' dlgClass )? ( ',' fontName )? ( ',' fontSize )? ( ',' expected )? ')'
+
+baseclasses_ddcreatebitmapbutton ::= 'createBitmapButton(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ( ',' methName )? ',' normal ( ',' focused )? ( ',' selected )? ( ',' disabled )? ')'
+
+baseclasses_ddcreateblackframe ::= 'createBlackFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreateblackrect ::= 'createBlackRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatecenter ::= 'createCenter(' cx ',' cy ',' title ( ',' options )? ( ',' dlgClass )? ( ',' fontName )? ( ',' fontSize )? ( ',' expected )? ')'
+
+baseclasses_ddcreatecheckbox ::= 'createCheckBox(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' label )? ( ',' attributeName )? ( ',' connectOpt )? ')'
+
+baseclasses_ddcreatecheckboxgroup ::= 'createCheckBoxGroup(' id ',' x ',' y ( ',' cx )? ',' txt+ ( ',' style )? ( ',' idStat )? ')'
+
+baseclasses_ddcreatecheckboxstem ::= 'createCheckBoxStem(' id ',' x ',' y ( ',' cx )? ',' 'txt.' ( ',' max )? ( ',' style )? ( ',' idStat )? ')'
+
+baseclasses_ddcreatecombobox ::= 'createComboBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreatecomboboxinput ::= 'createComboBoxInput(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ( ',' count )? ',' text ( ',' style )? ( ',' idStat )? ( ',' attrName )? ')'
+
+baseclasses_ddcreatedatetimepicker ::= 'createDateTimePicker(' id x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreateedit ::= 'createEdit(' id ',' x ',' y ',' cx ( ',' cy )? ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreateeditinput ::= 'createEditInput(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' ( ',' cy )? ',' text ( ',' style )? ( ',' idStatic )? ( ',' attr )? ')'
+
+baseclasses_ddcreateeditinputgroup ::= 'createEditInputGroup(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' txt+ ( ',' s )? ( ',' id2 )? ')'
+
+baseclasses_ddcreateeditinputstem ::= 'createEditInputStem(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' 'text.' ( ',' style )? ( ',' idStat )? ')'
+
+baseclasses_ddcreateetchedframe ::= 'createEtchedFrame(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreateetchedhorizontal ::= 'createEtchedHorizontal(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreateetchedvertical ::= 'createEtchedVertical(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreategrayframe ::= 'createGrayFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreategrayrect ::= 'createGrayRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreategroupbox ::= 'createGroupbox(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+baseclasses_ddcreatelistbox ::= 'createListBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreatelistview ::= 'createListView(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreatemonthcalendar ::= 'createMonthCalendar(' id x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreateokcancelleftbottom ::= 'createOkCancelLeftBottom'
+
+baseclasses_ddcreateokcancellefttop ::= 'createOkCancelLeftTop'
+
+baseclasses_ddcreateokcancelrightbottom ::= 'createOkCancelRightBottom'
+
+baseclasses_ddcreateokcancelrighttop ::= 'createOkCancelRightTop'
+
+baseclasses_ddcreatepasswordedit ::= 'createPasswordEdit(' id ',' x ',' y ',' cx ( ',' cy )? ( ',' style )? ( ',' attr )? ')'
+
+baseclasses_ddcreateprogressbar ::= 'createProgressBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatepushbutton ::= 'createPushButton(' id ',' x ',' y ',' cx ',' cy ',' ( ',' style )? ( ',' txt )? ( ',' mth )? ')'
+
+baseclasses_ddcreatepushbuttongroup ::= 'createPushButtonGroup(' x ',' y ( ',' cx )? ( ',' cy )? ',' ( txt id m )+ ( ',' r )? ( ',' o )? ')'
+
+baseclasses_ddcreateradiobutton ::= 'createRadioButton(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ( ',' attr )? ')'
+
+baseclasses_ddcreateradiobuttongroup ::= 'createRadioButtonGroup(' id1 ',' x ',' y ( ',' cx )? ',' txt+ ( ',' style )? ( ',' idSt )? ')'
+
+baseclasses_ddcreateradiobuttonstem ::= 'createRadioButtonStem(' id ',' x ',' y ( ',' cx )? ',' 'text.' ( ',' max )? ( ',' style )? ( ',' idStat )? ')'
+
+baseclasses_ddcreatescrollbar ::= 'createScrollBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatestatic ::= 'createStatic(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+baseclasses_ddcreatestaticframe ::= 'createStaticFrame(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatestaticimage ::= 'createStaticImage(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatestatictext ::= 'createStaticText(' ( id ',' )? x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ')'
+
+baseclasses_ddcreatewhiteframe ::= 'createWhiteFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatewhiterect ::= 'createWhiteRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+baseclasses_ddcreatetab ::= 'createTab(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+baseclasses_ddcreatetoolbar ::= 'createToolBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+baseclasses_ddcreatetrackbar ::= 'createTrackBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreatetreeview ::= 'createTreeView(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+baseclasses_ddcreateupdown ::= 'createUpDown(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+baseclasses_dddefinedialog ::= 'defineDialog'
+
+baseclasses_ddload ::= 'load(' rcFile ( ',' id )? ( ',' opts )? ( ',' expected )? ')'
+
+baseclasses_ddloadframe ::= 'loadFrame(' rcFile ( ',' id )? ( ',' opts )? ( ',' expected )? ')'
+
+baseclasses_ddloaditems ::= 'loadItems(' rcFile ( ',' id )? ( ',' opts )? ')'
+
+baseclasses_pbdgetfontname ::= 'getFontName'
+
+baseclasses_pbdgetfontsize ::= 'getFontSize'
+
+baseclasses_pbdnew ::= 'new(' library ',' id ( ',' 'dlgData.' )? ( ',' hFile )? ')'
+
+baseclasses_pbdsetdefaultfont ::= 'setDefaultFont(' fontName ',' fontSize ')'
+
+baseclasses_pbdautodetect ::= 'autoDetect'
+
+baseclasses_pbdautodetect_eq ::= 'autoDetect' '=' onOff
+
+baseclasses_pbdfontname ::= 'fontName'
+
+baseclasses_pbdfontname_eq ::= 'fontName' '=' nameVar
+
+baseclasses_pbdfontsize ::= 'fontSize'
+
+baseclasses_pbdfontsize_eq ::= 'fontSize' '=' sizeVar
+
+baseclasses_pbdownerdialog ::= 'ownerDialog'
+
+baseclasses_pbdownerdialog_eq ::= 'ownerDialog' '=' rexxDlg
+
+baseclasses_pbdaddcomboentry ::= 'addComboEntry(' id ',' aString ')'
+
+baseclasses_pbdaddlistentry ::= 'addListEntry(' id ',' aString ')'
+
+baseclasses_pbdaddnewattribute ::= 'addNewAttribute(' attrName ( ',' initVal )? ( ',' unguarded )? ( ',' private )? ')'
+
+baseclasses_pbdaddnewmethod ::= 'addNewMethod(' mthName ( ',' unguarded )? ( ',' private )? ')'
+
+baseclasses_pbdbackgroundbitmap ::= 'backgroundBitmap(' bmpFilename ( ',' '"USEPAL"' )? ')'
+
+baseclasses_pbdautodetection ::= 'autoDetection'
+
+baseclasses_pbdbackgroundcolor ::= 'backgroundColor(' color ')'
+
+baseclasses_pbdcancel ::= 'cancel'
+
+baseclasses_pbdcenter ::= 'center(' showOpts? ')'
+
+baseclasses_pbdchangecomboentry ::= 'changeComboEntry(' id ',' index? ',' aString ')'
+
+baseclasses_pbdchangelistentry ::= 'changeListEntry(' id ',' index? ',' aString ')'
+
+baseclasses_pbdcomboadddirectory ::= 'comboAddDirectory(' id ',' drvpath ',' fileAtrs ')'
+
+baseclasses_pbdcombodrop ::= 'comboDrop(' id ')'
+
+baseclasses_pbdconnectcheckbox ::= 'connectCheckBox(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectcombobox ::= 'connectComboBox(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectdatetimepicker ::= 'connectDateTimePicker(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectedit ::= 'connectEdit(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectlistbox ::= 'connectListBox(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectlistview ::= 'connectListView(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectmonthcalendar ::= 'connectMonthCalendar(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectradiobutton ::= 'connectRadioButton(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnecttab ::= 'connectTab(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnecttrackbar ::= 'connectTrackBar(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnecttreeview ::= 'connectTreeView(' id ( ',' attributeName )? ')'
+
+baseclasses_pbdconnectupdown ::= 'connectUpDown(' id ( ',' attributeName )? ')'
+
+baseclasses_pbddeletecomboentry ::= 'deleteComboEntry(' id ',' index ')'
+
+baseclasses_pbddeletelistentry ::= 'deleteListEntry(' id ',' index ')'
+
+baseclasses_pbddisablecontrol ::= 'disableControl(' id ')'
+
+baseclasses_pbddlgunit2pixel ::= 'dlgUnit2pixel(' du ')'
+
+baseclasses_pbdenablecontrol ::= 'enableControl(' id ')'
+
+baseclasses_pbdensurevisible ::= 'ensureVisible'
+
+baseclasses_pbdexecute ::= 'execute(' showOption? ( ',' icon )? ')'
+
+baseclasses_pbdfindcomboentry ::= 'findComboEntry(' id ',' aString ')'
+
+baseclasses_pbdfindlistentry ::= 'findListEntry(' id ',' aString ')'
+
+baseclasses_pbdfocuscontrol ::= 'focusControl(' id ')'
+
+baseclasses_pbdget ::= 'get'
+
+baseclasses_pbdgetcheckboxdata ::= 'getCheckBoxData(' id ')'
+
+baseclasses_pbdgetcomboboxdata ::= 'getComboBoxData(' id ')'
+
+baseclasses_pbdgetcomboentry ::= 'getComboEntry(' id ',' index ')'
+
+baseclasses_pbdgetcomboitems ::= 'getComboItems(' id ')'
+
+baseclasses_pbdgetcontroldata ::= 'getControlData(' id ')'
+
+baseclasses_pbdgetcontrolhandle ::= 'getControlHandle(' id ( ',' hDlg )? ')'
+
+baseclasses_pbdgetcontrolid ::= 'getControlID(' hwnd ')'
+
+baseclasses_pbdgetcontroltext ::= 'getControlText(' id ')'
+
+baseclasses_pbdgetcurrentcomboindex ::= 'getCurrentComboIndex(' id ')'
+
+baseclasses_pbdgetcurrentlistindex ::= 'getCurrentListIndex(' id ')'
+
+baseclasses_pbdgetdata ::= 'getData'
+
+baseclasses_pbdgetdataattribute ::= 'getDataAttribute(' attributeName ')'
+
+baseclasses_pbdgetdatastem ::= 'getDataStem(' 'dataStem.' ')'
+
+baseclasses_pbdgeteditdata ::= 'getEditData(' id ')'
+
+baseclasses_pbdgetfocus ::= 'getFocus'
+
+baseclasses_pbdgetlistboxdata ::= 'getListBoxData(' id ')'
+
+baseclasses_pbdgetlistentry ::= 'getListEntry(' id ',' index ')'
+
+baseclasses_pbdgetlistitems ::= 'getListItems(' id ')'
+
+baseclasses_pbdgetmenubar ::= 'getMenuBar'
+
+baseclasses_pbdgetradiobuttondata ::= 'getRadioButtonData(' id ')'
+
+baseclasses_pbdgetself ::= 'getSelf'
+
+baseclasses_pbdgettextsizedlg ::= 'getTextSizeDlg(' text ( ',' fontname )? ( ',' fontSize )? ( ',' hwnd )? ')'
+
+baseclasses_pbdgettextsizedu ::= 'getTextSizeDu(' text ')'
+
+baseclasses_pbdgetwindowtext ::= 'getWindowText(' hwnd ')'
+
+baseclasses_pbdhasmenubar ::= 'hasMenuBar'
+
+baseclasses_pbdhelp ::= 'help'
+
+baseclasses_pbdhidecontrol ::= 'hideControl(' id ')'
+
+baseclasses_pbdhidecontrolfast ::= 'hideControlFast(' id ')'
+
+baseclasses_pbdhidewindow ::= 'hideWindow(' hwnd ')'
+
+baseclasses_pbdhidewindowfast ::= 'hideWindowFast(' hwnd ')'
+
+baseclasses_pbdinitautodetection ::= 'initAutoDetection'
+
+baseclasses_pbdinitdialog ::= 'initDialog'
+
+baseclasses_pbdinsertcomboentry ::= 'insertComboEntry(' id ',' index? ',' string ')'
+
+baseclasses_pbdinsertlistentry ::= 'insertListEntry(' id ',' index? ',' aString ')'
+
+baseclasses_pbdisdialogactive ::= 'isDialogActive'
+
+baseclasses_pbdismaximized ::= 'isMaximized'
+
+baseclasses_pbdisminimized ::= 'isMinimized'
+
+baseclasses_pbdleaving ::= 'leaving'
+
+baseclasses_pbdlistadddirectory ::= 'listAddDirectory(' id ',' drvPath ',' fileAtrs ')'
+
+baseclasses_pbdlistdrop ::= 'listDrop(' id ')'
+
+baseclasses_pbdmaximize ::= 'maximize'
+
+baseclasses_pbdminimize ::= 'minimize'
+
+baseclasses_pbdnewcheckbox ::= 'newCheckBox(' id ')'
+
+baseclasses_pbdnewcombobox ::= 'newComboBox(' id ')'
+
+baseclasses_pbdnewdatetimepicker ::= 'newDateTimePicker(' id ')'
+
+baseclasses_pbdnewedit ::= 'newEdit(' id ')'
+
+baseclasses_pbdnewgroupbox ::= 'newGroupBox(' id ')'
+
+baseclasses_pbdnewlistbox ::= 'newListBox(' id ')'
+
+baseclasses_pbdnewlistview ::= 'newListView(' id ')'
+
+baseclasses_pbdnewmonthcalendar ::= 'newMonthCalendar(' id ')'
+
+baseclasses_pbdnewprogressbar ::= 'newProgressBar(' id ')'
+
+baseclasses_pbdnewpushbutton ::= 'newPushButton(' id ')'
+
+baseclasses_pbdnewradiobutton ::= 'newRadioButton(' id ')'
+
+baseclasses_pbdnewscrollbar ::= 'newScrollBar(' id ')'
+
+baseclasses_pbdnewstatic ::= 'newStatic(' id ')'
+
+baseclasses_pbdnewtab ::= 'newTab(' id ')'
+
+baseclasses_pbdnewtoolbar ::= 'newToolBar(' id ')'
+
+baseclasses_pbdnewtooltip ::= 'newToolTip(' id ')'
+
+baseclasses_pbdnewtrackbar ::= 'newTrackBar(' id ')'
+
+baseclasses_pbdnewtreeview ::= 'newTreeView(' id ')'
+
+baseclasses_pbdnewupdown ::= 'newUpDown(' id ')'
+
+baseclasses_pbdnoautodetection ::= 'noAutoDetection'
+
+baseclasses_pbdok ::= 'ok'
+
+baseclasses_pbdpixel2dlgunit ::= 'pixel2dlgUnit(' pixels ')'
+
+baseclasses_pbdrestore ::= 'restore'
+
+baseclasses_pbdsendmessagetocontrol ::= 'sendMessageToControl(' id ',' msg ',' wParam ',' lParam ')'
+
+baseclasses_pbdsendmessagetocontrolh ::= 'sendMessageToControlH(' id ',' msg ',' wParam ',' lParam ')'
+
+baseclasses_pbdsendmessagetowindow ::= 'sendMessageToWindow(' hwnd ',' msg ',' wParam ',' lParam ')'
+
+baseclasses_pbdsendmessagetowindowh ::= 'sendMessageToWindowH(' hwnd ',' msg ',' wParam ',' lParam ')'
+
+baseclasses_pbdsetcheckboxdata ::= 'setCheckBoxData(' id ',' data ')'
+
+baseclasses_pbdsetcomboboxdata ::= 'setComboBoxData(' id ',' data ')'
+
+baseclasses_pbdsetcontroldata ::= 'setControlData(' id ',' dataValue ')'
+
+baseclasses_pbdsetcontroltext ::= 'setControlText(' id ',' text ')'
+
+baseclasses_pbdsetcurrentcomboindex ::= 'setCurrentComboIndex(' id ( ',' index )? ')'
+
+baseclasses_pbdsetcurrentlistindex ::= 'setCurrentListIndex(' id ( ',' index )? ')'
+
+baseclasses_pbdsetdata ::= 'setData'
+
+baseclasses_pbdsetdataattribute ::= 'setDataAttribute(' attributeName ')'
+
+baseclasses_pbdsetdatastem ::= 'setDataStem(' 'dataStem.' ')'
+
+baseclasses_pbdsetdlgfont ::= 'setDlgFont(' fontName ( ',' fontSize )? ')'
+
+baseclasses_pbdseteditdata ::= 'setEditData(' id ',' data ')'
+
+baseclasses_pbdsetfocus ::= 'setFocus(' hwnd ')'
+
+baseclasses_pbdsetfocustowindow ::= 'setFocusToWindow(' hwnd ')'
+
+baseclasses_pbdsetgroup ::= 'setGroup(' id wantStyle? ')'
+
+baseclasses_pbdsetlistboxdata ::= 'setListBoxData(' id ',' data ')'
+
+baseclasses_pbdsetlisttabulators ::= 'setListTabulators(' id ',' tab ( ',' tab )* ')'
+
+baseclasses_pbdsetradiobuttondata ::= 'setRadioButtonData(' id ',' data ')'
+
+baseclasses_pbdsettabstop ::= 'setTabStop(' id ',' wantStyle? ')'
+
+baseclasses_pbdsetwindowtext ::= 'setWindowText(' hwnd ',' text ')'
+
+baseclasses_pbdshow ::= 'show(' opts? ')'
+
+baseclasses_pbdshowcontrol ::= 'showControl(' id ')'
+
+baseclasses_pbdshowcontrolfast ::= 'showItemFast(' id ')'
+
+baseclasses_pbdshowwindow ::= 'showWindow(' hwnd ')'
+
+baseclasses_pbdshowwindowfast ::= 'showWindowFast(' hwnd ')'
+
+baseclasses_pbdtabtonext ::= 'tabToNext'
+
+baseclasses_pbdtabtoprevious ::= 'tabToPrevious'
+
+baseclasses_pbdtiledbackgroundbitmap ::= 'tiledBackgroundBitmap(' bmpFilename ')'
+
+baseclasses_pbdtothetop ::= 'toTheTop'
+
+baseclasses_pbdvalidate ::= 'validate'
+
+baseclasses_atrconstdir ::= 'constDir'
+
+baseclasses_atrconstdir2 ::= 'constDir' '[' symbol ']' '=' numericValue
+
+baseclasses_mthparseincludefile ::= 'parseIncludeFile(' fileName ')'
+
+baseclasses_mthresolvenumericid ::= 'resolveNumericID(' id ')'
+
+baseclasses_mthresolvesymbolicid ::= 'resolveSymbolicID(' id ')'

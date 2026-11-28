@@ -1,0 +1,139 @@
+dialogextensions_mthaddautostartmethod ::= 'addAutoStartMethod(' inClass? ',' methodName ( ',' parameters )? ')'
+
+dialogextensions_mthchangebitmapbutton ::= 'changeBitmapButton(' id ',' bN ( ',' bF )? ( ',' bS )? ( ',' bD )? ( ',' opts )? ')'
+
+dialogextensions_mthclearcontrolrect ::= 'clearControlRect(' id ')'
+
+dialogextensions_mthclearrectclsdialogextensions ::= 'clearRect(' hwnd ',' rectangle ')'
+
+dialogextensions_mthclearrectclsdialogextensions2 ::= 'clearRect(' hwnd ',' pt1 ',' pt2 ')'
+
+dialogextensions_mthclearrectclsdialogextensions3 ::= 'clearRect(' hwnd ',' x ',' y ',' x1 ',' y1 ')'
+
+dialogextensions_mthclearrectclsdialogextensions4 ::= 'clearRect(' hwnd ',' rectCoordinates ')'
+
+dialogextensions_mthclearwindowrect ::= 'clearWindowRect(' hwnd ')'
+
+dialogextensions_mthcreatebrushclsdialogextensions ::= 'createBrush(' color? ( ',' brushSpecifier )? ')'
+
+dialogextensions_mthdeterminesbposition ::= 'determineSBPosition(' id ',' posdata ( ',' single )? ( ',' page )? ')'
+
+dialogextensions_mthdimbitmap ::= 'dimBitmap(' id ',' bmp ',' cx ',' cy ( ',' stepX )? ( ',' stepY )? ( ',' steps )? ')'
+
+dialogextensions_mthdisplacebitmap ::= 'displaceBitmap(' id ',' x ',' y ')'
+
+dialogextensions_mthdrawbitmap ::= 'drawBitmap(' hwnd? ',' id ( ',' x )? ( ',' y )? ( ',' bmpX )? ( ',' bmpY )? ( ',' width )? ( ',' height )? ')'
+
+dialogextensions_mthdrawbutton ::= 'drawButton(' id ')'
+
+dialogextensions_mthendasyncexecution ::= 'endAsyncExecution'
+
+dialogextensions_mthexecuteasync ::= 'executeAsync(' ignored? ( ',' showOption )? ( ',' icon )? ')'
+
+dialogextensions_mthfreecontroldc ::= 'freeControlDC(' id ',' dc ')'
+
+dialogextensions_mthfreewindowdc ::= 'freeWindowDC(' hwnd ',' dc ')'
+
+dialogextensions_mthgetbitmapposition ::= 'getBitmapPosition(' id ',' pos ')'
+
+dialogextensions_mthgetbitmapsize ::= 'getBitmapSize(' id ')'
+
+dialogextensions_mthgetbitmapsizex ::= 'getBitmapSizeX(' id ')'
+
+dialogextensions_mthgetbitmapsizey ::= 'getBitmapSizeY(' id ')'
+
+dialogextensions_mthgetbmpdisplacement ::= 'getBmpDisplacement(' id ')'
+
+dialogextensions_mthgetcontroldc ::= 'getControlDC(' id ')'
+
+dialogextensions_mthgetcontrolrect ::= 'getControlRect(' id ')'
+
+dialogextensions_mthgetlistitemheight ::= 'getListItemHeight(' id ')'
+
+dialogextensions_mthgetlistitemheightpx ::= 'getListItemHeightPx(' id ')'
+
+dialogextensions_mthgetlistwidth ::= 'getListWidth(' id ')'
+
+dialogextensions_mthgetlistwidthpx ::= 'getListWidthPx(' id ')'
+
+dialogextensions_mthgetsbpos ::= 'getSBPos(' id ')'
+
+dialogextensions_mthgetsbrange ::= 'getSBRange(' id ')'
+
+dialogextensions_mthgetwindowdc ::= 'getWindowDC(' hwnd ')'
+
+dialogextensions_mthinstallanimatedbutton ::= 'installAnimatedButton(' id ',' ( ',' mth )? ( ',' cls )? ',' bmpF ( ',' bmpT )? ',' mX ',' mY ( ',' sizeX )? ( ',' sizeY )? ',' delay ( ',' xNow )? ( ',' yNow )? ')'
+
+dialogextensions_mthinstallbitmapbutton ::= 'installBitmapButton(' id ( ',' mth )? ',' bN ( ',' bF )? ( ',' bS )? ( ',' bD )? ( ',' opts )? ')'
+
+dialogextensions_mthmovecontrol ::= 'moveControl(' id ',' xPos ',' yPos ( ',' showOpt )? ')'
+
+dialogextensions_mthpopup ::= 'popup(' showOption? ( ',' ignored )? ( ',' icon )? ')'
+
+dialogextensions_mthpopupaschild ::= 'popupAsChild(' parent ( ',' showOption )? ( ',' ignored )? ( ',' icon )? ')'
+
+dialogextensions_mthredrawcontrol ::= 'redrawControl(' id ( ',' erasebkg )? ')'
+
+dialogextensions_mthredrawrectclsdialogextensions ::= 'redrawRect(' hwnd? ',' rectangle ( ',' erase )? ')'
+
+dialogextensions_mthredrawrectclsdialogextensions2 ::= 'redrawRect(' hwnd? ',' pt1 ',' pt2 ( ',' erase )? ')'
+
+dialogextensions_mthredrawrectclsdialogextensions3 ::= 'redrawRect(' hwnd? ',' x ',' y ',' x1 ',' y1 ( ',' erase )? ')'
+
+dialogextensions_mthredrawrectclsdialogextensions4 ::= 'redrawRect(' hwnd? ',' rectCoordinates ( ',' erase )? ')'
+
+dialogextensions_mthredrawwindow ::= 'redrawWindow(' hwnd ')'
+
+dialogextensions_mthredrawwindowrect ::= 'redrawWindowRect(' hwnd? ( ',' erasebkg )? ')'
+
+dialogextensions_mthresizecontrol ::= 'resizeControl(' id ',' width ',' height ( ',' showOpt )? ')'
+
+dialogextensions_mthscrollbitmapfromto ::= 'scrollBitmapFromTo(' id ',' fromX ',' fromY ',' toX ',' toY ( ',' stepX )? ( ',' stepY )? ( ',' delay )? ( ',' displace )? ')'
+
+dialogextensions_mthscrollbutton ::= 'scrollButton(' id ',' xPos ',' yPos ',' lft ',' top ',' rght ',' bttm ')'
+
+dialogextensions_mthscrollincontrol ::= 'scrollInControl(' id ',' text ( ',' font )? ( ',' size )? ( ',' opts )? ( ',' y )? ( ',' step )? ( ',' sleep )? ( ',' color )?
+
+dialogextensions_mthscrolltext ::= 'scrollText(' hwnd ',' text ( ',' font )? ( ',' size )? ( ',' opts )? ( ',' y )? ( ',' step )? ( ',' sleep )? ( ',' color )?
+
+dialogextensions_mthsetbitmapposition ::= 'setBitmapPosition(' id ',' point ')'
+
+dialogextensions_mthsetbitmapposition2 ::= 'setBitmapPosition(' id ',' x ',' y ')'
+
+dialogextensions_mthsetbitmapposition3 ::= 'setBitmapPosition(' id ',' newPosition ')'
+
+dialogextensions_mthsetcontrolcolor ::= 'setControlColor(' id ',' ( ',' bk )? ( ',' fg )? ( ',' isClr )? ')'
+
+dialogextensions_mthsetcontrolfont ::= 'setControlFont(' id ',' fonthandle ( '.' redraw )? ')'
+
+dialogextensions_mthsetcontrolsyscolor ::= 'setControlSysColor(' id ',' ( ',' bk )? ( ',' fg )? ')'
+
+dialogextensions_mthsetforegroundwindow ::= 'setForegroundWindow(' hwnd ')'
+
+dialogextensions_mthsetlistcolumnwidth ::= 'setListColumnWidth(' id ',' width ')'
+
+dialogextensions_mthsetlistcolumnwidthpx ::= 'setListColumnWidthPx(' id ',' width ')'
+
+dialogextensions_mthsetlistitemheight ::= 'setListItemHeight(' id ',' height ')'
+
+dialogextensions_mthsetlistitemheightpx ::= 'setListItemHeightPx(' id ',' height ')'
+
+dialogextensions_mthsetlistwidth ::= 'setListWidth(' id ',' scrollwidth ')'
+
+dialogextensions_mthsetlistwidthpx ::= 'setListWidthPx(' id ',' scrollwidth ')'
+
+dialogextensions_mthsetsbpos ::= 'setSBPos(' id ',' pos ( ',' redraw )? ')'
+
+dialogextensions_mthsetsbrange ::= 'setSBRange(' id ',' min ',' max ',' redraw? ')'
+
+dialogextensions_mthsetwindowrect ::= 'setWindowRect(' hwnd ',' rectangle ( ',' opts )? ')'
+
+dialogextensions_mthsetwindowrect2 ::= 'setWindowRect(' hwnd ',' pt ',' size ( ',' opts )? ')'
+
+dialogextensions_mthsetwindowrect3 ::= 'setWindowRect(' hwnd ',' x ',' y ',' cx ',' cy ( ',' opts )? ')'
+
+dialogextensions_mthsetwindowrect4 ::= 'setWindowRect(' hwnd ',' rectCoordinates ( ',' opts )? ')'
+
+dialogextensions_mthwritetowindow ::= 'writeToWindow(' h ',' x ',' y ',' txt ( ',' fnt )? ( ',' fs )? ( ',' opts )? ( ',' fg )? ( ',' bk )? ')'
+
+dialogextensions_mthwritetocontrol ::= 'writeToControl(' id ',' x ',' y ',' txt ( ',' fnt )? ( ',' fs )? ( ',' opts )? ( ',' fg )? ( ',' bk )? ')'

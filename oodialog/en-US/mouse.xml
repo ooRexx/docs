@@ -352,12 +352,11 @@
 <section id="mthNewClsMouse" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>Mouse class</secondary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--windowObj--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthnewclsmouse.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>Mouse</computeroutput> object. Each mouse object is associated with a single
@@ -436,12 +435,11 @@
 <section id="mthDoubleClickTime" xreflabel="doubleClickTime"><title>doubleClickTime (Class Method)</title>
 <indexterm><primary>doubleClickTime</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>doubleClickTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--doubleClickTime------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthdoubleclicktime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current double-click time for the mouse.
@@ -490,12 +488,11 @@
 <section id="mthLoadCursor" xreflabel="loadCursor"><title>loadCursor (Class Method)</title>
 <indexterm><primary>loadCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>loadCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loadCursor(--cursorName--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthloadcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns one of the shared pre-defined system cursors.
@@ -682,12 +679,11 @@
 <section id="mthLoadCursorFromFile" xreflabel="loadCursorFromFile"><title>loadCursorFromFile (Class Method)</title>
 <indexterm><primary>loadCursorFromFile</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>loadCursorFromFile</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loadCursorFromFile(--fileName--)-------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthloadcursorfromfile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates a cursor based on data from a file.
@@ -772,12 +768,11 @@
 <section id="mthSetDoubleClickTime" xreflabel="setDoubleClickTime"><title>setDoubleClickTime (Class Method)</title>
 <indexterm><primary>setDoubleClickTime</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>setDoubleClickTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDoubleClickTime(--+------------+--)-------><
-                         +-,-interval-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthsetdoubleclicktime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the double-click time for the mouse.
@@ -846,12 +841,11 @@
 <section id="mthSwapButton" xreflabel="swapButton"><title>swapButton (Class Method)</title>
 <indexterm><primary>swapButton</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>swapButton</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--swapButton(--+--------+--)-------------------><
-                 +--swap--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthswapbutton.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reverses or restores the meaning of the left and right mouse buttons.
@@ -937,12 +931,11 @@
 <section id="mthAppStarting" xreflabel="appStarting"><title>appStarting</title>
 <indexterm><primary>appStarting</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>appStarting</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--appStarting----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthappstarting.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the cursor for the window of this mouse instance to the operating system's predefined <emphasis
@@ -1026,12 +1019,11 @@
 <section id="mthArrow" xreflabel="arrow"><title>arrow</title>
 <indexterm><primary>arrow</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>arrow</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--arrow----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mtharrow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the cursor for the window of this mouse instance to the operating system's predefined <emphasis
@@ -1081,12 +1073,11 @@
 <section id="mthCapture" xreflabel="capture"><title>capture</title>
 <indexterm><primary>capture</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>capture</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--capture--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthcapture.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the mouse capture to this mouse's window. Once a window has captured the mouse, all mouse input is directed to
@@ -1164,12 +1155,11 @@
 <section id="mthClipCursor" xreflabel="clipCursor"><title>clipCursor</title>
 <indexterm><primary>clipCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>clipCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clipCursor(--rect--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthclipcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">clipCursor</emphasis> function restricts the cursor position to a rectangular area on the
@@ -1240,12 +1230,11 @@
 <section id="mthConnectEvent" xreflabel="connectEvent"><title>connectEvent</title>
 <indexterm><primary>connectEvent</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>connectEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--connectEvent(--event--+------------+--+-------------+--+--------+--)-------><
-                          +-,-methName-+  +-,-willReply-+  +-,-opts-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthconnectevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Connects mouse related Windows <xref linkend="ovvEvents"/> notifications to a method in the Rexx dialog.
@@ -2256,12 +2245,11 @@
 <section id="mthCross" xreflabel="cross"><title>cross</title>
 <indexterm><primary>cross</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>cross</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cross----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthcross.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the mouse cursor to the system's default <emphasis role="italic">high precision</emphasis> cursor, which is
@@ -2311,12 +2299,11 @@
 <section id="mthDragDetect" xreflabel="dragDetect"><title>dragDetect</title>
 <indexterm><primary>dragDetect</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>dragDetect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dragDetect(--point--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthdragdetect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">dragDetect</emphasis> method is used to determine if the user has started a drag
@@ -2398,12 +2385,11 @@
 <section id="mthGetCapture" xreflabel="getCapture"><title>getCapture</title>
 <indexterm><primary>getCapture</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>getCapture</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCapture-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthgetcapture.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">getCapture</emphasis> method retrieves the window handle, if any, that currently has
@@ -2450,12 +2436,11 @@
 <section id="mthGetClipCursor" xreflabel="getClipCursor"><title>getClipCursor</title>
 <indexterm><primary>getClipCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>getClipCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getClipCursor(--rect--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthgetclipcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the screen coordinates of the rectangular area to which the cursor is confined.
@@ -2503,12 +2488,11 @@
 <section id="mthGetCursorPos" xreflabel="getCursorPos"><title>getCursorPos</title>
 <indexterm><primary>getCursorPos</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>getCursorPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getCursorPos---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthgetcursorpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the current position of the cursor.
@@ -2548,12 +2532,11 @@
 <section id="mthIsButtonDown" xreflabel="isButtonDown"><title>isButtonDown</title>
 <indexterm><primary>isButtonDown</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>isButtonDown</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--isMouseButtonDown(--+---------------+--)-----><
-                        +--whichButton--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthisbuttondown.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves information on whether a mouse button is pressed.
@@ -2661,12 +2644,11 @@
 <section id="mthNo" xreflabel="no"><title>no</title>
 <indexterm><primary>no</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>no</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--no-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthno.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the mouse cursor to the system's default <emphasis role="italic">not allowed</emphasis> cursor, which is usually
@@ -2716,12 +2698,11 @@
 <section id="mthReleaseCapture" xreflabel="releaseCapture"><title>releaseCapture</title>
 <indexterm><primary>releaseCapture</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>releaseCapture</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseMouseCapture--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthreleasecapture.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">releaseCapture</emphasis> method releases the mouse capture from the window, belonging to
@@ -2786,12 +2767,11 @@
 <section id="mthReleaseClipCursor" xreflabel="releaseClipCursor"><title>releaseClipCursor</title>
 <indexterm><primary>releaseClipCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>releaseClipCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--releaseClipCursor----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthreleaseclipcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Releases the cursor so that it is free to move anywhere on the screen.
@@ -2850,12 +2830,11 @@
 <section id="mthRestoreCursor" xreflabel="restoreCursor"><title>restoreCursor</title>
 <indexterm><primary>restoreCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>restoreCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--restoreCursor(--+----------+--)--------------><
-                    +--cursor--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthrestorecursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Restores the cursor. This is a convenience method, the same functionality can be achieved using the
@@ -2936,12 +2915,11 @@
 <section id="mthSetCursor" xreflabel="setCursor"><title>setCursor</title>
 <indexterm><primary>setCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>setCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setCursor(--cursor--)------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthsetcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the cursor for the window of this mouse instance.
@@ -3121,23 +3099,29 @@
 <section id="mthSetCursorPos" xreflabel="setCursorPos"><title>setCursorPos</title>
 <indexterm><primary>setCursorPos</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>setCursorPos</secondary></indexterm>
-<programlisting>
-<![CDATA[
+<para>Form 1:</para>
 
-Form 1:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthsetcursorpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setCursorPos(--point--)----------------------><
+<para>Form 2:</para>
 
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthsetcursorpos2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--setCursorPos(--x--,--y--)--------------------><
+<para>Generic form:</para>
 
-Generic form:
-
->>--setCursorPos(--newPosition--)----------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthsetcursorpos3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setCursorPos</emphasis> method moves the mouse cursor to the specified position. This
@@ -3211,12 +3195,11 @@ Generic form:
 <section id="mthShowCursor" xreflabel="showCursor"><title>showCursor</title>
 <indexterm><primary>showCursor</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>showCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--showCursor(--+--------+--)-------------------><
-                 +--show--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthshowcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Displays or hides the cursor.
@@ -3306,12 +3289,11 @@ Generic form:
 <section id="mthTrackEvent" xreflabel="trackEvent"><title>trackEvent</title>
 <indexterm><primary>trackEvent</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>trackEvent</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--trackEvent(--+--------+--+-------------+--+----------+--)------------------><
-                  +-event-+  +-,-hoverTime-+  +-,-answer-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthtrackevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">trackEvent</emphasis> method initiates mouse tracking behavior. It can also be used to
@@ -3539,12 +3521,11 @@ Generic form:
 <section id="mthWait" xreflabel="wait"><title>wait</title>
 <indexterm><primary>wait</primary></indexterm>
 <indexterm><primary>Mouse class</primary><secondary>wait</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wait-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/mouse/mouse_mthwait.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the mouse cursor to the system's default <emphasis role="italic">busy</emphasis> cursor, which is usually the

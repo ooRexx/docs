@@ -1,0 +1,33 @@
+static_tmthcreateblackframe ::= 'createBlackFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreateblackrect ::= 'createBlackRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreateetchedframe ::= 'createEtchedFrame(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreateetchedhorizontal ::= 'createEtchedHorizontal(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreateetchedvertical ::= 'createEtchedVertical(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreategrayframe ::= 'createGrayFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreategrayrect ::= 'createGrayRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreatestatic ::= 'createStatic(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+static_tmthcreatestaticimage ::= 'createStaticImage(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreatestatictext ::= 'createStaticText(' ( id ',' )? x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ')'
+
+static_tmthcreatewhiteframe ::= 'createWhiteFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthcreatewhiterect ::= 'createWhiteRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+static_tmthconnectstaticevent ::= 'connectStaticEvent(' id ',' event ( ',' methodName )? ')'
+
+static_tmthnewstatic ::= 'newStatic(' id ')'
+
+static_mthgeticonclsstatic ::= 'getIcon'
+
+static_mthseticonclsstatic ::= 'setIcon(' newImage ')'
+
+static_mthsetimageclsstaticcontrol ::= 'setImage(' imageObject ')'

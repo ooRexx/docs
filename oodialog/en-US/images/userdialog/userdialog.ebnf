@@ -1,0 +1,111 @@
+userdialog_mthnewclsuserdialog ::= 'new(' 'dlgData.'? ( ',' headerFile )? ')'
+
+userdialog_mthaddiconresource ::= 'addIconResource(' id ',' fileName ')'
+
+userdialog_mthcreate ::= 'create(' x ',' y ',' cx ',' cy ( ',' title )? ( ',' style )? ( ',' dlgClass )? ( ',' fontName )? ( ',' fontSize )? ( ',' expected )? ')'
+
+userdialog_mthcreatecenter ::= 'createCenter(' cx ',' cy ',' ( ',' title )? ( ',' style )? ( ',' dlgClass )? ( ',' fontName )? ( ',' fontSize )? ( ',' expected )? ')'
+
+userdialog_mthcreatebitmapbutton ::= 'createBitmapButton(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ( ',' methName )? ',' normal ( ',' focused )? ( ',' selected )? ( ',' disabled )? ')'
+
+userdialog_mthcreatecheckbox ::= 'createCheckBox(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' label )? ( ',' attributeName )? ( ',' connectMth )? ')'
+
+userdialog_mthcreatecheckboxgroup ::= 'createCheckBoxGroup(' id ',' x ',' y ( ',' cx )? ',' txt+ ( ',' style )? ( ',' idStat )? ')'
+
+userdialog_mthcreatecheckboxstem ::= 'createCheckBoxStem(' id ',' x ',' y ( ',' cx )? ',' 'txt.' ( ',' max )? ( ',' style )? ( ',' idStat )? ')'
+
+userdialog_mthcreategroupbox ::= 'createGroupbox(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+userdialog_mthcreateokcancelleftbottom ::= 'createOkCancelLeftBottom'
+
+userdialog_mthcreateokcancellefttop ::= 'createOkCancelLeftTop'
+
+userdialog_mthcreateokcancelrightbottom ::= 'createOkCancelRightBottom'
+
+userdialog_mthcreateokcancelrighttop ::= 'createOkCancelRightTop'
+
+userdialog_mthcreatepushbutton ::= 'createPushButton(' id ',' x ',' y ',' cx ',' cy ',' ( ',' style )? ( ',' txt )? ( ',' mth )? ')'
+
+userdialog_mthcreatepushbuttongroup ::= 'createPushButtonGroup(' x ',' y ( ',' cx )? ( ',' cy )? ',' ( txt id m )+ ( ',' r )? ( ',' o )? ')'
+
+userdialog_mthcreatepushbuttonstem ::= 'createPushButtonStem(' x? ( ',' y )? ( ',' cx )? ( ',' cy )? ',' 'inp.' ( ',' r )? ( ',' align )? ')'
+
+userdialog_mthcreateradiobutton ::= 'createRadioButton(' id ',' x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ( ',' attr )? ( ',' connectMth )? ')'
+
+userdialog_mthcreateradiobuttongroup ::= 'createRadioButtonGroup(' id1 ',' x ',' y ( ',' cx )? ',' txt+ ( ',' style )? ( ',' idSt )? ')'
+
+userdialog_mthcreateradiobuttonstem ::= 'createRadioButtonStem(' id ',' x ',' y ( ',' cx )? ',' 'text.' ( ',' max )? ( ',' style )? ( ',' idStat )? ')'
+
+userdialog_mthcreatecombobox ::= 'createComboBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreatecomboboxinput ::= 'createComboBoxInput(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ( ',' count )? ',' text ( ',' style )? ( ',' idStat )? ( ',' attrName )? ')'
+
+userdialog_mthcreatedatetimepicker ::= 'createDateTimePicker(' id x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreateedit ::= 'createEdit(' id ',' x ',' y ',' cx ( ',' cy )? ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreateeditinput ::= 'createEditInput(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' ( ',' cy )? ',' text ( ',' style )? ( ',' idStatic )? ( ',' attr )? ')'
+
+userdialog_mthcreateeditinputgroup ::= 'createEditInputGroup(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' txt+ ( ',' s )? ( ',' id2 )? ')'
+
+userdialog_mthcreateeditinputstem ::= 'createEditInputStem(' id ',' x ',' y ( ',' cx1 )? ',' cx2 ',' 'text.' ( ',' style )? ( ',' idStat )? ')'
+
+userdialog_mthcreatepasswordedit ::= 'createPasswordEdit(' id ',' x ',' y ',' cx ( ',' cy )? ( ',' style )? ( ',' attr )? ')'
+
+userdialog_mthcreatelistbox ::= 'createListBox(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreatelistview ::= 'createListView(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreatemonthcalendar ::= 'createMonthCalendar(' id x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreateprogressbar ::= 'createProgressBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreaterebar ::= 'createReBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+userdialog_mthcreatescrollbar ::= 'createScrollBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreateblackframe ::= 'createBlackFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreateblackrect ::= 'createBlackRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreateetchedframe ::= 'createEtchedFrame(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreateetchedhorizontal ::= 'createEtchedHorizontal(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreateetchedvertical ::= 'createEtchedVertical(' ( id ',' )? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreategrayframe ::= 'createGrayFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreategrayrect ::= 'createGrayRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreatestatic ::= 'createStatic(' id? ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' text )? ')'
+
+userdialog_mthcreatestaticframe ::= 'createStaticFrame(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreatestaticimage ::= 'createStaticImage(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreatestatictext ::= 'createStaticText(' ( id ',' )? x ',' y ( ',' cx )? ( ',' cy )? ( ',' style )? ( ',' text )? ')'
+
+userdialog_mthcreatewhiteframe ::= 'createWhiteFrame(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreatewhiterect ::= 'createWhiteRect(' id? x ',' y ',' cx ',' cy ( ',' style )? ')'
+
+userdialog_mthcreatestatusbar ::= 'createStatusBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+userdialog_mthcreatetab ::= 'createTab(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+userdialog_mthcreatetoolbar ::= 'createToolBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+userdialog_mthcreatetrackbar ::= 'createTrackBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreatetreeview ::= 'createTreeView(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+userdialog_mthcreateupdown ::= 'createUpDown(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+userdialog_mthdefinedialog ::= 'defineDialog'
+
+userdialog_mthload ::= 'load(' rcFile ( ',' id )? ( ',' opts )? ( ',' expected )? ')'
+
+userdialog_mthloadframe ::= 'loadFrame(' rcFile ( ',' id )? ( ',' opts )? ( ',' expected )? ')'
+
+userdialog_mthloaditems ::= 'loadItems(' rcFile ( ',' id )? ( ',' opts )? ')'

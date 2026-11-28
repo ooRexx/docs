@@ -1,0 +1,29 @@
+toolbar_tmthnewtoolbar ::= 'newToolBar(' id ')'
+
+toolbar_tmthcreatetoolbar ::= 'createToolBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attributeName )? ')'
+
+toolbar_tmthconnecttoolbarevent ::= 'connectToolBarEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+toolbar_atrbitmapid ::= 'bitmapID'
+
+toolbar_atrbitmapid_eq ::= 'bitmapID' '=' varName
+
+toolbar_atrcmdid ::= 'cmdID'
+
+toolbar_atrcmdid_eq ::= 'cmdID' '=' varName
+
+toolbar_atritemdataclstoolbar ::= 'itemData'
+
+toolbar_atritemdataclstoolbar_eq ::= 'itemData' '=' varName
+
+toolbar_atrstate ::= 'state'
+
+toolbar_atrstate_eq ::= 'state' '=' varName
+
+toolbar_atrstyleclstbbutton ::= 'style'
+
+toolbar_atrstyleclstbbutton_eq ::= 'style' '=' varName
+
+toolbar_atrtextclstoolbar ::= 'text'
+
+toolbar_atrtextclstoolbar_eq ::= 'text' '=' varName

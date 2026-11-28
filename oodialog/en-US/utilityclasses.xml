@@ -304,12 +304,11 @@
 <section id="mthNewApplicationManager" xreflabel="new"><title>new</title>
 <indexterm><primary>new</primary><secondary>ApplicationManager class</secondary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>new</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--new(--opaque--)------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthnewapplicationmanager.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   A new instance of the <computeroutput>ApplicationManager</computeroutput> can not be instantiated from Rexx code. A
@@ -322,28 +321,35 @@
 </section>  <!-- End ApplicationManager::new() -->
 
 <section id="ruapConstDir"><title>constDir (Attribute)</title>
-<programlisting>
-ResourceUtils::<xref linkend="atrConstDir"/>
+<para>ResourceUtils::<xref linkend="atrConstDir"/></para>
 
-<![CDATA[
->>--constDir-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_ruapconstdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--constDir[symbol]=numericValue----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_ruapconstdir2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="atrSrcDir" xreflabel="srcDir"><title>srcDir (Attribute)</title>
 <indexterm><primary>srcDir</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>srcDir</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--srcDir------------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrsrcdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--srcDir = varName--------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrsrcdir_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the complete path name of the directory the main program file is located in, provided the <xref
@@ -438,12 +444,11 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <section id="mthAddToConstDir" xreflabel="addToConstDir"><title>addToConstDir</title>
 <indexterm><primary>addToConstDir</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>addToConstDir</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--addToConstDir(--symbols--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthaddtoconstdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">addToConstDir</emphasis> is used to add symbolic IDs to the global
@@ -542,12 +547,11 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <section id="mthAutoDetectionClsApplicationManager" xreflabel="autoDetection"><title>autoDetection</title>
 <indexterm><primary>autoDetection</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>autoDetection</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--autoDetection(--+------+--)------------------><
-                    +--on--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthautodetectionclsapplicationmanager.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">autoDetection</emphasis> method is used to turn the application-wide default for
@@ -595,12 +599,11 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <section id="mthDefaultFont" xreflabel="defaultFont"><title>defaultFont</title>
 <indexterm><primary>defaultFont</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>defaultFont</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultFont(--+------------+--+-------------+--)------------><
-                  +--fontName--+  +-,-fontSize--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthdefaultfont.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets the application-wide default dialog font.
@@ -659,12 +662,11 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 <section id="mthDefaultIcon" xreflabel="defaultIcon"><title>defaultIcon</title>
 <indexterm><primary>defaultIcon</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>defaultIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--defaultIcon(--src--+------+--+----------+--)----------------><
-                       +-,-id-+  +-,-binary-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthdefaulticon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sets a default icon to be used as the <link linkend="defDialogIcon">application</link> icon for all dialogs that do not
@@ -808,24 +810,23 @@ ResourceUtils::<xref linkend="atrConstDir"/>
 
 
 <section id="ruapParseIncludeFile" xreflabel="parseIncludeFile"><title>parseIncludeFile</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthParseIncludeFile"/>
+<para>ResourceUtils::<xref linkend="mthParseIncludeFile"/></para>
 
-<![CDATA[
->>--parseIncludeFile(--fileName--)---------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_ruapparseincludefile.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="mthRequiredOS" xreflabel="requiredOS"><title>requiredOS</title>
 <indexterm><primary>requiredOS</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>requiredOS</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--requiredOS(--os--,--appName--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthrequiredos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Checks that an ooDialog program is executing on a required minimum Windows version.
@@ -890,36 +891,33 @@ ResourceUtils::<xref linkend="mthParseIncludeFile"/>
 </section>  <!-- End ApplicationManager::requiredOS() -->
 
 <section id="ruapResolveNumericID" xreflabel="resolveNumericID"><title>resolveNumericID</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthResolveNumericID"/>
+<para>ResourceUtils::<xref linkend="mthResolveNumericID"/></para>
 
-<![CDATA[
->>--resolveNumericID(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_ruapresolvenumericid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="ruapResolveSymbolicID" xreflabel="resolveSymbolicID"><title>resolveSymbolicID</title>
-<programlisting>
-ResourceUtils::<xref linkend="mthResolveSymbolicID"/>
+<para>ResourceUtils::<xref linkend="mthResolveSymbolicID"/></para>
 
-<![CDATA[
->>--resolveSymbolicID(--id--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_ruapresolvesymbolicid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="mthSetDefaults" xreflabel="setDefaults"><title>setDefaults</title>
 <indexterm><primary>setDefaults</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>setDefaults</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--setDefaults(-+-------+-+-----------+-+--------+-+---------+-+---------+-)--><
-                 +-usage-+ +-,-symbols-+ +-,-auto-+ +-,-fName-+ +-,-fSize-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsetdefaults.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">setDefaults</emphasis> method sets a number of default values for the application and / or
@@ -1128,12 +1126,11 @@ ResourceUtils::<xref linkend="mthResolveSymbolicID"/>
 <section id="mthUseGlobalConstDir" xreflabel="useGlobalConstDir"><title>useGlobalConstDir</title>
 <indexterm><primary>useGlobalConstDir</primary></indexterm>
 <indexterm><primary>ApplicationManager class</primary><secondary>useGlobalConstDir</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--useGlobalConstDir(--mode--+-------------+--)----------------><
-                              +--symbolSrc--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthuseglobalconstdir.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The ooDialog framework supports a <xref linkend="ovvSymbolicIDMechanism"/> for using
@@ -1489,12 +1486,11 @@ ResourceUtils::<xref linkend="mthResolveSymbolicID"/>
 <section id="mthAndClsDlgUtil" xreflabel="and"><title>and (Class Method)</title>
 <indexterm><primary>and</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>and</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--and(--number1-,-number2--)-------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthandclsdlgutil.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Combines two numbers into a single number by <emphasis role="italic">anding</emphasis> the individual numbers
@@ -1563,14 +1559,11 @@ ResourceUtils::<xref linkend="mthResolveSymbolicID"/>
 <section id="mthComCtl32Version" xreflabel="comCtl32Version"><title>comCtl32Version (Class Method)</title>
 <indexterm><primary>comCtl32Version</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>comCtl32Version</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--comCtl32Version(--+----------+-)-------------><
-                      +--format--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomctl32version.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Use this method to determine the version of the Common Controls <xref linkend="ovvComctl32"/> used by
@@ -1671,11 +1664,11 @@ return .true
 <section id="mthErrMsg" xreflabel="errMsg"><title>errMsg</title>
 <indexterm><primary>errMsg</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>errMsg</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--errMsg(--errCode--)--------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mtherrmsg.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the error message text for the specified Windows system error code.
@@ -1766,12 +1759,11 @@ Error code 87 (0x00000057): The parameter is incorrect.
 <section id="mthGetGUID" xreflabel="getGUID"><title>getGUID</title>
 <indexterm><primary>getGUID</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>getGUID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getGUID(--+----------------+--)--------------><
-              +--conventional--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthgetguid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a GUID in string format.
@@ -1850,12 +1842,11 @@ return 0
 <section id="mthGetSystemMetricsClsDlgUtil" xreflabel="getSystemMetrics"><title>getSystemMetrics (Class Method)</title>
 <indexterm><primary>getSystemMetrics</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>getSystemMetrics</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--getSystemMetrics(--index--)------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthgetsystemmetricsclsdlgutil.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Obtains the system metric value for the given index.
@@ -1944,12 +1935,11 @@ return 0
 <section id="mthHiWord" xreflabel="hiWord"><title>hiWord (Class Method)</title>
 <indexterm><primary>hiWord</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>hiWord</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--hiWord(--param--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthhiword.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows API often packs two values into a single number.  One value in the low-order word and the other value in
@@ -2000,12 +1990,11 @@ return 0
 <section id="mthLoWord" xreflabel="loWord"><title>loWord (Class Method)</title>
 <indexterm><primary>loWord</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>loWord</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--loWord(--param--)----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthloword.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows API often packs two values into a single number.  One value in the low-order word and the other value in
@@ -2081,12 +2070,11 @@ return 0
 <section id="mthMakeLParam" xreflabel="makeLParam"><title>makeLParam (Class Method)</title>
 <indexterm><primary>makeLParam</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>makeLParam</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeLParam(--numLow--,--numHigh--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthmakelparam.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   When a <xref linkend="ovvWindowMessages"/> is <link linkend="mthSendMessage">sent</link> to an
@@ -2164,12 +2152,11 @@ return 0
 <section id="mthMakeWParam" xreflabel="makeWParam"><title>makeWParam (Class Method)</title>
 <indexterm><primary>makeWParam</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>makeWParam</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--makeWParam(--numLow--,--numHigh--)-----------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthmakewparam.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   When a <xref linkend="ovvWindowMessages"/> is <link linkend="mthSendMessage">sent</link> to an
@@ -2227,14 +2214,11 @@ return 0
 <section id="mthOrClsDlgUtil" xreflabel="or"><title>or (Class Method)</title>
 <indexterm><primary>or</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>or</secondary></indexterm>
-<programlisting>
-<![CDATA[
-         +-,-------+
-         V         |
->>--or(----number--+--)--------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthorclsdlgutil.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Combines any number of numerical values into a single number by <emphasis role="italic">oring</emphasis> the
@@ -2320,12 +2304,11 @@ return 0
 <section id="mthScreenArea" xreflabel="screenArea"><title>screenArea (Class Method)</title>
 <indexterm><primary>screenArea</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>screenArea</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--screenArea-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthscreenarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Gets the usable screen area (work area.) on the primary display monitor. The work area is the portion of the screen
@@ -2352,12 +2335,11 @@ return 0
 <section id="mthScreenSize" xreflabel="screenSize"><title>screenSize (Class Method)</title>
 <indexterm><primary>screenSize</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>screenSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--screenSize(--+--------+--+-----------+--)----><
-                 +--flag--+  +-,-dlgObj--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthscreensize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the screen size in either pixels, dialog units, or both.
@@ -2450,12 +2432,11 @@ return 0
 <section id="mthShiftLeft" xreflabel="shiftLeft"><title>shiftLeft</title>
 <indexterm><primary>shiftLeft</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>shiftLeft</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--shiftLeft(--unsignedN--+----------+--)-------><
-                           +-,-count--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthshiftleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Performs a logical bitwise shift left.
@@ -2500,12 +2481,11 @@ return 0
 <section id="mthShiftRight" xreflabel="shiftRight"><title>shiftRight</title>
 <indexterm><primary>shiftRight</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>shiftRight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--shiftRight(--unsignedN--+----------+--)------><
-                            +-,-count--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthshiftright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Performs a logical bitwise shift right.
@@ -2551,12 +2531,11 @@ return 0
 <section id="mthSHiWord" xreflabel="sHiWord"><title>sHiWord (Class Method)</title>
 <indexterm><primary>sHiWord</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>sHiWord</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sHiWord(--param--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthshiword.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows API often packs two values into a single number.  One value in the low-order word and the other value in
@@ -2609,12 +2588,11 @@ return 0
 <section id="mthSigned" xreflabel="signed"><title>signed</title>
 <indexterm><primary>signed</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>signed</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--signed(--unsigned--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsigned.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Casts an unsigned whole number to its signed equivalent.
@@ -2664,12 +2642,11 @@ return 0
 <section id="mthSigned32" xreflabel="signed32"><title>signed32</title>
 <indexterm><primary>signed32</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>signed32</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--signed(--unsigned--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsigned32.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Casts a 32-bit unsigned whole number to its 32-bit signed equivalent.
@@ -2726,12 +2703,11 @@ return 0
 <section id="mthSLoWord" xreflabel="sLoWord"><title>sLoWord (Class Method)</title>
 <indexterm><primary>sLoWord</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>sLoWord</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sLoWord(--param--)---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsloword.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Windows API often packs two values into a single number.  One value in the low-order word and the other value in
@@ -2825,12 +2801,11 @@ Scrolled the edit control:
 <section id="mthSShiftLeft" xreflabel="sShiftLeft"><title>sShiftLeft</title>
 <indexterm><primary>sShiftLeft</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>sShiftLeft</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sShiftLeft(--signedN--+----------+--)--------><
-                          +-,-count--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsshiftleft.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Performs a logical bitwise shift left on a whole number.
@@ -2875,12 +2850,11 @@ Scrolled the edit control:
 <section id="mthSShiftRight" xreflabel="sShiftRight"><title>sShiftRight</title>
 <indexterm><primary>sShiftRight</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>sShiftRight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sShiftRight(--signedN--+----------+--)-------><
-                           +-,-count--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsshiftright.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Performs a logical bitwise shift right on a whole number.
@@ -2926,12 +2900,11 @@ Scrolled the edit control:
 <section id="mthThreadID" xreflabel="threadID"><title>threadID (Class Method)</title>
 <indexterm><primary>threadID</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>threadID</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--threadID-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mththreadid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the thread identifier of the thread the method is executing in.
@@ -3017,12 +2990,11 @@ In the ok method thread ID:                 2344
 <section id="mthUnsigned" xreflabel="unsigned"><title>unsigned</title>
 <indexterm><primary>unsigned</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>unsigned</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--unsigned(--signed--)-------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthunsigned.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Casts a signed whole number to its unsigned equivalent.
@@ -3072,12 +3044,11 @@ In the ok method thread ID:                 2344
 <section id="mthUnsigned32" xreflabel="unsigned32"><title>unsigned32</title>
 <indexterm><primary>unsigned32</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>unsigned32</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--unsigned32(--signed--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthunsigned32.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Casts a 32-bit signed whole number to its 32 bit-unsigned equivalent.
@@ -3134,13 +3105,11 @@ In the ok method thread ID:                 2344
 <section id="mthVersion" xreflabel="version"><title>version (Class Method)</title>
 <indexterm><primary>version</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>version</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>-version(--+---------+-)-----------------------><
-             +-format--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthversion.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the ooDialog version string.
@@ -3226,12 +3195,11 @@ Too bad, you are still running ooRexx 4.0.0
 <section id="mthWindowFromPoint" xreflabel="windowFromPoint"><title>windowFromPoint</title>
 <indexterm><primary>windowFromPoint</primary></indexterm>
 <indexterm><primary>DlgUtil class</primary><secondary>windowFromPoint</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--windowFromPoint(--p--)-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthwindowfrompoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Retrieves the window <xref linkend="defHandle"/> of the window that contains the specified point.
@@ -3305,11 +3273,11 @@ Too bad, you are still running ooRexx 4.0.0
 <secondary>FindWindow</secondary></indexterm>
 <para>Searches the Windows application list for a specific window and
 returns its handle.</para>
-<programlisting>
-<![CDATA[
->>-FindWindow(--Caption--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnfindwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -3331,12 +3299,11 @@ returns its handle.</para>
 <section id="rtnLocate" xreflabel="Locate"><title>Locate</title>
 <indexterm><primary>Locate</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>Locate</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--Locate(--+----------+--)---------------------><
-             +--update--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnlocate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns the directory containing the Rexx source code file that <emphasis role="italic">Locate</emphasis> is executing in.
@@ -3444,11 +3411,11 @@ returns its handle.</para>
 <indexterm><primary>public routines</primary>
 <secondary>MSSleep</secondary></indexterm>
 <para>Sleeps for the specified number of milliseconds.</para>
-<programlisting>
-<![CDATA[
->>-MSSleep(--duration--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnmssleep.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -3584,12 +3551,11 @@ returns its handle.</para>
 <section id="mthIs32on64bit" xreflabel="is32on64bit"><title>is32on64bit (Class Method)</title>
 <indexterm><primary>is32on64bit</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>is32on64bit</secondary></indexterm>
-<programlisting> <![CDATA[
-
->>--is32on64bit----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthis32on64bit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running under the 32-bit ooRexx interpreter on a 64-bit version of
@@ -3601,13 +3567,11 @@ returns its handle.</para>
 <section id="mthIs64bit" xreflabel="is64bit"><title>is64bit (Class Method)</title>
 <indexterm><primary>is64bit</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>is64bit</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--is64bit--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthis64bit.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running under the 64-bit ooRexx interpreter on a 64-bit version of
@@ -3619,13 +3583,11 @@ returns its handle.</para>
 <section id="mthIsAtLeastVista" xreflabel="isAtLeastVista"><title>isAtLeastVista (Class Method)</title>
 <indexterm><primary>isAtLeastVista</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isAtLeastVista</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isAtLeastVista-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisatleastvista.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows Vista, or later. Otherwise it returns false.
@@ -3659,13 +3621,11 @@ returns its handle.</para>
 <section id="mthIsAtLeastW2K" xreflabel="isAtLeastW2K"><title>isAtLeastW2K (Class Method)</title>
 <indexterm><primary>isAtLeastW2K</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isAtLeastW2K</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isAtLeastW2K---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisatleastw2k.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 2000, or later. Otherwise it returns false.
@@ -3676,13 +3636,11 @@ returns its handle.</para>
 <section id="mthIsAtLeastW2K3" xreflabel="isAtLeastW2K3"><title>isAtLeastW2K3 (Class Method)</title>
 <indexterm><primary>isAtLeastW2K3</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isAtLeastW2K3</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isAtLeastW2K3--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisatleastw2k3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 2003, or later. Otherwise it returns false.
@@ -3693,13 +3651,11 @@ returns its handle.</para>
 <section id="mthIsAtLeastWindows7" xreflabel="isAtLeastWindows7"><title>isAtLeastWindows7 (Class Method)</title>
 <indexterm><primary>isAtLeastWindows7</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isAtLeastWindows7</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isAtLeastWindows7----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisatleastwindows7.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 7, or later. Otherwise it returns false.
@@ -3710,13 +3666,11 @@ returns its handle.</para>
 <section id="mthIsAtLeastXP" xreflabel="isAtLeastXP"><title>isAtLeastXP (Class Method)</title>
 <indexterm><primary>isAtLeastXP</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isAtLeastXP</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isAtLeastXP----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisatleastxp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows XP, or later. Otherwise it returns false.
@@ -3727,13 +3681,11 @@ returns its handle.</para>
 <section id="mthIsServer2008" xreflabel="isServer2008"><title>isServer2008 (Class Method)</title>
 <indexterm><primary>isServer2008</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isServer2008</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isServer2008---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisserver2008.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows Server 2008, otherwise false.
@@ -3744,13 +3696,11 @@ returns its handle.</para>
 <section id="mthIsServer2008R2" xreflabel="isServer2008R2"><title>isServer2008R2 (Class Method)</title>
 <indexterm><primary>isServer2008R2</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isServer2008R2</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isServer2008R2-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisserver2008r2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows Server 2008 Release 2, otherwise false.
@@ -3761,13 +3711,11 @@ returns its handle.</para>
 <section id="mthIsVista" xreflabel="isVista"><title>isVista (Class Method)</title>
 <indexterm><primary>isVista</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isVista</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isVista--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisvista.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows Vista, otherwise false.
@@ -3778,13 +3726,11 @@ returns its handle.</para>
 <section id="mthIsW2K" xreflabel="isW2K"><title>isW2K (Class Method)</title>
 <indexterm><primary>isW2K</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isW2K</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isW2K----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisw2k.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 2000, otherwise false.
@@ -3795,13 +3741,11 @@ returns its handle.</para>
 <section id="mthIsW2K3" xreflabel="isW2K3"><title>isW2K3 (Class Method)</title>
 <indexterm><primary>isW2K3</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isW2K3</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isW2K3---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisw2k3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 2003, otherwise false.
@@ -3812,13 +3756,11 @@ returns its handle.</para>
 <section id="mthIsWindows7" xreflabel="isWindows7"><title>isWindows7 (Class Method)</title>
 <indexterm><primary>isWindows7</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isWindows7</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isWindows7-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthiswindows7.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows 7, otherwise false.
@@ -3829,13 +3771,11 @@ returns its handle.</para>
 <section id="mthIsWow64" xreflabel="isWow64"><title>isWow64 (Class Method)</title>
 <indexterm><primary>isWow64</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isWow64</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isWow64--------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthiswow64.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   This is an alias for the <emphasis role="italic">is32on64bit</emphasis>() method.  WoW is Microsoft's term for running
@@ -3849,13 +3789,11 @@ returns its handle.</para>
 <section id="mthIsXP" xreflabel="isXP"><title>isXP (Class Method)</title>
 <indexterm><primary>isXP</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isXP</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isXP-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisxp.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on Windows XP, otherwise false.
@@ -3865,13 +3803,11 @@ returns its handle.</para>
 <section id="mthIsXP32" xreflabel="isXP32"><title>isXP32 (Class Method)</title>
 <indexterm><primary>isXP32</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isXP32</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isXP-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisxp32.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on 32-bit Windows XP, otherwise false.
@@ -3881,13 +3817,11 @@ returns its handle.</para>
 <section id="mthIsXP64" xreflabel="isXP64"><title>isXP64 (Class Method)</title>
 <indexterm><primary>isXP64</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>isXP64</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--isXP64---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthisxp64.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns true if the currently executing program is running on 64-bit Windows XP, otherwise false.
@@ -3897,12 +3831,11 @@ returns its handle.</para>
 <section id="mthSettingChanged" xreflabel="settingChanged"><title>settingChanged</title>
 <indexterm><primary>settingChanged</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>settingChanged</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--settingChanged(--+-----------+--+---------+--+--------+--)--><
-                     +--timeOut--+  +-,-opts--+  +-,-area-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthsettingchanged.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Sends the WM_SETTINGCHANGE to all top-level windows. Applications should invoke this method when they make changes to
@@ -4045,12 +3978,11 @@ returns its handle.</para>
 <section id="mthShellChangeNotify" xreflabel="shellChangeNotify"><title>shellChangeNotify</title>
 <indexterm><primary>shellChangeNotify</primary></indexterm>
 <indexterm><primary>OS class</primary><secondary>shellChangeNotify</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--shellChangeNotify(--+---------+-+--------+-+--------+-+--------+--)--------><
-                        +-eventID-+ +-,-opt-+ +-,-val1-+ +-,-val2-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthshellchangenotify.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Notifies the system of an event that an application has performed. An application should use this function if it
@@ -4155,13 +4087,11 @@ returns its handle.</para>
 <indexterm><primary>Play</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>Play</secondary></indexterm>
 <para>This routine is used to play audio sounds.</para>
-<programlisting>
-<![CDATA[
->>-Play(--+----------+--+---------+--)-----------><
-          +-fileName-+  +-,--YES--+
-                        +-,--LOOP-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnplay.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The Play routine can be used to play an audio file using the Windows multimedia capabilities.  When the
@@ -4300,13 +4230,11 @@ rc = play("Welcome.wav")
 
 <section id="mthNewClsPoint" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>Point class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--new(--+---+--,--+---+--)---------------------><
-          +-x-+     +-y-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthnewclspoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>Point</computeroutput> object.
@@ -4391,14 +4319,17 @@ Changed point q to be at (150,300)
 <section id="atrXClsPoint" xreflabel="x"><title>x (Attribute)</title>
 <indexterm><primary>x</primary><secondary>Point class</secondary></indexterm>
 <indexterm><primary>Point class</primary><secondary>x</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--x--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrxclspoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--x=number-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrxclspoint_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the x coordinate of the <computeroutput>Point</computeroutput>.
@@ -4436,14 +4367,17 @@ Changed point q to be at (150,300)
 <section id="atrYClsPoint" xreflabel="y"><title>y (Attribute)</title>
 <indexterm><primary>y</primary><secondary>Point class</secondary></indexterm>
 <indexterm><primary>Point class</primary><secondary>y</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--y--------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atryclspoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--y=number-------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atryclspoint_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the y coordinate of the <computeroutput>Point</computeroutput>.
@@ -4481,12 +4415,11 @@ Changed point q to be at (150,300)
 <section id="mthPlus" xreflabel="+"><title>+ (addition)</title>
 <indexterm><primary>+</primary></indexterm>
 <indexterm><primary>Point class</primary><secondary>+</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--"+"--point2----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthplus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">+</emphasis> method adds the X and Y attributes of this point to another
@@ -4546,12 +4479,11 @@ Changed point q to be at (150,300)
 <section id="mthMinus" xreflabel="-"><title>- (subtraction)</title>
 <indexterm><primary>-</primary></indexterm>
 <indexterm><primary>Point class</primary><secondary>-</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--"-"--point2----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthminus.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic"></emphasis> method subtracts the X and Y attributes of this point from another
@@ -4612,12 +4544,11 @@ Changed point q to be at (150,300)
 <section id="mthCopyClsPoint" xreflabel="copy"><title>copy</title>
 <indexterm><primary>copy</primary><secondary>PointClass</secondary></indexterm>
 <indexterm><primary>Point class</primary><secondary>copy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--copy-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcopyclspoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a new <computeroutput>Point</computeroutput> object that represents the same coordinates as this point.
@@ -4674,12 +4605,11 @@ Changed point q to be at (150,300)
 <section id="mthDecr" xreflabel="decr"><title>decr</title>
 <indexterm><primary>decr</primary></indexterm>
 <indexterm><primary>Point class</primary><secondary>decr</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--decr(--+--------+--+---------+--)------------><
-           +--decrX-+  +-,-decrY-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthdecr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Decrements this point's x and y attributes by the specified amount.
@@ -4749,12 +4679,11 @@ Changed point q to be at (150,300)
 <section id="mthIncr" xreflabel="incr"><title>incr</title>
 <indexterm><primary>incr</primary></indexterm>
 <indexterm><primary>Point class</primary><secondary>incr</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--incr(--+--------+--+---------+--)------------><
-           +--incrX-+  +-,-incrY-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthincr.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Increments this point's x and y attributes by the specified amount.
@@ -4823,12 +4752,11 @@ Changed point q to be at (150,300)
 <section id="mthInRect" xreflabel="inRect"><title>inRect</title>
 <indexterm><primary>inRect</primary></indexterm>
 <indexterm><primary>Point class</primary><secondary>inRect</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--inRect(--rect--)-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthinrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Tests if this point is within a specified rectangular area.
@@ -4898,12 +4826,11 @@ Changed point q to be at (150,300)
 <section id="mthStringPoint" xreflabel="string"><title>string</title>
 <indexterm><primary>string</primary><secondary>Point class</secondary></indexterm>
 <indexterm><primary>Point class</primary><secondary>string</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--string---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthstringpoint.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">string</emphasis> method over-rides the <computeroutput>.Object</computeroutput> classes
@@ -5018,14 +4945,11 @@ Changed point q to be at (150,300)
 
 <section id="mthNewClsRect" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>Rect class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--new(--+------+--+--------+--+---------+--+----------+--)----><
-          +-left-+  +-,-top--+  +-,-right-+  +-,-bottom-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthnewclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Instantiates a new <computeroutput>Rect</computeroutput> object.
@@ -5126,14 +5050,17 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="atrBottomClsRect" xreflabel="bottom"><title>bottom (Attribute)</title>
 <indexterm><primary>bottom</primary><secondary>Rect class</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>bottom</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--bottom---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrbottomclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--bottom=number--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrbottomclsrect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">bottom</emphasis> attribute reflects the y coordinate of the bottom right corner of the
@@ -5172,14 +5099,17 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="atrLeftClsRect" xreflabel="left"><title>left (Attribute)</title>
 <indexterm><primary>left</primary><secondary>Rect class</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>left</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--left-----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrleftclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--left=number----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrleftclsrect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">left</emphasis> attribute reflects the x coordinate of the upper left corner of the
@@ -5218,14 +5148,17 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="atrRightClsRect" xreflabel="right"><title>right (Attribute)</title>
 <indexterm><primary>right</primary><secondary>Rect class</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>right</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--right----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrrightclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--right=number---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrrightclsrect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">right</emphasis> attribute reflects the x coordinate of the bottom right corner of the
@@ -5265,14 +5198,17 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="atrTopClsRect" xreflabel="top"><title>top (Attribute)</title>
 <indexterm><primary>top</primary><secondary>Rect class</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>top</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--top------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrtopclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--top=number-----------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrtopclsrect_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">top</emphasis> attribute reflects the y coordinate of the upper left corner of the
@@ -5310,11 +5246,11 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="mthCopyClsRect" xreflabel="copy"><title>copy</title>
 <indexterm><primary>copy</primary><secondary>RectClass</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>copy</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--copy-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcopyclsrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Returns a new <computeroutput>Rect</computeroutput> object with the same coordinates as this rectangle.
@@ -5366,12 +5302,11 @@ New upper corner (55,75) new lower corner 110,125)
 <section id="mthStringRect" xreflabel="string"><title>string</title>
 <indexterm><primary>string</primary><secondary>Rect class</secondary></indexterm>
 <indexterm><primary>Rect class</primary><secondary>string</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--string---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthstringrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">string</emphasis> method over-rides the <computeroutput>.Object</computeroutput> classes
@@ -5424,11 +5359,11 @@ New upper corner (55,75) new lower corner 110,125)
 <indexterm><primary>public routines</primary>
 <secondary>ScreenSize</secondary></indexterm>
 <para>Obtains the screen size in dialog units and in pixels.</para>
-<programlisting>
-<![CDATA[
->>-ScreenSize()----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnscreensize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para></para>
 <variablelist>
@@ -5532,13 +5467,11 @@ say 'The monitor is' size[3] 'pixels wide and' size[4] 'pixels high.'
 
 <section id="mthNewClsSize" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary><secondary>Size class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>-.Size~new(--+-------+--,--+---------+--)------><
-               +-width-+     +-height--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthnewclssize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 <para>
   Instantiates a new <computeroutput>Size</computeroutput> object with the dimensions specified.
 </para>
@@ -5627,14 +5560,17 @@ New width: 100 new height: 300
 <section id="atrHeightClsSize" xreflabel="height"><title>height (Attribute)</title>
 <indexterm><primary>height</primary><secondary>Size class</secondary></indexterm>
 <indexterm><primary>Size class</primary><secondary>height</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--height---------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrheightclssize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--height=number--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrheightclssize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of the <computeroutput>Size</computeroutput> object.
@@ -5678,14 +5614,17 @@ New width: 100 new height: 300
 <section id="atrWidthClsSize" xreflabel="width"><title>width (Attribute)</title>
 <indexterm><primary>width</primary><secondary>Size class</secondary></indexterm>
 <indexterm><primary>Size class</primary><secondary>width</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--width----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrwidthclssize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--width=number---------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrwidthclssize_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of the <computeroutput>Size</computeroutput> object.
@@ -5722,23 +5661,77 @@ New width: 100 new height: 300
 
 <section id="mthComparsion" xreflabel="Comparison"><title>Comparison Operators</title>
 <indexterm><primary>Size class</primary><secondary>comparison operators</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--sizeObj1 =   sizeObj2------------------------><
->>--sizeObj1 ==  sizeObj2------------------------><
->>--sizeObj1 \=  sizeObj2------------------------><
->>--sizeObj1 \== sizeObj2------------------------><
->>--sizeObj1 <   sizeObj2------------------------><
->>--sizeObj1 <<  sizeObj2------------------------><
->>--sizeObj1 <=  sizeObj2------------------------><
->>--sizeObj1 <<= sizeObj2------------------------><
->>--sizeObj1 >   sizeObj2------------------------><
->>--sizeObj1 >>  sizeObj2------------------------><
->>--sizeObj1 >=  sizeObj2------------------------><
->>--sizeObj1 >>= sizeObj2------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion_eq2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion3.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion4.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion5.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion6.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion7.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion8.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion9.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthcomparsion10.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The comparsion operators allow one <computeroutput>Size</computeroutput> object to be compared to another
@@ -5847,12 +5840,11 @@ New width: 100 new height: 300
 <section id="mthEquateTo" xreflabel="equateTo"><title>equateTo</title>
 <indexterm><primary>equateTo</primary></indexterm>
 <indexterm><primary>Size class</primary><secondary>equateTo</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--equateTo(--otherSize--)----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthequateto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">equateTo</emphasis> method sets the width and height attributes of this
@@ -5927,12 +5919,11 @@ s2: a Size (2, 3)
 <section id="mthStringSize" xreflabel="string"><title>string</title>
 <indexterm><primary>string</primary><secondary>Size class</secondary></indexterm>
 <indexterm><primary>Size class</primary><secondary>string</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--string---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthstringsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">string</emphasis> method over-rides the <computeroutput>.Object</computeroutput> classes
@@ -6106,11 +6097,11 @@ s2: a Size (2, 3)
 <section id="atrCMouseButtons" xreflabel="cMouseButtons"><title>cMouseButtons (Attribute)</title>
 <indexterm><primary>cMouseButtons</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cMouseButtons</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cMouseButtons--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcmousebuttons.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the number of buttons on a mouse.
@@ -6136,11 +6127,11 @@ s2: a Size (2, 3)
 <section id="atrCxCursor" xreflabel="cxCursor"><title>cxCursor (Attribute)</title>
 <indexterm><primary>cxCursor</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxCursor-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxcursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of a cursor, in pixels.
@@ -6166,11 +6157,11 @@ s2: a Size (2, 3)
 <section id="atrCxDrag" xreflabel="cxDrag"><title>cxDrag (Attribute)</title>
 <indexterm><primary>cxDrag</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxDrag</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxDrag---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxdrag.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of the drag rectangle in pixels. The drag rectangle is a rectangle that is centered on a drag point
@@ -6200,11 +6191,11 @@ s2: a Size (2, 3)
 <section id="atrCxFixedFrame" xreflabel="cxFixedFrame"><title>cxFixedFrame (Attribute)</title>
 <indexterm><primary>cxFixedFrame</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxFixedFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxFixedFrame---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxfixedframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the thickness of a frame around the perimeter of a window that has a caption but is not sizable, in pixels.
@@ -6232,11 +6223,11 @@ s2: a Size (2, 3)
 <section id="atrCxIcon" xreflabel="cxIcon"><title>cxIcon (Attribute)</title>
 <indexterm><primary>cxIcon</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxIcon---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the default width of an icon, in pixels.
@@ -6262,11 +6253,11 @@ s2: a Size (2, 3)
 <section id="atrCxScreen" xreflabel="cxScreen"><title>cxScreen (Attribute)</title>
 <indexterm><primary>cxScreen</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxScreen</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxScreen-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxscreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of the screen of the primary display monitor, in pixels.
@@ -6292,12 +6283,11 @@ s2: a Size (2, 3)
 <section id="atrCxSize" xreflabel="cxSize"><title>cxSize (Attribute)</title>
 <indexterm><primary>cxSize</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxSize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxSize---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of a button in a window caption or title bar, in pixels.
@@ -6323,11 +6313,11 @@ s2: a Size (2, 3)
 <section id="atrCxSmIcon" xreflabel="cxSmIcon"><title>cxSmIcon (Attribute)</title>
 <indexterm><primary>cxSmIcon</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxSmIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxSmIcon-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxsmicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the recommended width of a small icon, in pixels. Small icons typically appear in window captions and in small
@@ -6354,11 +6344,11 @@ s2: a Size (2, 3)
 <section id="atrCxVscroll" xreflabel="cxVscroll"><title>cxVscroll (Attribute)</title>
 <indexterm><primary>cxVscroll</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cxVscroll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxVscroll------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcxvscroll.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of a vertical scroll bar.
@@ -6384,11 +6374,11 @@ s2: a Size (2, 3)
 <section id="atrCyCaption" xreflabel="cyCaption"><title>cyCaption (Attribute)</title>
 <indexterm><primary>cyCaption</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyCaption</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyCaption------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcycaption.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The height of a caption area.
@@ -6414,11 +6404,11 @@ s2: a Size (2, 3)
 <section id="atrCyCursor" xreflabel="cyCursor"><title>cyCursor (Attribute)</title>
 <indexterm><primary>cyCursor</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyCursor</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyCursor-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcycursor.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of a cursor, in pixels.
@@ -6444,11 +6434,11 @@ s2: a Size (2, 3)
 <section id="atrCyDrag" xreflabel="cyDrag"><title>cyDrag (Attribute)</title>
 <indexterm><primary>cyDrag</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyDrag</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyDrag---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcydrag.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of the drag rectangle in pixels. The drag rectangle is a rectangle that is centered on a drag
@@ -6478,11 +6468,11 @@ s2: a Size (2, 3)
 <section id="atrCyFixedFrame" xreflabel="cyFixedFrame"><title>cyFixedFrame (Attribute)</title>
 <indexterm><primary>cyFixedFrame</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyFixedFrame</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyFixedFrame---------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcyfixedframe.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the thickness of a frame around the perimeter of a window that has a caption but is not sizable, in pixels.
@@ -6510,11 +6500,11 @@ s2: a Size (2, 3)
 <section id="atrCyHscroll" xreflabel="cyHscroll"><title>cyHscroll (Attribute)</title>
 <indexterm><primary>cyHscroll</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyHscroll</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyHscroll------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcyhscroll.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of a horizontal scroll bar.
@@ -6540,11 +6530,11 @@ s2: a Size (2, 3)
 <section id="atrCyIcon" xreflabel="cyIcon"><title>cyIcon (Attribute)</title>
 <indexterm><primary>cyIcon</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyIcon---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcyicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the default height of an icon, in pixels.
@@ -6570,11 +6560,11 @@ s2: a Size (2, 3)
 <section id="atrCyMenu" xreflabel="cyMenu"><title>cyMenu (Attribute)</title>
 <indexterm><primary>cyMenu</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyMenu</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyMenu---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcymenu.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of a single-line menu bar.
@@ -6600,11 +6590,11 @@ s2: a Size (2, 3)
 <section id="atrCyScreen" xreflabel="cyScreen"><title>cyScreen (Attribute)</title>
 <indexterm><primary>cyScreen</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cyScreen</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyScreen-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcyscreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the hight of the screen of the primary display monitor, in pixels.
@@ -6630,12 +6620,11 @@ s2: a Size (2, 3)
 <section id="atrCySize" xreflabel="cySize"><title>cySize (Attribute)</title>
 <indexterm><primary>cySize</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cySize</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cySize---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcysize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of a button in a window caption or title bar, in pixels.
@@ -6661,11 +6650,11 @@ s2: a Size (2, 3)
 <section id="atrCySmIcon" xreflabel="cySmIcon"><title>cySmIcon (Attribute)</title>
 <indexterm><primary>cySmIcon</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>cySmIcon</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cySmIcon-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrcysmicon.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the recommended height of a small icon, in pixels. Small icons typically appear in window captions and in small
@@ -6692,11 +6681,11 @@ s2: a Size (2, 3)
 <section id="atrMenuDropAlignment" xreflabel="menuDropAlignment"><title>menuDropAlignment (Attribute)</title>
 <indexterm><primary>menuDropAlignment</primary></indexterm>
 <indexterm><primary>SM class</primary><secondary>menuDropAlignment</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--menuDropAlignment-------------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmenudropalignment.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether drop-down menus are right aligned or not.
@@ -6812,12 +6801,11 @@ s2: a Size (2, 3)
 <section id="cnstWHEEL-PAGESCROLL" xreflabel="WHEEL_PAGESCROLL"><title>WHEEL_PAGESCROLL (Constant)</title>
 <indexterm><primary>WHEEL_PAGESCROLL</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>WHEEL_PAGESCROLL</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--val=.SPI~WHEEL_PAGESCROLL--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_cnstwheel_pagescroll_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   <emphasis role="italic">WHEEL_PAGESCROLL</emphasis> is a value defined by the Windows <xref linkend="defPlatformSDK"/>
@@ -6829,14 +6817,17 @@ s2: a Size (2, 3)
 <section id="atrDragHeight" xreflabel="dragHeight"><title>dragHeight (Attribute)</title>
 <indexterm><primary>dragHeight</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>dragHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dragHeight-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrdragheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--dragHeight=height----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrdragheight_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of the drag rectangle. The drag rectangle is the rectangle used to detect the start of a drag
@@ -6878,14 +6869,17 @@ s2: a Size (2, 3)
 <section id="atrDragWidth" xreflabel="dragWidth"><title>dragWidth (Attribute)</title>
 <indexterm><primary>dragWidth</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>dragWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--dragWidth------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrdragwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--dragWidth=width------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrdragwidth_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of the drag rectangle. The drag rectangle is the rectangle used to detect the start of a drag
@@ -6927,14 +6921,17 @@ s2: a Size (2, 3)
 <section id="atrMenuAnimation" xreflabel="menuAnimation"><title>menuAnimation (Attribute)</title>
 <indexterm><primary>menuAnimation</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>menuAnimation</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--menuAnimation--------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmenuanimation.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--menuAnimation = onOff------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmenuanimation_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether menu animation is on or off.
@@ -6974,14 +6971,17 @@ s2: a Size (2, 3)
 <section id="atrMenuFade" xreflabel="menuFade"><title>menuFade (Attribute)</title>
 <indexterm><primary>menuFade</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>menuFade</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--menuFade-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmenufade.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--menuFade = onOff-----------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmenufade_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects whether menu animation uses fade or slide animation.
@@ -7022,14 +7022,17 @@ s2: a Size (2, 3)
 <section id="atrMouseHoverHeight" xreflabel="mouseHoverHeight"><title>mouseHoverHeight (Attribute)</title>
 <indexterm><primary>mouseHoverHeight</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>mouseHoverHeight</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mouseHoverHeight-----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehoverheight.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mouseHoverHeight=height----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehoverheight_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the height of the hover rectangle. The hover rectangle is the rectangle within which the mouse pointer has
@@ -7073,14 +7076,17 @@ s2: a Size (2, 3)
 <section id="atrMouseHoverTime" xreflabel="mouseHoverTime"><title>mouseHoverTime (Attribute)</title>
 <indexterm><primary>mouseHoverTime</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>mouseHoverTime</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mouseHoverTime-------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehovertime.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mouseHoverTime=milliseconds------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehovertime_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the time, in milliseconds the mouse must remain in the hover rectangle to generate a MOUSEHOVER notification.
@@ -7123,14 +7129,17 @@ s2: a Size (2, 3)
 <section id="atrMouseHoverWidth" xreflabel="mouseHoverWidth"><title>mouseHoverWidth (Attribute)</title>
 <indexterm><primary>mouseHoverWidth</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>mouseHoverWidth</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mouseHoverWidth------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehoverwidth.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mouseHoverWidth=width------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrmousehoverwidth_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the width of the hover rectangle. The hover rectangle is the rectangle  within which the mouse pointer has to
@@ -7174,14 +7183,17 @@ s2: a Size (2, 3)
 <section id="atrUpdateFlag" xreflabel="updateFlag"><title>updateFlag (Attribute)</title>
 <indexterm><primary>updateFlag</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>updateFlag</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--updateFlag-----------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrupdateflag.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--updateFlag=newFlag---------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrupdateflag_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   The <emphasis role="italic">updateFlag</emphasis> attribute allows the programmer to direct the operating system to
@@ -7275,14 +7287,17 @@ s2: a Size (2, 3)
 <section id="atrWheelScrollLines" xreflabel="wheelScrollLines"><title>wheelScrollLines (Attribute)</title>
 <indexterm><primary>wheelScrollLines</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>wheelScrollLines</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--wheelScrollLines-----------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrwheelscrolllines.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--wheelScrollLines=count-----------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrwheelscrolllines_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the number of lines to scroll when the vertical mouse wheel is moved. The number is a non-negative whole
@@ -7344,14 +7359,17 @@ s2: a Size (2, 3)
 <section id="atrWorkArea" xreflabel="workArea"><title>workArea (Attribute)</title>
 <indexterm><primary>workArea</primary></indexterm>
 <indexterm><primary>SPI class</primary><secondary>workArea</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--workArea-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrworkarea.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--workArea=rArea-------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_atrworkarea_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Reflects the size of the work area on the screen as a <computeroutput>.Rect</computeroutput> object.  The work area is
@@ -8316,12 +8334,11 @@ System error code: 2
 <section id="mthKey2Name" xreflabel="key2name"><title>key2name</title>
 <indexterm><primary>key2name</primary></indexterm>
 <indexterm><primary>VK class</primary><secondary>key2name</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--key2name(--numericCode--)--------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthkey2name.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Converts a numeric virtual key code into the string version of its constant name.
@@ -8696,13 +8713,11 @@ else if key == .VK~INSERT then
 <section id="mthNewClsWindow" xreflabel="new"><title>new (Class Method)</title>
 <indexterm><primary>new</primary>
 <secondary>Window class</secondary></indexterm>
-<programlisting>
-<![CDATA[
-
->>--new(--hwnd--)--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_mthnewclswindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Given a window <xref linkend="defHandle"/>, instantiates a new <computeroutput>Window</computeroutput>
@@ -8752,153 +8767,168 @@ else if key == .VK~INSERT then
 </section>
 
 <section id="wbwInitCode" xreflabel="initCode"><title>initCode (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrInitCode"/>
+<para>WindowBase::<xref linkend="atrInitCode"/></para>
 
-<![CDATA[
->>--initCode-------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwinitcode.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--initCode=code--------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwinitcode_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwHwnd" xreflabel="hwnd"><title>hwnd (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrHwnd"/>
+<para>WindowBase::<xref linkend="atrHwnd"/></para>
 
-<![CDATA[
->>--hwnd-----------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwhwnd.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwFactorX" xreflabel="factorX"><title>factorX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorX"/>
+<para>WindowBase::<xref linkend="atrFactorX"/></para>
 
-<![CDATA[
->>--factorX--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwfactorx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorX=ratio--------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwfactorx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwFactorY" xreflabel="factorY"><title>factorY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrFactorY"/>
+<para>WindowBase::<xref linkend="atrFactorY"/></para>
 
-<![CDATA[
->>--factorY--------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwfactory.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--factorY=ratio--------------------------------><
-]]>
-
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwfactory_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwPixelCX" xreflabel="pixelCX"><title>pixelCX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCX"/>
+<para>WindowBase::<xref linkend="atrPixelCX"/></para>
 
-<![CDATA[
->>--pixelCX--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwpixelcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwPixelCY" xreflabel="pixelCY"><title>pixelCY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrPixelCY"/>
+<para>WindowBase::<xref linkend="atrPixelCY"/></para>
 
-<![CDATA[
->>--pixelCY--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwpixelcy.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwSizeX" xreflabel="sizeX"><title>sizeX (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeX"/>
+<para>WindowBase::<xref linkend="atrSizeX"/></para>
 
-<![CDATA[
->>--sizeX----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsizex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeX=dialogUnits----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsizex_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 <section id="wbwSizeY" xreflabel="sizeY"><title>sizeY (Attribute)</title>
-<programlisting>
-WindowBase::<xref linkend="atrSizeY"/>
+<para>WindowBase::<xref linkend="atrSizeY"/></para>
 
-<![CDATA[
->>--sizeY----------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsizey.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--sizeY=dialogUnits----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsizey_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwClear" xreflabel="clear"><title>clear</title>
-<programlisting>
-WindowBase::<xref linkend="mthClear"/>
+<para>WindowBase::<xref linkend="mthClear"/></para>
 
-<![CDATA[
->>--clear----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwclear.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwClient2screen" xreflabel="client2screen"><title>client2screen</title>
-<programlisting>
-WindowBase::<xref linkend="mthClient2screen"/>
+<para>WindowBase::<xref linkend="mthClient2screen"/></para>
 
-<![CDATA[
->>--client2screen(--pointOrRect--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwclient2screen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwClientRect" xreflabel="clientRect"><title>clientRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthClientRect"/>
+<para>WindowBase::<xref linkend="mthClientRect"/></para>
 
-<![CDATA[
->>--clientRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwClientToScreen" xreflabel="clientToScreen"><title>clientToScreen</title>
-<programlisting>
-WindowBase::<xref linkend="mthClientToScreen"/>
+<para>WindowBase::<xref linkend="mthClientToScreen"/></para>
 
-<![CDATA[
->>--clientToScreen(--x--,--y--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwclienttoscreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwDisable" xreflabel="disable"><title>disable</title>
-<programlisting>
-WindowBase::<xref linkend="mthDisable"/>
+<para>WindowBase::<xref linkend="mthDisable"/></para>
 
-<![CDATA[
->>--disable--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwdisable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -8913,443 +8943,460 @@ WindowBase::<xref linkend="mthDisplay"/>
 
 
 <section id="wbwDraw" xreflabel="draw"><title>draw</title>
-<programlisting>
-WindowBase::<xref linkend="mthDraw"/>
+<para>WindowBase::<xref linkend="mthDraw"/></para>
 
-<![CDATA[
->>--draw-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwEnable" xreflabel="enable"><title>enable</title>
-<programlisting>
-WindowBase::<xref linkend="mthEnable"/>
+<para>WindowBase::<xref linkend="mthEnable"/></para>
 
-<![CDATA[
->>--enable---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwenable.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwForegroundWindow" xreflabel="foregroundWindow"><title>foregroundWindow</title>
-<programlisting>
-WindowBase::<xref linkend="mthForegroundWindow"/>
+<para>WindowBase::<xref linkend="mthForegroundWindow"/></para>
 
-<![CDATA[
->>--foregroundWindow-----------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwforegroundwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetClientRect" xreflabel="getClientRect"><title>getClientRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetClientRect"/>
+<para>WindowBase::<xref linkend="mthGetClientRect"/></para>
 
-<![CDATA[
->>--getClientRect(--+------+--)------------------><
-                    +-hwnd-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetclientrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetExStyleRaw" xreflabel="getExStyleRaw"><title>getExStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetExStyleRaw"/>
+<para>WindowBase::<xref linkend="mthGetExStyleRaw"/></para>
 
-<![CDATA[
->>--getExStyleRaw--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetexstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetID" xreflabel="getID"><title>getID</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetID"/>
+<para>WindowBase::<xref linkend="mthGetID"/></para>
 
-<![CDATA[
->>--getID----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetPos" xreflabel="getPos"><title>getPos</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetPos"/>
+<para>WindowBase::<xref linkend="mthGetPos"/></para>
 
-<![CDATA[
->>--getPos---------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetRealPos" xreflabel="getRealPos"><title>getRealPos</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetSize"/>
+<para>WindowBase::<xref linkend="mthGetSize"/></para>
 
-<![CDATA[
->>--getRealPos-----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetrealpos.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetRealSize" xreflabel="getRealSize"><title>getRealSize</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetRealSize"/>
+<para>WindowBase::<xref linkend="mthGetRealSize"/></para>
 
-<![CDATA[
->>--getRealSize----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetrealsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetRect" xreflabel="getRect"><title>getRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetRect"/>
+<para>WindowBase::<xref linkend="mthGetRect"/></para>
 
-<![CDATA[
->>--getRect--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetSize" xreflabel="getSize"><title>getSize</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetSize"/>
+<para>WindowBase::<xref linkend="mthGetSize"/></para>
 
-<![CDATA[
->>--getSize--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetsize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetStyleRaw" xreflabel="getStyleRaw"><title>getStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetStyleRaw"/>
+<para>WindowBase::<xref linkend="mthGetStyleRaw"/></para>
 
-<![CDATA[
->>--getStyleRaw----------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetText" xreflabel="getText"><title>getText</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetText"/>
+<para>WindowBase::<xref linkend="mthGetText"/></para>
 
-<![CDATA[
->>--getText--------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetTextSizePx" xreflabel="getTextSizePx"><title>getTextSizePx</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetTextSizePx"/>
+<para>WindowBase::<xref linkend="mthGetTextSizePx"/></para>
 
-<![CDATA[
->>--getTextSizePx(-text--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgettextsizepx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwGetTextSizeScreen" xreflabel="getTextSizeScreen"><title>getTextSizeScreen</title>
-<programlisting>
-WindowBase::<xref linkend="mthGetTextSizeScreen"/>
+<para>WindowBase::<xref linkend="mthGetTextSizeScreen"/></para>
 
-<![CDATA[
->>--getTextSizeScreen(-text--+---------+--+------------+--+-------------+-)----><
-                             +-,-type--+  +-,-fontSrc--+  +-,-fontSize--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwgettextsizescreen.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwHide" xreflabel="hide"><title>hide</title>
-<programlisting>
-WindowBase::<xref linkend="mthHide"/>
+<para>WindowBase::<xref linkend="mthHide"/></para>
 
-<![CDATA[
->>--hide-----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwhide.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwHideFast" xreflabel="hideFast"><title>hideFast</title>
-<programlisting>
-WindowBase::<xref linkend="mthHideFast"/>
+<para>WindowBase::<xref linkend="mthHideFast"/></para>
 
-<![CDATA[
->>--hideFast-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwhidefast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwIsEnabled" xreflabel="isEnabled"><title>isEnabled</title>
-<programlisting>
-WindowBase::<xref linkend="mthIsEnabled"/>
+<para>WindowBase::<xref linkend="mthIsEnabled"/></para>
 
-<![CDATA[
->>--isEnabled------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwisenabled.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwIsVisible" xreflabel="isVisible"><title>isVisible</title>
-<programlisting>
-WindowBase::<xref linkend="mthIsVisible"/>
+<para>WindowBase::<xref linkend="mthIsVisible"/></para>
 
-<![CDATA[
->>--isVisible------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwisvisible.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwMove" xreflabel="move"><title>move</title>
-<programlisting>
-WindowBase::<xref linkend="mthMove"/>
+<para>WindowBase::<xref linkend="mthMove"/></para>
 
-<![CDATA[
->>--move(--xPos--,--yPos--+-------------+--)-----><
-                          +-,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwmove.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwMoveTo" xreflabel="moveTo"><title>moveTo</title>
-<programlisting>
-WindowBase::<xref linkend="mthMoveTo"/>
+<para>WindowBase::<xref linkend="mthMoveTo"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--moveTo(--point--+--------------+--)----------><
-                    +--,-showOpts--+
-Form 2:
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwmoveto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--moveTo(--x,--y--+--------------+--)----------><
-                    +--,-showOpts--+
-Generic form:
+<para>Form 2:</para>
 
->>--moveTo(--newPos--+--------------+--)---------><
-                     +--,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwmoveto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Generic form:</para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwmoveto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwRedraw" xreflabel="redraw"><title>redraw</title>
-<programlisting>
-WindowBase::<xref linkend="mthRedraw"/>
+<para>WindowBase::<xref linkend="mthRedraw"/></para>
 
-<![CDATA[
->>--redraw---------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwredraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwRedrawClient" xreflabel="redrawClient"><title>redrawClient</title>
-<programlisting>
-WindowBase::<xref linkend="mthRedrawClient"/>
+<para>WindowBase::<xref linkend="mthRedrawClient"/></para>
 
-<![CDATA[
->>--redrawClient(--+------------+--)-------------><
-                   +--eraseBkg--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwredrawclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwResize" xreflabel="resize"><title>resize</title>
-<programlisting>
-WindowBase::<xref linkend="mthResize"/>
+<para>WindowBase::<xref linkend="mthResize"/></para>
 
-<![CDATA[
->>--resize(--width--,--height--+-------------+--)---------------><
-                               +-,-showOpts--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwresize.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwResizeTo" xreflabel="resizeTo"><title>resizeTo</title>
-<programlisting>
-WindowBase::<xref linkend="mthResizeTo"/>
+<para>WindowBase::<xref linkend="mthResizeTo"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--resizeTo(--size--)---------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwresizeto.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--resizeTo(--cx,--cy--)------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwresizeto2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--resizeTo(--newSize--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwresizeto3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwScreen2client" xreflabel="screen2client"><title>screen2client</title>
-<programlisting>
-WindowBase::<xref linkend="mthScreen2client"/>
+<para>WindowBase::<xref linkend="mthScreen2client"/></para>
 
-<![CDATA[
->>--screen2client(--pointOrRect--)---------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwscreen2client.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwScreenToClient" xreflabel="screenToClient"><title>screenToClient</title>
-<programlisting>
-WindowBase::<xref linkend="mthScreenToClient"/>
+<para>WindowBase::<xref linkend="mthScreenToClient"/></para>
 
-<![CDATA[
->>--screenToClient(--x--,--y--)------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwscreentoclient.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSendMessage" xreflabel="sendMessage"><title>sendMessage</title>
-<programlisting>
-WindowBase::<xref linkend="mthSendMessage"/>
+<para>WindowBase::<xref linkend="mthSendMessage"/></para>
 
-<![CDATA[
->>--sendMessage(--id--,--msg--,--wParam--,--lParam--)-----------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsendmessage.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSendMessageHandle" xreflabel="sendMessageHandle"><title>sendMessageHandle</title>
-<programlisting>
-<xref linkend="mthSendMessageHandle"/>
+<para><xref linkend="mthSendMessageHandle"/></para>
 
-<![CDATA[
->>--sendMessageHandle(--id--,--msg--,--wParam--,--lParam--)-----><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsendmessagehandle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSetRect" xreflabel="setRect"><title>setRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetRect"/>
+<para>WindowBase::<xref linkend="mthSetRect"/></para>
 
-<![CDATA[
-Form 1:
+<para>Form 1:</para>
 
->>--setRect(--rectangle--+------------+--)-------><
-                         +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsetrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 2:
+<para>Form 2:</para>
 
->>--setRect(--point--,--size--+------------+--)-----------------><
-                              +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsetrect2.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Form 3:
+<para>Form 3:</para>
 
->>--setRect(--x-,--y-,--cx-,--cy--+------------+--)-------------><
-                                  +-,-showOpts-+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsetrect3.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
-Generic form:
+<para>Generic form:</para>
 
->>--setRect(--ptSizeRectangle--+------------+--)----------------><
-                               +-,-showOpts-+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsetrect4.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSetStyleRaw" xreflabel="setStyleRaw"><title>setStyleRaw</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetStyleRaw"/>
+<para>WindowBase::<xref linkend="mthSetStyleRaw"/></para>
 
-<![CDATA[
->>--setStyleRaw(--value--)-----------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsetstyleraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSetText" xreflabel="setText"><title>setText</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetText"/>
+<para>WindowBase::<xref linkend="mthSetText"/></para>
 
-<![CDATA[
->>--setText(--newText--)-------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsettext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwSetTitle" xreflabel="setTitle"><title>setTitle</title>
-<programlisting>
-WindowBase::<xref linkend="mthSetTitleClsWindowBase"/>
+<para>WindowBase::<xref linkend="mthSetTitleClsWindowBase"/></para>
 
-<![CDATA[
->>--setTitle(--newText--)------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwsettitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwShowFast" xreflabel="showFast"><title>showFast</title>
-<programlisting>
-WindowBase::<xref linkend="mthShowFast"/>
+<para>WindowBase::<xref linkend="mthShowFast"/></para>
 
-<![CDATA[
->>--showFast-------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwshowfast.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwTitle" xreflabel="title"><title>title</title>
-<programlisting>
-WindowBase::<xref linkend="mthTitle"/>
+<para>WindowBase::<xref linkend="mthTitle"/></para>
 
-<![CDATA[
->>--title----------------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwtitle.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
 <section id="wbwTitleEquals" xreflabel="title="><title>title=</title>
-<programlisting>
-WindowBase::<xref linkend="mthTitleEquals"/>
+<para>WindowBase::<xref linkend="mthTitleEquals"/></para>
 
-<![CDATA[
->>--title=newText--------------------------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwtitleequals_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 
@@ -9364,14 +9411,13 @@ WindowBase::<xref linkend="mthUpdateClsWindowBase"/>
 
 
 <section id="wbwWindowRect" xreflabel="windowRect"><title>windowRect</title>
-<programlisting>
-WindowBase::<xref linkend="mthWindowRect"/>
+<para>WindowBase::<xref linkend="mthWindowRect"/></para>
 
-<![CDATA[
->>--windowRect(--+--------+--)-------------------><
-                 +--hwnd--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_wbwwindowrect.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </section>
 
 </section> <!-- End Window Class -->
@@ -9380,11 +9426,11 @@ WindowBase::<xref linkend="mthWindowRect"/>
 <section id="rtnWinTimer" xreflabel="WinTimer"><title>WinTimer Routine</title>
 <indexterm><primary>WinTimer</primary></indexterm>
 <indexterm><primary>public routines</primary><secondary>WinTimer</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--WinTimer(--mode--,--msOrID--)----------------><
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/utilityclasses/utilityclasses_rtnwintimer.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   Creates, waits on, or releases, depending on <emphasis role="italic">mode</emphasis>, a periodic Windows timer.

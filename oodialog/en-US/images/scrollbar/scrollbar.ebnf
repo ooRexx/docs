@@ -1,0 +1,19 @@
+scrollbar_tmthnewscrollbar ::= 'newScrollBar(' id ')'
+
+scrollbar_tmthcreatescrollbar ::= 'createScrollBar(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+scrollbar_tmthconnectscrollbarevent ::= 'connectScrollBarEvent(' id ',' event ( ',' methodName )? ( ',' willReply )? ')'
+
+scrollbar_tmthconnectallsbevents ::= 'connectAllSBEvents(' id ',' mName ( ',' mn )? ( ',' mx )? ( ',' p )? ( ',' willReply )? ')'
+
+scrollbar_tmthconnecteachsbevent ::= 'connectEachSBEvent(' id ',' mthWhenUp ',' mthWhenDown ( ',' mthWhenDrag )? ( ',' min )? ( ',' max )? ( ',' pos )? ( ',' mthPgUp )? ( ',' mthPgDn )? ( ',' mthTop )? ( ',' mthBottom )? ( ',' mthTrack )? ( ',' mthEndSc )? ( ',' willReply )? ')'
+
+scrollbar_mthdetermineposition ::= 'determinePosition(' posData ',' singleStep? ( ',' pageStep )? ')'
+
+scrollbar_mthposition ::= 'position'
+
+scrollbar_mthrange ::= 'range'
+
+scrollbar_mthsetpos ::= 'setPos(' position ( ',' redraw )? ')'
+
+scrollbar_mthsetrange ::= 'setRange(' min ',' max ( ',' redraw )? ')'

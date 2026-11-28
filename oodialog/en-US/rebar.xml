@@ -153,12 +153,11 @@
   ReBar objects can not be instantiated by the programmer from Rexx code. Rather a ReBar object is obtained by using the
  <xref linkend="mthNewReBar"/>() method of the <xref linkend="chpDialogObject"/> object. The
   syntax is:
-<programlisting>
-<![CDATA[
->>-newReBar(--id--)---------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_tmthnewrebar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End newReBar() [PlainBaseDialog method] -->
 
@@ -167,12 +166,11 @@
 <para>
   A rebar control can be added to the dialog template for a <xref linkend="clsUserDialog"/> dialog through the <xref
   linkend="mthCreateReBar"/>() method. The basic syntax is:
-<programlisting> <![CDATA[
->>--createReBar(-id-,--x-,--y-,--cx-,--cy-+---------+--+-----------------+--)--><
-                                          +-,-style-+  +-,-attributeName-+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_tmthcreaterebar.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End UserDialog::createReBar() [UserDialog method] -->
 
@@ -181,11 +179,11 @@
 <para>
   A rebar control window can be created and added to any dialog through the <xref linkend="mthCreateReBarWindow"/>() method.
   The basic syntax is:
-<programlisting> <![CDATA[
->>--createReBarWindow(--id--+----------+--)------><
-                            +-,-style--+
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_tmthcreaterebarwindow.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End CreateWindows::CreateReBarWindow() [CreateWindows method] -->
 
@@ -196,12 +194,11 @@
  <xref linkend="mthConnectReBarEvent"/>() method of the
   <xref linkend="chpDialogObject"/> object. The basic syntax is:
 
-<programlisting> <![CDATA[
->>-connectReBarEvent(--id--,--event--+----------------+--+--------------+--)----><
-                                       +--,-methodName--+  +-,-willReply--+
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_tmthconnectrebarevent.svg" scale="55" />
+</imageobject>
+</mediaobject>
 </para>
 </section>  <!-- End connectReBarEvent() [EventNotification method] -->
 
@@ -2770,14 +2767,17 @@
 <section id="atrBitmapBack" xreflabel="bitmapBack"><title>bitmapBack (Attribute)</title>
 <indexterm><primary>bitmapBack</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>bitmapBack</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--bitmapBack-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrbitmapback.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--bitmapBack = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrbitmapback_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2826,14 +2826,17 @@
 <section id="atrChevronLocation" xreflabel="chevronLocation"><title>chevronLocation (Attribute)</title>
 <indexterm><primary>chevronLocation</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>chevronLocation</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--chevronLocation-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchevronlocation.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--chevronLocation = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchevronlocation_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2882,14 +2885,17 @@
 <section id="atrChevronState" xreflabel="chevronState"><title>chevronState (Attribute)</title>
 <indexterm><primary>chevronState</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>chevronState</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--chevronState-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchevronstate.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--chevronState = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchevronstate_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2938,14 +2944,17 @@
 <section id="atrChild" xreflabel="child"><title>child (Attribute)</title>
 <indexterm><primary>child</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>child</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--child-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--child = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrchild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -2994,14 +3003,17 @@
 <section id="atrClrBack" xreflabel="clrBack"><title>clrBack (Attribute)</title>
 <indexterm><primary>clrBack</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>clrBack</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrBack-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrclrback.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrBack = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrclrback_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3050,14 +3062,17 @@
 <section id="atrClrFore" xreflabel="clrFore"><title>clrFore (Attribute)</title>
 <indexterm><primary>clrFore</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>clrFore</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--clrFore-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrclrfore.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--clrFore = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrclrfore_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3106,14 +3121,17 @@
 <section id="atrCx" xreflabel="cx"><title>cx (Attribute)</title>
 <indexterm><primary>cx</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cx</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cx-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcx.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cx = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcx_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3162,14 +3180,17 @@
 <section id="atrCxHeader" xreflabel="cxHeader"><title>cxHeader (Attribute)</title>
 <indexterm><primary>cxHeader</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cxHeader</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxHeader-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxheader.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cxHeader = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxheader_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3218,14 +3239,17 @@
 <section id="atrCxIdeal" xreflabel="cxIdeal"><title>cxIdeal (Attribute)</title>
 <indexterm><primary>cxIdeal</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cxIdeal</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxIdeal-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxideal.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cxIdeal = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxideal_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3274,14 +3298,17 @@
 <section id="atrCxMinChild" xreflabel="cxMinChild"><title>cxMinChild (Attribute)</title>
 <indexterm><primary>cxMinChild</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cxMinChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cxMinChild-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxminchild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cxMinChild = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcxminchild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3330,14 +3357,17 @@
 <section id="atrCyChild" xreflabel="cyChild"><title>cyChild (Attribute)</title>
 <indexterm><primary>cyChild</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cyChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyChild-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcychild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cyChild = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcychild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3386,14 +3416,17 @@
 <section id="atrCyIntegral" xreflabel="cyIntegral"><title>cyIntegral (Attribute)</title>
 <indexterm><primary>cyIntegral</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cyIntegral</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyIntegral-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcyintegral.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cyIntegral = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcyintegral_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3442,14 +3475,17 @@
 <section id="atrCyMaxChild" xreflabel="cyMaxChild"><title>cyMaxChild (Attribute)</title>
 <indexterm><primary>cyMaxChild</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cyMaxChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyMaxChild-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcymaxchild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cyMaxChild = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcymaxchild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3498,14 +3534,17 @@
 <section id="atrCyMinChild" xreflabel="cyMinChild"><title>cyMinChild (Attribute)</title>
 <indexterm><primary>cyMinChild</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>cyMinChild</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--cyMinChild-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcyminchild.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--cyMinChild = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrcyminchild_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3554,14 +3593,17 @@
 <section id="atrId" xreflabel="id"><title>id (Attribute)</title>
 <indexterm><primary>id</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>id</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--id-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrid.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--id = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrid_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3610,14 +3652,17 @@
 <section id="atrImageIndex" xreflabel="imageIndex"><title>imageIndex (Attribute)</title>
 <indexterm><primary>imageIndex</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>imageIndex</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--imageIndex-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrimageindex.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--imageIndex = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrimageindex_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3666,14 +3711,17 @@
 <section id="atrItemDataClsReBarBandInfo" xreflabel="itemData"><title>itemData (Attribute)</title>
 <indexterm><primary>itemData</primary><secondary>ReBarBandInfo class</secondary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>itemData</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--itemData-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atritemdataclsrebarbandinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--itemData = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atritemdataclsrebarbandinfo_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3722,14 +3770,17 @@
 <section id="atrMask" xreflabel="mask"><title>mask (Attribute)</title>
 <indexterm><primary>mask</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>mask</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--mask-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrmask.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--mask = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrmask_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3778,14 +3829,17 @@
 <section id="atrStyleClsReBarBandInfo" xreflabel="style"><title>style (Attribute)</title>
 <indexterm><primary>style</primary><secondary>ReBarBandInfo class</secondary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>style</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--style-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrstyleclsrebarbandinfo.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--style = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrstyleclsrebarbandinfo_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx
@@ -3834,14 +3888,17 @@
 <section id="atrText" xreflabel="text"><title>text (Attribute)</title>
 <indexterm><primary>text</primary></indexterm>
 <indexterm><primary>ReBarBandInfo class</primary><secondary>text</secondary></indexterm>
-<programlisting>
-<![CDATA[
->>--text-----------------------------------------------------><
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrtext.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
->>--text = varName-------------------------------------------><
-
-]]>
-</programlisting>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/rebar/rebar_atrtext_eq.svg" scale="55" />
+</imageobject>
+</mediaobject>
 
 <para>
   xx

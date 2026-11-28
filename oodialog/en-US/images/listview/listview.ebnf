@@ -1,0 +1,371 @@
+listview_tmthnewlistview ::= 'newListView(' id ')'
+
+listview_tmthcreatelistview ::= 'createListView(' id ',' x ',' y ',' cx ',' cy ( ',' style )? ( ',' attrName )? ')'
+
+listview_tmthconnectlistviewevent ::= 'connectListViewEvent(' id ',' event ( ',' methodName )? ')'
+
+listview_mthaddclslistview ::= 'add(' ( ',' )* text ( ',' icon )? ')'
+
+listview_mthaddextendedstyle ::= 'addExtendedStyle(' style ')'
+
+listview_mthaddfullrow ::= 'addFullRow(' row ')'
+
+listview_mthaddrow ::= 'addRow(' item? ( ',' icon )? ( ',' text )* ')'
+
+listview_mthaddrowfromarray ::= 'addRowFromArray(' data ( ',' itemIndex )? ( ',' strIfNil )? ')'
+
+listview_mthaddstyleclslistview ::= 'addStyle(' '"' ( 'ICON' | 'SMALLICON' | 'LIST' | 'REPORT' | 'ALIGNLEFT' | 'ALIGNTOP' | 'AUTOARRANGE' | 'ASCENDING' | 'DESCENDING' | 'EDIT' | 'HSCROLL' | 'VSCROLL' | 'NOSCROLL' | 'NOHEADER' | 'NOSORTHEADER' | 'NOWRAP' | 'SINGLESEL' | 'SHOWSELALWAYS' | 'SHAREIMAGES' | 'GROUP' | 'HIDDEN' | 'NOTAB' | 'NOBORDER' )+ '"' ')'
+
+listview_mthalignleft ::= 'alignLeft'
+
+listview_mthaligntop ::= 'alignTop'
+
+listview_mtharrange ::= 'arrange'
+
+listview_mthbkcolor ::= 'bkColor'
+
+listview_mthbkcolorequals_eq ::= 'bkColor' '=' color
+
+listview_mthcheckclslistcontrol ::= 'check(' index ')'
+
+listview_mthcheckall ::= 'CheckAll'
+
+listview_mthcolumninfo ::= 'columnInfo(' column ')'
+
+listview_mthcolumnwidth ::= 'columnWidth(' column ')'
+
+listview_mthcolumnwidthpx ::= 'columnWidthPX(' colIndex ')'
+
+listview_mthdeleteclslistview ::= 'delete(' index ')'
+
+listview_mthdeleteallclslistview ::= 'deleteAll'
+
+listview_mthdeletecolumn ::= 'deleteColumn(' colIndex ( ',' adjustFullRows )? ')'
+
+listview_mthdeselect ::= 'deselect(' item ')'
+
+listview_mthdeselectall ::= 'deselectAll'
+
+listview_mthdrophighlighted ::= 'DropHighlighted'
+
+listview_mthedit ::= 'edit(' item ')'
+
+listview_mthendedit ::= 'EndEdit'
+
+listview_mthensurevisible ::= 'ensureVisible(' item ',' ( $'0' | '1' ) ')'
+
+listview_mthfindclslistview ::= 'find(' text ',' ( $'-1' | item ) ',' ( $'0' | '1' ) ')'
+
+listview_mthfindpartial ::= 'findPartial(' text ',' ( $'-1' | item ) ',' ( $'0' | '1' ) ')'
+
+listview_mthfirstvisible ::= 'firstVisible'
+
+listview_mthfixfullrowcolumns ::= 'fixFullRowColumns(' colIndex ( ',' inserted )? ')'
+
+listview_mthfocus ::= 'focus(' item ')'
+
+listview_mthfocused ::= 'Focused'
+
+listview_mthgetcheck ::= 'getCheck(' index ')'
+
+listview_mthgetcolumncount ::= 'getColumnCount'
+
+listview_mthgetcolumninfo ::= 'getColumnInfo(' index ',' directory ')'
+
+listview_mthgetcolumnorder ::= 'getColumnOrder'
+
+listview_mthgetcolumntext ::= 'getColumnText(' index ')'
+
+listview_mthgetextendedstyleclslistview ::= 'GetExtendedStyle'
+
+listview_mthgetextendedstyleraw ::= 'GetExtendedStyleRaw'
+
+listview_mthgetfullrow ::= 'getFullRow(' itemIndex ( ',' useForSorting )? ')'
+
+listview_mthgethovertime ::= 'getHoverTime'
+
+listview_mthgetitem ::= 'getItem(' _item ')'
+
+listview_mthgetitemdataclslistview ::= 'getItemData(' index ')'
+
+listview_mthgetiteminfo ::= 'getItemInfo(' index ',' directory ( ',' subItem )? ')'
+
+listview_mthgetitempos ::= 'getItemPos(' index ')'
+
+listview_mthgetitemrect ::= 'getItemRect(' index ( ',' part )? ')'
+
+listview_mthgetsubitem ::= 'getSubitem(' _item ( ',' subItemIndex )? ')'
+
+listview_mthgetsubitemrect ::= 'getSubitemRect(' index ',' subitemIdx ( ',' part )? ')'
+
+listview_mthgettooltipsclslistview ::= 'getToolTips'
+
+listview_mthgetview ::= 'getView'
+
+listview_mthhascheckboxes ::= 'hasCheckBoxes'
+
+listview_mthhittestinfoclslistview ::= 'hitTestInfo(' pos ( ',' info )? ')'
+
+listview_mthhittestinfoclslistview2 ::= 'hitTestInfo(' x ',' y ( ',' info )? ')'
+
+listview_mthhittestinfoclslistview3 ::= 'hitTestInfo(' hitPoint ( ',' info )? ')'
+
+listview_mthinsertclslistcontrol ::= 'insert(' item? ',' subitem? ',' text ( ',' icon )? ')'
+
+listview_mthinsertcolumn ::= 'insertColumn(' colIdx? txt ',' width ( ',' fmt )? ( ',' adjustFullRows )? ')'
+
+listview_mthinsertcolumnpx ::= 'insertColumnPX(' colIdx? ',' txt ',' width ( ',' fmt )? ( ',' adjustFullRows )? ')'
+
+listview_mthinsertfullrow ::= 'insertFullRow(' row ')'
+
+listview_mthischeckedclslistcontrol ::= 'isChecked(' index ')'
+
+listview_mthiteminfo ::= 'itemInfo(' item ',' column? ')'
+
+listview_mthitempos ::= 'itemPos(' item ')'
+
+listview_mthitemsclslistview ::= 'Items'
+
+listview_mthitemsperpage ::= 'ItemsPerPage'
+
+listview_mthitemstate ::= 'itemState(' item ')'
+
+listview_mthitemtext ::= 'itemText(' item ',' ( $'0' | column ) ')'
+
+listview_mthlast ::= 'Last'
+
+listview_mthlastselected ::= 'LastSelected'
+
+listview_mthmodify ::= 'modify(' item? ',' subitem? ',' text ( ',' icon )? ')'
+
+listview_mthmodifycolumnpx ::= 'modifyColumnPX(' index ( ',' text )? ( ',' width )? ( ',' fmt )? ')'
+
+listview_mthmodifyfullrow ::= 'modifyFullRow(' row ')'
+
+listview_mthmodifyitem ::= 'modifyItem(' lvItem ')'
+
+listview_mthmodifysubitem ::= 'modifySubitem(' lvSubitem ')'
+
+listview_mthnext ::= 'next(' item ')'
+
+listview_mthnextleft ::= 'nextLeft(' item ')'
+
+listview_mthnextright ::= 'nextRight(' item ')'
+
+listview_mthnextselected ::= 'nextSelected(' item ')'
+
+listview_mthprepare4nitems ::= 'prepare4nItems(' items ')'
+
+listview_mthprependfullrow ::= 'prependFullRow(' row ')'
+
+listview_mthprevious ::= 'previous(' item ')'
+
+listview_mthpreviousselected ::= 'previousSelected(' item ')'
+
+listview_mthredrawitems ::= 'RedrawItems' ( '(' first ( ',' last )? ')' )?
+
+listview_mthremoveextendedstyle ::= 'removeExtendedStyle(' '"' ( 'BORDERSELECT' | 'CHECKBOXES' | 'DOUBLEBUFFER' | 'FLATSB' | 'FULLROWSELECT' | 'GRIDLINES' | 'HEADERDRAGDROP' | 'INFOTIP' | 'LABELTIP' | 'MULTIWORKAREAS' | 'ONECLICKACTIVATE' | 'REGIONAL' | 'SIMPLESELECT' | 'SUBITEMIMAGES' | 'TRACKSELECT' | 'TWOCLICKACTIVATE' | 'UNDERLINECOLD' | 'UNDERLINEHOT' )+ '"' ')'
+
+listview_mthremoveitemdataclslistview ::= 'removeItemData(' index ')'
+
+listview_mthremovestyleclslistview ::= 'removeStyle(' '"' ( 'ICON' | 'SMALLICON' | 'LIST' | 'REPORT' | 'ALIGNLEFT' | 'ALIGNTOP' | 'AUTOARRANGE' | 'ASCENDING' | 'DESCENDING' | 'EDIT' | 'HSCROLL' | 'VSCROLL' | 'NOSCROLL' | 'NOHEADER' | 'NOSORTHEADER' | 'NOWRAP' | 'SINGLESEL' | 'SHOWSELALWAYS' | 'SHAREIMAGES' | 'GROUP' | 'HIDDEN' | 'NOTAB' | 'NOBORDER' )+ '"' ')'
+
+listview_mthreplaceextendedstyle ::= 'replaceExtendedStyle(' oldStyle ',' '"' ( 'BORDERSELECT' | 'CHECKBOXES' | 'DOUBLEBUFFER' | 'FLATSB' | 'FULLROWSELECT' | 'GRIDLINES' | 'HEADERDRAGDROP' | 'INFOTIP' | 'LABELTIP' | 'MULTIWORKAREAS' | 'ONECLICKACTIVATE' | 'REGIONAL' | 'SIMPLESELECT' | 'SUBITEMIMAGES' | 'TRACKSELECT' | 'TWOCLICKACTIVATE' | 'UNDERLINECOLD' | 'UNDERLINEHOT' )+ '"' ')'
+
+listview_mthreplacestyleclslistview ::= 'replaceStyle(' oldStyle ',' '"' ( 'ICON' | 'SMALLICON' | 'LIST' | 'REPORT' | 'ALIGNLEFT' | 'ALIGNTOP' | 'AUTOARRANGE' | 'ASCENDING' | 'DESCENDING' | 'EDIT' | 'HSCROLL' | 'VSCROLL' | 'NOSCROLL' | 'NOHEADER' | 'NOSORTHEADER' | 'NOWRAP' | 'SINGLESEL' | 'SHOWSELALWAYS' | 'SHAREIMAGES' | 'GROUP' | 'HIDDEN' | 'NOTAB' | 'NOBORDER' )+ '"' ')'
+
+listview_mthscrollclslistview ::= 'scroll(' ( $'0' | x ) ',' ( $'0' | y ) ')'
+
+listview_mthselectclslistview ::= 'select(' item ')'
+
+listview_mthselectedclslistview ::= 'Selected'
+
+listview_mthselecteditemsclslistview ::= 'SelectedItems'
+
+listview_mthsetcolumnorder ::= 'setColumnOrder(' order ')'
+
+listview_mthsetcolumnwidth ::= 'setColumnWidth(' column ( ',' width )? ')'
+
+listview_mthsetcolumnwidthpx ::= 'setColumnWidthPX(' colIndex ( ',' width )? ')'
+
+listview_mthsetfullrowtext ::= 'setFullRowText(' row ')'
+
+listview_mthsethovertime ::= 'setHoverTime(' time? ')'
+
+listview_mthsetimagelistclslistview ::= 'setImageList(' src ( ',' typeOrWidth )? ( ',' height )? ( ',' ilType )? ')'
+
+listview_mthsetitemdataclslistview ::= 'setItemData(' index ',' data ')'
+
+listview_mthsetitempos ::= 'setItemPos(' item ',' ( $'0' | x ) ',' ( $'0' | y ) ')'
+
+listview_mthsetitemstate ::= 'setItemState(' item ( ',' '"' ( 'CUT' | 'NOTCUT' | 'DROP' | 'NOTDROP' | 'FOCUSED' | 'NOTFOCUSED' | 'SELECTED' | 'NOTSELECTED' )+ '"' )? ')'
+
+listview_mthsetitemtext ::= 'setItemText(' item ',' subitem? ',' text ')'
+
+listview_mthsettooltipsclslistview ::= 'setToolTips(' toolTip ')'
+
+listview_mthsetview ::= 'setView(' view ')'
+
+listview_mthsmalspacing ::= 'SmallSpacing'
+
+listview_mthsnaptogrid ::= 'SnapToGrid'
+
+listview_mthsortitems ::= 'sortItems(' methodName ( ',' param )? ')'
+
+listview_mthspacing ::= 'Spacing'
+
+listview_mthstringwidth ::= 'stringWidth(' text ')'
+
+listview_mthstringwidthpx ::= 'stringWidthPX(' text ')'
+
+listview_mthtextbkcolor ::= 'TextBkColor'
+
+listview_mthtextbkcolorequals_eq ::= 'textBkColor' '=' '(' color ')'
+
+listview_mthtextcolor ::= 'TextColor'
+
+listview_mthtextcolorequals_eq ::= 'textColor' '=' '(' color ')'
+
+listview_mthuncheckclslistcontrol ::= 'uncheck(' index ')'
+
+listview_mthuncheckall ::= 'UncheckAll'
+
+listview_mthupdateitem ::= 'updateItem(' item ')'
+
+listview_mthnewclslvcustomdrawsimple ::= 'new'
+
+listview_atrclrtext ::= 'clrText'
+
+listview_atrclrtext_eq ::= 'clrText' '=' varName
+
+listview_atrclrtextbk ::= 'clrTextBk'
+
+listview_atrclrtextbk_eq ::= 'clrTextBk' '=' varName
+
+listview_atrdrawstage ::= 'drawStage'
+
+listview_atrdrawstage_eq ::= 'drawStage' '=' varName
+
+listview_atrfont ::= 'font'
+
+listview_atrfont_eq ::= 'font' '=' varName
+
+listview_atridlv ::= 'id'
+
+listview_atridlv_eq ::= 'id' '=' varName
+
+listview_atritem ::= 'item'
+
+listview_atritem_eq ::= 'item' '=' varName
+
+listview_atritemdataclslvcustomdrawsimple ::= 'itemData'
+
+listview_atritemdataclslvcustomdrawsimple_eq ::= 'itemData' '=' varName
+
+listview_atrreplylv ::= 'reply'
+
+listview_atrreplylv_eq ::= 'reply' '=' varName
+
+listview_atrsubitem ::= 'subItem'
+
+listview_atrsubitem_eq ::= 'subItem' '=' varName
+
+listview_mthfromarray ::= 'fromArray(' data ( ',' iIndex )? ( ',' strIfNil )? ( ',' useForSorting )? ')'
+
+listview_mthnewclslvfullrow ::= 'new(' item ( ',' subItem )* ( ',' sorting )? ')'
+
+listview_atruserdataclslvfr ::= 'userData'
+
+listview_atruserdataclslvfr_eq ::= 'userData' '=' varName
+
+listview_mthaddsubitem ::= 'addSubItem(' subitem ')'
+
+listview_mthinsertsubitem ::= 'insertSubItem(' subItem ',' colIndex ')'
+
+listview_mthitem ::= 'item'
+
+listview_mthremovesubitem ::= 'removeSubItem(' index ')'
+
+listview_mthsubitem ::= 'subItem(' index ')'
+
+listview_mthsubitems ::= 'subItems'
+
+listview_mthnewclslvitem ::= 'new(' indx? ( ',' txt )? ( ',' imageIndex )? ( ',' itemData )? ( ',' msk )? ( ',' itemState )? ( ',' itemStateMsk )? ( ',' indent )? ( ',' groupID )? ( ',' cols )? ')'
+
+listview_atrcolumnformatsclslvi ::= 'columnFormats'
+
+listview_atrcolumnformatsclslvi_eq ::= 'columnFormats' '=' varName
+
+listview_atrcolumnsclslvi ::= 'columns'
+
+listview_atrcolumnsclslvi_eq ::= 'columns' '=' varName
+
+listview_atrgroupidclslvi ::= 'groupID'
+
+listview_atrgroupidclslvi_eq ::= 'groupID' '=' varName
+
+listview_atrimageindexclslvi ::= 'imageIndex'
+
+listview_atrimageindexclslvi_eq ::= 'imageIndex' '=' varName
+
+listview_atrindentclslvi ::= 'indent'
+
+listview_atrindentclslvi_eq ::= 'indent' '=' varName
+
+listview_atrindexclslvi ::= 'index'
+
+listview_atrindexclslvi_eq ::= 'index' '=' varName
+
+listview_atritemdataclslvi ::= 'itemData'
+
+listview_atritemdataclslvi_eq ::= 'itemData' '=' varName
+
+listview_atritemstateclslvi ::= 'itemState'
+
+listview_atritemstateclslvi_eq ::= 'itemState' '=' varName
+
+listview_atritemstatemaskclslvi ::= 'itemStateMask'
+
+listview_atritemstatemaskclslvi_eq ::= 'itemStateMask' '=' varName
+
+listview_atrmaskclslvi ::= 'mask'
+
+listview_atrmaskclslvi_eq ::= 'mask' '=' varName
+
+listview_atroverlayimageindexclslvi ::= 'overlayImageIndex'
+
+listview_atroverlayimageindexclslvi_eq ::= 'overlayImageIndex' '=' varName
+
+listview_atrstateimageindexclslvi ::= 'stateImageIndex'
+
+listview_atrstateimageindexclslvi_eq ::= 'stateImageIndex' '=' varName
+
+listview_atrtextclslvi ::= 'text'
+
+listview_atrtextclslvi_eq ::= 'text' '=' varName
+
+listview_mthnewclslvsubitem ::= 'new(' item ',' subItem ( ',' text )? ( ',' imageIndex )? ( ',' mask )? ')'
+
+listview_atrimageindexclslvsi ::= 'imageIndex'
+
+listview_atrimageindexclslvsi_eq ::= 'imageIndex' '=' varName
+
+listview_atritemclslvsi ::= 'item'
+
+listview_atritemclslvsi_eq ::= 'item' '=' varName
+
+listview_atrmaskclslvsi ::= 'mask'
+
+listview_atrmaskclslvsi_eq ::= 'mask' '=' varName
+
+listview_atrsubitemclslvsi ::= 'subItem'
+
+listview_atrsubitemclslvsi_eq ::= 'subItem' '=' varName
+
+listview_atrtextclslvsi ::= 'text'
+
+listview_atrtextclslvsi_eq ::= 'text' '=' varName
+
+listview_mthfindnearestxy ::= 'findNearestXY(' x ',' y ( ',' ( $'"DOWN"' | '"UP"' | '"LEFT"' | '"RIGHT"' ) )? ')'
+
+listview_mthmodifycolumn ::= 'modifyColumn(' column ',' text? ',' width ( ',' ( $'"LEFT"' | '"CENTER"' | '"RIGHT"' ) )? ')'
