@@ -292,7 +292,8 @@ that the <classname>DateTime</classname> class accepts.</para>
 <secondary>parsing rules</secondary></indexterm>
 
 <para>The parser reads the string from left to right, following the
-template.  Numbers without a leading zero (<literal>d</literal>,
+template, and the template must use the whole string: text left over at
+the end is an error.  Numbers without a leading zero (<literal>d</literal>,
 <literal>M</literal>, <literal>hh</literal>&#x2026;) take one digit or more,
 up to the most digits the part can have; numbers with leading zeros
 (<literal>dd</literal>, <literal>MM</literal>, <literal>HH</literal>&#x2026;)
