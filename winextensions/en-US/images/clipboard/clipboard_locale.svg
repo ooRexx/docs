@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="117" height="37">
-   <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="37">
+         <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
                .line                 {fill: none; stroke: #1F1F1F;}
@@ -28,18 +27,13 @@
                polygon.regexp        {fill: #EFEFEF; stroke: #1F1F1F;}
 
             </style>
-   </defs>
-   <polygon points="9 17 1 13 1 21"/>
-   <polygon points="17 17 9 13 9 21"/>
-   <rect x="31" y="3" width="58" height="32" rx="10"/>
-   <rect x="29"
-          y="1"
-          width="58"
-          height="32"
-          class="terminal"
-          rx="10"/>
-   <text class="terminal" x="39" y="21">locale</text>
-   <path class="line" d="m17 17 h2 m0 0 h10 m58 0 h10 m3 0 h-3"/>
-   <polygon points="107 17 115 13 115 21"/>
-   <polygon points="107 17 99 13 99 21"/>
+         </defs>
+         <polygon points="9 17 1 13 1 21"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <rect x="31" y="3" width="60" height="32" rx="10"/>
+         <rect x="29" y="1" width="60" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">locale</text>
+         <polygon points="109 17 117 13 117 21"/>
+         <polygon points="109 17 101 13 101 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M89 17 h10 M99 17 h3"/>
 </svg>
