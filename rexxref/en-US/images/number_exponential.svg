@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="751" height="263">
+<svg xmlns="http://www.w3.org/2000/svg" width="753" height="257">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,42 +28,71 @@
 
             </style>
          </defs>
-
          <polygon points="9 17 1 13 1 21"/>
-         <polygon points="17 17 9 13 9 21"/><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
-            <rect x="51" y="35" width="90" height="32"/>
-            <rect x="49" y="33" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="59" y="53">whitespace</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#sign" xlink:title="sign">
-            <rect x="201" y="35" width="46" height="32"/>
-            <rect x="199" y="33" width="46" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="209" y="53">sign</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
-            <rect x="287" y="67" width="90" height="32"/>
-            <rect x="285" y="65" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="295" y="85">whitespace</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
-            <rect x="457" y="3" width="54" height="32"/>
-            <rect x="455" y="1" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="465" y="21">digits</text></a><rect x="551" y="35" width="24" height="32" rx="10"/>
-         <rect x="549" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="559" y="53">.</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
-            <rect x="615" y="67" width="54" height="32"/>
-            <rect x="613" y="65" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="623" y="85">digits</text></a><rect x="457" y="111" width="24" height="32" rx="10"/>
-         <rect x="455" y="109" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="465" y="129">.</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
-            <rect x="501" y="111" width="54" height="32"/>
-            <rect x="499" y="109" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="509" y="129">digits</text></a><rect x="345" y="197" width="28" height="32" rx="10"/>
-         <rect x="343" y="195" width="28" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="353" y="215">E</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#sign" xlink:title="sign">
-            <rect x="413" y="229" width="46" height="32"/>
-            <rect x="411" y="227" width="46" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="421" y="247">sign</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
-            <rect x="499" y="197" width="54" height="32"/>
-            <rect x="497" y="195" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="507" y="215">digits</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
-            <rect x="613" y="197" width="90" height="32"/>
-            <rect x="611" y="195" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="621" y="215">whitespace</text></a><path class="line" d="m17 17 h2 m20 0 h10 m0 0 h100 m-130 0 h20 m110 0 h20 m-150 0 q10 0 10 10 m130 0 q0 -10 10 -10 m-140 10 v12 m130 0 v-12 m-130 12 q0 10 10 10 m110 0 q10 0 10 -10 m-120 10 h10 m90 0 h10 m40 -32 h10 m0 0 h206 m-236 0 h20 m216 0 h20 m-256 0 q10 0 10 10 m236 0 q0 -10 10 -10 m-246 10 v12 m236 0 v-12 m-236 12 q0 10 10 10 m216 0 q10 0 10 -10 m-226 10 h10 m46 0 h10 m20 0 h10 m0 0 h100 m-130 0 h20 m110 0 h20 m-150 0 q10 0 10 10 m130 0 q0 -10 10 -10 m-140 10 v12 m130 0 v-12 m-130 12 q0 10 10 10 m110 0 q10 0 10 -10 m-120 10 h10 m90 0 h10 m60 -64 h10 m54 0 h10 m20 0 h10 m0 0 h148 m-178 0 h20 m158 0 h20 m-198 0 q10 0 10 10 m178 0 q0 -10 10 -10 m-188 10 v12 m178 0 v-12 m-178 12 q0 10 10 10 m158 0 q10 0 10 -10 m-168 10 h10 m24 0 h10 m20 0 h10 m0 0 h64 m-94 0 h20 m74 0 h20 m-114 0 q10 0 10 10 m94 0 q0 -10 10 -10 m-104 10 v12 m94 0 v-12 m-94 12 q0 10 10 10 m74 0 q10 0 10 -10 m-84 10 h10 m54 0 h10 m-252 -64 h20 m272 0 h20 m-312 0 q10 0 10 10 m292 0 q0 -10 10 -10 m-302 10 v88 m292 0 v-88 m-292 88 q0 10 10 10 m272 0 q10 0 10 -10 m-282 10 h10 m24 0 h10 m0 0 h10 m54 0 h10 m0 0 h154 m22 -108 l2 0 m2 0 l2 0 m2 0 l2 0 m-448 162 l2 0 m2 0 l2 0 m2 0 l2 0 m22 0 h10 m0 0 h218 m-248 0 h20 m228 0 h20 m-268 0 q10 0 10 10 m248 0 q0 -10 10 -10 m-258 10 v12 m248 0 v-12 m-248 12 q0 10 10 10 m228 0 q10 0 10 -10 m-238 10 h10 m28 0 h10 m20 0 h10 m0 0 h56 m-86 0 h20 m66 0 h20 m-106 0 q10 0 10 10 m86 0 q0 -10 10 -10 m-96 10 v12 m86 0 v-12 m-86 12 q0 10 10 10 m66 0 q10 0 10 -10 m-76 10 h10 m46 0 h10 m20 -32 h10 m54 0 h10 m40 -32 h10 m0 0 h100 m-130 0 h20 m110 0 h20 m-150 0 q10 0 10 10 m130 0 q0 -10 10 -10 m-140 10 v12 m130 0 v-12 m-130 12 q0 10 10 10 m110 0 q10 0 10 -10 m-120 10 h10 m90 0 h10 m23 -32 h-3"/>
-         <polygon points="741 179 749 175 749 183"/>
-         <polygon points="741 179 733 175 733 183"/>
+         <polygon points="17 17 9 13 9 21"/>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
+            <rect x="51" y="35" width="92" height="32"/>
+            <rect x="49" y="33" width="92" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="59" y="53">whitespace</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#sign" xlink:title="sign">
+            <rect x="203" y="35" width="46" height="32"/>
+            <rect x="201" y="33" width="46" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="211" y="53">sign</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
+            <rect x="289" y="67" width="92" height="32"/>
+            <rect x="287" y="65" width="92" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="297" y="85">whitespace</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
+            <rect x="461" y="3" width="54" height="32"/>
+            <rect x="459" y="1" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="469" y="21">digits</text></a>
+         <rect x="555" y="35" width="24" height="32" rx="10"/>
+         <rect x="553" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="563" y="53">.</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
+            <rect x="619" y="67" width="54" height="32"/>
+            <rect x="617" y="65" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="627" y="85">digits</text></a>
+         <rect x="461" y="111" width="24" height="32" rx="10"/>
+         <rect x="459" y="109" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="469" y="129">.</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
+            <rect x="505" y="111" width="54" height="32"/>
+            <rect x="503" y="109" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="513" y="129">digits</text></a>
+         <rect x="51" y="191" width="28" height="32" rx="10"/>
+         <rect x="49" y="189" width="28" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="209">E</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#sign" xlink:title="sign">
+            <rect x="119" y="223" width="46" height="32"/>
+            <rect x="117" y="221" width="46" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="127" y="241">sign</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
+            <rect x="205" y="191" width="54" height="32"/>
+            <rect x="203" y="189" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="213" y="209">digits</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#whitespace" xlink:title="whitespace">
+            <rect x="319" y="191" width="92" height="32"/>
+            <rect x="317" y="189" width="92" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="327" y="209">whitespace</text></a>
+         <polygon points="449 173 457 169 457 177"/>
+         <polygon points="449 173 441 169 441 177"/>
+         <path class="line" d="M17 17 h2 M19 17 h20 M39 17 h132 M19 17 q10 0 10 10 v12 q0 10 10 10
+            M39 49 h10 M141 49 h10 M151 49 q10 0 10 -10 v-12 q0 -10 10 -10 M171 17 h20 M191 17 h238
+            M171 17 q10 0 10 10 v12 q0 10 10 10 M191 49 h10 M247 49 h10 M257 49 h20 M277 49 h132
+            M257 49 q10 0 10 10 v12 q0 10 10 10 M277 81 h10 M379 81 h10
+            M389 81 q10 0 10 -10 v-12 q0 -10 10 -10 M409 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M429 17 h20 M449 17 h10 M513 17 h10 M523 17 h20 M543 17 h178
+            M523 17 q10 0 10 10 v12 q0 10 10 10 M543 49 h10 M577 49 h10 M587 49 h20 M607 49 h94
+            M587 49 q10 0 10 10 v12 q0 10 10 10 M607 81 h10 M671 81 h10
+            M681 81 q10 0 10 -10 v-12 q0 -10 10 -10 M701 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M721 17 h20 M429 17 q10 0 10 10 v88 q0 10 10 10 M449 125 h10 M483 125 h10 M493 125 h10
+            M557 125 h10 M567 125 h154 M721 125 q10 0 10 -10 v-88 q0 -10 10 -10
+            M741 17 h2 m2 0 h2 m2 0 h2 M7 173 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 173 h20 M39 173 h248
+            M19 173 q10 0 10 10 v12 q0 10 10 10 M39 205 h10 M77 205 h10 M87 205 h20 M107 205 h86
+            M87 205 q10 0 10 10 v12 q0 10 10 10 M107 237 h10 M163 237 h10
+            M173 237 q10 0 10 -10 v-12 q0 -10 10 -10 M193 205 h10 M257 205 h10
+            M267 205 q10 0 10 -10 v-12 q0 -10 10 -10 M287 173 h20 M307 173 h132
+            M287 173 q10 0 10 10 v12 q0 10 10 10 M307 205 h10 M409 205 h10
+            M419 205 q10 0 10 -10 v-12 q0 -10 10 -10 M439 173 h3"/>
 </svg>

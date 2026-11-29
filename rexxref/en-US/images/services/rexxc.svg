@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="531" height="69">
+<svg xmlns="http://www.w3.org/2000/svg" width="533" height="69">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,24 +28,32 @@
 
             </style>
          </defs>
-
          <polygon points="9 17 1 13 1 21"/>
          <polygon points="17 17 9 13 9 21"/>
-         <rect x="31" y="3" width="56" height="32" rx="10"/>
-         <rect x="29" y="1" width="56" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">rexxc</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#inputfile" xlink:title="inputfile">
-            <rect x="107" y="3" width="70" height="32"/>
-            <rect x="105" y="1" width="70" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="115" y="21">inputfile</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#outputfile" xlink:title="outputfile">
-            <rect x="217" y="35" width="80" height="32"/>
-            <rect x="215" y="33" width="80" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="225" y="53">outputfile</text></a><rect x="357" y="35" width="32" height="32" rx="10"/>
-         <rect x="355" y="33" width="32" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="365" y="53">-s</text>
-         <rect x="449" y="35" width="34" height="32" rx="10"/>
-         <rect x="447" y="33" width="34" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="457" y="53">-e</text>
-         <path class="line" d="m17 17 h2 m0 0 h10 m56 0 h10 m0 0 h10 m70 0 h10 m20 0 h10 m0 0 h90 m-120 0 h20 m100 0 h20 m-140 0 q10 0 10 10 m120 0 q0 -10 10 -10 m-130 10 v12 m120 0 v-12 m-120 12 q0 10 10 10 m100 0 q10 0 10 -10 m-110 10 h10 m80 0 h10 m40 -32 h10 m0 0 h42 m-72 0 h20 m52 0 h20 m-92 0 q10 0 10 10 m72 0 q0 -10 10 -10 m-82 10 v12 m72 0 v-12 m-72 12 q0 10 10 10 m52 0 q10 0 10 -10 m-62 10 h10 m32 0 h10 m40 -32 h10 m0 0 h44 m-74 0 h20 m54 0 h20 m-94 0 q10 0 10 10 m74 0 q0 -10 10 -10 m-84 10 v12 m74 0 v-12 m-74 12 q0 10 10 10 m54 0 q10 0 10 -10 m-64 10 h10 m34 0 h10 m23 -32 h-3"/>
-         <polygon points="521 17 529 13 529 21"/>
-         <polygon points="521 17 513 13 513 21"/>
+         <rect x="31" y="3" width="58" height="32" rx="10"/>
+         <rect x="29" y="1" width="58" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="21">rexxc</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#inputfile" xlink:title="inputfile">
+            <rect x="109" y="3" width="70" height="32"/>
+            <rect x="107" y="1" width="70" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="117" y="21">inputfile</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#outputfile" xlink:title="outputfile">
+            <rect x="219" y="35" width="80" height="32"/>
+            <rect x="217" y="33" width="80" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="227" y="53">outputfile</text></a>
+         <rect x="359" y="35" width="32" height="32" rx="10"/>
+         <rect x="357" y="33" width="32" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="367" y="53">-s</text>
+         <rect x="451" y="35" width="34" height="32" rx="10"/>
+         <rect x="449" y="33" width="34" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="459" y="53">-e</text>
+         <polygon points="523 17 531 13 531 21"/>
+         <polygon points="523 17 515 13 515 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M87 17 h10 M97 17 h10 M177 17 h10 M187 17 h20
+            M207 17 h120 M187 17 q10 0 10 10 v12 q0 10 10 10 M207 49 h10 M297 49 h10
+            M307 49 q10 0 10 -10 v-12 q0 -10 10 -10 M327 17 h20 M347 17 h72
+            M327 17 q10 0 10 10 v12 q0 10 10 10 M347 49 h10 M389 49 h10
+            M399 49 q10 0 10 -10 v-12 q0 -10 10 -10 M419 17 h20 M439 17 h74
+            M419 17 q10 0 10 10 v12 q0 10 10 10 M439 49 h10 M483 49 h10
+            M493 49 q10 0 10 -10 v-12 q0 -10 10 -10 M513 17 h3"/>
 </svg>

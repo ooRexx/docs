@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="211" height="57">
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="53">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,12 +28,15 @@
 
             </style>
          </defs>
-
-         <polygon points="9 51 1 47 1 55"/>
-         <polygon points="17 51 9 47 9 55"/><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#resource_data" xlink:title="resource_data">
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#resource_data" xlink:title="resource_data">
             <rect x="51" y="3" width="112" height="32"/>
             <rect x="49" y="1" width="112" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="59" y="21">resource_data</text></a><path class="line" d="m17 51 h2 m20 0 h10 m0 0 h122 m-152 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m132 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-132 0 h10 m112 0 h10 m23 34 h-3"/>
-         <polygon points="201 51 209 47 209 55"/>
-         <polygon points="201 51 193 47 193 55"/>
+            <text class="nonterminal" x="59" y="21">resource_data</text></a>
+         <polygon points="201 49 209 45 209 53"/>
+         <polygon points="201 49 193 45 193 53"/>
+         <path class="line" d="M17 49 h2 M19 49 h20 M39 49 h152
+            M171 49 q10 0 10 -10 v-12 q0 -10 -10 -10 M39 17 h10 M161 17 h10
+            M39 17 q-10 0 -10 10 v12 q0 10 10 10 M191 49 h3"/>
 </svg>

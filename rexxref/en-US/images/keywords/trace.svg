@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="425" height="631">
+<svg xmlns="http://www.w3.org/2000/svg" width="425" height="629">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,56 +28,84 @@
 
             </style>
          </defs>
-
-         <polygon points="9 51 1 47 1 55"/>
-         <polygon points="17 51 9 47 9 55"/>
-         <rect x="31" y="37" width="64" height="32" rx="10"/>
-         <rect x="29" y="35" width="64" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="55">TRACE</text>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="64" height="32" rx="10"/>
+         <rect x="29" y="33" width="64" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">TRACE</text>
          <rect x="155" y="3" width="26" height="32" rx="10"/>
          <rect x="153" y="1" width="26" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="163" y="21">?</text>
-         <rect x="241" y="69" width="68" height="32" rx="10"/>
-         <rect x="239" y="67" width="68" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="87">Normal</text>
-         <rect x="241" y="113" width="38" height="32" rx="10"/>
-         <rect x="239" y="111" width="38" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="131">All</text>
-         <rect x="241" y="157" width="94" height="32" rx="10"/>
-         <rect x="239" y="155" width="94" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="175">Commands</text>
-         <rect x="241" y="201" width="54" height="32" rx="10"/>
-         <rect x="239" y="199" width="54" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="219">Error</text>
-         <rect x="241" y="245" width="66" height="32" rx="10"/>
-         <rect x="239" y="243" width="66" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="263">Failure</text>
-         <rect x="241" y="289" width="116" height="32" rx="10"/>
-         <rect x="239" y="287" width="116" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="307">Intermediates</text>
-         <rect x="241" y="333" width="64" height="32" rx="10"/>
-         <rect x="239" y="331" width="64" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="351">Labels</text>
-         <rect x="241" y="377" width="40" height="32" rx="10"/>
-         <rect x="239" y="375" width="40" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="395">Off</text>
-         <rect x="241" y="421" width="70" height="32" rx="10"/>
-         <rect x="239" y="419" width="70" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="249" y="439">Results</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#number" xlink:title="number">
-            <rect x="135" y="465" width="68" height="32"/>
-            <rect x="133" y="463" width="68" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="143" y="483">number</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#string" xlink:title="string">
-            <rect x="135" y="509" width="56" height="32"/>
-            <rect x="133" y="507" width="56" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="143" y="527">string</text></a><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#symbol" xlink:title="symbol">
-            <rect x="135" y="553" width="64" height="32"/>
-            <rect x="133" y="551" width="64" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="143" y="571">symbol</text></a><rect x="135" y="597" width="64" height="32" rx="10"/>
-         <rect x="133" y="595" width="64" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="143" y="615">VALUE</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#expression" xlink:title="expression">
-            <rect x="219" y="597" width="90" height="32"/>
-            <rect x="217" y="595" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="227" y="615">expression</text></a><path class="line" d="m17 51 h2 m0 0 h10 m64 0 h10 m40 0 h10 m0 0 h36 m-66 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m46 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-46 0 h10 m26 0 h10 m40 34 h10 m0 0 h126 m-156 0 h20 m136 0 h20 m-176 0 q10 0 10 10 m156 0 q0 -10 10 -10 m-166 10 v12 m156 0 v-12 m-156 12 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m68 0 h10 m0 0 h48 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m38 0 h10 m0 0 h78 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m94 0 h10 m0 0 h22 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m54 0 h10 m0 0 h62 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m66 0 h10 m0 0 h50 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m116 0 h10 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m64 0 h10 m0 0 h52 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m40 0 h10 m0 0 h76 m-146 -10 v20 m156 0 v-20 m-156 20 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m70 0 h10 m0 0 h46 m-262 -384 h20 m262 0 h20 m-302 0 q10 0 10 10 m282 0 q0 -10 10 -10 m-292 10 v408 m282 0 v-408 m-282 408 q0 10 10 10 m262 0 q10 0 10 -10 m-272 10 h10 m68 0 h10 m0 0 h174 m-272 -10 v20 m282 0 v-20 m-282 20 v24 m282 0 v-24 m-282 24 q0 10 10 10 m262 0 q10 0 10 -10 m-272 10 h10 m56 0 h10 m0 0 h186 m-272 -10 v20 m282 0 v-20 m-282 20 v24 m282 0 v-24 m-282 24 q0 10 10 10 m262 0 q10 0 10 -10 m-272 10 h10 m64 0 h10 m0 0 h178 m-272 -10 v20 m282 0 v-20 m-282 20 v24 m282 0 v-24 m-282 24 q0 10 10 10 m262 0 q10 0 10 -10 m-272 10 h10 m64 0 h10 m0 0 h10 m90 0 h10 m0 0 h68 m23 -560 h-3"/>
-         <polygon points="415 51 423 47 423 55"/>
-         <polygon points="415 51 407 47 407 55"/>
+         <rect x="241" y="67" width="68" height="32" rx="10"/>
+         <rect x="239" y="65" width="68" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="85">Normal</text>
+         <rect x="241" y="111" width="38" height="32" rx="10"/>
+         <rect x="239" y="109" width="38" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="129">All</text>
+         <rect x="241" y="155" width="94" height="32" rx="10"/>
+         <rect x="239" y="153" width="94" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="173">Commands</text>
+         <rect x="241" y="199" width="54" height="32" rx="10"/>
+         <rect x="239" y="197" width="54" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="217">Error</text>
+         <rect x="241" y="243" width="66" height="32" rx="10"/>
+         <rect x="239" y="241" width="66" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="261">Failure</text>
+         <rect x="241" y="287" width="116" height="32" rx="10"/>
+         <rect x="239" y="285" width="116" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="305">Intermediates</text>
+         <rect x="241" y="331" width="64" height="32" rx="10"/>
+         <rect x="239" y="329" width="64" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="349">Labels</text>
+         <rect x="241" y="375" width="40" height="32" rx="10"/>
+         <rect x="239" y="373" width="40" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="393">Off</text>
+         <rect x="241" y="419" width="70" height="32" rx="10"/>
+         <rect x="239" y="417" width="70" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="249" y="437">Results</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#number" xlink:title="number">
+            <rect x="135" y="463" width="68" height="32"/>
+            <rect x="133" y="461" width="68" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="143" y="481">number</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#string" xlink:title="string">
+            <rect x="135" y="507" width="56" height="32"/>
+            <rect x="133" y="505" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="143" y="525">string</text></a>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#symbol" xlink:title="symbol">
+            <rect x="135" y="551" width="64" height="32"/>
+            <rect x="133" y="549" width="64" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="143" y="569">symbol</text></a>
+         <rect x="135" y="595" width="64" height="32" rx="10"/>
+         <rect x="133" y="593" width="64" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="143" y="613">VALUE</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#expression" xlink:title="expression">
+            <rect x="219" y="595" width="88" height="32"/>
+            <rect x="217" y="593" width="88" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="227" y="613">expression</text></a>
+         <polygon points="415 49 423 45 423 53"/>
+         <polygon points="415 49 407 45 407 53"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M93 49 h10 M103 49 h20 M123 49 h20 M143 49 h66
+            M189 49 q10 0 10 -10 v-12 q0 -10 -10 -10 M143 17 h10 M179 17 h10
+            M143 17 q-10 0 -10 10 v12 q0 10 10 10 M209 49 h20 M229 49 h156
+            M209 49 q10 0 10 10 v12 q0 10 10 10 M229 81 h10 M307 81 h10 M317 81 h48
+            M365 81 q10 0 10 -10 v-12 q0 -10 10 -10 M209 49 q10 0 10 10 v56 q0 10 10 10 M229 125 h10
+            M277 125 h10 M287 125 h78 M365 125 q10 0 10 -10 v-56 q0 -10 10 -10
+            M209 49 q10 0 10 10 v100 q0 10 10 10 M229 169 h10 M333 169 h10 M343 169 h22
+            M365 169 q10 0 10 -10 v-100 q0 -10 10 -10 M209 49 q10 0 10 10 v144 q0 10 10 10
+            M229 213 h10 M293 213 h10 M303 213 h62 M365 213 q10 0 10 -10 v-144 q0 -10 10 -10
+            M209 49 q10 0 10 10 v188 q0 10 10 10 M229 257 h10 M305 257 h10 M315 257 h50
+            M365 257 q10 0 10 -10 v-188 q0 -10 10 -10 M209 49 q10 0 10 10 v232 q0 10 10 10
+            M229 301 h10 M355 301 h10 M365 301 q10 0 10 -10 v-232 q0 -10 10 -10
+            M209 49 q10 0 10 10 v276 q0 10 10 10 M229 345 h10 M303 345 h10 M313 345 h52
+            M365 345 q10 0 10 -10 v-276 q0 -10 10 -10 M209 49 q10 0 10 10 v320 q0 10 10 10
+            M229 389 h10 M279 389 h10 M289 389 h76 M365 389 q10 0 10 -10 v-320 q0 -10 10 -10
+            M209 49 q10 0 10 10 v364 q0 10 10 10 M229 433 h10 M309 433 h10 M319 433 h46
+            M365 433 q10 0 10 -10 v-364 q0 -10 10 -10 M385 49 h20
+            M103 49 q10 0 10 10 v408 q0 10 10 10 M123 477 h10 M201 477 h10 M211 477 h174
+            M385 477 q10 0 10 -10 v-408 q0 -10 10 -10 M103 49 q10 0 10 10 v452 q0 10 10 10
+            M123 521 h10 M189 521 h10 M199 521 h186 M385 521 q10 0 10 -10 v-452 q0 -10 10 -10
+            M103 49 q10 0 10 10 v496 q0 10 10 10 M123 565 h10 M197 565 h10 M207 565 h178
+            M385 565 q10 0 10 -10 v-496 q0 -10 10 -10 M103 49 q10 0 10 10 v540 q0 10 10 10
+            M123 609 h10 M197 609 h10 M207 609 h10 M305 609 h10 M315 609 h70
+            M385 609 q10 0 10 -10 v-540 q0 -10 10 -10 M405 49 h3"/>
 </svg>

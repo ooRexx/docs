@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="601" height="729">
+<svg xmlns="http://www.w3.org/2000/svg" width="601" height="725">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,7 +28,6 @@
 
             </style>
          </defs>
-
          <polygon points="9 33 1 29 1 37"/>
          <polygon points="17 33 9 29 9 37"/>
          <rect x="31" y="19" width="94" height="32" rx="10"/>
@@ -36,10 +35,12 @@
          <text class="terminal" x="39" y="37">::OPTIONS</text>
          <rect x="205" y="19" width="70" height="32" rx="10"/>
          <rect x="203" y="17" width="70" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="213" y="37">DIGITS</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
+         <text class="terminal" x="213" y="37">DIGITS</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#digits" xlink:title="digits">
             <rect x="295" y="19" width="54" height="32"/>
             <rect x="293" y="17" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="303" y="37">digits</text></a><rect x="205" y="63" width="60" height="32" rx="10"/>
+            <text class="nonterminal" x="303" y="37">digits</text></a>
+         <rect x="205" y="63" width="60" height="32" rx="10"/>
          <rect x="203" y="61" width="60" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="213" y="81">FORM</text>
          <rect x="305" y="63" width="116" height="32" rx="10"/>
@@ -50,20 +51,22 @@
          <text class="terminal" x="313" y="125">SCIENTIFIC</text>
          <rect x="205" y="151" width="54" height="32" rx="10"/>
          <rect x="203" y="149" width="54" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="213" y="169">FUZZ</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#fuzz" xlink:title="fuzz">
+         <text class="terminal" x="213" y="169">FUZZ</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#fuzz" xlink:title="fuzz">
             <rect x="279" y="151" width="46" height="32"/>
             <rect x="277" y="149" width="46" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="287" y="169">fuzz</text></a><rect x="205" y="195" width="84" height="32" rx="10"/>
+            <text class="nonterminal" x="287" y="169">fuzz</text></a>
+         <rect x="205" y="195" width="84" height="32" rx="10"/>
          <rect x="203" y="193" width="84" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="213" y="213">NUMERIC</text>
          <rect x="329" y="195" width="78" height="32" rx="10"/>
          <rect x="327" y="193" width="78" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="337" y="213">INHERIT</text>
-         <rect x="329" y="239" width="100" height="32" rx="10"/>
-         <rect x="327" y="237" width="100" height="32" class="terminal" rx="10"/>
+         <rect x="329" y="239" width="98" height="32" rx="10"/>
+         <rect x="327" y="237" width="98" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="337" y="257">NOINHERIT</text>
-         <rect x="225" y="283" width="44" height="32" rx="10"/>
-         <rect x="223" y="281" width="44" height="32" class="terminal" rx="10"/>
+         <rect x="225" y="283" width="46" height="32" rx="10"/>
+         <rect x="223" y="281" width="46" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="233" y="301">ALL</text>
          <rect x="225" y="327" width="66" height="32" rx="10"/>
          <rect x="223" y="325" width="66" height="32" class="terminal" rx="10"/>
@@ -97,10 +100,43 @@
          <text class="terminal" x="213" y="653">NOPROLOG</text>
          <rect x="205" y="679" width="64" height="32" rx="10"/>
          <rect x="203" y="677" width="64" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="213" y="697">TRACE</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#trace" xlink:title="trace">
+         <text class="terminal" x="213" y="697">TRACE</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#trace" xlink:title="trace">
             <rect x="289" y="679" width="52" height="32"/>
             <rect x="287" y="677" width="52" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="297" y="697">trace</text></a><path class="line" d="m17 33 h2 m0 0 h10 m94 0 h10 m60 0 h10 m70 0 h10 m0 0 h10 m54 0 h10 m0 0 h164 m-348 0 h20 m328 0 h20 m-368 0 q10 0 10 10 m348 0 q0 -10 10 -10 m-358 10 v24 m348 0 v-24 m-348 24 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m60 0 h10 m20 0 h10 m116 0 h10 m-156 0 h20 m136 0 h20 m-176 0 q10 0 10 10 m156 0 q0 -10 10 -10 m-166 10 v24 m156 0 v-24 m-156 24 q0 10 10 10 m136 0 q10 0 10 -10 m-146 10 h10 m100 0 h10 m0 0 h16 m20 -44 h72 m-338 -10 v20 m348 0 v-20 m-348 20 v68 m348 0 v-68 m-348 68 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m54 0 h10 m0 0 h10 m46 0 h10 m0 0 h188 m-338 -10 v20 m348 0 v-20 m-348 20 v24 m348 0 v-24 m-348 24 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m84 0 h10 m20 0 h10 m78 0 h10 m0 0 h22 m-140 0 h20 m120 0 h20 m-160 0 q10 0 10 10 m140 0 q0 -10 10 -10 m-150 10 v24 m140 0 v-24 m-140 24 q0 10 10 10 m120 0 q10 0 10 -10 m-130 10 h10 m100 0 h10 m20 -44 h64 m-338 -10 v20 m348 0 v-20 m-348 20 v68 m348 0 v-68 m-348 68 q0 10 10 10 m328 0 q10 0 10 -10 m-318 10 h10 m44 0 h10 m0 0 h62 m-146 0 h20 m126 0 h20 m-166 0 q10 0 10 10 m146 0 q0 -10 10 -10 m-156 10 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m66 0 h10 m0 0 h40 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m78 0 h10 m0 0 h28 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m106 0 h10 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m94 0 h10 m0 0 h12 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m94 0 h10 m0 0 h12 m-136 -10 v20 m146 0 v-20 m-146 20 v24 m146 0 v-24 m-146 24 q0 10 10 10 m126 0 q10 0 10 -10 m-136 10 h10 m84 0 h10 m0 0 h22 m40 -264 h10 m102 0 h10 m-142 0 h20 m122 0 h20 m-162 0 q10 0 10 10 m142 0 q0 -10 10 -10 m-152 10 v24 m142 0 v-24 m-142 24 q0 10 10 10 m122 0 q10 0 10 -10 m-132 10 h10 m74 0 h10 m0 0 h28 m-318 -54 v20 m348 0 v-20 m-348 20 v288 m348 0 v-288 m-348 288 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m78 0 h10 m0 0 h230 m-338 -10 v20 m348 0 v-20 m-348 20 v24 m348 0 v-24 m-348 24 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m98 0 h10 m0 0 h210 m-338 -10 v20 m348 0 v-20 m-348 20 v24 m348 0 v-24 m-348 24 q0 10 10 10 m328 0 q10 0 10 -10 m-338 10 h10 m64 0 h10 m0 0 h10 m52 0 h10 m0 0 h172 m-368 -660 l20 0 m-1 0 q-9 0 -9 -10 l0 -12 q0 -10 10 -10 m368 32 l20 0 m-20 0 q10 0 10 -10 l0 -12 q0 -10 -10 -10 m-368 0 h10 m0 0 h358 m-408 32 h20 m408 0 h20 m-448 0 q10 0 10 10 m428 0 q0 -10 10 -10 m-438 10 v674 m428 0 v-674 m-428 674 q0 10 10 10 m408 0 q10 0 10 -10 m-418 10 h10 m0 0 h398 m23 -694 h-3"/>
+            <text class="nonterminal" x="297" y="697">trace</text></a>
          <polygon points="591 33 599 29 599 37"/>
          <polygon points="591 33 583 29 583 37"/>
+         <path class="line" d="M17 33 h2 M19 33 h10 M123 33 h10 M133 33 h20 M153 33 h20 M173 33 h20
+            M193 33 h10 M273 33 h10 M283 33 h10 M347 33 h10 M357 33 h184
+            M173 33 q10 0 10 10 v24 q0 10 10 10 M193 77 h10 M263 77 h10 M273 77 h20 M293 77 h10
+            M419 77 h10 M429 77 h20 M273 77 q10 0 10 10 v24 q0 10 10 10 M293 121 h10 M403 121 h10
+            M413 121 h16 M429 121 q10 0 10 -10 v-24 q0 -10 10 -10 M449 77 h72
+            M521 77 q10 0 10 -10 v-24 q0 -10 10 -10 M173 33 q10 0 10 10 v112 q0 10 10 10 M193 165 h10
+            M257 165 h10 M267 165 h10 M323 165 h10 M333 165 h188
+            M521 165 q10 0 10 -10 v-112 q0 -10 10 -10 M173 33 q10 0 10 10 v156 q0 10 10 10
+            M193 209 h10 M287 209 h10 M297 209 h20 M317 209 h10 M405 209 h10 M415 209 h40
+            M297 209 q10 0 10 10 v24 q0 10 10 10 M317 253 h10 M425 253 h10
+            M435 253 q10 0 10 -10 v-24 q0 -10 10 -10 M455 209 h66
+            M521 209 q10 0 10 -10 v-156 q0 -10 10 -10 M173 33 q10 0 10 10 v244 q0 10 10 10
+            M193 297 h20 M213 297 h10 M269 297 h10 M279 297 h80 M193 297 q10 0 10 10 v24 q0 10 10 10
+            M213 341 h10 M289 341 h10 M299 341 h40 M339 341 q10 0 10 -10 v-24 q0 -10 10 -10
+            M193 297 q10 0 10 10 v68 q0 10 10 10 M213 385 h10 M301 385 h10 M311 385 h28
+            M339 385 q10 0 10 -10 v-68 q0 -10 10 -10 M193 297 q10 0 10 10 v112 q0 10 10 10
+            M213 429 h10 M329 429 h10 M339 429 q10 0 10 -10 v-112 q0 -10 10 -10
+            M193 297 q10 0 10 10 v156 q0 10 10 10 M213 473 h10 M317 473 h10 M327 473 h12
+            M339 473 q10 0 10 -10 v-156 q0 -10 10 -10 M193 297 q10 0 10 10 v200 q0 10 10 10
+            M213 517 h10 M317 517 h10 M327 517 h12 M339 517 q10 0 10 -10 v-200 q0 -10 10 -10
+            M193 297 q10 0 10 10 v244 q0 10 10 10 M213 561 h10 M307 561 h10 M317 561 h22
+            M339 561 q10 0 10 -10 v-244 q0 -10 10 -10 M359 297 h20 M379 297 h10 M491 297 h10
+            M501 297 h20 M359 297 q10 0 10 10 v24 q0 10 10 10 M379 341 h10 M463 341 h10 M473 341 h28
+            M501 341 q10 0 10 -10 v-24 q0 -10 10 -10 M521 297 q10 0 10 -10 v-244 q0 -10 10 -10
+            M173 33 q10 0 10 10 v552 q0 10 10 10 M193 605 h10 M281 605 h10 M291 605 h230
+            M521 605 q10 0 10 -10 v-552 q0 -10 10 -10 M173 33 q10 0 10 10 v596 q0 10 10 10
+            M193 649 h10 M301 649 h10 M311 649 h210 M521 649 q10 0 10 -10 v-596 q0 -10 10 -10
+            M173 33 q10 0 10 10 v640 q0 10 10 10 M193 693 h10 M267 693 h10 M277 693 h10 M339 693 h10
+            M349 693 h172 M521 693 q10 0 10 -10 v-640 q0 -10 10 -10 M541 33 h20
+            M541 33 q10 0 10 -10 v-12 q0 -10 -10 -10 M173 1 h368 M173 1 q-10 0 -10 10 v12 q0 10 10 10
+            M561 33 h20 M133 33 q10 0 10 10 v668 q0 10 10 10 M153 721 h408
+            M561 721 q10 0 10 -10 v-668 q0 -10 10 -10 M581 33 h3"/>
 </svg>

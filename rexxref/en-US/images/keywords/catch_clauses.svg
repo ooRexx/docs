@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="753" height="145">
+<svg xmlns="http://www.w3.org/2000/svg" width="753" height="137">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,28 +28,42 @@
 
             </style>
          </defs>
-
-         <polygon points="9 77 1 73 1 81"></polygon>
-         <polygon points="17 77 9 73 9 81"></polygon>
-         <rect x="71" y="63" width="66" height="32" rx="10"></rect>
-         <rect x="69" y="61" width="66" height="32" class="terminal" rx="10"></rect>
-         <text class="terminal" x="79" y="81">CATCH</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#variable" xlink:title="variable">
-            <rect x="177" y="95" width="70" height="32"></rect>
-            <rect x="175" y="93" width="70" height="32" class="nonterminal"></rect>
-            <text class="nonterminal" x="185" y="113">variable</text></a><rect x="267" y="95" width="30" height="32" rx="10"></rect>
-         <rect x="265" y="93" width="30" height="32" class="terminal" rx="10"></rect>
-         <text class="terminal" x="275" y="113">=</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#catch_condition" xlink:title="catch_condition">
-            <rect x="357" y="63" width="118" height="32"></rect>
-            <rect x="355" y="61" width="118" height="32" class="nonterminal"></rect>
-            <text class="nonterminal" x="365" y="81">catch_condition</text></a><rect x="357" y="19" width="24" height="32" rx="10"></rect>
-         <rect x="355" y="17" width="24" height="32" class="terminal" rx="10"></rect>
-         <text class="terminal" x="365" y="37">,</text>
-         <rect x="515" y="63" width="24" height="32" rx="10"></rect>
-         <rect x="513" y="61" width="24" height="32" class="terminal" rx="10"></rect>
-         <text class="terminal" x="523" y="81">;</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instruction" xlink:title="instruction">
-            <rect x="579" y="29" width="86" height="32"></rect>
-            <rect x="577" y="27" width="86" height="32" class="nonterminal"></rect>
-            <text class="nonterminal" x="587" y="47">instruction</text></a><path class="line" d="m17 77 h2 m40 0 h10 m66 0 h10 m20 0 h10 m0 0 h130 m-160 0 h20 m140 0 h20 m-180 0 q10 0 10 10 m160 0 q0 -10 10 -10 m-170 10 v12 m160 0 v-12 m-160 12 q0 10 10 10 m140 0 q10 0 10 -10 m-150 10 h10 m70 0 h10 m0 0 h10 m30 0 h10 m40 -32 h10 m118 0 h10 m-158 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -24 q0 -10 10 -10 m138 44 l20 0 m-20 0 q10 0 10 -10 l0 -24 q0 -10 -10 -10 m-138 0 h10 m24 0 h10 m0 0 h94 m20 44 h10 m24 0 h10 m20 0 h10 m0 0 h96 m-126 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -14 q0 -10 10 -10 m106 34 l20 0 m-20 0 q10 0 10 -10 l0 -14 q0 -10 -10 -10 m-106 0 h10 m86 0 h10 m-634 34 l20 0 m-1 0 q-9 0 -9 -10 l0 -56 q0 -10 10 -10 m634 76 l20 0 m-20 0 q10 0 10 -10 l0 -56 q0 -10 -10 -10 m-634 0 h10 m0 0 h624 m-674 76 h20 m674 0 h20 m-714 0 q10 0 10 10 m694 0 q0 -10 10 -10 m-704 10 v46 m694 0 v-46 m-694 46 q0 10 10 10 m674 0 q10 0 10 -10 m-684 10 h10 m0 0 h664 m23 -66 h-3"></path>
-         <polygon points="743 77 751 73 751 81"></polygon>
-         <polygon points="743 77 735 73 735 81"></polygon>
+         <polygon points="9 73 1 69 1 77"/>
+         <polygon points="17 73 9 69 9 77"/>
+         <rect x="71" y="59" width="66" height="32" rx="10"/>
+         <rect x="69" y="57" width="66" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="79" y="77">CATCH</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#variable" xlink:title="variable">
+            <rect x="177" y="91" width="70" height="32"/>
+            <rect x="175" y="89" width="70" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="185" y="109">variable</text></a>
+         <rect x="267" y="91" width="30" height="32" rx="10"/>
+         <rect x="265" y="89" width="30" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="275" y="109">=</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#catch_condition" xlink:title="catch_condition">
+            <rect x="357" y="59" width="118" height="32"/>
+            <rect x="355" y="57" width="118" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="365" y="77">catch_condition</text></a>
+         <rect x="357" y="15" width="24" height="32" rx="10"/>
+         <rect x="355" y="13" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="365" y="33">,</text>
+         <rect x="515" y="59" width="24" height="32" rx="10"/>
+         <rect x="513" y="57" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="523" y="77">;</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instruction" xlink:title="instruction">
+            <rect x="579" y="27" width="86" height="32"/>
+            <rect x="577" y="25" width="86" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="587" y="45">instruction</text></a>
+         <polygon points="743 73 751 69 751 77"/>
+         <polygon points="743 73 735 69 735 77"/>
+         <path class="line" d="M17 73 h2 M19 73 h20 M39 73 h20 M59 73 h10 M135 73 h10 M145 73 h20
+            M165 73 h160 M145 73 q10 0 10 10 v12 q0 10 10 10 M165 105 h10 M245 105 h10 M255 105 h10
+            M295 105 h10 M305 105 q10 0 10 -10 v-12 q0 -10 10 -10 M325 73 h20 M345 73 h10 M473 73 h10
+            M483 73 h20 M483 73 q10 0 10 -10 v-24 q0 -10 -10 -10 M345 29 h10 M379 29 h10 M389 29 h94
+            M345 29 q-10 0 -10 10 v24 q0 10 10 10 M503 73 h10 M537 73 h10 M547 73 h20 M567 73 h126
+            M673 73 q10 0 10 -10 v-12 q0 -10 -10 -10 M567 41 h10 M663 41 h10
+            M567 41 q-10 0 -10 10 v12 q0 10 10 10 M693 73 h20
+            M693 73 q10 0 10 -10 v-52 q0 -10 -10 -10 M59 1 h634 M59 1 q-10 0 -10 10 v52 q0 10 10 10
+            M713 73 h20 M19 73 q10 0 10 10 v40 q0 10 10 10 M39 133 h674
+            M713 133 q10 0 10 -10 v-40 q0 -10 10 -10 M733 73 h3"/>
 </svg>

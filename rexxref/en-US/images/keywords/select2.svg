@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="661" height="129">
+<svg xmlns="http://www.w3.org/2000/svg" width="659" height="125">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,29 +28,40 @@
 
             </style>
          </defs>
-
-         <polygon points="9 77 1 73 1 81"/>
-         <polygon points="17 77 9 73 9 81"/>
-         <rect x="51" y="63" width="62" height="32" rx="10"/>
-         <rect x="49" y="61" width="62" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="59" y="81">WHEN</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#expression" xlink:title="expression">
-            <rect x="153" y="63" width="90" height="32"/>
-            <rect x="151" y="61" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="161" y="81">expression</text></a><rect x="153" y="19" width="24" height="32" rx="10"/>
-         <rect x="151" y="17" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="161" y="37">,</text>
-         <rect x="303" y="95" width="24" height="32" rx="10"/>
-         <rect x="301" y="93" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="311" y="113">;</text>
-         <rect x="367" y="63" width="56" height="32" rx="10"/>
-         <rect x="365" y="61" width="56" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="375" y="81">THEN</text>
-         <rect x="463" y="95" width="24" height="32" rx="10"/>
-         <rect x="461" y="93" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="471" y="113">;</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instruction" xlink:title="instruction">
-            <rect x="527" y="63" width="86" height="32"/>
-            <rect x="525" y="61" width="86" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="535" y="81">instruction</text></a><path class="line" d="m17 77 h2 m20 0 h10 m62 0 h10 m20 0 h10 m90 0 h10 m-130 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -24 q0 -10 10 -10 m110 44 l20 0 m-20 0 q10 0 10 -10 l0 -24 q0 -10 -10 -10 m-110 0 h10 m24 0 h10 m0 0 h66 m40 44 h10 m0 0 h34 m-64 0 h20 m44 0 h20 m-84 0 q10 0 10 10 m64 0 q0 -10 10 -10 m-74 10 v12 m64 0 v-12 m-64 12 q0 10 10 10 m44 0 q10 0 10 -10 m-54 10 h10 m24 0 h10 m20 -32 h10 m56 0 h10 m20 0 h10 m0 0 h34 m-64 0 h20 m44 0 h20 m-84 0 q10 0 10 10 m64 0 q0 -10 10 -10 m-74 10 v12 m64 0 v-12 m-64 12 q0 10 10 10 m44 0 q10 0 10 -10 m-54 10 h10 m24 0 h10 m20 -32 h10 m86 0 h10 m-602 0 l20 0 m-1 0 q-9 0 -9 -10 l0 -56 q0 -10 10 -10 m582 76 l20 0 m-20 0 q10 0 10 -10 l0 -56 q0 -10 -10 -10 m-582 0 h10 m0 0 h572 m23 76 h-3"/>
-         <polygon points="651 77 659 73 659 81"/>
-         <polygon points="651 77 643 73 643 81"/>
+         <polygon points="9 73 1 69 1 77"/>
+         <polygon points="17 73 9 69 9 77"/>
+         <rect x="51" y="59" width="62" height="32" rx="10"/>
+         <rect x="49" y="57" width="62" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="77">WHEN</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#expression" xlink:title="expression">
+            <rect x="153" y="59" width="88" height="32"/>
+            <rect x="151" y="57" width="88" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="161" y="77">expression</text></a>
+         <rect x="153" y="15" width="24" height="32" rx="10"/>
+         <rect x="151" y="13" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="161" y="33">,</text>
+         <rect x="301" y="91" width="24" height="32" rx="10"/>
+         <rect x="299" y="89" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="309" y="109">;</text>
+         <rect x="365" y="59" width="56" height="32" rx="10"/>
+         <rect x="363" y="57" width="56" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="373" y="77">THEN</text>
+         <rect x="461" y="91" width="24" height="32" rx="10"/>
+         <rect x="459" y="89" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="469" y="109">;</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#instruction" xlink:title="instruction">
+            <rect x="525" y="59" width="86" height="32"/>
+            <rect x="523" y="57" width="86" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="533" y="77">instruction</text></a>
+         <polygon points="649 73 657 69 657 77"/>
+         <polygon points="649 73 641 69 641 77"/>
+         <path class="line" d="M17 73 h2 M19 73 h20 M39 73 h10 M111 73 h10 M121 73 h20 M141 73 h10
+            M239 73 h10 M249 73 h20 M249 73 q10 0 10 -10 v-24 q0 -10 -10 -10 M141 29 h10 M175 29 h10
+            M185 29 h64 M141 29 q-10 0 -10 10 v24 q0 10 10 10 M269 73 h20 M289 73 h64
+            M269 73 q10 0 10 10 v12 q0 10 10 10 M289 105 h10 M323 105 h10
+            M333 105 q10 0 10 -10 v-12 q0 -10 10 -10 M353 73 h10 M419 73 h10 M429 73 h20 M449 73 h64
+            M429 73 q10 0 10 10 v12 q0 10 10 10 M449 105 h10 M483 105 h10
+            M493 105 q10 0 10 -10 v-12 q0 -10 10 -10 M513 73 h10 M609 73 h10 M619 73 h20
+            M619 73 q10 0 10 -10 v-52 q0 -10 -10 -10 M39 1 h580 M39 1 q-10 0 -10 10 v52 q0 10 10 10
+            M639 73 h3"/>
 </svg>
