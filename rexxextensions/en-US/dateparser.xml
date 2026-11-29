@@ -1,0 +1,816 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN"
+ "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+    <!ENTITY % BOOK_ENTITIES SYSTEM "rexxextensions.ent">
+    %BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: dateparser.cls — DocBook chapter
+    #
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="dateparser"><title>Date Parsing and Formatting (Package "dateparser.cls")</title>
+<indexterm><primary>dateparser.cls</primary></indexterm>
+
+<para>The <literal>dateparser.cls</literal> package converts between
+<classname>DateTime</classname> objects and strings written in almost any
+date and time format. The format is described by a
+<emphasis role="italic">template</emphasis>, such as
+<literal>dd/MM/yyyy</literal> or <literal>MMMM d, yyyy h:mmtt</literal>, in
+which each group of pattern characters stands for one part of the date or
+the time.  The same template can be used in both directions.</para>
+
+<para>The package defines the following public classes:</para>
+
+<variablelist>
+ <varlistentry>
+  <term><xref linkend="clsDateParser" xrefstyle="select:title"/></term>
+  <listitem><para>Creates a <classname>DateTime</classname> object from a
+   string and a template.</para></listitem>
+ </varlistentry>
+ <varlistentry>
+  <term><xref linkend="clsDateFormatter" xrefstyle="select:title"/></term>
+  <listitem><para>Creates a string from a <classname>DateTime</classname>
+   object and a template.</para></listitem>
+ </varlistentry>
+ <varlistentry>
+  <term><xref linkend="clsDateFormats" xrefstyle="select:title"/></term>
+  <listitem><para>Holds the names, labels and separators that templates use
+   (month and day names, <literal>am</literal> and <literal>pm</literal>,
+   ordinal suffixes), and defines constants with templates for the usual
+   formats.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para><emphasis role="bold">Quick start &#x2013; Parse a date and write it in
+another format:</emphasis></para>
+<programlisting language="rexx">
+d = .DateParser~parse("29/11/2026 14:05", "dd/MM/yyyy HH:mm")
+say d~isoDate                                      -- 2026-11-29T14:05:00.000000
+say .DateFormatter~format(d, "MMMM ddddd, yyyy")   -- November 29th, 2026
+say .DateFormatter~format(d, "DDD, h:mmtt")        -- Sunday, 2:05pm
+say .DateFormatter~format(d, .DateFormats~ISODate) -- 2026-11-29T14:05:00.000000
+
+::requires "dateparser.cls"
+</programlisting>
+
+<!-- ================================================================== -->
+<!--  Templates                                                         -->
+<!-- ================================================================== -->
+<section id="dateparserTemplates"><title>Templates</title>
+<indexterm><primary>dateparser.cls</primary>
+<secondary>templates</secondary></indexterm>
+
+<para>A template is a string made of patterns, separators and literals.  A
+<emphasis role="italic">pattern</emphasis> is a run of one of the pattern
+characters <literal>d</literal>, <literal>D</literal>, <literal>f</literal>,
+<literal>h</literal>, <literal>H</literal>, <literal>m</literal>,
+<literal>M</literal>, <literal>s</literal>, <literal>t</literal>,
+<literal>w</literal>, <literal>y</literal> and <literal>z</literal>, all
+repeated: <literal>yyyy</literal> is one pattern, a four-digit year.  The
+case of the pattern characters matters.  The following table lists the
+patterns; any other run of a pattern character (<literal>yyyyy</literal>,
+<literal>ttt</literal>) raises error 88.932.</para>
+
+<table id="tblDateParserPatterns" frame="all" pgwide="1">
+<title>Template patterns</title>
+<tgroup cols="3">
+<colspec colname="pattern" colwidth="1*"/>
+<colspec colname="meaning" colwidth="4*"/>
+<colspec colname="example" colwidth="2*"/>
+<thead>
+ <row><entry>Pattern</entry><entry>Meaning</entry><entry>Example</entry></row>
+</thead>
+<tbody>
+ <row><entry><literal>d</literal></entry>
+  <entry>Day of the month, 1 to 31, without a leading zero.</entry>
+  <entry><literal>9</literal>, <literal>29</literal></entry></row>
+ <row><entry><literal>dd</literal></entry>
+  <entry>Day of the month, two digits.</entry>
+  <entry><literal>09</literal>, <literal>29</literal></entry></row>
+ <row><entry><literal>ddd</literal></entry>
+  <entry>Day of the year, 1 to 366, without leading zeros.</entry>
+  <entry><literal>333</literal></entry></row>
+ <row><entry><literal>dddd</literal></entry>
+  <entry>Day of the year, three digits.</entry>
+  <entry><literal>045</literal></entry></row>
+ <row><entry><literal>ddddd</literal></entry>
+  <entry>Day of the month without a leading zero, followed by its ordinal
+   suffix (see <xref linkend="mthDateFormatsOrdinalSuffixes"
+   xrefstyle="select:title"/>).</entry>
+  <entry><literal>1st</literal>, <literal>22nd</literal></entry></row>
+ <row><entry><literal>D</literal></entry>
+  <entry>Day of the week as a number, 1 (Monday) to 7 (Sunday).</entry>
+  <entry><literal>7</literal></entry></row>
+ <row><entry><literal>DD</literal></entry>
+  <entry>Abbreviated day name (see <xref linkend="mthDateFormatsDayAbbreviations"
+   xrefstyle="select:title"/>).</entry>
+  <entry><literal>Sun</literal></entry></row>
+ <row><entry><literal>DDD</literal></entry>
+  <entry>Day name (see <xref linkend="mthDateFormatsDayNames"
+   xrefstyle="select:title"/>).</entry>
+  <entry><literal>Sunday</literal></entry></row>
+ <row><entry><literal>M</literal></entry>
+  <entry>Month, 1 to 12, without a leading zero.</entry>
+  <entry><literal>1</literal>, <literal>11</literal></entry></row>
+ <row><entry><literal>MM</literal></entry>
+  <entry>Month, two digits.</entry>
+  <entry><literal>01</literal>, <literal>11</literal></entry></row>
+ <row><entry><literal>MMM</literal></entry>
+  <entry>Abbreviated month name (see <xref linkend="mthDateFormatsMonthAbbreviations"
+   xrefstyle="select:title"/>).</entry>
+  <entry><literal>Nov</literal></entry></row>
+ <row><entry><literal>MMMM</literal></entry>
+  <entry>Month name (see <xref linkend="mthDateFormatsMonthNames"
+   xrefstyle="select:title"/>).</entry>
+  <entry><literal>November</literal></entry></row>
+ <row><entry><literal>y</literal></entry>
+  <entry>Year, last two digits, without a leading zero.  When parsing, the
+   century is chosen as explained in <xref linkend="dateparserParsing"
+   xrefstyle="select:title"/>.</entry>
+  <entry><literal>7</literal>, <literal>26</literal></entry></row>
+ <row><entry><literal>yy</literal></entry>
+  <entry>Year, last two digits.</entry>
+  <entry><literal>07</literal>, <literal>26</literal></entry></row>
+ <row><entry><literal>yyy</literal></entry>
+  <entry>Year, 1 to 9999, without leading zeros.</entry>
+  <entry><literal>987</literal>, <literal>2026</literal></entry></row>
+ <row><entry><literal>yyyy</literal></entry>
+  <entry>Year, four digits.</entry>
+  <entry><literal>0987</literal>, <literal>2026</literal></entry></row>
+ <row><entry><literal>h</literal></entry>
+  <entry>Hour on the 12-hour clock, 1 to 12, without a leading zero.</entry>
+  <entry><literal>2</literal>, <literal>12</literal></entry></row>
+ <row><entry><literal>H</literal></entry>
+  <entry>Hour on the 12-hour clock, two digits.</entry>
+  <entry><literal>02</literal>, <literal>12</literal></entry></row>
+ <row><entry><literal>hh</literal></entry>
+  <entry>Hour on the 24-hour clock, 0 to 23, without a leading zero.</entry>
+  <entry><literal>9</literal>, <literal>14</literal></entry></row>
+ <row><entry><literal>HH</literal></entry>
+  <entry>Hour on the 24-hour clock, two digits.</entry>
+  <entry><literal>09</literal>, <literal>14</literal></entry></row>
+ <row><entry><literal>m</literal></entry>
+  <entry>Minutes, 0 to 59, without a leading zero.</entry>
+  <entry><literal>5</literal></entry></row>
+ <row><entry><literal>mm</literal></entry>
+  <entry>Minutes, two digits.</entry>
+  <entry><literal>05</literal></entry></row>
+ <row><entry><literal>s</literal></entry>
+  <entry>Seconds, 0 to 59, without a leading zero.</entry>
+  <entry><literal>3</literal></entry></row>
+ <row><entry><literal>ss</literal></entry>
+  <entry>Seconds, two digits.</entry>
+  <entry><literal>03</literal></entry></row>
+ <row><entry><literal>f</literal> to <literal>ffffff</literal></entry>
+  <entry>Fraction of a second, with as many digits as there are
+   <literal>f</literal> characters, from tenths to millionths.  When
+   formatting, the digits that do not fit are dropped, not rounded.</entry>
+  <entry><literal>fff</literal>: <literal>123</literal></entry></row>
+ <row><entry><literal>t</literal></entry>
+  <entry>Short <literal>am</literal> or <literal>pm</literal> label (see
+   <xref linkend="mthDateFormatsCivilShortLabels" xrefstyle="select:title"/>).</entry>
+  <entry><literal>p</literal></entry></row>
+ <row><entry><literal>tt</literal></entry>
+  <entry><literal>am</literal> or <literal>pm</literal> label (see
+   <xref linkend="mthDateFormatsCivilLabels" xrefstyle="select:title"/>).</entry>
+  <entry><literal>pm</literal></entry></row>
+ <row><entry><literal>w</literal></entry>
+  <entry>ISO 8601 week number, 1 to 53, without a leading zero.</entry>
+  <entry><literal>9</literal>, <literal>48</literal></entry></row>
+ <row><entry><literal>ww</literal></entry>
+  <entry>ISO 8601 week number, two digits.</entry>
+  <entry><literal>09</literal>, <literal>48</literal></entry></row>
+ <row><entry><literal>z</literal></entry>
+  <entry>Time zone offset, signed hours without a leading zero.  When
+   formatting, the minutes of the offset are left out.</entry>
+  <entry><literal>+5</literal>, <literal>-8</literal></entry></row>
+ <row><entry><literal>zz</literal></entry>
+  <entry>Time zone offset, signed hours, two digits.  When formatting, the
+   minutes of the offset are left out.</entry>
+  <entry><literal>+05</literal></entry></row>
+ <row><entry><literal>zzz</literal></entry>
+  <entry>Time zone offset, signed hours and minutes.</entry>
+  <entry><literal>+0530</literal></entry></row>
+ <row><entry><literal>zzzz</literal></entry>
+  <entry>Time zone offset, signed hours and minutes, with the time separator
+   between them.</entry>
+  <entry><literal>+05:30</literal></entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<note><title>12-hour and 24-hour clocks</title>
+<para>Here the lowercase hour patterns, <literal>h</literal> and
+<literal>hh</literal>, have no leading zero, and the uppercase ones,
+<literal>H</literal> and <literal>HH</literal>, have one.  Other date
+libraries, such as those of .NET and Java, use <literal>h</literal> for the
+12-hour clock and <literal>H</literal> for the 24-hour clock, so the same
+template may mean a different thing there.</para>
+</note>
+
+<para>An offset of zero is always formatted as <literal>Z</literal>, whatever
+the <literal>z</literal> pattern, and <literal>Z</literal> is accepted in its
+place when parsing.  Offsets can be up to 15 hours either way, the range
+that the <classname>DateTime</classname> class accepts.</para>
+
+<para>The other parts of a template are:</para>
+
+<variablelist>
+ <varlistentry><term>Date separators, <literal>/</literal> and
+  <literal>-</literal></term>
+ <listitem><para>When formatting, a <literal>/</literal> or a
+  <literal>-</literal> writes the date separator of the
+  <classname>DateFormats</classname> object, which is <literal>/</literal>
+  by default: with the default settings, <literal>yyyy-MM-dd</literal>
+  gives <literal>2026/11/29</literal>.  When parsing, the date separator
+  matches, and so does the character written in the template.  To always
+  write a <literal>-</literal>, quote it, as the
+  <literal>ISODate</literal> constant does:
+  <literal>yyyy'-'MM'-'dd</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>The time separator, <literal>:</literal></term>
+ <listitem><para>Writes, or matches, the time separator of the
+  <classname>DateFormats</classname> object, which is <literal>:</literal>
+  by default.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Quoted literals</term>
+ <listitem><para>Text between single or double quotes is written as it is,
+  or must appear as it is.  As in Rexx strings, a quote that is the same as
+  the delimiter is written twice: <literal>'It''s' yyyy</literal> gives
+  <literal>It's 2026</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>Other characters</term>
+ <listitem><para>Any other character, such as a blank, a comma, a period or
+  a letter that is not a pattern character, is a literal too.  When
+  parsing, literals must match exactly, case included.  Since so many
+  letters are pattern characters, letters are best quoted:
+  <literal>yyyy'-W'ww</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+</section>
+
+<!-- ================================================================== -->
+<!--  Parsing                                                           -->
+<!-- ================================================================== -->
+<section id="dateparserParsing"><title>How a Date Is Parsed</title>
+<indexterm><primary>dateparser.cls</primary>
+<secondary>parsing rules</secondary></indexterm>
+
+<para>The parser reads the string from left to right, following the
+template.  Numbers without a leading zero (<literal>d</literal>,
+<literal>M</literal>, <literal>hh</literal>&#x2026;) take one digit or more,
+up to the most digits the part can have; numbers with leading zeros
+(<literal>dd</literal>, <literal>MM</literal>, <literal>HH</literal>&#x2026;)
+take exactly that many digits.  Each number must be in the range of its part:
+<literal>32</literal> is not a valid day.  Names and <literal>am</literal> or
+<literal>pm</literal> labels are matched without regard to case.  Then the
+parts are put together into a <classname>DateTime</classname> object:</para>
+
+<itemizedlist>
+ <listitem><para>A part can appear more than once in a template, but every
+  time with the same value: <literal>"29 30/11/2026"</literal> with
+  <literal>"d dd/MM/yyyy"</literal> is an error.  The day of the week, the
+  week number and the day of the year must also agree with the date:
+  <literal>"Mon 29/11/2026"</literal> with <literal>"DD dd/MM/yyyy"</literal>
+  is an error, since 29 November 2026 is a Sunday.</para></listitem>
+ <listitem><para>If the template has no date parts at all, the date is
+  January 1, 0001, as for the <classname>DateTime</classname> class.  If it
+  has some date parts but no year, the current year is used.</para></listitem>
+ <listitem><para>If the day and the month are both missing, the date is
+  worked out from the day of the year (<literal>yyyy'-'ddd</literal>) or
+  from the week number and the day of the week
+  (<literal>yyyy'-W'ww'-'D</literal>); a week number without a day of the
+  week gives the Monday of that week.  A day without a month, a month
+  without a day, or a year alone is an error.  So is week 53 of a year that
+  has only 52 weeks.</para></listitem>
+ <listitem><para>A year of two digits (<literal>y</literal>,
+  <literal>yy</literal>) is placed in a window of 100 years around the
+  current year: at most 50 years before it and 49 after it.  In 2026,
+  <literal>76</literal> is 1976 and <literal>75</literal> is 2075.</para></listitem>
+ <listitem><para>Missing hours, minutes, seconds and fractions are zero.  A
+  12-hour value (<literal>h</literal>, <literal>H</literal>) with no
+  <literal>am</literal> or <literal>pm</literal> label is taken as
+  <literal>am</literal>; a label with no hours is an error.</para></listitem>
+ <listitem><para>If there is no offset in the string, the
+  <classname>DateTime</classname> object gets the offset that local time
+  has now, as <literal>.DateTime~new</literal> does, even if the date
+  falls in a different daylight saving period.</para></listitem>
+</itemizedlist>
+</section>
+
+<!-- ================================================================== -->
+<!--  DateParser Class                                                  -->
+<!-- ================================================================== -->
+<section id="clsDateParser"><title>DateParser Class</title>
+<indexterm><primary>DateParser class</primary></indexterm>
+<indexterm><primary>DateParser class</primary>
+<secondary>parse method</secondary></indexterm>
+
+<para>The <classname>DateParser</classname> class creates
+<classname>DateTime</classname> objects from strings.  It has a single class
+method, <methodname>parse</methodname>; there is no need to create
+instances.</para>
+
+<table id="ooRexxDateParserClass" frame="all" pgwide="1">
+<title>DateParser Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Object class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">DateParser</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthDateParserParse" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- parse (class method) -->
+<section id="mthDateParserParse"><title>parse (Class Method)</title>
+<indexterm><primary>parse method</primary>
+<secondary>of DateParser class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateParser_parse.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Parses <emphasis role="italic">date</emphasis> following
+<emphasis role="italic">template</emphasis>, as explained in
+<xref linkend="dateparserTemplates" xrefstyle="select:title"/> and
+<xref linkend="dateparserParsing" xrefstyle="select:title"/>.</para>
+
+<para><emphasis role="bold">Arguments:</emphasis></para>
+<variablelist>
+ <varlistentry><term><emphasis role="italic">date</emphasis></term>
+ <listitem><para>The string to parse.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><emphasis role="italic">template</emphasis></term>
+ <listitem><para>The template that describes the format of
+  <emphasis role="italic">date</emphasis>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><emphasis role="italic">formats</emphasis></term>
+ <listitem><para>A <classname>DateFormats</classname> object with the names,
+  labels and separators to use.  The default is
+  <literal>.DateFormats~DefaultDateProperties</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para><emphasis role="bold">Returns:</emphasis> a
+<classname>DateTime</classname> object.</para>
+
+<para><emphasis role="bold">Errors:</emphasis> 88.932 if the template
+contains an invalid pattern; 88.933 if <emphasis role="italic">date</emphasis>
+does not match the template, or its parts do not make a valid date.</para>
+
+<example>
+<title>DateParser class &#x2013; parse</title>
+<programlisting language="rexx">
+d = .DateParser~parse("29 Nov 2026", .DateFormats~NormalDate)
+say d                  -- 2026-11-29T00:00:00.000000
+t = .DateParser~parse("1:24pm", .DateFormats~CivilTime)
+say t~normalTime       -- 13:24:00
+w = .DateParser~parse("2026-W48-7", .DateFormats~WeekNumberDate)
+say w~standardDate     -- 20261129
+iso = "2026-11-29T10:00:00.000000+13:00"
+z = .DateParser~parse(iso, .DateFormats~UTCISODate)
+say z~offset~totalMinutes  -- 780
+
+::requires "dateparser.cls"
+</programlisting>
+</example>
+</section>
+</section>
+
+<!-- ================================================================== -->
+<!--  DateFormatter Class                                               -->
+<!-- ================================================================== -->
+<section id="clsDateFormatter"><title>DateFormatter Class</title>
+<indexterm><primary>DateFormatter class</primary></indexterm>
+<indexterm><primary>DateFormatter class</primary>
+<secondary>format method</secondary></indexterm>
+
+<para>The <classname>DateFormatter</classname> class creates strings from
+<classname>DateTime</classname> objects.  It has a single class method,
+<methodname>format</methodname>; there is no need to create
+instances.</para>
+
+<table id="ooRexxDateFormatterClass" frame="all" pgwide="1">
+<title>DateFormatter Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Object class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">DateFormatter</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthDateFormatterFormat" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- format (class method) -->
+<section id="mthDateFormatterFormat"><title>format (Class Method)</title>
+<indexterm><primary>format method</primary>
+<secondary>of DateFormatter class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormatter_format.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Writes <emphasis role="italic">dateTime</emphasis> following
+<emphasis role="italic">template</emphasis>, as explained in
+<xref linkend="dateparserTemplates" xrefstyle="select:title"/>.</para>
+
+<para><emphasis role="bold">Arguments:</emphasis></para>
+<variablelist>
+ <varlistentry><term><emphasis role="italic">dateTime</emphasis></term>
+ <listitem><para>The <classname>DateTime</classname> object to
+  format.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><emphasis role="italic">template</emphasis></term>
+ <listitem><para>The template that describes the format of the
+  result.</para></listitem>
+ </varlistentry>
+ <varlistentry><term><emphasis role="italic">formats</emphasis></term>
+ <listitem><para>A <classname>DateFormats</classname> object with the names,
+  labels and separators to use.  The default is
+  <literal>.DateFormats~DefaultDateProperties</literal>.</para></listitem>
+ </varlistentry>
+</variablelist>
+
+<para><emphasis role="bold">Returns:</emphasis> the formatted string.</para>
+
+<para><emphasis role="bold">Errors:</emphasis> 88.932 if the template
+contains an invalid pattern.</para>
+
+<example>
+<title>DateFormatter class &#x2013; format</title>
+<programlisting language="rexx">
+d = .DateTime~new(2026, 11, 29, 9, 5, 3, 123456)
+say .DateFormatter~format(d, .DateFormats~NormalDate)  -- 29 Nov 2026
+say .DateFormatter~format(d, .DateFormats~NormalTime)  -- 09:05:03
+say .DateFormatter~format(d, .DateFormats~CivilTime)   -- 9:05am
+say .DateFormatter~format(d, "yyyy-MM-dd")             -- 2026/11/29
+say .DateFormatter~format(d, "yyyy'-'MM'-'dd")         -- 2026-11-29
+t = "DDD d MMMM, HH:mm:ss.fff"
+say .DateFormatter~format(d, t)  -- Sunday 29 November, 09:05:03.123
+
+::requires "dateparser.cls"
+</programlisting>
+</example>
+</section>
+</section>
+
+<!-- ================================================================== -->
+<!--  DateFormats Class                                                 -->
+<!-- ================================================================== -->
+<section id="clsDateFormats"><title>DateFormats Class</title>
+<indexterm><primary>DateFormats class</primary></indexterm>
+<indexterm><primary>DateFormats class</primary>
+<secondary>new method</secondary></indexterm>
+<indexterm><primary>DateFormats class</primary>
+<secondary>constants</secondary></indexterm>
+
+<para>A <classname>DateFormats</classname> object holds the names, labels
+and separators that the templates use.  A new object has the English names
+and the default separators; its attributes can be changed, and the object
+can then be passed to <methodname>parse</methodname> and
+<methodname>format</methodname> as their
+<emphasis role="italic">formats</emphasis> argument.  The class also
+defines constants, which can be used with the class or with any of its
+instances.</para>
+
+<table id="ooRexxDateFormatsClass" frame="all" pgwide="1">
+<title>DateFormats Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Object class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">DateFormats</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthDateFormatsNew" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsCivilLabels" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsCivilShortLabels" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsDateSeparator" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsDayAbbreviations" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsDayNames" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsMonthAbbreviations" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsMonthNames" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsOrdinalSuffixes" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateFormatsTimeSeparator" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<section id="dateFormatsConstants"><title>DateFormats Constants</title>
+
+<para>Templates for the usual formats:</para>
+
+<table id="tblDateFormatsTemplates" frame="all" pgwide="1">
+<title>DateFormats template constants</title>
+<tgroup cols="2">
+<colspec colname="name" colwidth="1*"/>
+<colspec colname="template" colwidth="3*"/>
+<thead>
+ <row><entry>Constant</entry><entry>Template</entry></row>
+</thead>
+<tbody>
+ <row><entry>NormalDate</entry><entry><para><literal>d MMM yyyy</literal></para><para>Example: <literal>29 Nov 2026</literal></para></entry></row>
+ <row><entry>ISODate</entry><entry><para><literal>yyyy'-'MM'-'dd'T'HH':'mm':'ss.ffffff</literal></para><para>Example: <literal>2026-11-29T09:05:03.000000</literal></para></entry></row>
+ <row><entry>UTCISODate</entry><entry><para><literal>yyyy'-'MM'-'dd'T'HH':'mm':'ss.ffffffzzzz</literal></para><para>Example: <literal>2026-11-29T09:05:03.000000+01:00</literal></para></entry></row>
+ <row><entry>EuropeanDate</entry><entry><para><literal>dd/MM/yy</literal></para><para>Example: <literal>29/11/26</literal></para></entry></row>
+ <row><entry>LongEuropeanDate</entry><entry><para><literal>dd/MM/yyyy</literal></para><para>Example: <literal>29/11/2026</literal></para></entry></row>
+ <row><entry>OrderedDate</entry><entry><para><literal>yy/MM/dd</literal></para><para>Example: <literal>26/11/29</literal></para></entry></row>
+ <row><entry>LongOrderedDate</entry><entry><para><literal>yyyy/MM/dd</literal></para><para>Example: <literal>2026/11/29</literal></para></entry></row>
+ <row><entry>StandardDate</entry><entry><para><literal>yyyy/MM/dd</literal></para><para>Example: <literal>2026/11/29</literal></para></entry></row>
+ <row><entry>UsaDate</entry><entry><para><literal>MM/dd/yy</literal></para><para>Example: <literal>11/29/26</literal></para></entry></row>
+ <row><entry>LongUsaDate</entry><entry><para><literal>MM/dd/yyyy</literal></para><para>Example: <literal>11/29/2026</literal></para></entry></row>
+ <row><entry>CivilTime</entry><entry><para><literal>h:mmtt</literal></para><para>Example: <literal>9:05am</literal></para></entry></row>
+ <row><entry>NormalTime</entry><entry><para><literal>HH:mm:ss</literal></para><para>Example: <literal>09:05:03</literal></para></entry></row>
+ <row><entry>LongTime</entry><entry><para><literal>HH:mm:ss.ffffff</literal></para><para>Example: <literal>09:05:03.000000</literal></para></entry></row>
+ <row><entry>OrdinalDate</entry><entry><para><literal>yyyy'-'ddd</literal></para><para>Example: <literal>2026-333</literal></para></entry></row>
+ <row><entry>WeekNumberDate</entry><entry><para><literal>yyyy'-W'ww'-'D</literal></para><para>Example: <literal>2026-W48-7</literal></para></entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<para>The default values of the attributes, and the default
+<classname>DateFormats</classname> object:</para>
+
+<variablelist>
+ <varlistentry><term>DefaultDateSeparator, ISODateSeparator</term>
+ <listitem><para><literal>/</literal> and <literal>-</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultTimeSeparator, ISOTimeSeparator</term>
+ <listitem><para><literal>:</literal> and <literal>:</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultDayNames, DefaultDayAbbreviations</term>
+ <listitem><para>Arrays with the English day names, from
+  <literal>Monday</literal> to <literal>Sunday</literal>, and their
+  abbreviations, from <literal>Mon</literal> to
+  <literal>Sun</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultMonthNames, DefaultMonthAbbreviations</term>
+ <listitem><para>Arrays with the English month names, from
+  <literal>January</literal> to <literal>December</literal>, and their
+  abbreviations, from <literal>Jan</literal> to
+  <literal>Dec</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultCivilLabels, DefaultCivilShortLabels</term>
+ <listitem><para>The arrays <literal>("am", "pm")</literal> and
+  <literal>("a", "p")</literal>.</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultOrdinalSuffixes</term>
+ <listitem><para>An array with the English ordinal suffixes of the days
+  1 to 31: <literal>st</literal>, <literal>nd</literal>,
+  <literal>rd</literal>, <literal>th</literal>&#x2026;</para></listitem>
+ </varlistentry>
+ <varlistentry><term>DefaultDateProperties</term>
+ <listitem><para>The <classname>DateFormats</classname> object that
+  <methodname>parse</methodname> and <methodname>format</methodname> use
+  when no <emphasis role="italic">formats</emphasis> argument is given.
+  There is only one such object: changing its attributes changes the
+  defaults for every later call, in all the program.  To use other names
+  or separators in one place only, create a new
+  <classname>DateFormats</classname> object instead.</para></listitem>
+ </varlistentry>
+</variablelist>
+</section>
+
+<!-- new -->
+<section id="mthDateFormatsNew"><title>new (Class Method)</title>
+<indexterm><primary>new method</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_new.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns a new <classname>DateFormats</classname> object, with the
+default values of its attributes: the English names and labels, and the
+<literal>/</literal> and <literal>:</literal> separators.  Takes no
+arguments.</para>
+
+<example>
+<title>DateFormats class &#x2013; dates in Spanish</title>
+<programlisting language="rexx">
+f = .DateFormats~new
+f~monthNames = .array~of("enero", "febrero", "marzo", "abril", "mayo", "junio", -
+  "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+f~dateSeparator = "-"
+d = .DateParser~parse("29 de noviembre de 2026", "d 'de' MMMM 'de' yyyy", f)
+say .DateFormatter~format(d, "dd/MM/yyyy", f)  -- 29-11-2026
+say .DateFormatter~format(d, "dd/MM/yyyy")     -- 29/11/2026
+
+::requires "dateparser.cls"
+</programlisting>
+</example>
+</section>
+
+<!-- civilLabels -->
+<section id="mthDateFormatsCivilLabels"><title>civilLabels (Attribute)</title>
+<indexterm><primary>civilLabels attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_civilLabels.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the labels for <literal>am</literal> and
+<literal>pm</literal>, in that order, used by the <literal>tt</literal>
+pattern.  The default is <literal>("am", "pm")</literal>.</para>
+</section>
+
+<!-- civilShortLabels -->
+<section id="mthDateFormatsCivilShortLabels"><title>civilShortLabels (Attribute)</title>
+<indexterm><primary>civilShortLabels attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_civilShortLabels.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the short labels for <literal>am</literal> and
+<literal>pm</literal>, in that order, used by the <literal>t</literal>
+pattern.  The default is <literal>("a", "p")</literal>.</para>
+</section>
+
+<!-- dateSeparator -->
+<section id="mthDateFormatsDateSeparator"><title>dateSeparator (Attribute)</title>
+<indexterm><primary>dateSeparator attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_dateSeparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>The date separator, written for each <literal>/</literal> or
+<literal>-</literal> in a template, and accepted for them when parsing (see
+<xref linkend="dateparserTemplates" xrefstyle="select:title"/>).  The
+default is <literal>/</literal>.</para>
+</section>
+
+<!-- dayAbbreviations -->
+<section id="mthDateFormatsDayAbbreviations"><title>dayAbbreviations (Attribute)</title>
+<indexterm><primary>dayAbbreviations attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_dayAbbreviations.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the abbreviated day names, from Monday to Sunday, used
+by the <literal>DD</literal> pattern.  The default is
+<literal>("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")</literal>.</para>
+</section>
+
+<!-- dayNames -->
+<section id="mthDateFormatsDayNames"><title>dayNames (Attribute)</title>
+<indexterm><primary>dayNames attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_dayNames.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the day names, from Monday to Sunday, used by the
+<literal>DDD</literal> pattern.  The default is the English names, from
+<literal>Monday</literal> to <literal>Sunday</literal>.</para>
+</section>
+
+<!-- monthAbbreviations -->
+<section id="mthDateFormatsMonthAbbreviations"><title>monthAbbreviations (Attribute)</title>
+<indexterm><primary>monthAbbreviations attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_monthAbbreviations.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the twelve abbreviated month names, used by the
+<literal>MMM</literal> pattern.  The default is the English abbreviations,
+from <literal>Jan</literal> to <literal>Dec</literal>.</para>
+</section>
+
+<!-- monthNames -->
+<section id="mthDateFormatsMonthNames"><title>monthNames (Attribute)</title>
+<indexterm><primary>monthNames attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_monthNames.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with the twelve month names, used by the
+<literal>MMMM</literal> pattern.  The default is the English names, from
+<literal>January</literal> to <literal>December</literal>.</para>
+</section>
+
+<!-- ordinalSuffixes -->
+<section id="mthDateFormatsOrdinalSuffixes"><title>ordinalSuffixes (Attribute)</title>
+<indexterm><primary>ordinalSuffixes attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_ordinalSuffixes.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>An array with 31 suffixes, one for each day of the month, written
+after the day by the <literal>ddddd</literal> pattern.  The default is the
+English suffixes: <literal>st</literal> for 1, 21 and 31,
+<literal>nd</literal> for 2 and 22, <literal>rd</literal> for 3 and 23,
+and <literal>th</literal> for the rest.  When parsing, the suffix must
+match exactly, case included.</para>
+</section>
+
+<!-- timeSeparator -->
+<section id="mthDateFormatsTimeSeparator"><title>timeSeparator (Attribute)</title>
+<indexterm><primary>timeSeparator attribute</primary>
+<secondary>of DateFormats class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dateparser/dateFormats_timeSeparator.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>The time separator, written or matched for each <literal>:</literal>
+in a template, and between the hours and the minutes of the
+<literal>zzzz</literal> pattern.  The default is
+<literal>:</literal>.</para>
+</section>
+</section>
+</chapter>
