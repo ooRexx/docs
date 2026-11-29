@@ -134,8 +134,8 @@ make sure to update this file.
 
 - RailRoadDiagrams
 
-        - The ooRexx project uses a free tool "RailDiagramGenerator" for creating
-          its syntax diagrams from ebnf. For more information read the
-          RailDiagramGenerator-readme.txt
+        - ebnf2svg.rex draws the syntax diagrams of the books (SVG files)
+          from their EBNF grammars (the .ebnf files). For more information
+          read readme.txt there.
 
 (touched for testing on 2025-11-02)
