@@ -28,18 +28,20 @@
 
             </style>
          </defs>
-
          <polygon points="9 17 1 13 1 21"/>
          <polygon points="17 17 9 13 9 21"/>
          <rect x="31" y="3" width="198" height="32" rx="10"/>
          <rect x="29" y="1" width="198" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">SysLoadRexxMacroSpace(</text><a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#file" xlink:title="file">
+         <text class="terminal" x="39" y="21">SysLoadRexxMacroSpace(</text>
+         <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#file" xlink:title="file">
             <rect x="249" y="3" width="38" height="32"/>
             <rect x="247" y="1" width="38" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="257" y="21">file</text></a><rect x="307" y="3" width="26" height="32" rx="10"/>
+            <text class="nonterminal" x="257" y="21">file</text></a>
+         <rect x="307" y="3" width="26" height="32" rx="10"/>
          <rect x="305" y="1" width="26" height="32" class="terminal" rx="10"/>
          <text class="terminal" x="315" y="21">)</text>
-         <path class="line" d="m17 17 h2 m0 0 h10 m198 0 h10 m0 0 h10 m38 0 h10 m0 0 h10 m26 0 h10 m3 0 h-3"/>
          <polygon points="351 17 359 13 359 21"/>
          <polygon points="351 17 343 13 343 21"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M227 17 h10 M237 17 h10 M285 17 h10 M295 17 h10
+            M331 17 h10 M341 17 h3"/>
 </svg>

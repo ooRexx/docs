@@ -46,7 +46,7 @@ object_send ::= 'send(' messagename ( ',' argument? )* ')'
 object_sendwith ::= 'sendWith(' messagename ',' arguments ')'
 
 object_setmethod ::= 'setMethod(' methodname
-                                  ( ',' method ( $( ',' '"FLOAT"' ) | ',' '"OBJECT"' ) )? ')'
+                                  ( ',' method ( ',' ( $'"FLOAT"' | '"OBJECT"' ) )? )? ')'
 
 object_start ::= 'start(' messagename ( ',' argument? )* ')'
 
