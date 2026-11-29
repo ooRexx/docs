@@ -640,6 +640,8 @@
     End
   End
   main = others~delete(main)
+  -- Factoring may leave a single alternative: then there is no choice
+  If others~items == 0 Then Return main
   Return .RR.Choice~new(.Array~new, main, others)
 
 --------------------------------------------------------------------------------
