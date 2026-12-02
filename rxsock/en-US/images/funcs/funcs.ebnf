@@ -18,6 +18,8 @@ funcs_sockgethostbyname ::= 'SockGetHostByName(' nameAddress ',' host ')'
 
 funcs_sockgethostid ::= 'SockGetHostId()'
 
+funcs_sockgethostname ::= 'SockGetHostName()'
+
 funcs_sockgetpeername ::= 'SockGetPeerName(' socket ',' address ')'
 
 funcs_sockgetsockname ::= 'SockGetSockName(' socket ',' address ')'
