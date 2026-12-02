@@ -99,7 +99,7 @@ say .json~toJSON(.array~of(t, f, 1))   -- [true,false,1]
 <!-- ================================================================== -->
 <!--  LogicalWrapper Class                                              -->
 <!-- ================================================================== -->
-<section id="clsLogicalWrapper"><title>&added52; LogicalWrapper Class</title>
+<section id="clsLogicalWrapper"><title>&added53; LogicalWrapper Class</title>
 <indexterm><primary>LogicalWrapper class</primary></indexterm>
 <indexterm><primary>LogicalWrapper class</primary>
 <secondary>= method</secondary></indexterm>
@@ -183,7 +183,7 @@ and <classname>YamlBoolean</classname> do, or recognize its instances.</para>
 </table>
 
 <!-- activate method -->
-<section id="mthLogicalWrapperActivate"><title>&added52; activate (Class Method)</title>
+<section id="mthLogicalWrapperActivate"><title>&added53; activate (Class Method)</title>
 <indexterm><primary>activate method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -201,7 +201,7 @@ the class is loaded and does not normally need to be invoked directly.</para>
 </section>
 
 <!-- compareTo method -->
-<section id="mthLogicalWrapperCompareTo"><title>&added52; compareTo</title>
+<section id="mthLogicalWrapperCompareTo"><title>&added53; compareTo</title>
 <indexterm><primary>compareTo method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -232,7 +232,7 @@ If <emphasis role="italic">other</emphasis> has no string value, a
 </section>
 
 <!-- defaultName method -->
-<section id="mthLogicalWrapperDefaultName"><title>&added52; defaultName</title>
+<section id="mthLogicalWrapperDefaultName"><title>&added53; defaultName</title>
 <indexterm><primary>defaultName method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -252,7 +252,7 @@ is <literal>1,0</literal>.</para>
 </section>
 
 <!-- = method -->
-<section id="mthLogicalWrapperEqual"><title>&added52; = (Equal)</title>
+<section id="mthLogicalWrapperEqual"><title>&added53; = (Equal)</title>
 <indexterm><primary>= method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -282,7 +282,7 @@ is <literal>1,0</literal>.</para>
 </section>
 
 <!-- == method -->
-<section id="mthLogicalWrapperStrictEqual"><title>&added52; == (Strictly Equal)</title>
+<section id="mthLogicalWrapperStrictEqual"><title>&added53; == (Strictly Equal)</title>
 <indexterm><primary>== method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -314,7 +314,7 @@ instance from another object with the same value, use
 </section>
 
 <!-- false attribute -->
-<section id="mthLogicalWrapperFalseClsMth"><title>&added52; false (Class Attribute)</title>
+<section id="mthLogicalWrapperFalseClsMth"><title>&added53; false (Class Attribute)</title>
 <indexterm><primary>false attribute</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -333,7 +333,7 @@ class for <literal>.false</literal>.</para>
 </section>
 
 <!-- hashCode method -->
-<section id="mthLogicalWrapperHashCode"><title>&added52; hashCode</title>
+<section id="mthLogicalWrapperHashCode"><title>&added53; hashCode</title>
 <indexterm><primary>hashCode method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -353,7 +353,7 @@ item as <literal>"1"</literal> or <literal>"0"</literal>.</para>
 </section>
 
 <!-- init method -->
-<section id="mthLogicalWrapperInit"><title>&added52; init</title>
+<section id="mthLogicalWrapperInit"><title>&added53; init</title>
 <indexterm><primary>init method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -379,7 +379,7 @@ instance, use <methodname>true</methodname>, <methodname>false</methodname> or
 </section>
 
 <!-- makeString method -->
-<section id="mthLogicalWrapperMakeString"><title>&added52; makeString</title>
+<section id="mthLogicalWrapperMakeString"><title>&added53; makeString</title>
 <indexterm><primary>makeString method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -397,7 +397,7 @@ so that an instance can be used wherever a Rexx logical value is expected.</para
 </section>
 
 <!-- \= method -->
-<section id="mthLogicalWrapperNotEqual"><title>&added52; \= (Not Equal)</title>
+<section id="mthLogicalWrapperNotEqual"><title>&added53; \= (Not Equal)</title>
 <indexterm><primary>\= method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -425,7 +425,7 @@ so that an instance can be used wherever a Rexx logical value is expected.</para
 </section>
 
 <!-- \== method -->
-<section id="mthLogicalWrapperStrictNotEqual"><title>&added52; \== (Strictly Not Equal)</title>
+<section id="mthLogicalWrapperStrictNotEqual"><title>&added53; \== (Strictly Not Equal)</title>
 <indexterm><primary>\== method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -452,7 +452,7 @@ so that an instance can be used wherever a Rexx logical value is expected.</para
 </section>
 
 <!-- of method -->
-<section id="mthLogicalWrapperOfClsMth"><title>&added52; of (Class Method)</title>
+<section id="mthLogicalWrapperOfClsMth"><title>&added53; of (Class Method)</title>
 <indexterm><primary>of method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -484,7 +484,7 @@ of the receiving class.</para>
 </section>
 
 <!-- string method -->
-<section id="mthLogicalWrapperString"><title>&added52; string</title>
+<section id="mthLogicalWrapperString"><title>&added53; string</title>
 <indexterm><primary>string method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -502,7 +502,7 @@ and for the concatenation of the object itself.</para>
 </section>
 
 <!-- true attribute -->
-<section id="mthLogicalWrapperTrueClsMth"><title>&added52; true (Class Attribute)</title>
+<section id="mthLogicalWrapperTrueClsMth"><title>&added53; true (Class Attribute)</title>
 <indexterm><primary>true attribute</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -521,7 +521,7 @@ class for <literal>.true</literal>.</para>
 </section>
 
 <!-- unknown method -->
-<section id="mthLogicalWrapperUnknown"><title>&added52; unknown</title>
+<section id="mthLogicalWrapperUnknown"><title>&added53; unknown</title>
 <indexterm><primary>unknown method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
@@ -547,7 +547,7 @@ on <literal>"1"</literal> or <literal>"0"</literal>.</para>
 </section>
 
 <!-- value method -->
-<section id="mthLogicalWrapperValue"><title>&added52; value</title>
+<section id="mthLogicalWrapperValue"><title>&added53; value</title>
 <indexterm><primary>value method</primary>
 <secondary>of LogicalWrapper class</secondary></indexterm>
 
