@@ -495,7 +495,7 @@ and the condition the command will raise.
 </para>
 <para>A <classname>CommandContext</classname> is valid only while its command
 runs, and only on the thread that issued the command. Afterwards, or from
-another thread, its methods and its streams raise an error (Error 98.900);
+another thread, its methods and its streams raise an error (Error 98.954);
 <xref linkend="mthCommandContextIsValid" xrefstyle="select:title"/> tells
 whether it can still be used.
 <classname>CommandContext</classname> objects are created by the interpreter;
@@ -558,7 +558,7 @@ If the variable has no value, its name is returned, as Rexx would give it
 (<code>A.3</code>, say); <xref linkend="mthCommandContextHasVar" xrefstyle="select:title"/>
 tells the two cases apart.
 If <emphasis role="italic">name</emphasis> is not a variable name, an error
-(Error 93.900) is raised.
+(Error 93.985) is raised.
 </para>
 <para><xref linkend="mthCommandContextGetVar" xrefstyle="select:title"/> is a synonym.
 </para>
@@ -644,7 +644,7 @@ apart.
 <para>Returns the target of <code>WITH ERROR</code> as a
 <xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput"/>
 object. If the command was issued without <code>WITH ERROR</code>, an error
-(Error 98.900) is raised: check
+(Error 98.955) is raised: check
 <xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
 </para>
 </section>
@@ -691,7 +691,7 @@ the code that issued the command has a value, and &false; otherwise.
 <para>Returns the source of <code>WITH INPUT</code> as a
 <xref linkend="clsCommandInput" xrefstyle="template:CommandInput"/>
 object. If the command was issued without <code>WITH INPUT</code>, an error
-(Error 98.900) is raised: check
+(Error 98.955) is raised: check
 <xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
 </para>
 <para>The streams exist only with redirection: without it, a handler reads and
@@ -757,7 +757,7 @@ Only the first letter of <emphasis role="italic">which</emphasis> is used:
 <para>Returns the target of <code>WITH OUTPUT</code> as a
 <xref linkend="clsCommandOutput" xrefstyle="template:CommandOutput"/>
 object. If the command was issued without <code>WITH OUTPUT</code>, an error
-(Error 98.900) is raised: check
+(Error 98.955) is raised: check
 <xref linkend="mthCommandContextIsRedirected" xrefstyle="select:title"/> first.
 </para>
 <para><example id="ex.commandcontext-output">
@@ -826,9 +826,9 @@ the error message. The result of <methodname>command</methodname> is then
 ignored.
 </para>
 <para>Only one condition can be raised per command: a second call raises an
-error (Error 93.900). An unknown condition name, a SYNTAX code that is not
-<emphasis role="italic">major.minor</emphasis>, or <code>USER</code> without a
-name also raise Error 93.900.
+error (Error 98.957). An unknown condition name, or <code>USER</code> without
+a name, raises Error 93.979, and a SYNTAX code that is not
+<emphasis role="italic">major.minor</emphasis> raises Error 93.986.
 </para>
 <para>A SYNTAX error that occurs inside the handler (a bug in it, or a
 <code>RAISE SYNTAX</code>) also reaches the code that issued the command, with
@@ -1009,7 +1009,7 @@ again; if there is none, <emphasis role="italic">name</emphasis> is from then on
 an unknown environment (a command sent to it raises FAILURE, with
 <code>RC</code> 30).
 If there is no environment <emphasis role="italic">name</emphasis>, an error
-(Error 93.900) is raised.
+(Error 98.956) is raised.
 </para>
 <para>Deregistering a native environment removes it from the current
 interpreter instance only. A
@@ -1105,7 +1105,7 @@ no such environment.
 <emphasis role="italic">name</emphasis> (not case-sensitive) of the current
 interpreter instance. <emphasis role="italic">handler</emphasis> must be an
 object of a class that inherits <classname>CommandHandler</classname>;
-otherwise, or if it is &nil;, an error (Error 93.900) is raised.
+otherwise, an error (Error 93.948) is raised, and if it is &nil;, Error 93.903.
 </para>
 <para>If <emphasis role="italic">name</emphasis> already has a handler, written
 in Rexx or native, the new one covers it until it is deregistered.
