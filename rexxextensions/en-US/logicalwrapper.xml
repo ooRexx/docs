@@ -215,7 +215,7 @@ the class is loaded and does not normally need to be invoked directly.</para>
 <classname>Comparable</classname> by comparing the logical values, so that a
 <classname>LogicalWrapper</classname> can be sorted with other logical values.
 If <emphasis role="italic">other</emphasis> has no string value, a
-<classname>Syntax</classname> condition is raised (error 88.900).</para>
+<classname>Syntax</classname> condition is raised (error 88.909).</para>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
@@ -467,7 +467,7 @@ so that an instance can be used wherever a Rexx logical value is expected.</para
 returns that subclass&apos;s instance: <literal>.JsonBoolean~of(1)</literal> is
 <literal>.JsonBoolean~true</literal>.  If <emphasis role="italic">value</emphasis>
 is not a logical value, a <classname>Syntax</classname> condition is raised
-(error 34.900).</para>
+(error 34.901).</para>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
