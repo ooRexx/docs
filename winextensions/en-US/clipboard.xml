@@ -99,6 +99,10 @@ SysToUnicode</computeroutput>. The arguments <emphasis role="italic">codepage
 </emphasis> and <emphasis role="italic">translateflags</emphasis> are passed to
 <computeroutput>SysToUnicode</computeroutput>.
 They are described in the ooRexx reference documentation.</para>
+<para>With "UNICODE", <emphasis role="italic">translateflags</emphasis>
+must be omitted: if it is given, error 88.942 is raised. If
+<computeroutput>SysToUnicode</computeroutput> returns an error, error 48.1 is
+raised, with the error's number and its description.</para>
 
 <example id="ex.windowsclipboard-copy">
 <title>WindowsClipboard class - copy method</title>
@@ -167,6 +171,11 @@ in <emphasis role="italic">codepage</emphasis>. The arguments
 <emphasis role="italic">defaultchar</emphasis> are passed to
 <computeroutput>SysFromUnicode</computeroutput>.
 They are described in the ooRexx reference documentation.</para>
+<para>With "UNICODE", <emphasis role="italic">mappingflags</emphasis> and
+<emphasis role="italic">defaultchar</emphasis> must be omitted: if either is
+given, error 88.942 is raised. If <computeroutput>SysFromUnicode</computeroutput>
+returns an error, error 48.1 is raised, with the error's number and its
+description.</para>
 
 <example id="ex.windowsclipboard-paste">
 <title>WindowsClipboard class - paste method</title>
