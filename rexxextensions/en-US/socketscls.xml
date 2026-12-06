@@ -164,6 +164,12 @@ strings it is given, and converts nothing.</para>
   <listitem><para>A datagram received, with the address and the port of
    its sender.</para></listitem>
  </varlistentry>
+ <varlistentry>
+  <term><xref linkend="clsNetworkInterface" xrefstyle="select:title"/></term>
+  <listitem><para>One of this machine&apos;s network interfaces, as
+   <link linkend="mthSocketInterfaces">interfaces</link> returns
+   them.</para></listitem>
+ </varlistentry>
 </variablelist>
 
 <para><emphasis role="bold">Example 1 &#x2013; A client:</emphasis></para>
@@ -861,6 +867,7 @@ methods it inherits read and write lines with
    <member><xref linkend="mthSocketAbort" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketAvailable" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketBufferOutput" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthSocketCanonicalName" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketCharIn" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketCharOut" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketChars" xrefstyle="select:title"/></member>
@@ -868,6 +875,8 @@ methods it inherits read and write lines with
    <member><xref linkend="mthSocketClose" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketDescription" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketFlush" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthSocketInterfaces" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthSocketHostName" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketKeepAlive" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketKeepAliveCount" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketKeepAliveIdle" xrefstyle="select:title"/></member>
@@ -878,6 +887,8 @@ methods it inherits read and write lines with
    <member><xref linkend="mthSocketLines" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketLinger" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketLocalAddress" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthSocketLocalAddresses" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthSocketLocalHostName" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketLocalPort" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketNew" xrefstyle="select:title"/></member>
    <member><xref linkend="mthSocketNoDelay" xrefstyle="select:title"/></member>
@@ -1010,6 +1021,46 @@ was kept cannot be sent, the method that sends it raises
 <para>For example, 100,000 lines of 50 bytes written with
 <methodname>lineOut</methodname> to a peer on the same machine took about
 3 seconds without a buffer and 0.3 seconds with one (Linux).</para>
+</section>
+
+
+<!-- canonicalName method -->
+<section id="mthSocketCanonicalName"><title>&added53; canonicalName (Class Method)</title>
+<indexterm><primary>canonicalName method</primary>
+<secondary>of Socket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/socket_canonicalName.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Looks up a host name and returns its canonical name, as the
+system&apos;s resolver gives it: the name an alias (a DNS
+<literal>CNAME</literal>) stands for, or, for a name in the hosts file,
+the first name of its line.  An address is its own canonical name.  A
+name that cannot be found raises a <literal>SYNTAX</literal> condition,
+as <link linkend="mthSocketResolve">resolve</link> does
+(<literal>48.3</literal>, <literal>Socket error: unknown host
+(no-such-host.invalid).</literal>).  A host&apos;s other names (its
+aliases) cannot be listed: the system&apos;s resolver does not give
+them.  As <methodname>resolve</methodname>, the lookup cannot be
+halted.</para>
+
+<para><emphasis role="bold">Arguments:</emphasis></para>
+<variablelist>
+ <varlistentry><term><emphasis role="italic">host</emphasis></term>
+ <listitem><para>A host name or an address.</para></listitem></varlistentry>
+</variablelist>
+
+<para><emphasis role="bold">Returns:</emphasis> the canonical name, a
+string.</para>
+
+<programlisting language="rexx">
+say .Socket~canonicalName("www.example.org")
+
+::requires "oosockets.cls"
+</programlisting>
 </section>
 
 
@@ -1187,6 +1238,74 @@ cannot be sent, <literal>NOTREADY</literal> is raised.</para>
 
 <para><emphasis role="bold">Returns:</emphasis> <literal>READY:</literal>,
 or the description of the failure.</para>
+</section>
+
+
+<!-- hostName method -->
+<section id="mthSocketHostName"><title>&added53; hostName (Class Method)</title>
+<indexterm><primary>hostName method</primary>
+<secondary>of Socket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/socket_hostName.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the name of an address, by a reverse lookup.  An address
+that has no name is returned as it is, in the form
+<link linkend="mthSocketResolve">resolve</link> writes addresses.  A
+lookup that fails for another reason, such as a name server that does not
+answer, raises a <literal>SYNTAX</literal> condition
+(<literal>48.3</literal>).  As <methodname>resolve</methodname>, the
+lookup cannot be halted.</para>
+
+<para><emphasis role="bold">Arguments:</emphasis></para>
+<variablelist>
+ <varlistentry><term><emphasis role="italic">address</emphasis></term>
+ <listitem><para>An IPv4 or IPv6 address (see
+ <xref linkend="socketsAddresses" xrefstyle="select:title"/>); a host
+ name is not taken here.</para></listitem></varlistentry>
+</variablelist>
+
+<para><emphasis role="bold">Returns:</emphasis> the name, or the
+address.</para>
+
+<programlisting language="rexx">
+say .Socket~hostName("127.0.0.1")    -- localhost
+say .Socket~hostName("192.0.2.1")    -- 192.0.2.1: it has no name
+
+::requires "oosockets.cls"
+</programlisting>
+</section>
+
+
+<!-- interfaces method -->
+<section id="mthSocketInterfaces"><title>&added53; interfaces (Class Method)</title>
+<indexterm><primary>interfaces method</primary>
+<secondary>of Socket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/socket_interfaces.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns an <classname>Array</classname> of this machine&apos;s
+network interfaces, in the order in which the system lists them, each a
+<xref linkend="clsNetworkInterface" xrefstyle="select:title"/> object.
+Its name, its index and its addresses are what
+<link linkend="mthMulticastSocketJoinGroup">joinGroup</link> and
+<link linkend="mthMulticastSocketNetworkInterface">networkInterface</link>
+take.</para>
+
+<programlisting language="rexx">
+do i over .Socket~interfaces
+  say i~name i~index i~up i~addresses~toString(, " ")
+end
+
+::requires "oosockets.cls"
+</programlisting>
 </section>
 
 
@@ -1520,6 +1639,56 @@ string if the socket is closed.</para>
 </section>
 
 
+<!-- localAddresses method -->
+<section id="mthSocketLocalAddresses"><title>&added53; localAddresses (Class Method)</title>
+<indexterm><primary>localAddresses method</primary>
+<secondary>of Socket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/socket_localAddresses.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns an <classname>Array</classname> of the addresses of this
+machine&apos;s network interfaces that are up, IPv4 and IPv6, in the order
+in which the system lists the interfaces, with those of loopback
+interfaces (<literal>127.0.0.1</literal>, <literal>::1</literal>) last.
+An IPv6 link-local address has its zone, the interface it belongs to
+(<literal>fe80::1%eth0</literal>).</para>
+
+<programlisting language="rexx">
+do a over .Socket~localAddresses
+  say a
+end
+
+::requires "oosockets.cls"
+</programlisting>
+</section>
+
+
+<!-- localHostName method -->
+<section id="mthSocketLocalHostName"><title>&added53; localHostName (Class Method)</title>
+<indexterm><primary>localHostName method</primary>
+<secondary>of Socket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/socket_localHostName.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the name of this machine, as the system has it (the name
+the command <command>hostname</command> shows).</para>
+
+<programlisting language="rexx">
+say .Socket~localHostName
+
+::requires "oosockets.cls"
+</programlisting>
+</section>
+
+
 <!-- localPort method -->
 <section id="mthSocketLocalPort"><title>&added53; localPort</title>
 <indexterm><primary>localPort method</primary>
@@ -1586,6 +1755,28 @@ is the first entry&apos;s.  When the attempts are made and all fail, the
 error is theirs, not a lookup&apos;s.  A collection with a single entry
 fails at once, as a single host does.</para>
 
+<para>The connection&apos;s own end, its local address and port, is
+normally the system&apos;s choice.  A program can fix either, for a
+machine with several networks or a firewall that expects a given source
+port.  With a local address, only the host&apos;s addresses of the same
+family (IPv4 or IPv6) are tried; if it has none, the error is
+<literal>address family not supported</literal>.  With a local port,
+only one attempt is made at a time, since two cannot have the same port:
+when an address has not answered after its 250 milliseconds, its attempt
+is given up for the next address, and the last address has all the time
+left.  If the last address fails, the addresses given up are tried again,
+one at a time and in the same order, each with its share of the time left
+(the last one with all of it), so that a server that is only slow to
+answer, far away or over a satellite or mobile link, is still reached.  A
+local port that is in use raises <literal>Socket error: address
+already in use</literal>.  On Windows, a local port still held by an
+earlier connection that has just ended (in TIME_WAIT) cannot be used again
+at once either: there ooSockets does not let a socket take a port in use
+by another one.  A second connection from the same local port to the same
+server, while the first one is still open, raises <literal>Socket error:
+address not available</literal> on Linux, and <literal>Socket error:
+address already in use</literal> on Windows.</para>
+
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
  <varlistentry><term><emphasis role="italic">host</emphasis></term>
@@ -1601,6 +1792,15 @@ fails at once, as a single host does.</para>
  addresses together; fractions are allowed.  If omitted or
  <literal>.nil</literal>, each attempt lasts as long as the system lets
  it.</para></listitem></varlistentry>
+ <varlistentry><term><emphasis role="italic">localAddress</emphasis></term>
+ <listitem><para>The address of this machine the connection is made
+ from, or a host name that stands for its first address.  If omitted,
+ <literal>""</literal> or <literal>.nil</literal>, the system
+ chooses.</para></listitem></varlistentry>
+ <varlistentry><term><emphasis role="italic">localPort</emphasis></term>
+ <listitem><para>The port the connection is made from, a whole number
+ from 0 to 65535.  If omitted, 0 or <literal>.nil</literal>, the system
+ chooses.</para></listitem></varlistentry>
 </variablelist>
 
 <para><emphasis role="bold">Returns:</emphasis> a new, connected
@@ -1613,6 +1813,9 @@ s = .Socket~new("www.example.org", 80, 10)
 -- the first of two servers that answers
 s = .Socket~new(.array~of("192.0.2.10", "192.0.2.11"), 7000, 10)
 say s~remoteAddress
+
+-- from this machine's address on the 192.168.1 network, port 40000
+s = .Socket~new("server", 7000, 10, "192.168.1.10", 40000)
 </programlisting>
 </section>
 
@@ -3072,6 +3275,10 @@ the handshake fails, a <literal>SYNTAX</literal> condition is raised
  <varlistentry><term><emphasis role="italic">connectTimeout</emphasis></term>
  <listitem><para>The seconds the connection and the handshake may take
  together.  If omitted or <literal>.nil</literal>, no limit.</para></listitem></varlistentry>
+ <varlistentry><term><emphasis role="italic">localAddress</emphasis>,
+ <emphasis role="italic">localPort</emphasis></term>
+ <listitem><para>The connection&apos;s own end, as for
+ <link linkend="mthSocketNew">Socket&apos;s new</link>.</para></listitem></varlistentry>
 </variablelist>
 
 <para><emphasis role="bold">Returns:</emphasis> a new, connected
@@ -3454,6 +3661,7 @@ sent.</para>
    <member><xref linkend="mthUDPSocketClose" xrefstyle="select:title"/></member>
    <member><xref linkend="mthUDPSocketConnect" xrefstyle="select:title"/></member>
    <member><xref linkend="mthUDPSocketConnected" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthUDPSocketDisconnect" xrefstyle="select:title"/></member>
    <member><xref linkend="mthUDPSocketLocalAddress" xrefstyle="select:title"/></member>
    <member><xref linkend="mthUDPSocketLocalPort" xrefstyle="select:title"/></member>
    <member><xref linkend="mthUDPSocketNew" xrefstyle="select:title"/></member>
@@ -3561,7 +3769,8 @@ peer sends.  If the peer has nobody listening on its port, the system may
 be told so, and the next <methodname>receive</methodname> or
 <methodname>send</methodname> then raises a <literal>SYNTAX</literal>
 condition (<literal>Socket error: connection refused</literal>); a socket
-that is not connected is never told.</para>
+that is not connected is never told.  <link
+linkend="mthUDPSocketDisconnect">disconnect</link> undoes it.</para>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
@@ -3585,7 +3794,46 @@ that is not connected is never told.</para>
 </mediaobject>
 
 <para>Returns <literal>.true</literal> once <methodname>connect</methodname>
-has been called, <literal>.false</literal> before.</para>
+has been called, <literal>.false</literal> before, and after
+<methodname>disconnect</methodname>.</para>
+</section>
+
+
+<!-- disconnect method -->
+<section id="mthUDPSocketDisconnect"><title>&added53; disconnect</title>
+<indexterm><primary>disconnect method</primary>
+<secondary>of UDPSocket class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/udpSocket_disconnect.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Undoes <link linkend="mthUDPSocketConnect">connect</link>.  From
+then on, <methodname>send</methodname> takes a host and a port again, and
+<methodname>receive</methodname> returns the datagrams of any sender.  The
+socket keeps its own port.  It keeps its address too, except on macOS and
+the BSDs, where a socket made with an address is on every address again
+after <methodname>disconnect</methodname>.  If the socket is not
+connected, or is closed, nothing is done.</para>
+
+<para>FreeBSD has no <methodname>disconnect</methodname>: a UDP socket
+disconnected there could still send, but would never receive anything
+again.  So on FreeBSD <methodname>disconnect</methodname> raises a
+<literal>SYNTAX</literal> condition (<literal>48.3</literal>,
+<literal>Socket error: disconnect is not supported on this system
+(192.0.2.10, port 5000).</literal>), and the socket stays connected; a
+program that needs it makes another <classname>UDPSocket</classname>.</para>
+
+<para><emphasis role="bold">Example:</emphasis></para>
+<programlisting language="rexx">
+u = .UDPSocket~new
+u~connect("192.0.2.10", 5000)
+u~send("to 192.0.2.10 only")
+u~disconnect
+u~send("anywhere", "192.0.2.11", 5000)
+</programlisting>
 </section>
 
 
@@ -5306,5 +5554,175 @@ attribute.</para>
 
 </section>
 <!-- End of Datagram class -->
+
+<!-- ================================================================== -->
+<!--  NetworkInterface Class                                          -->
+<!-- ================================================================== -->
+<section id="clsNetworkInterface"><title>&added53; NetworkInterface Class</title>
+<indexterm><primary>NetworkInterface class</primary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>addresses attribute</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>index attribute</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>loopback attribute</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>multicast attribute</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>name attribute</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>string method</secondary></indexterm>
+<indexterm><primary>NetworkInterface class</primary>
+<secondary>up attribute</secondary></indexterm>
+
+<para>One of this machine&apos;s network interfaces, as
+<link linkend="mthSocketInterfaces">Socket&apos;s interfaces</link>
+returns them: its name, its index, its addresses, and whether it is up,
+a loopback interface, and able to take multicast.  The name, the index and
+each address are what <link
+linkend="mthMulticastSocketJoinGroup">joinGroup</link> and <link
+linkend="mthMulticastSocketNetworkInterface">networkInterface</link> take.
+Its string value is its name.</para>
+
+<table id="ooRexxNetworkInterfaceClass" frame="all" pgwide="1">
+<title>NetworkInterface Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Object class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">NetworkInterface</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthNetworkInterfaceAddresses" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceIndex" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceLoopback" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceMulticast" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceName" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceString" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthNetworkInterfaceUp" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<programlisting language="rexx">
+do i over .Socket~interfaces
+  if i~up, \i~loopback then say i "("i~index"):" i~addresses~toString(, " ")
+end
+
+::requires "oosockets.cls"
+</programlisting>
+
+
+<!-- addresses attribute -->
+<section id="mthNetworkInterfaceAddresses"><title>&added53; addresses (Attribute)</title>
+<indexterm><primary>addresses attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_addresses.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns an <classname>Array</classname> of the interface&apos;s addresses, IPv4 and IPv6, as strings; it may be empty.  This is a read-only attribute.</para>
+</section>
+
+
+<!-- index attribute -->
+<section id="mthNetworkInterfaceIndex"><title>&added53; index (Attribute)</title>
+<indexterm><primary>index attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_index.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the interface&apos;s index, the system&apos;s number for it (a whole number, 1 or more).  This is a read-only attribute.</para>
+</section>
+
+
+<!-- loopback attribute -->
+<section id="mthNetworkInterfaceLoopback"><title>&added53; loopback (Attribute)</title>
+<indexterm><primary>loopback attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_loopback.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns <literal>.true</literal> if the interface is a loopback interface, the one that leads back to this machine, else <literal>.false</literal>.  This is a read-only attribute.</para>
+</section>
+
+
+<!-- multicast attribute -->
+<section id="mthNetworkInterfaceMulticast"><title>&added53; multicast (Attribute)</title>
+<indexterm><primary>multicast attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_multicast.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns <literal>.true</literal> if the system says that the interface can take multicast, else <literal>.false</literal>.  (Linux does not say so of its loopback interface, though multicast works there.)  This is a read-only attribute.</para>
+</section>
+
+
+<!-- name attribute -->
+<section id="mthNetworkInterfaceName"><title>&added53; name (Attribute)</title>
+<indexterm><primary>name attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_name.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the interface&apos;s name: <literal>eth0</literal>, <literal>en0</literal>, <literal>lo</literal>; on Windows its friendly name, <literal>Ethernet</literal>.  This is a read-only attribute.</para>
+</section>
+
+
+<!-- string method -->
+<section id="mthNetworkInterfaceString"><title>&added53; string</title>
+<indexterm><primary>string method</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_string.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the interface&apos;s name.</para>
+</section>
+
+
+<!-- up attribute -->
+<section id="mthNetworkInterfaceUp"><title>&added53; up (Attribute)</title>
+<indexterm><primary>up attribute</primary>
+<secondary>of NetworkInterface class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/sockets/networkInterface_up.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns <literal>.true</literal> if the interface is up, else <literal>.false</literal>.  This is a read-only attribute.</para>
+</section>
+
+</section>
+<!-- End of NetworkInterface class -->
 
 </chapter>
