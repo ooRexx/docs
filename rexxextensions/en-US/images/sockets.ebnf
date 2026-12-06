@@ -39,7 +39,7 @@
 /* Drawn with docs/trunk/tools/RailRoadDiagrams/ebnf2svg.rex */
 
 /* ======================================================================== */
-/* Socket class                                                             */
+/* TCPSocket class (and Network: resolve, hostName, ... select)             */
 /* ======================================================================== */
 
 socket_new
@@ -187,7 +187,7 @@ socket_writeTimeout
          ::= 'writeTimeout' ( '=' seconds )?
 
 /* ======================================================================== */
-/* ServerSocket class                                                       */
+/* TCPServerSocket class                                                    */
 /* ======================================================================== */
 
 serverSocket_new
@@ -251,6 +251,9 @@ tlsOptions_certificate
 
 tlsOptions_minVersion
          ::= 'minVersion' ( '=' ( '"1.2"' | '"1.3"' ) )?
+
+tlsOptions_openSSLVersion
+         ::= 'openSSLVersion'
 
 tlsOptions_trust
          ::= 'trust(' file ( ',' password )? ')'
