@@ -487,6 +487,17 @@ these conditions arise in the middle of an INTERPRET instruction, execution
 of INTERPRET can be interrupted and resumed later. Similarly, other instructions,
 for example DO or SELECT, can be temporarily interrupted by a CALL at a clause
 boundary.</para></listitem>
+<listitem><para>&added53;When the conditions raised in a clause leave more than
+one CALL pending, the calls are made at the end of the clause, one after the
+other, in this order: HALT, FAILURE, ERROR, NOTREADY, and then USER conditions
+in the order they were raised (for CALL ON ANY, the condition that was raised
+decides).  If a routine called for one of them ends the program with EXIT,
+the calls still pending are not made.  If a condition for which SIGNAL ON is
+enabled is raised in the same clause, the SIGNAL takes place first, and the
+calls still pending are made at the end of the first clause after the label
+(labels are not counted).  This is the order of the ANSI standard; earlier
+versions made the calls in the order the conditions were raised, and then the
+SIGNAL.</para></listitem>
 <listitem><para>
 The state (ON, OFF, or DELAY, and any
 <emphasis role="italic">trapname</emphasis>)
