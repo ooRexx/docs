@@ -97,7 +97,7 @@
     say time() 'Transforming' indoc 'into' base_dir
     say 'This may take up to several minutes for the largest documents!'
     'xsltproc' x_opts 'html.xsl' indoc
-    xcpyf = docpath||_'ooRexx'_'en-US'_     -- common source folder
+    xcpyf = docpath||_'oorexx'_'en-US'_     -- common source folder
     xcpyt = base_dir'Common_Content'_
     say 'Updating the files from the CSS folder if required.'
     call do_rxcopy xcpyf'css', xcpyt'css'
