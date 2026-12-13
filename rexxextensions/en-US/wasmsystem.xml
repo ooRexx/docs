@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.5//EN"
+ "http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd" [
+    <!ENTITY % BOOK_ENTITIES SYSTEM "rexxextensions.ent">
+    %BOOK_ENTITIES;
+]>
+<!--#########################################################################
+    #
+    # Description: wasmsystem.cls — DocBook chapter
+    #
+    # Copyright (c) 2026, Rexx Language Association. All rights reserved.
+    #
+    # This program and the accompanying materials are made available under
+    # the terms of the Common Public License v1.0 which accompanies this
+    # distribution. A copy is also available at the following address:
+    # http://www.oorexx.org/license.html
+    #
+    # Redistribution and use in source and binary forms, with or
+    # without modification, are permitted provided that the following
+    # conditions are met:
+    #
+    # Redistributions of source code must retain the above copyright
+    # notice, this list of conditions and the following disclaimer.
+    # Redistributions in binary form must reproduce the above copyright
+    # notice, this list of conditions and the following disclaimer in
+    # the documentation and/or other materials provided with the distribution.
+    #
+    # Neither the name of Rexx Language Association nor the names
+    # of its contributors may be used to endorse or promote products
+    # derived from this software without specific prior written permission.
+    #
+    # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    # "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    # LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+    # FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    # OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    # SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+    # TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+    # OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+    # OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #
+    #########################################################################
+-->
+<chapter id="wasmsystemcls"><title>&added53; WebAssembly Builds (Package "wasmsystem.cls")</title>
+<indexterm><primary>wasmsystem.cls</primary></indexterm>
+
+<para>ooRexx can be compiled to WebAssembly and run by a host that is not an
+operating system: Node.js, a web browser, a Java virtual machine.  The host
+is what <literal>PARSE SOURCE</literal> and
+<literal>.RexxInfo~platform</literal> name (<literal>NODE</literal>,
+<literal>BROWSER</literal>, <literal>JAVA</literal>), and
+<literal>SysVersion()</literal> says the outermost system that a program can
+reach: under Node.js, what ooRexx compiled for that machine would say; in a
+browser, <literal>BROWSER</literal>.</para>
+
+<para>The <literal>wasmsystem.cls</literal> package, which comes with every
+WebAssembly build of ooRexx, says what the build and the host are: the
+toolchain that compiled the interpreter and its version, the WebAssembly
+target, what runs the WebAssembly module and its version, and the host and
+its version.  It provides the <classname>WasmSystem</classname> class, whose
+methods are all class methods; the class has no instances.  A fact that the
+host does not give is the null string.  The package is not available in the
+builds of ooRexx for an operating system.</para>
+
+<para><emphasis role="bold">Example:</emphasis></para>
+<programlisting language="rexx">
+say .WasmSystem~host .WasmSystem~hostVersion       -- NODE 22.23.5
+say .WasmSystem~toolchain .WasmSystem~toolchainVersion  -- Emscripten 6.0.12
+say .WasmSystem~target                             -- wasm32-emscripten
+say .WasmSystem~runtime .WasmSystem~runtimeVersion -- V8 12.4.254.21-node.57
+say SysVersion()                                   -- Linux 6.8.0-90-generic
+
+::requires "wasmsystem.cls"
+</programlisting>
+
+<!-- ================================================================== -->
+<!--  WasmSystem Class                                                  -->
+<!-- ================================================================== -->
+<section id="clsWasmSystem"><title>&added53; WasmSystem Class</title>
+<indexterm><primary>WasmSystem class</primary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>new method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>toolchain method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>toolchainVersion method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>target method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>runtime method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>runtimeVersion method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>host method</secondary></indexterm>
+<indexterm><primary>WasmSystem class</primary>
+<secondary>hostVersion method</secondary></indexterm>
+
+<para>The build and the host of a WebAssembly ooRexx.  Every method is a class
+method, sent to the class itself (<literal>.WasmSystem~host</literal>); the
+<methodname>new</methodname> method raises an error.</para>
+
+<table id="ooRexxWasmSystemClass" frame="all" pgwide="1">
+<title>WasmSystem Class</title>
+<tgroup cols="1">
+<tbody>
+ <row><entry align="center"><emphasis role="bold">Object</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Object class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">Class (Metaclass)</emphasis></entry>
+ </row>
+ <row><entry>Methods inherited from the Class class</entry>
+ </row>
+ <row><entry align="center"><emphasis role="bold">WasmSystem</emphasis></entry>
+ </row>
+ <row><entry>
+  <simplelist columns="3">
+   <member><xref linkend="mthWasmSystemHostClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemHostVersionClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemNewClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemRuntimeClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemRuntimeVersionClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemTargetClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemToolchainClsMth" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthWasmSystemToolchainVersionClsMth" xrefstyle="select:title"/></member>
+  </simplelist>
+ </entry></row>
+</tbody>
+</tgroup>
+</table>
+
+<!-- new class method -->
+<section id="mthWasmSystemNewClsMth"><title>&added53; new (Class Method)</title>
+<indexterm><primary>new method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_new.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Raises a <classname>Syntax</classname> condition (error 93.967): the class has no instances, as the <classname>RexxInfo</classname> class has none that Rexx code can create.</para>
+</section>
+
+<!-- toolchain class method -->
+<section id="mthWasmSystemToolchainClsMth"><title>&added53; toolchain (Class Method)</title>
+<indexterm><primary>toolchain method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_toolchain.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the name of the toolchain that compiled this interpreter: <literal>Emscripten</literal> for the builds of ooRexx for Node.js and the browsers.  Another toolchain names itself when it builds ooRexx (the compile definition <literal>ORX_WASM_TOOLCHAIN</literal>); if it does not, the result is the null string.</para>
+</section>
+
+<!-- toolchainVersion class method -->
+<section id="mthWasmSystemToolchainVersionClsMth"><title>&added53; toolchainVersion (Class Method)</title>
+<indexterm><primary>toolchainVersion method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_toolchainVersion.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the version of the toolchain that compiled this interpreter, such as <literal>6.0.12</literal>, or the null string if the toolchain does not give it (the compile definition <literal>ORX_WASM_TOOLCHAIN_VERSION</literal>, for a toolchain other than Emscripten).</para>
+</section>
+
+<!-- target class method -->
+<section id="mthWasmSystemTargetClsMth"><title>&added53; target (Class Method)</title>
+<indexterm><primary>target method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_target.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the WebAssembly target of this build, as its target triple names it without the vendor: <literal>wasm32-emscripten</literal>, or, for a build with WASI, <literal>wasm32-wasip1</literal>, <literal>wasm32-wasip1-threads</literal> or <literal>wasm32-wasip2</literal>.</para>
+</section>
+
+<!-- runtime class method -->
+<section id="mthWasmSystemRuntimeClsMth"><title>&added53; runtime (Class Method)</title>
+<indexterm><primary>runtime method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_runtime.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the name of what runs the WebAssembly module, or the null string if the host does not say.  Under Node.js it is <literal>V8</literal> (<literal>JavaScriptCore</literal> under Bun).  In a browser it is the browser's JavaScript engine: <literal>V8</literal> (Chrome, Edge and the other browsers built on Chromium), <literal>SpiderMonkey</literal> (Firefox) or <literal>JavaScriptCore</literal> (Safari and every browser on iOS); it is told from what each engine has, and is the null string for an engine that none of these tests recognizes.</para>
+</section>
+
+<!-- runtimeVersion class method -->
+<section id="mthWasmSystemRuntimeVersionClsMth"><title>&added53; runtimeVersion (Class Method)</title>
+<indexterm><primary>runtimeVersion method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_runtimeVersion.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the version of what runs the WebAssembly module, or the null string if the host does not say.  Under Node.js it is the version of V8 that Node.js reports.</para>
+
+<note><title>Note</title>
+<para>In a browser the result is always the null string: browsers do not give the version of their engine.</para>
+</note>
+</section>
+
+<!-- host class method -->
+<section id="mthWasmSystemHostClsMth"><title>&added53; host (Class Method)</title>
+<indexterm><primary>host method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_host.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the name of the host that runs this interpreter: the first word of the result of <literal>PARSE SOURCE</literal> and the value of <literal>.RexxInfo~platform</literal>, such as <literal>NODE</literal> under Node.js and <literal>BROWSER</literal> in a browser (a page or a worker).</para>
+</section>
+
+<!-- hostVersion class method -->
+<section id="mthWasmSystemHostVersionClsMth"><title>&added53; hostVersion (Class Method)</title>
+<indexterm><primary>hostVersion method</primary>
+<secondary>of WasmSystem class</secondary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/wasmsystem/wasmSystem_hostVersion.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns the version of the host, or the null string if the host does not say.  Under Node.js it is the version of Node.js, such as <literal>22.23.5</literal> (under Deno and Bun, the version of Node.js that they say they are).</para>
+
+<note><title>Note</title>
+<para>In a browser the result is always the null string.  No answer would be both true and the same in every browser: the browser's identification string (<literal>navigator.userAgent</literal>) is set by each browser as it sees fit, and can be changed by its user, and the structured one (<literal>navigator.userAgentData</literal>) exists only in browsers built on Chromium.  A program that needs it can ask the browser with JavaScript.</para>
+</note>
+</section>
+
+</section>
+</chapter>
