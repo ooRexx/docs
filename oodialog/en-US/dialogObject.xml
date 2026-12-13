@@ -311,6 +311,10 @@
 <entry>Connects the draw item event notification to a method in the Rexx dialog.</entry>
 </row>
 <row>
+<entry><xref linkend="enConnectDropFiles"/></entry>
+<entry>Connects the event of files dropped on the dialog to a method in the Rexx dialog.</entry>
+</row>
+<row>
 <entry><xref linkend="enConnectEachSBEvent"/></entry>
 <entry>Connects each specified event notification from a scroll bar to a separate method in the Rexx dialog.</entry>
 </row>
@@ -4818,6 +4822,16 @@ controlObject = dialogObject~new[ControlName](resourceID)
 <mediaobject>
 <imageobject>
 <imagedata fileref="images/dialogobject/dialogobject_enconnectdraw.svg" scale="55" />
+</imageobject>
+</mediaobject>
+</section>
+
+<section id="enConnectDropFiles" xreflabel="connectDropFiles"><title>connectDropFiles</title>
+<para>EventNotification::<xref linkend="mthConnectDropFiles"/></para>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/dialogobject/dialogobject_enconnectdropfiles.svg" scale="55" />
 </imageobject>
 </mediaobject>
 </section>

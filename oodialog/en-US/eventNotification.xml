@@ -605,6 +605,10 @@
 <entry>Connects the draw item event notification to a method in the Rexx dialog.</entry>
 </row>
 <row>
+<entry><xref linkend="mthConnectDropFiles"/></entry>
+<entry>Connects the event of files dropped on the dialog to a method in the Rexx dialog.</entry>
+</row>
+<row>
 <entry><xref linkend="mthConnectEachSBEvent"/></entry>
 <entry>Connects each specified event notification from a scroll bar to a separate method in the Rexx dialog.</entry>
 </row>
@@ -4412,6 +4416,186 @@ return 0
 </section>  <!-- End Draw Event Handler -->
 
 </section>  <!-- End EventNotification::connectDraw() -->
+
+<section id="mthConnectDropFiles" xreflabel="connectDropFiles"><title>connectDropFiles</title>
+<indexterm><primary>connectDropFiles</primary></indexterm>
+<indexterm><primary>dialog object</primary><secondary>connectDropFiles</secondary></indexterm>
+<indexterm><primary>EventNotification class</primary><secondary>connectDropFiles</secondary></indexterm>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/eventnotification/eventnotification_mthconnectdropfiles.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>
+  The <emphasis role="italic">connectDropFiles</emphasis> method makes the dialog accept files dropped on it, for
+  instance files dragged from Windows Explorer, and connects the drop event with a method in the dialog.
+</para>
+<variablelist>
+  <varlistentry><term><emphasis role="bold">Arguments:</emphasis></term>
+  <listitem>
+  <para>
+    The arguments are:
+  <variablelist>
+    <varlistentry><term>methodName [optional]</term>
+    <listitem>
+    <para>
+      The name of the method to be invoked when files are dropped on the dialog. The name can not be the empty string.
+      When this argument is omitted the name defaults to <emphasis role="italic">onDropFiles</emphasis>.
+    </para>
+    </listitem></varlistentry>
+    <varlistentry><term>willReply [optional]</term>
+    <listitem>
+    <para>
+      The <link linkend="sctCommonWillReply">willReply</link> argument controls how the interpreter invokes the event
+      handler for the connected event. The default if <emphasis role="italic">willReply</emphasis> is omitted is
+      <computeroutput>.false</computeroutput>.
+    </para>
+    </listitem></varlistentry>
+  </variablelist>
+  </para>
+  </listitem></varlistentry>
+  <varlistentry><term><emphasis role="bold">Return value:</emphasis></term>
+  <listitem>
+  <para>
+  <variablelist>
+    <varlistentry><term>0</term>
+    <listitem>
+    <para>
+      No error.
+    </para>
+    </listitem></varlistentry>
+    <varlistentry><term>1</term>
+    <listitem>
+    <para>
+      An (internal) error prevented the message from being connected to a method.
+    </para>
+    </listitem></varlistentry>
+  </variablelist>
+  </para></listitem></varlistentry>
+  <varlistentry><term><emphasis role="bold">Remarks:</emphasis></term>
+  <listitem>
+  <para>
+    The method can be invoked before the underlying dialog exists, for instance in the <emphasis
+    role="italic">init</emphasis> method, or after it exists. In both cases the dialog accepts dropped files as soon as
+    it exists.
+  </para>
+  <para>
+    Files are dropped on the dialog as a whole: when they are dropped on a dialog control, the dialog receives them and
+    the event handler is told which control is under the drop point, whether that control is enabled or not. Controls
+    that handle drag and drop themselves, for instance a rich edit control, are not affected.
+  </para>
+  <para>
+    The file names are given in the ANSI code page of the system, as ooDialog does everywhere. A character of a file name
+    that the code page does not have is replaced by a question mark.
+  </para>
+  <para>
+    Windows does not let a program that runs with lower privileges drop files on one that runs with higher privileges.
+    If the Rexx program runs elevated (<emphasis role="italic">Run as administrator</emphasis>), files dragged from
+    Windows Explorer can not be dropped on it.
+  </para>
+  </listitem></varlistentry>
+  <varlistentry><term><emphasis role="bold">Details:</emphasis></term>
+  <listitem>
+  <para>
+    Syntax errors are raised when incorrect usage is detected.
+  </para>
+  <para>
+    If the programmer does not provide a matching method in the Rexx dialog, a syntax condition will be raised when files
+    are dropped on the dialog.
+  </para>
+  <para>
+    In Windows itself, the dialog accepts files with the <emphasis role="italic">DragAcceptFiles</emphasis> function, and
+    receives them as a WM_DROPFILES message.
+  </para>
+  </listitem></varlistentry>
+  <varlistentry><term><emphasis role="bold">Example:</emphasis></term>
+  <listitem>
+  <para>
+    This dialog adds the full path of every file dropped on it to a list box:
+
+<programlisting language="rexx">
+::method init
+  forward class (super) continue
+  self~connectDropFiles
+  ...
+
+::method onDropFiles unguarded
+  use arg files, point, id, control
+  lb = self~newListBox(IDC_LB_FILES)
+  do f over files
+    lb~add(f)
+  end
+  return 0
+</programlisting>
+  </para>
+  </listitem></varlistentry>
+</variablelist>
+
+<section id="evtEventNotificationDROPFILES" xreflabel="DROPFILES"><title>DropFiles Event Handler</title>
+<indexterm><primary>EventNotification class</primary><secondary>events</secondary><tertiary>DROPFILES</tertiary></indexterm>
+<para>
+  The event handler for the drop files event is invoked when the user drops one or more files on the dialog.
+</para>
+<para>
+  The <link linkend="sctCommonWillReply">willReply</link> argument in the <xref linkend="mthConnectDropFiles"/> method
+  determines how the event handler needs to respond to the notification.
+</para>
+
+<programlisting language="rexx">
+::method onDropFiles unguarded
+  use arg files, point, id, control
+
+  return 0
+</programlisting>
+
+<variablelist>
+  <varlistentry><term><emphasis role="bold">Arguments:</emphasis></term>
+  <listitem>
+  <para>
+    The event handling method receives 4 arguments:
+  </para>
+  <variablelist>
+    <varlistentry><term>files</term>
+    <listitem>
+    <para>
+      An array with the full path names of the dropped files, in the order Windows gives them.
+    </para>
+    </listitem></varlistentry>
+    <varlistentry><term>point</term>
+    <listitem>
+    <para>
+      A <xref linkend="clsPoint"/> object with the position where the files were dropped, in client coordinates of the
+      dialog (pixels.)
+    </para>
+    </listitem></varlistentry>
+    <varlistentry><term>id</term>
+    <listitem>
+    <para>
+      The resource ID of the dialog control under the drop point, or 0 when the files were not dropped on a control.
+    </para>
+    </listitem></varlistentry>
+    <varlistentry><term>control</term>
+    <listitem>
+    <para>
+      The Rexx dialog control object of the control under the drop point, or the <computeroutput>.nil</computeroutput>
+      object when the files were not dropped on a control.
+    </para>
+    </listitem></varlistentry>
+  </variablelist>
+  </listitem></varlistentry>
+  <varlistentry><term><emphasis role="bold">Return:</emphasis></term>
+  <listitem>
+  <para>
+    The return value is not used, but when the event handler is invoked to reply, it must return a value.
+    Return 0.
+  </para>
+  </listitem></varlistentry>
+</variablelist>
+
+</section>  <!-- End DropFiles Event Handler -->
+
+</section>  <!-- End EventNotification::connectDropFiles() -->
 
 <section id="mthConnectEditEvent" xreflabel="connectEditEvent"><title>connectEditEvent</title>
 <indexterm><primary>connectEditEvent</primary></indexterm>

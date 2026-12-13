@@ -12,6 +12,8 @@ eventnotification_mthconnectdatetimepickerevent ::= 'connectDateTimePickerEvent(
 
 eventnotification_mthconnectdraw ::= 'connectDraw' '(' id? ( ',' methodName )? ( ',' willReply )? ')'
 
+eventnotification_mthconnectdropfiles ::= 'connectDropFiles(' methodName? ( ',' willReply )? ')'
+
 eventnotification_mthconnecteditevent ::= 'connectEditEvent(' id ',' event ( ',' mName )? ( ',' willReply )? ')'
 
 eventnotification_mthconnecthelp ::= 'connectHelp(' methodName? ( ',' willReply )? ')'

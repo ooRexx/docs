@@ -148,6 +148,8 @@ dialogobject_enconnectdatetimepickerevent ::= 'connectDateTimePickerEvent(' id '
 
 dialogobject_enconnectdraw ::= 'connectDraw' '(' id? ( ',' methodName )? ')'
 
+dialogobject_enconnectdropfiles ::= 'connectDropFiles(' methodName? ( ',' willReply )? ')'
+
 dialogobject_enconnecteachsbevent ::= 'connectEachSBEvent(' id ',' mthWhenUp ',' mthWhenDown ( ',' mthWhenDrag )? ( ',' min )? ( ',' max )? ( ',' pos )? ( ',' mthPgUp )? ( ',' mthPgDn )? ( ',' mthTop )? ( ',' mthBottom )? ( ',' mthTrack )? ( ',' mthEndSc )? ( ',' willReply )? ')'
 
 dialogobject_enconnecteditevent ::= 'connectEditEvent(' id ',' event ( ',' methodName '=' )? ')'
