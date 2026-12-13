@@ -45,6 +45,7 @@
 <book>
 	<xi:include href="Book_Info.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="Preface.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+	<xi:include href="checksum.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="csvstream.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="dateparser.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
 	<xi:include href="hostemu.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
