@@ -4184,6 +4184,16 @@ Utilities package.
   specific version string.
   Rexx code should not rely on the exact format returned.
 </para>
+<para>
+  In a WebAssembly build of ooRexx, run by a host that is not an operating
+  system, the result is the outermost system that a program can reach: under
+  Node.js, what ooRexx compiled for that machine would return (for example,
+  <literal>Linux 6.8.0-90-generic</literal> or
+  <literal>Windows 10.0.26100</literal>); in a web browser,
+  <literal>BROWSER</literal>.  What the build and the host are is given by the
+  <literal>wasmsystem.cls</literal> package (see the
+  <citetitle pubwork="book">Open Object Rexx: Rexx Extensions Library Reference</citetitle>).
+</para>
 <para>Possible output may be:
 <example id="ex.sysversion">
 <title>RexxUtil &mdash; SysVersion</title>
