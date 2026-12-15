@@ -98,14 +98,20 @@ methods take any number of arguments, and process them in order, as if they
 were one sequence of characters.  An argument can be:</para>
 
 <itemizedlist>
- <listitem><para>A <classname>String</classname>: its characters.</para></listitem>
+ <listitem><para>A <classname>String</classname>: its characters.  A number
+  is a string too.  For an instance of a subclass of
+  <classname>String</classname> with a <methodname>makeString</methodname>
+  method of its own, the characters are those of the string that this method
+  returns, as for <literal>SAY</literal>.</para></listitem>
  <listitem><para>A <classname>MutableBuffer</classname>: its current
   contents.</para></listitem>
  <listitem><para>A <classname>File</classname>: the whole file.</para></listitem>
  <listitem><para>A <classname>Stream</classname>: its characters from its
   current read position to its end.  A stream that is not open is opened for
-  reading; the stream is closed at the end, also after an
-  error.</para></listitem>
+  reading; the stream is closed at the end, also after an error.  So, if the
+  same <classname>Stream</classname> object of a file is given again, it is
+  opened again and read from its beginning, even if the first time it was
+  read from a later position.</para></listitem>
  <listitem><para>Any other <classname>InputStream</classname>, or a
   <classname>Monitor</classname>: what <methodname>charIn</methodname>
   returns until <methodname>chars</methodname> is
@@ -115,7 +121,8 @@ were one sequence of characters.  An argument can be:</para>
   <emphasis role="italic">stem</emphasis>.<emphasis role="italic">n</emphasis>,
   where <emphasis role="italic">n</emphasis> is the value of
   <emphasis role="italic">stem</emphasis>.0, each one as if it were an
-  argument; missing items are skipped.</para></listitem>
+  argument; missing items are skipped, also when the stem has a default
+  value.</para></listitem>
  <listitem><para>An <classname>OrderedCollection</classname> (an
   <classname>Array</classname>, a <classname>List</classname>, a
   <classname>Queue</classname>, a <classname>CircularQueue</classname>), or
@@ -134,14 +141,33 @@ end is added between the items.  A collection that has no order (a
 because its checksum would depend on the order in which its items happen to
 be stored.</para>
 
+<para>The limits between arguments, and between the items of a collection or
+a stem, are not part of the data: only the sequence of characters counts.
+These three checksums are equal:</para>
+
+<programlisting language="rexx">
+crc32 = .Checksum["CRC32"]
+say crc32~for("abc")                                 -- 352441C2
+say crc32~for(.Array~of("ab", "c"))                  -- 352441C2
+say crc32~for("a", "bc")                             -- 352441C2
+
+::requires "checksum.cls"
+</programlisting>
+
+<para>If the limits matter, put a separator that does not appear in the
+items, or the length of each item, in the data.</para>
+
 <para>A <classname>Syntax</classname> condition is raised for an argument
 that is omitted (error 93.903), an argument of any other class, including an
-unordered collection (error 93.989), a collection or stem that contains
+unordered collection and <literal>.nil</literal> (error 93.989; other objects
+are not converted to strings), a collection or stem that contains
 itself (error 93.988), a stem that has no item 0 (error 98.998) or whose
 item 0 is not a non-negative whole number (error 26.904), a file or stream
 that cannot be opened for reading (error 98.999), and an error while reading
 (error 98.974).  When <methodname>append</methodname> raises an error, the
-checksum keeps the value it had before.</para>
+checksum keeps the value it had before.  The same rules apply to the items of
+a collection or a stem; the error message then gives the number of the
+argument that contains the item.</para>
 </section>
 
 <!-- ================================================================== -->
