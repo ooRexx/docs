@@ -92,8 +92,8 @@ sysmkdir_unix ::= 'SysMkDir(' dirspec ( ',' ( $'511' | mode ) )? ')'
 
 sysqueryprocess1 ::= 'SysQueryProcess(' ( '"PID"' | '"TID"' | '"PPRIO"' | '"TPRIO"' |
                                          '"PTIME"' | '"TTIME"' )? ')'
-sysqueryprocess2 ::= 'SysQueryProcess(' ( '"PID"' | '"PPID"' | '"PPRIO"' | '"PTIME"' |
-                                         '"PMEM"' | '"PSWAPS"' | '"PRCVDSIG"' )? ')'
+sysqueryprocess2 ::= 'SysQueryProcess(' ( '"PID"' | '"PPID"' | '"PGID"' | '"PPRIO"' |
+                                         '"PTIME"' | '"PMEM"' | '"PSWAPS"' | '"PRCVDSIG"' )? ')'
 
 sysqueryrexxmacro ::= 'SysQueryRexxMacro(' name ')'
 

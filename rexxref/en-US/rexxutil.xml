@@ -2910,6 +2910,9 @@ process or Windows thread.</para>
 <varlistentry><term>PPID</term>
 <listitem><para>Returns the parent process ID of the current process.
 </para></listitem></varlistentry>
+<varlistentry><term>PGID</term>
+<listitem><para>Returns the process group ID of the current process.
+</para></listitem></varlistentry>
 <varlistentry><term>TID</term>
 <listitem><para>Returns the thread ID of the current thread.
 </para></listitem></varlistentry>
@@ -2928,6 +2931,9 @@ process or Windows thread.</para>
 <varlistentry><term>PMEM</term>
 <listitem><para>Returns the maximum memory (RSS) used by the current
 process.</para></listitem></varlistentry>
+<varlistentry><term>PSWAPS</term>
+<listitem><para>Returns the number of times the process has been swapped out.
+</para></listitem></varlistentry>
 <varlistentry><term>PRCVDSIG</term>
 <listitem><para>Returns the number of signals that have been received by
 the process.
@@ -2937,7 +2943,7 @@ the process.
 </variablelist>
 <para><emphasis role="bold">Return codes:</emphasis></para>
 <itemizedlist>
-<listitem><para>For PID, PPID or TID: an ID</para></listitem>
+<listitem><para>For PID, PPID, PGID or TID: an ID</para></listitem>
 <listitem><para>For Windows PPRIO: &quot;IDLE&quot;, &quot;NORMAL&quot;,
 &quot;HIGH&quot;, &quot;REALTIME&quot;,
 or &quot;UNKNOWN&quot;</para></listitem>
