@@ -1522,7 +1522,8 @@ time because it provides the full 4-digit year.</para>
 <para>Returns <computeroutput>0</computeroutput> if successful in writing
 <emphasis role="italic">string</emphasis> to the output stream
 or <computeroutput>1</computeroutput> if
-an error occurs while writing the line.</para>
+an error occurs while writing the line. If you omit
+<emphasis role="italic">string</emphasis>, the null string is written.</para>
 </section>
 
 <section id="mthStreamSeek"><title>seek</title>

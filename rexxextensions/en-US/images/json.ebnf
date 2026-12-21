@@ -158,4 +158,4 @@ jsonXmlParser_parse
 /* ======================================================================== */
 
 string2json
-         ::= 'string2json(' buffer ',' rexxObject ( ',' forceQuoted )? ')'
+         ::= 'string2json(' buffer ',' rexxObject ( ',' ( $'.false' | forceQuoted ) )? ')'

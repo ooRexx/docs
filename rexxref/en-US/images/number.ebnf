@@ -7,9 +7,9 @@ number_exponential    ::= whitespace? (sign whitespace?)?
                           ('E' sign? digits)?
                           whitespace?
 
-number_digits         ::= 'NUMERIC DIGITS' expression?
+number_digits         ::= 'NUMERIC DIGITS' ( $'9' | expression )
 
 number_form           ::= 'NUMERIC FORM'
                           ( $'SCIENTIFIC' | 'ENGINEERING' | 'VALUE'? expression ) 
 
-number_fuzz           ::= 'NUMERIC FUZZ' expression?
+number_fuzz           ::= 'NUMERIC FUZZ' ( $'0' | expression )

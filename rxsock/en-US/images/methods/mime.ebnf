@@ -1,4 +1,4 @@
-mimepart_new ::= 'new(' type? ')'
+mimepart_new ::= 'new(' ( $'"text/plain"' | type ) ')'
 
 mimepart_addcontent ::= 'addContent(' string ')'
 

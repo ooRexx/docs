@@ -1078,7 +1078,8 @@ documentation for the rationale).</para>
  <varlistentry><term><emphasis role="italic">forceQuoted</emphasis></term>
  <listitem><para>Optional; if <literal>.true</literal>, always quote the value
   regardless of whether it is numeric.  This is used when encoding JSON object
-  keys, which must always be quoted strings.</para></listitem></varlistentry>
+  keys, which must always be quoted strings.  The default is
+  <literal>.false</literal>.</para></listitem></varlistentry>
 </variablelist>
 </section>
 

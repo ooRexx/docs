@@ -1,6 +1,6 @@
-rxmessagebox ::= 'RxMessageBox(' text ( ',' ( $'"Error"' | title ) ( ',' button? ( ',' icon? ( ',' options )? )? )? )? ')'
+rxmessagebox ::= 'RxMessageBox(' text ( ',' ( $'"Error"' | title ) ( ',' ( $'"OK"' | button ) ( ',' ( $'"NONE"' | icon ) ( ',' options )? )? )? )? ')'
 
-rxwinexec ::= 'RxWinExec(' cmdline ( ',' cmdshow )? ')'
+rxwinexec ::= 'RxWinExec(' cmdline ( ',' ( $'"SHOWNORMAL"' | cmdshow ) )? ')'
 
 sysaddrexxmacro ::= 'SysAddRexxMacro(' name ',' file ( ',' ( $'"B"' | order ) )? ')'
 
@@ -18,7 +18,7 @@ syscurstate ::= 'SysCurState(' state ')'
 
 sysdriveinfo ::= 'SysDriveInfo(' drive? ')'
 
-sysdrivemap ::= 'SysDriveMap(' drive? ( ',' opt )? ')'
+sysdrivemap ::= 'SysDriveMap(' ( $'"C:"' | drive ) ( ',' ( $'"USED"' | opt ) )? ')'
 
 sysdroprexxmacro ::= 'SysDropRexxMacro(' name ')'
 
@@ -36,25 +36,25 @@ sysfilesearch ::= 'SysFileSearch(' target ',' file ',' stemarray ( ',' options )
 
 sysfilesystemtype ::= 'SysFileSystemType(' drive? ')'
 
-sysfiletree ::= 'SysFileTree(' filespec ',' stemarray ( ',' options? ( ',' tattrib? ( ',' nattrib )? )? )? ')'
+sysfiletree ::= 'SysFileTree(' filespec ',' stemarray ( ',' ( $'"B"' | options ) ( ',' ( $'"*****"' | tattrib ) ( ',' ( $'"*****"' | nattrib ) )? )? )? ')'
 
 sysfork ::= 'SysFork()'
 
 sysformatmessage ::= 'SysFormatMessage(' message ',' substitutions ')'
 
-sysfromunicode ::= 'SysFromUnicode(' string ',' codepage? ',' mappingflags? ',' defaultchar? ',' outstem ')'
+sysfromunicode ::= 'SysFromUnicode(' string ',' ( $'"OEMCP"' | codepage ) ',' mappingflags? ',' defaultchar? ',' outstem ')'
 
 sysgeterrortext ::= 'SysGetErrorText(' errornumber ')'
 
 sysgetfiledatetime ::= 'SysGetFileDateTime(' filename ( ',' ( $'"WRITE"' | timesel ) )? ')'
 
-sysgetkey ::= 'SysGetKey(' ( opt )? ')'
+sysgetkey ::= 'SysGetKey(' ( $'"ECHO"' | opt ) ')'
 
 sysgetlongpathname ::= 'SysGetLongPathName(' path ')'
 
-sysgetmessage ::= 'SysGetMessage(' num ( ',' filename? ( ',' str? )* )? ')'
+sysgetmessage ::= 'SysGetMessage(' num ( ',' ( $'"rexx.cat"' | filename ) ( ',' str? )* )? ')'
 
-sysgetmessagex ::= 'SysGetMessageX(' set ',' num ( ',' filename? ( ',' str? )* )? ')'
+sysgetmessagex ::= 'SysGetMessageX(' set ',' num ( ',' ( $'"rexx.cat"' | filename ) ( ',' str? )* )? ')'
 
 sysgetshortpathname ::= 'SysGetShortPathName(' path ')'
 
@@ -103,18 +103,18 @@ sysrmdir ::= 'SysRmDir(' dirspec ')'
 
 syssaverexxmacrospace ::= 'SysSaveRexxMacroSpace(' file ')'
 
-syssearchpath ::= 'SysSearchPath(' path ',' filename ( ',' option )? ')'
+syssearchpath ::= 'SysSearchPath(' path ',' filename ( ',' ( $'"C"' | option ) )? ')'
 
 syssetfiledatetime ::= 'SysSetFileDateTime(' filename ( ',' ( newdate )? ( ',' newtime )? )? ')'
 
 syssetpriority ::= 'SysSetPriority(' class ',' delta ')'
 
-sysshutdownsystem ::= 'SysShutdownSystem(' computer? ( ',' message? ( ',' timeout? ( ',' force? ( ',' reboot )? )? )? )? ')'
+sysshutdownsystem ::= 'SysShutdownSystem(' computer? ( ',' message? ( ',' ( $'30' | timeout ) ( ',' ( $'.false' | force ) ( ',' ( $'.false' | reboot ) )? )? )? )? ')'
 
 syssleep ::= 'SysSleep(' delay ')'
 
 sysstemcopy ::= 'SysStemCopy(' fromstem ',' tostrm ( ',' ( $'1' | from ) ( ',' ( $'1' | to ) ( ',' ( count )?
-                               ( ',' ( '"I"' | '"O"' ) )? )? )? )? ')'
+                               ( ',' ( $'"O"' | '"I"' ) )? )? )? )? ')'
 
 sysstemdelete ::= 'SysStemDelete(' stem ',' startitem ( ',' itemcount )? ')'
 
@@ -136,7 +136,7 @@ systextscreensize ::= 'SysTextScreenSize(' ( ( ( | "BUFFERSIZE") ( ',' rows ',' 
                                              "MAXWINDOWSIZE"
                                            ) ')'
 
-systounicode ::= 'SysToUnicode(' string ',' codepage? ',' translateflags? ',' outstem ')'
+systounicode ::= 'SysToUnicode(' string ',' ( $'"OEMCP"' | codepage ) ',' ( $'"PRECOMPOSED"' | translateflags ) ',' outstem ')'
 
 sysutilversion ::= 'SysUtilVersion()'
 
@@ -146,7 +146,7 @@ sysvolumelabel ::= 'SysVolumeLabel(' drive? ')'
 
 syswait ::= 'SysWait()'
 
-syswaitnamedpipe ::= 'SysWaitNamedPipe(' name ( ',' timeout )? ')'
+syswaitnamedpipe ::= 'SysWaitNamedPipe(' name ( ',' ( $'0' | timeout ) )? ')'
 
 syswindecryptfile ::= 'SysWinDecryptFile(' filename ')'
 

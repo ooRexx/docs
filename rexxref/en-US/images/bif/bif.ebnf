@@ -90,7 +90,7 @@ lineout ::= 'LINEOUT(' name? ( ',' string? (',' line)? )? ')'
 
 lines ::= 'LINES(' name? ( $( ',' '"Normal"' ) | ',' '"Count"' ) ')'
 
-lower ::= 'LOWER(' string ( ',' n? (',' length)? )? ')'
+lower ::= 'LOWER(' string ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 max ::= 'MAX(' number ( ',' number )* ')'
 
@@ -166,11 +166,11 @@ time ::= 'TIME(' ( $'"N"' | option ) ( ',' string ( ',' ( $'"N"' | option2 ) )? 
 
 trace ::= 'TRACE(' option? ')'
 
-translate ::= 'TRANSLATE(' string ( ',' tableo? ( ',' tablei? ( ',' pad? ( ',' pos? (',' length)? )? )? )? )? ')'
+translate ::= 'TRANSLATE(' string ( ',' tableo? ( ',' tablei? ( ',' pad? ( ',' ( $'1' | pos ) (',' length)? )? )? )? )? ')'
 
 trunc ::= 'TRUNC(' number ( ',' ( $'0' | n ) )? ')'
 
-upper ::= 'UPPER(' string ( ',' n? (',' length)? )? ')'
+upper ::= 'UPPER(' string ( ',' ( $'1' | n ) (',' length)? )? ')'
 
 userid ::= 'USERID()'
 
@@ -186,7 +186,7 @@ wordindex ::= 'WORDINDEX(' string ',' n ')'
 
 wordlength ::= 'WORDLENGTH(' string ',' n ')'
 
-wordpos ::= 'WORDPOS(' phrase ',' string ( ',' start )? ')'
+wordpos ::= 'WORDPOS(' phrase ',' string ( ',' ( $'1' | start ) )? ')'
 
 words ::= 'WORDS(' string ')'
 

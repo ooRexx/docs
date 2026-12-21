@@ -51,9 +51,9 @@ leave ::= 'LEAVE' ( name )?
 
 nop ::= 'NOP'
 
-numeric ::= 'NUMERIC' ( 'DIGITS' expression1? |
+numeric ::= 'NUMERIC' ( 'DIGITS' ( $'9' | expression1 ) |
                       'FORM' ( $'SCIENTIFIC' | 'ENGINEERING' | 'VALUE'? expression2 ) |
-                      'FUZZ' expression3? )
+                      'FUZZ' ( $'0' | expression3 ) )
 
 options ::= 'OPTIONS' expression
 
@@ -68,9 +68,9 @@ pull ::= 'PULL' ( template_list )?
 
 parse_upper_pull ::= 'PARSE' 'UPPER' 'PULL' ( template_list )?
 
-push ::= 'PUSH' (expression )?
+push ::= 'PUSH' ( $'""' | expression )
 
-queue ::= 'QUEUE' (expression )?
+queue ::= 'QUEUE' ( $'""' | expression )
 
 raise ::= 'RAISE' ( 'ERROR' errorcode | 'FAILURE' failurecode |
                     'HALT' | 'LOSTDIGITS' | 'NOMETHOD' | 'NOSTRING' | 'NOTREADY' | 'NOVALUE' |
@@ -85,7 +85,7 @@ reply ::= 'REPLY' expression?
 
 return ::= 'RETURN' expression?
 
-say ::= 'SAY' expression?
+say ::= 'SAY' ( $'""' | expression )
 
 call_lineout ::= 'CALL' 'LINEOUT' ',' expression?
 

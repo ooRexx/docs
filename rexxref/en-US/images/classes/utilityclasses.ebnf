@@ -265,7 +265,7 @@ invertingcomparator_init ::= 'init(' comparator ')'
 
 numericcomparator_compare ::= 'compare(' first ',' second ')'
 
-numericcomparator_init ::= 'init(' ( digits )? ')'
+numericcomparator_init ::= 'init(' ( $'9' | digits ) ')'
 
 monitor_current ::= 'current'
 

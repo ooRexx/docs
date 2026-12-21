@@ -1,4 +1,4 @@
-socket_new ::= 'new(' domain? ',' type? ',' protocol? ')'
+socket_new ::= 'new(' ( ( $'"AF_INET"' | domain ) ',' ( $'"SOCK_STREAM"' | type ) ( ',' ( $'0' | protocol ) )? )? ')'
 
 socket_gethostbyaddr ::= 'getHostByAddr(' ipaddr ')'
 
@@ -40,7 +40,7 @@ socket_setoption ::= 'setOption(' name ',' value ')'
 
 socket_string ::= 'string'
 
-inetaddr_new ::= 'new(' hostname ',' port ( ',' family )? ')'
+inetaddr_new ::= 'new(' hostname ',' port ( ',' ( $'"AF_INET"' | family ) )? ')'
 
 inetaddr_address ::= 'address'
 

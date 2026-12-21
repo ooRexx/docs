@@ -47,7 +47,7 @@ stream_query ::= 'query(' ( 'Datetime' |
                             'STreamtype' |
                             'Timestamp' ) ')'
 
-stream_say ::= 'say(' string? ')'
+stream_say ::= 'say(' ( $'""' | string ) ')'
 
 stream_seek ::= 'seek(' ( $'=' | '<' | '+' | '-' ) offset ( | 'Read' | 'Write' ) ( $'Char' | 'Line') ')'
 

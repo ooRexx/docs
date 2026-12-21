@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="703" height="165">
+<svg xmlns="http://www.w3.org/2000/svg" width="703" height="197">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,55 +28,60 @@
 
             </style>
          </defs>
-         <polygon points="9 17 1 13 1 21"/>
-         <polygon points="17 17 9 13 9 21"/>
-         <rect x="31" y="3" width="138" height="32" rx="10"/>
-         <rect x="29" y="1" width="138" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">SysFromUnicode(</text>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="138" height="32" rx="10"/>
+         <rect x="29" y="33" width="138" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">SysFromUnicode(</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#string" xlink:title="string">
-            <rect x="189" y="3" width="56" height="32"/>
-            <rect x="187" y="1" width="56" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="197" y="21">string</text></a>
-         <rect x="265" y="3" width="24" height="32" rx="10"/>
-         <rect x="263" y="1" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="273" y="21">,</text>
+            <rect x="189" y="35" width="56" height="32"/>
+            <rect x="187" y="33" width="56" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="197" y="53">string</text></a>
+         <rect x="265" y="35" width="24" height="32" rx="10"/>
+         <rect x="263" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="273" y="53">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#codepage" xlink:title="codepage">
-            <rect x="329" y="35" width="82" height="32"/>
-            <rect x="327" y="33" width="82" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="337" y="53">codepage</text></a>
-         <rect x="451" y="3" width="24" height="32" rx="10"/>
-         <rect x="449" y="1" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="459" y="21">,</text>
+            <rect x="329" y="67" width="82" height="32"/>
+            <rect x="327" y="65" width="82" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="337" y="85">codepage</text></a>
+         <rect x="329" y="3" width="82" height="32" rx="10"/>
+         <rect x="327" y="1" width="82" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="337" y="21">&quot;OEMCP&quot;</text>
+         <rect x="451" y="35" width="24" height="32" rx="10"/>
+         <rect x="449" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="459" y="53">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#mappingflags" xlink:title="mappingflags">
-            <rect x="515" y="35" width="104" height="32"/>
-            <rect x="513" y="33" width="104" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="523" y="53">mappingflags</text></a>
-         <rect x="659" y="3" width="24" height="32" rx="10"/>
-         <rect x="657" y="1" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="667" y="21">,</text>
+            <rect x="515" y="67" width="104" height="32"/>
+            <rect x="513" y="65" width="104" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="523" y="85">mappingflags</text></a>
+         <rect x="659" y="35" width="24" height="32" rx="10"/>
+         <rect x="657" y="33" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="667" y="53">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#defaultchar" xlink:title="defaultchar">
-            <rect x="51" y="131" width="90" height="32"/>
-            <rect x="49" y="129" width="90" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="59" y="149">defaultchar</text></a>
-         <rect x="181" y="99" width="24" height="32" rx="10"/>
-         <rect x="179" y="97" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="189" y="117">,</text>
+            <rect x="51" y="163" width="90" height="32"/>
+            <rect x="49" y="161" width="90" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="59" y="181">defaultchar</text></a>
+         <rect x="181" y="131" width="24" height="32" rx="10"/>
+         <rect x="179" y="129" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="189" y="149">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#outstem" xlink:title="outstem">
-            <rect x="225" y="99" width="72" height="32"/>
-            <rect x="223" y="97" width="72" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="233" y="117">outstem</text></a>
-         <rect x="317" y="99" width="26" height="32" rx="10"/>
-         <rect x="315" y="97" width="26" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="325" y="117">)</text>
-         <polygon points="361 113 369 109 369 117"/>
-         <polygon points="361 113 353 109 353 117"/>
-         <path class="line" d="M17 17 h2 M19 17 h10 M167 17 h10 M177 17 h10 M243 17 h10 M253 17 h10
-            M287 17 h10 M297 17 h20 M317 17 h122 M297 17 q10 0 10 10 v12 q0 10 10 10 M317 49 h10
-            M409 49 h10 M419 49 q10 0 10 -10 v-12 q0 -10 10 -10 M439 17 h10 M473 17 h10 M483 17 h20
-            M503 17 h144 M483 17 q10 0 10 10 v12 q0 10 10 10 M503 49 h10 M617 49 h10
-            M627 49 q10 0 10 -10 v-12 q0 -10 10 -10 M647 17 h10 M681 17 h10
-            M691 17 h2 m2 0 h2 m2 0 h2 M7 113 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 113 h20 M39 113 h130
-            M19 113 q10 0 10 10 v12 q0 10 10 10 M39 145 h10 M139 145 h10
-            M149 145 q10 0 10 -10 v-12 q0 -10 10 -10 M169 113 h10 M203 113 h10 M213 113 h10
-            M295 113 h10 M305 113 h10 M341 113 h10 M351 113 h3"/>
+            <rect x="225" y="131" width="72" height="32"/>
+            <rect x="223" y="129" width="72" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="233" y="149">outstem</text></a>
+         <rect x="317" y="131" width="26" height="32" rx="10"/>
+         <rect x="315" y="129" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="325" y="149">)</text>
+         <polygon points="361 145 369 141 369 149"/>
+         <polygon points="361 145 353 141 353 149"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M167 49 h10 M177 49 h10 M243 49 h10 M253 49 h10
+            M287 49 h10 M297 49 h20 M317 49 h122 M297 49 q10 0 10 10 v12 q0 10 10 10 M317 81 h10
+            M409 81 h10 M419 81 q10 0 10 -10 v-12 q0 -10 10 -10
+            M297 49 q10 0 10 -10 v-12 q0 -10 10 -10 M317 17 h10 M409 17 h10
+            M419 17 q10 0 10 10 v12 q0 10 10 10 M439 49 h10 M473 49 h10 M483 49 h20 M503 49 h144
+            M483 49 q10 0 10 10 v12 q0 10 10 10 M503 81 h10 M617 81 h10
+            M627 81 q10 0 10 -10 v-12 q0 -10 10 -10 M647 49 h10 M681 49 h10
+            M691 49 h2 m2 0 h2 m2 0 h2 M7 145 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 145 h20 M39 145 h130
+            M19 145 q10 0 10 10 v12 q0 10 10 10 M39 177 h10 M139 177 h10
+            M149 177 q10 0 10 -10 v-12 q0 -10 10 -10 M169 145 h10 M203 145 h10 M213 145 h10
+            M295 145 h10 M305 145 h10 M341 145 h10 M351 145 h3"/>
 </svg>

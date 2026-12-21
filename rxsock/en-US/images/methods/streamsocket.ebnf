@@ -1,4 +1,4 @@
-streamsocket_new ::= 'new(' host ',' port ( ',' bufsize )? ')'
+streamsocket_new ::= 'new(' host ',' port ( ',' ( $'4096' | bufsize ) )? ')'
 
 streamsocket_charin ::= 'charIn(' start? ( ',' ( $'1' | length ) )? ')'
 
@@ -12,7 +12,7 @@ streamsocket_description ::= 'description'
 
 streamsocket_linein ::= 'lineIn(' line? ( ',' ( $'1' | count ) )? ')'
 
-streamsocket_lineout ::= 'lineOut(' string? ( ',' line )? ')'
+streamsocket_lineout ::= 'lineOut(' ( $'""' | string ) ( ',' line )? ')'
 
 streamsocket_lines ::= 'lines'
 

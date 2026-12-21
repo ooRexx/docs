@@ -141,10 +141,10 @@ string_endswith             ::= 'endsWith(' other ')'
 string_caselessstartswith   ::= 'caselessStartsWith(' other ')'
 string_caselessendswith     ::= 'caselessEndsWith(' other ')'
 
-string_contains             ::= 'contains(' other ( ',' start? ( ',' length )? )? ')'
-string_caselesscontains     ::= 'caselessContains(' other ( ',' start? ( ',' length )? )? ')'
-string_containsword         ::= 'containsWord(' phrase ( ',' start )? ')'
-string_caselesscontainsword ::= 'caselessContainsWord(' phrase ( ',' start )? ')'
+string_contains             ::= 'contains(' other ( ',' ( $'1' | start ) ( ',' length )? )? ')'
+string_caselesscontains     ::= 'caselessContains(' other ( ',' ( $'1' | start ) ( ',' length )? )? ')'
+string_containsword         ::= 'containsWord(' phrase ( ',' ( $'1' | start ) )? ')'
+string_caselesscontainsword ::= 'caselessContainsWord(' phrase ( ',' ( $'1' | start ) )? ')'
 
 string_abbrev ::= 'abbrev(' info ( ',' length )? ')'
 
@@ -182,7 +182,7 @@ string_caselessmatch ::= 'caselessMatch(' start ',' other ( ',' ( $'1' | n ) (',
 
 string_caselessmatchchar ::= 'caselessMatchChar(' n ',' chars ')'
 
-string_caselesswordpos ::= 'caselessWordPos(' phrase ( ',' start )? ')'
+string_caselesswordpos ::= 'caselessWordPos(' phrase ( ',' ( $'1' | start ) )? ')'
 
 string_ceiling ::= 'ceiling'
 
@@ -260,7 +260,7 @@ string_sign ::= 'sign'
 
 string_space ::= 'space(' ( $'1' | n ) ( ',' ( $'" "' | pad ) )? ')'
 
-string_strip ::= 'strip(' option? (',' chars)? ')'
+string_strip ::= 'strip(' ( $'"B"' | option ) (',' chars)? ')'
 
 string_subchar ::= 'subChar(' n ')'
 
@@ -270,7 +270,7 @@ string_subword ::= 'subWord(' n ( ',' length )? ')'
 
 string_subwords ::= 'subWords(' ( $'1' | n ) (',' length)? ')'
 
-string_translate ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' n? (',' length)? )? )? )? ')'
+string_translate ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' ( $'1' | n ) (',' length)? )? )? )? ')'
 
 string_trunc ::= 'trunc(' ( $'0' | n ) ')'
 
@@ -284,7 +284,7 @@ string_wordindex ::= 'wordIndex(' n ')'
 
 string_wordlength ::= 'wordLength(' n ')'
 
-string_wordpos ::= 'wordPos(' phrase ( ',' start )? ')'
+string_wordpos ::= 'wordPos(' phrase ( ',' ( $'1' | start ) )? ')'
 
 string_words ::= 'words'
 
@@ -306,7 +306,7 @@ mutablebuffer_delstr        ::= ( 'delete(' | 'delStr(' ) ( $'1' | n ) (',' leng
 
 mutablebuffer_getbuffersize ::= 'getBufferSize'
 
-mutablebuffer_new           ::= 'new(' ( string )? ( ',' buffersize )? ')'
+mutablebuffer_new           ::= 'new(' ( $'""' | string ) ( ',' ( $'256' | buffersize ) )? ')'
 
 mutablebuffer_putset        ::= '[' n (',' length)? ']' '=' new
 
@@ -316,12 +316,12 @@ mutablebuffer_settext       ::= 'setText(' string ')'
 
 mutablebuffer_string        ::= 'string'
 
-mutablebuffer_translate     ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' pos? (',' length)? )? )? )? ')'
+mutablebuffer_translate     ::= 'translate(' tableo? ( ',' tablei? ( ',' pad? ( ',' ( $'1' | pos ) (',' length)? )? )? )? ')'
 
 
-method_new ::= 'new(' name ',' source ( ',' context )? ')'
+method_new ::= 'new(' name ',' source ( ',' ( $'"PROGRAMSCOPE"' | context ) )? ')'
 
-method_newfile ::= 'newFile(' filename ( ',' context )? ')'
+method_newfile ::= 'newFile(' filename ( ',' ( $'"PROGRAMSCOPE"' | context ) )? ')'
 
 method_loadexternalmethod ::= 'loadExternalMethod(' name ',' descriptor ')'
 
@@ -353,9 +353,9 @@ method_setunguarded ::= 'setUnguarded'
 
 method_source ::= 'source'
 
-routine_new ::= 'new(' name ',' source ( ',' context )? ')'
+routine_new ::= 'new(' name ',' source ( ',' ( $'"PROGRAMSCOPE"' | context ) )? ')'
 
-routine_newfile ::= 'newFile(' filename ( ',' context )? ')'
+routine_newfile ::= 'newFile(' filename ( ',' ( $'"PROGRAMSCOPE"' | context ) )? ')'
 
 routine_loadexternalroutine ::= 'loadExternalRoutine(' name ',' descriptor ')'
 

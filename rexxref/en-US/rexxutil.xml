@@ -598,7 +598,7 @@ For a non-Windows-based application, the PIF file, if any, for the application
 determines the window state.
 <variablelist>
 <varlistentry><term>SHOWNORMAL</term>
-<listitem><para>Activates and displays a window.
+<listitem><para>Activates and displays a window. This is the default.
 </para></listitem></varlistentry>
 <varlistentry><term>SHOWNOACTIVATE</term>
 <listitem><para>Displays the window while the current active window remains
@@ -3496,7 +3496,7 @@ target stem.</para></listitem></varlistentry>
 <listitem><para>Insert items.
 </para></listitem></varlistentry>
 <varlistentry><term>O</term>
-<listitem><para>Overwrite items.
+<listitem><para>Overwrite items. This is the default.
 </para></listitem></varlistentry>
 </variablelist>
 </para></listitem></varlistentry>

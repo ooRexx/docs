@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="441" height="69">
+<svg xmlns="http://www.w3.org/2000/svg" width="441" height="101">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -28,30 +28,34 @@
 
             </style>
          </defs>
-         <polygon points="9 17 1 13 1 21"/>
-         <polygon points="17 17 9 13 9 21"/>
-         <rect x="31" y="3" width="58" height="32" rx="10"/>
-         <rect x="29" y="1" width="58" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="39" y="21">strip(</text>
+         <polygon points="9 49 1 45 1 53"/>
+         <polygon points="17 49 9 45 9 53"/>
+         <rect x="31" y="35" width="58" height="32" rx="10"/>
+         <rect x="29" y="33" width="58" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="39" y="53">strip(</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#option" xlink:title="option">
-            <rect x="129" y="35" width="60" height="32"/>
-            <rect x="127" y="33" width="60" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="137" y="53">option</text></a>
-         <rect x="249" y="35" width="24" height="32" rx="10"/>
-         <rect x="247" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="257" y="53">,</text>
+            <rect x="129" y="67" width="60" height="32"/>
+            <rect x="127" y="65" width="60" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="137" y="85">option</text></a>
+         <rect x="129" y="3" width="42" height="32" rx="10"/>
+         <rect x="127" y="1" width="42" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="137" y="21">&quot;B&quot;</text>
+         <rect x="249" y="67" width="24" height="32" rx="10"/>
+         <rect x="247" y="65" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="257" y="85">,</text>
          <a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#chars" xlink:title="chars">
-            <rect x="293" y="35" width="54" height="32"/>
-            <rect x="291" y="33" width="54" height="32" class="nonterminal"/>
-            <text class="nonterminal" x="301" y="53">chars</text></a>
-         <rect x="387" y="3" width="26" height="32" rx="10"/>
-         <rect x="385" y="1" width="26" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="395" y="21">)</text>
-         <polygon points="431 17 439 13 439 21"/>
-         <polygon points="431 17 423 13 423 21"/>
-         <path class="line" d="M17 17 h2 M19 17 h10 M87 17 h10 M97 17 h20 M117 17 h100
-            M97 17 q10 0 10 10 v12 q0 10 10 10 M117 49 h10 M187 49 h10
-            M197 49 q10 0 10 -10 v-12 q0 -10 10 -10 M217 17 h20 M237 17 h138
-            M217 17 q10 0 10 10 v12 q0 10 10 10 M237 49 h10 M271 49 h10 M281 49 h10 M345 49 h10
-            M355 49 q10 0 10 -10 v-12 q0 -10 10 -10 M375 17 h10 M411 17 h10 M421 17 h3"/>
+            <rect x="293" y="67" width="54" height="32"/>
+            <rect x="291" y="65" width="54" height="32" class="nonterminal"/>
+            <text class="nonterminal" x="301" y="85">chars</text></a>
+         <rect x="387" y="35" width="26" height="32" rx="10"/>
+         <rect x="385" y="33" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="395" y="53">)</text>
+         <polygon points="431 49 439 45 439 53"/>
+         <polygon points="431 49 423 45 423 53"/>
+         <path class="line" d="M17 49 h2 M19 49 h10 M87 49 h10 M97 49 h20 M117 49 h100
+            M97 49 q10 0 10 10 v12 q0 10 10 10 M117 81 h10 M187 81 h10
+            M197 81 q10 0 10 -10 v-12 q0 -10 10 -10 M97 49 q10 0 10 -10 v-12 q0 -10 10 -10
+            M117 17 h10 M169 17 h10 M179 17 h18 M197 17 q10 0 10 10 v12 q0 10 10 10 M217 49 h20
+            M237 49 h138 M217 49 q10 0 10 10 v12 q0 10 10 10 M237 81 h10 M271 81 h10 M281 81 h10
+            M345 81 h10 M355 81 q10 0 10 -10 v-12 q0 -10 10 -10 M375 49 h10 M411 49 h10 M421 49 h3"/>
 </svg>

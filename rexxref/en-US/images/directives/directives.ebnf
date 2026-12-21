@@ -42,7 +42,7 @@ requires ::= '::REQUIRES' programname ( 'LIBRARY' |
                                         'NAMESPACE' namespace
                                       )?
 
-resource ::= '::RESOURCE' name ( 'END' delimiter )? (";" ignored_data1)?
+resource ::= '::RESOURCE' name ( $( 'END' '"::END"' ) | 'END' delimiter ) (";" ignored_data1)?
 resourcedata ::= resource_data*
 resourceend ::= ( '::END' | delimiter ) ignored_data2?
 
