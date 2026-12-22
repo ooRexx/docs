@@ -18,7 +18,7 @@ mimepart_string ::= 'string'
 
 mimepart_type ::= 'type' | 'type' '=' newtype
 
-mimemultipart_new ::= 'new(' type? ')'
+mimemultipart_new ::= 'new(' ( $'"multipart/mixed"' | type ) ')'
 
 mimemultipart_addpart ::= 'addPart(' part ')'
 
