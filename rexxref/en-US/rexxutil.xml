@@ -1589,7 +1589,7 @@ This is a complete working example. It can be cut and pasted into a file and exe
     say 'I am the parent, child pid is:' pid
     code = executeParent()
     say 'Parent: going to wait for child.'
-    code = SysWait()
+    code = SysWait() % 256
     say 'Parent: back from waiting. Child exit code:' code
   end
 
@@ -4257,13 +4257,17 @@ If omitted, the current drive is used.
 </imageobject>
 </mediaobject>
 
-<para>Waits for all child processes to end.</para>
+<para>Waits for a child process to end. If there are several, call SysWait once
+for each of them.</para>
 <para><emphasis role="bold">Returns:</emphasis></para>
-<para>The exit code from the child process.</para>
+<para>The status of the child process, as the <computeroutput>wait()</computeroutput>
+system call gives it: if the child process has exited, its exit code multiplied
+by 256. If there is no child process to wait for,
+<computeroutput>-1</computeroutput>.</para>
 <para><emphasis role="bold">Example:</emphasis></para>
 <para>
   <xref linkend="utlSysfork" xrefstyle="select:title"/> has an example that uses
-  <computeroutput>wait()</computeroutput>.</para>
+  SysWait.</para>
 </section>
 
 <section id="utlSyswaitnamedpipe"><title>SysWaitNamedPipe (Windows only)</title>
