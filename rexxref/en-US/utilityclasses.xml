@@ -8470,6 +8470,9 @@ The default is to use the current matching type.
 <varlistentry><term>6</term>
 <listitem><para>An undefined symbolic set name was specified.
 </para></listitem></varlistentry>
+<varlistentry><term>7</term>
+<listitem><para>Parentheses are nested more than 1000 deep.
+</para></listitem></varlistentry>
 </variablelist>
 
 
