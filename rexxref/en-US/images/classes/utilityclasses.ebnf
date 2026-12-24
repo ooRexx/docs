@@ -171,6 +171,10 @@ datetime_weeknumberdate ::= 'weekNumberDate'
 datetime_weeknumberyear ::= 'weekNumberYear'
 datetime_weeksinyear    ::= 'weeksInYear'
 
+datetime_startof ::= 'startOf(' period ( ',' shift? ( ',' ( $'"Start"' | '"Respect"' | '"End"'  )? ( ',' startofweek )? )? )? ')'
+
+datetime_endof ::= 'endOf(' period ( ',' shift? ( ',' ( $'"End"' | '"Respect"' | '"Start"'  )? ( ',' startofweek )? )? )? ')'
+
 timespan_fromdays ::= 'fromDays(' days ')'
 
 timespan_fromhours ::= 'fromHours(' hours ')'

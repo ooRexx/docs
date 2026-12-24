@@ -2113,6 +2113,7 @@ December 31, 2016 at 23:59:60 UTC.
    <member><xref linkend="mthDateTimeDaysInMonth" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeDaysInYear" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeElapsed" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateTimeEndOf" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeEuropeanDate" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeFullDate" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeHashCode" xrefstyle="select:title"/></member>
@@ -2134,6 +2135,7 @@ December 31, 2016 at 23:59:60 UTC.
    <member><xref linkend="mthDateTimeOrdinalDate" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeSeconds" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeStandardDate" xrefstyle="select:title"/></member>
+   <member><xref linkend="mthDateTimeStartOf" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeString" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeTicks" xrefstyle="select:title"/></member>
    <member><xref linkend="mthDateTimeTimeOfDay" xrefstyle="select:title"/></member>
@@ -3906,6 +3908,182 @@ returning <literal>28</literal> for February in non-leap years, and
 For leap years, <literal>366</literal> is returned, and
 <literal>365</literal> for non-leap years.
 </para>
+</section>
+
+<section id="mthDateTimeStartOf"><title>startOf</title>
+<indexterm><primary>startOf method</primary>
+<secondary>of DateTime class</secondary></indexterm>
+<indexterm><primary>method</primary>
+<secondary>startOf method</secondary>
+<tertiary>of DateTime class</tertiary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/classes/datetime_startof.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns a new <classname>DateTime</classname> instance set to the start of the
+period in which the timestamp resides, optionally shifted by a number of periods.
+</para>
+<variablelist>
+<varlistentry><term><emphasis role="italic">period</emphasis></term>
+<listitem>
+<para>One of
+<literal>MINute</literal>,
+<literal>Hour</literal>,
+<literal>Day</literal>,
+<literal>Week</literal>,
+<literal>MOnth</literal>,
+<literal>Quarter</literal>,
+<literal>Year</literal>,
+<literal>DEcade</literal>,
+<literal>Century</literal>, or
+<literal>MILlennium</literal>, in any case.
+It can be abbreviated, down to the letters shown in uppercase.
+</para>
+<para>Decades, centuries, and millennia start in the years that end in
+<literal>0</literal>, <literal>00</literal>, and <literal>000</literal>.
+The century of a date in 2026, for example, starts in 2000, not in 2001.
+</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><emphasis role="italic">shift</emphasis></term>
+<listitem>
+<para>The number of periods to move, a whole number. It can be negative.
+With <literal>Hour</literal>, a shift of <literal>12</literal> returns the start of
+the hour that is 12 hours later; with <literal>Quarter</literal>, a shift of
+<literal>-1</literal> returns the start of the previous quarter.
+The default is <literal>0</literal>.
+</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><emphasis role="italic">timeoption</emphasis></term>
+<listitem>
+<para>The time of day of the result, for periods longer than a day.
+It is ignored for <literal>Minute</literal>, <literal>Hour</literal>, and
+<literal>Day</literal>. Only the first letter is needed.
+</para>
+<variablelist>
+<varlistentry><term><literal>Start</literal></term>
+<listitem>
+<para>The start of the day, 00:00:00.000000. This is the default.</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><literal>Respect</literal></term>
+<listitem>
+<para>The time of day of the receiving instance.</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><literal>End</literal></term>
+<listitem>
+<para>The end of the day, 23:59:59.999999.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</listitem>
+</varlistentry>
+<varlistentry><term><emphasis role="italic">startofweek</emphasis></term>
+<listitem>
+<para>The day on which weeks start. It is ignored unless <emphasis role="italic">period</emphasis>
+is <literal>Week</literal>. The default is <literal>ISO</literal>.
+</para>
+<variablelist>
+<varlistentry><term><literal>1</literal> to <literal>7</literal></term>
+<listitem>
+<para>The ISO number of the day, from <literal>1</literal> for Monday to
+<literal>7</literal> for Sunday.</para>
+</listitem>
+</varlistentry>
+<varlistentry><term>A day name</term>
+<listitem>
+<para><literal>MONday</literal>,
+<literal>TUEsday</literal>,
+<literal>WEDnesday</literal>,
+<literal>THUrsday</literal>,
+<literal>FRIday</literal>,
+<literal>SATurday</literal>, or
+<literal>SUNday</literal>, in any case. At least the first three letters are needed.
+</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><literal>ISO</literal></term>
+<listitem>
+<para>Monday, the first day of the week in ISO 8601.</para>
+</listitem>
+</varlistentry>
+<varlistentry><term><literal>LOCALE</literal></term>
+<listitem>
+<para>The first day of the week in the user's locale, as given by the operating
+system, or Monday if it cannot be determined.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</listitem>
+</varlistentry>
+</variablelist>
+<para>An error is raised if the result is not between
+<xref linkend="mthDateTimeMinDate" xrefstyle="select:title"/> and
+<xref linkend="mthDateTimeMaxDate" xrefstyle="select:title"/>.
+</para>
+<example id="ex.datetime-startof">
+<title>DateTime class &mdash; startOf method
+<indexterm><primary>examples</primary><secondary>startOf method</secondary></indexterm>
+</title>
+<programlisting language="rexx">
+d = .DateTime~fromIsoDate("2026-12-08T13:47:26.123456")   -- a Tuesday
+
+say d~startOf("Hour")                 -- 2026-12-08T13:00:00.000000
+say d~startOf("Week")                 -- 2026-12-07T00:00:00.000000
+say d~startOf("Week", , , "Sunday")   -- 2026-12-06T00:00:00.000000
+say d~startOf("Month", 1)             -- 2027-01-01T00:00:00.000000
+say d~startOf("Quarter", -1, "R")     -- 2026-07-01T13:47:26.123456
+say d~startOf("Century")              -- 2000-01-01T00:00:00.000000
+</programlisting>
+</example>
+</section>
+
+<section id="mthDateTimeEndOf"><title>endOf</title>
+<indexterm><primary>endOf method</primary>
+<secondary>of DateTime class</secondary></indexterm>
+<indexterm><primary>method</primary>
+<secondary>endOf method</secondary>
+<tertiary>of DateTime class</tertiary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/classes/datetime_endof.svg" scale="55" />
+</imageobject>
+</mediaobject>
+
+<para>Returns a new <classname>DateTime</classname> instance set to the end of the
+period in which the timestamp resides, optionally shifted by a number of periods.
+</para>
+<para>The arguments are those of the
+<xref linkend="mthDateTimeStartOf" xrefstyle="select:title"/> method, but the default for
+<emphasis role="italic">timeoption</emphasis> is <literal>End</literal>. The result is
+the last microsecond of the period, unless <emphasis role="italic">timeoption</emphasis>
+is <literal>Start</literal> or <literal>Respect</literal> and the period is longer than a
+day: it is then on the last day of the period, at the time of day requested.
+</para>
+<para>An error is raised if the result is not between
+<xref linkend="mthDateTimeMinDate" xrefstyle="select:title"/> and
+<xref linkend="mthDateTimeMaxDate" xrefstyle="select:title"/>.
+</para>
+<example id="ex.datetime-endof">
+<title>DateTime class &mdash; endOf method
+<indexterm><primary>examples</primary><secondary>endOf method</secondary></indexterm>
+</title>
+<programlisting language="rexx">
+d = .DateTime~fromIsoDate("2026-12-08T13:47:26.123456")   -- a Tuesday
+
+say d~endOf("Hour")                   -- 2026-12-08T13:59:59.999999
+say d~endOf("Week")                   -- 2026-12-13T23:59:59.999999
+say d~endOf("Week", , , "Sunday")     -- 2026-12-12T23:59:59.999999
+say d~endOf("Month", 2)               -- 2027-02-28T23:59:59.999999
+say d~endOf("Year", , "Start")        -- 2026-12-31T00:00:00.000000
+</programlisting>
+</example>
 </section>
 
 <section id="mthDateTimeString"><title>string</title>
