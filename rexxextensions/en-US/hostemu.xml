@@ -134,7 +134,8 @@ environment the default environment.</para>
     </varlistentry>
     <varlistentry>
         <term>DISKW</term>
-        <listitem><para>The operation is a disk write operation.</para></listitem>
+        <listitem><para>The operation is a disk write operation.
+        If the file exists and is not open yet, its contents are replaced.</para></listitem>
     </varlistentry>
     <varlistentry>
         <term>filename</term>
