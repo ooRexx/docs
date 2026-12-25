@@ -203,6 +203,13 @@ environment the default environment.</para>
     </para></listitem>
   </varlistentry>
   <varlistentry>
+    <term>1<emphasis>nn</emphasis></term>
+    <listitem><para>A line could not be written to the file, for example because
+    the disk is full. The return code is 100 plus the error number of the
+    operating system.
+    </para></listitem>
+  </varlistentry>
+  <varlistentry>
     <term>2008</term>
     <listitem><para>The variable name specified with the STEM option was invalid,
     or could not be read, or written to.
