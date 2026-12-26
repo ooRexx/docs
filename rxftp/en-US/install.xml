@@ -91,6 +91,21 @@ instance can be reused - the FtpLogoff method reinitializes
 the instance and a following FtpSetUser method can establish
 a new connection to an FTP server.
 </para></listitem>
+<listitem><para>
+FTP is not a secure protocol: user names, passwords and files are sent
+unencrypted.
+</para></listitem>
+<listitem><para>
+Files and directory listings are only exchanged with the host given to the
+FtpSetUser method. In passive mode, the address that the server sends in its
+answer to the PASV command is not used, only the port. In active mode,
+connections from any other host are closed.
+</para></listitem>
+<listitem><para>
+An argument that is sent to the server, such as the name of a remote file or
+directory, must not contain a carriage return or a line feed. Error 88.940 is
+raised if it does.
+</para></listitem>
 </orderedlist>
 </section>
 </chapter>
