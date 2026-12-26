@@ -67,9 +67,9 @@ parts of the construct that it represents:
 node, except for expressions (see <xref linkend="secTreeArgs"/>): a program
 that walks the tree knows the classes that it visits.</para>
 
-<note><title>Draft</title>
-<para>This chapter describes an interface that is still being reviewed. Its
-classes and methods may change.</para></note>
+<note><title>This Interface May Change</title>
+<para>The interface that this chapter describes is new. Its classes and
+methods may still change.</para></note>
 
 <para>A program can test the class of a node with <literal>isA</literal>,
 as <literal>node~isA(.If.Instruction)</literal>.</para>
