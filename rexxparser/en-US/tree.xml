@@ -1517,7 +1517,7 @@ is how <literal>print.cls</literal> begins, and how it prints an
 <programlisting language="rexx">  Call "Load.Parser.Module.rex" "", .True
 
 ::Requires "../BaseClassesAndRoutines.cls"
-...
+-- ...
 ::Method "If.Instruction::makeArray"
   Use Strict Arg indent = 0
   array = .Array~of( self~ifClause~string(indent) self~thenClause~string )

@@ -448,7 +448,7 @@ of the Method class with the GUARD instruction.</para>
 <para>The UNGUARDED option and the SETUNGUARDED method both provide
 unconditional concurrency. Including a GUARD instruction in a method makes
 concurrency conditional:</para>
-<programlisting language="rexx">GUARD ON WHEN expression
+<programlisting>GUARD ON WHEN expression
 </programlisting>
 <para>If the <emphasis role="italic">expression</emphasis> on the GUARD
 instruction evaluates to &true;, the

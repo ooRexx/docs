@@ -2007,7 +2007,7 @@ of a simple entry line.</para>
   do i = 1 to count
       -- do stuff
 
-      if /* some condition */ then do
+      if someCondition then do
             pbDlg~increase
       end
 
@@ -2296,7 +2296,7 @@ of a simple entry line.</para>
   do i = 1 to count
       -- do stuff
 
-      if /* some condition */ then do
+      if someCondition then do
             pbDlg~increase
       end
 
