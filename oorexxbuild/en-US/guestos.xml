@@ -48,7 +48,7 @@
 <section><title>Overview of platforms and operating systems</title>
 
 <para>ooRexx is built on both native platforms and in virtual machines. This
-is a listing of all the platforms 2026-09-16 in the order of appearance:
+is a listing of all the platforms 2026-12-27 in the order of appearance:
 </para>
 </section>
 
@@ -62,17 +62,17 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
     </para></listitem>
     <listitem><para>ams-02 René's Raspberry Pi 4 Model B (aarch64) running Ubuntu 22.04.5 LTS;
     </para></listitem>
-    <listitem><para>pos-MacPro-12Core: Mac Pro 5,1 (2010), Dual Processor 6-Core Intel Xeon @ 2,93 GHz, Memory: 96 GB. running macOS 10.13.6 (High Sierra);
+    <listitem><para>pos-MacPro-12Core: Mac Pro 5,1 (2010), Dual Processor 6-Core Intel Xeon @ 2,93 GHz, Memory: 96 GiB. running macOS 10.13.6 (High Sierra);
     </para></listitem>
-    <listitem><para>pos-MacPro-16Core: Mac Pro 7,1 (2019), Processor 16-Core Intel Xeon W @ 3,2 GHz, Memory: 96 GB. Hosting Virtualbox for all Linux, Unix and further platforms, running macOS 15.7.9 Sequoia;
+    <listitem><para>pos-MacPro-16Core: Mac Pro 7,1 (2019), Processor 16-Core Intel Xeon W @ 3,2 GHz, Memory: 96 GiB. Hosting Virtualbox for all Linux, Unix and further platforms, running macOS 15.8.5 Sequoia;
     </para></listitem>
-    <listitem><para>pos-Pi-2B Raspberry PI 2B, Broadcom BCM2837 armv7l Quad Core Processor, ARM 32 bit Running Raspbian GNU/Linux 13 (trixie);
+    <listitem><para>pos-Pi-2B Raspberry PI 2B, Broadcom BCM2837 armv7l Quad Core Processor, ARM 32 bit Running Raspbian GNU/Linux 13 (Trixie);
     </para></listitem>
-    <listitem><para>pos-Pi-3BPlus Raspberry PI 3B+, SoC: Broadcom BCM2837B0 Quad-Core A53 (ARMv8+) 64-bit aarch64 Running Debian GNU/Linux 13 (trixie);
+    <listitem><para>pos-Pi-3BPlus Raspberry PI 3B+, SoC: Broadcom BCM2837B0 Quad-Core A53 (ARMv8+) 64-bit aarch64 Running Debian GNU/Linux 13 (Trixie);
     </para></listitem>
-    <listitem><para>pos-Windows XPC-FH97 with Processor Intel(R) Core(TM)  x64-based i7-4770T CPU @ 2.50GHz, 16,0 GB RAM, Hosting all Windows VMs running 64-bit Windows 11;
+    <listitem><para>pos-Windows XPC-FH97 with Processor Intel(R) Core(TM)  x64-based i7-4770T CPU @ 2.50GHz, 16,0 GiB RAM, Hosting all Windows VMs running 64-bit Windows 11;
     </para></listitem>
-    <listitem><para>ubuntu16 Erich's Ubuntu 16.04 agent;
+    <listitem><para>ubuntu16 Erich's Ubuntu 16.04 agent (currently retired);
     </para></listitem>
 </itemizedlist>
 </section>
@@ -82,13 +82,13 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-Windows7 VM with 1CPU, 2GB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
+    <listitem><para>pos-vbox-Windows7 VM with 2 CPU, 2 GiB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
     </para></listitem>
-    <listitem><para>pos-vbox-Windows8 VM with 1CPU, 2GB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
+    <listitem><para>pos-vbox-Windows8 VM with 2 CPU, 2 GiB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
     </para></listitem>
-    <listitem><para>pos-vbox-Windows10 VM with 1CPU, 2GB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
+    <listitem><para>pos-vbox-Windows10 VM with 2 CPU, 4 GiB memory, 500GB SSD, build and test 32 and 64-bit ooRexx
     </para></listitem>
-    <listitem><para>pos-vbox-Windows11 VM with 1CPU, 2GB memory, 100GB SSD, build and test 32 and 64-bit ooRexx
+    <listitem><para>pos-vbox-Windows11 VM with 2 CPU, 4 GiB memory, 100GB SSD, build and test 32 and 64-bit ooRexx
     </para></listitem>
 </itemizedlist>
 </section>
@@ -103,17 +103,19 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-Debian12 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on Debian 12, build .deb package
+    <listitem><para>pos-vbox-Debian13 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on Debian 13 (Trixie), build .deb package
     </para></listitem>
-    <listitem><para>pos-vbox-Ubuntu26 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on Ubuntu 26.04 LTS build .deb package
+    <listitem><para>pos-vbox-Ubuntu26 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on Ubuntu 26.04 LTS (Resolute Racoon), build
+        .deb package
     </para></listitem>
-    <listitem><para>pos-vbox-Ubuntu22 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on Ubuntu 22.04 LTS build .deb package
+    <listitem><para>pos-vbox-Ubuntu22 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on Ubuntu 22.04 LTS (Jammy Jellyfish), build
+        .deb package
     </para></listitem>
-    <listitem><para>pos-vbox-LinuxMint22 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on Linux Mint 22, build .deb package
+    <listitem><para>pos-vbox-LinuxMint27 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on Linux Mint 27 (Adrien), build .deb package
     </para></listitem>
 </itemizedlist>
 </section>
@@ -123,14 +125,15 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-CentOS10 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on CentOS 10, build .rpm package
+    <listitem><para>pos-vbox-CentOS10 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on CentOS 10 (Coughlan), build .rpm package,
+        CentOS 10 is a rolling release
     </para></listitem>
-    <listitem><para>pos-vbox-Fedora43 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on Fedora 43, build  .rpm package
+    <listitem><para>pos-vbox-Fedora45 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on Fedora 45, build  .rpm package
     </para></listitem>
-    <listitem><para>pos-vbox-OpenSuse15 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on OpenSuse 15.6 (Leap), build .rpm package
+    <listitem><para>pos-vbox-OpenSuse16 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on OpenSuse 16.1 (Leap), build .rpm package
     </para></listitem>
 </itemizedlist>
 </section>
@@ -140,14 +143,14 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-FreeBSD14 VM with 1CPU, 2GB memory, 500GB SSD,
-        build and test 64-bit ooRexx on FreeBSD 14.3, build .pkg package
+    <listitem><para>pos-vbox-FreeBSD14 VM with 2 CPU, 4 GiB memory, 500GB SSD,
+        build and test 64-bit ooRexx on FreeBSD 14.5, build .pkg package
     </para></listitem>
-    <listitem><para>pos-vbox-OpenBSD7 VM with 1CPU, 2GB memory, 16GB SSD,
-        build and test 64-bit ooRexx on OpenBSD 7.8, no package is built currently
+    <listitem><para>pos-vbox-OpenBSD8 VM with 2 CPU, 4 GiB memory, 16GB SSD,
+        build and test 64-bit ooRexx on OpenBSD 8.0, no package is built currently
     </para></listitem>
-    <listitem><para>pos-vbox-NetBSD10 VM with 1CPU, 2GB memory, 100GB SSD,
-        build and test 64-bit ooRexx on NetBSD 10.1, only Portable package is built currently
+    <listitem><para>pos-vbox-NetBSD11 VM with 2 CPU, 4 GiB memory, 100GB SSD,
+        build and test 64-bit ooRexx on NetBSD 11.1, only Portable package is built currently
     </para></listitem>
 </itemizedlist>
 </section>
@@ -157,10 +160,10 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-Manjaro VM with 1CPU, 2GB memory,
+    <listitem><para>pos-vbox-Manjaro VM with 2 CPU, 4 GiB memory,
         500GB SSD, build and test 64-bit ooRexx on Manjaro, only Portable package is built currently
     </para></listitem>
-    <listitem><para>pos-vbox-ArchLinux VM with 1CPU, 2GB memory,
+    <listitem><para>pos-vbox-ArchLinux VM with 2 CPU, 4 GiB memory,
         500GB SSD, build and test 64-bit ooRexx on ArchLinux, only Portable package is built currently
     </para></listitem>
 </itemizedlist>
@@ -171,10 +174,10 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>pos-vbox-OpenIndiana VM with 1CPU, 2GB memory,
+    <listitem><para>pos-vbox-OpenIndiana VM with 2 CPU, 4 GiB memory,
         500GB SSD, build and test 64-bit ooRexx on  OpenIndiana Hipster 2025.10 (powered by illumos), only Portable package is built currently
     </para></listitem>
-    <listitem><para>pos-vbox-Solaris11 VM with 1CPU, 4GB memory,
+    <listitem><para>pos-vbox-Solaris11 VM with 2 CPU, 4 GiB memory,
         32GB SSD, build and test 64-bit ooRexx on Solaris 11.4, only Portable package is built currently
     </para></listitem>
 </itemizedlist>
@@ -185,14 +188,13 @@ is a listing of all the platforms 2026-09-16 in the order of appearance:
 </para>
 
 <itemizedlist>
-    <listitem><para>Minix 3.4 VM with 1CPU, 1GB memory, 500GB SSD
+    <listitem><para>Minix 3.4 VM with 1 CPU, 1 GiB memory, 500GB SSD
     </para></listitem>
-    <listitem><para>OS/2 or ArcaOS with 1CPU, 1GB memory, 500GB SSD
+    <listitem><para>OS/2 or ArcaOS with 1 CPU, 2 GiB memory, 500GB SSD
     </para></listitem>
-    <listitem><para>Windows XP with 1CPU, 1GB memory, 500GB SSD
+    <listitem><para>Windows XP with 1 CPU, 512 MiB memory, 500GB SSD
     </para></listitem>
 </itemizedlist>
 </section>
 
 </chapter>
-

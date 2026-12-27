@@ -47,7 +47,7 @@
 
 <section><title>Virtualbox Installation</title>
 
-    <para>Virtualbox is installed on a machine running macOS as well as on a machine running Windows 11. Virtualbox is freely available from Oracle as Open Source Software under the terms of the GNU General Public License (GPL) version 3. See also https://www.virtualbox.org/ It is advisable to install the latest version of Virtualbox. We are currently running version 7.2.2 on macOS and 7.2.6 on Windows. The version upgrades are performed sparingly since the upgrades have a risk of making older VMs stop working, and for windows, to require new licenses.</para>
+    <para>Virtualbox is installed on a machine running macOS as well as on a machine running Windows 11. Virtualbox is freely available from Oracle as Open Source Software under the terms of the GNU General Public License (GPL) version 3. See also https://www.virtualbox.org/ It is advisable to install the latest version of Virtualbox. We are currently running version 7.2.22 on macOS and 7.2.22 on Windows. The version upgrades are performed sparingly since the upgrades have a risk of making older VMs stop working, and for windows, to require new licenses.</para>
 </section>
 
 <section><title>Virtualbox Setup</title>
