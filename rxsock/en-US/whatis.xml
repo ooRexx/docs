@@ -43,21 +43,9 @@
     #
     #########################################################################
 -->
-<chapter id="whatisrxsock"><title>What is RxSock?</title>
+<chapter><title>What is RxSock?</title>
 <indexterm><primary>RxSock description</primary></indexterm>
 <indexterm><primary>description, RxSock</primary></indexterm>
-<note><title>New programs: use oosockets.cls</title>
-<para>Since ooRexx 5.3.0 there is a newer and more powerful implementation of
-sockets, the package <literal>oosockets.cls</literal>, and it is the one to
-use in new programs.  It has IPv4 and IPv6, timeouts, TLS, UDP, multicast,
-DTLS and Unix domain sockets, and it treats a TCP connection as a Rexx
-stream.  It is described, with a short example of every kind of server and
-client, in the chapter <citetitle>Sockets (Package
-"oosockets.cls")</citetitle> of <citetitle pubwork="book">Open Object Rexx:
-Rexx Extensions Library Reference</citetitle>
-(<filename>rexxextensions.pdf</filename>), whose section
-<citetitle>oosockets.cls and RxSock</citetitle> says how to move a program to
-it.  What this book describes goes on working as it is.</para></note>
 <para>RxSock is a Rexx function package providing access to the TCP/IP socket APIs
 available to the C programming environment. Most of the functions described in
 this reference are similar to the corresponding C functions available in the TCP/IP

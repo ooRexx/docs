@@ -69,16 +69,6 @@ the language processor &quot;interprets&quot; the language as a program is runni
 <section id="relinf"><title>Related Information</title>
 <para>See also:
 <citetitle pubwork="book">Open Object Rexx: Programmer Guide</citetitle></para>
-<para>ooRexx also has a newer set of classes for TCP/IP sockets, with IPv4 and
-IPv6, timeouts, TLS, UDP, multicast and DTLS, which treat a socket as a Rexx
-stream: the package <literal>oosockets.cls</literal>, described in the chapter
-<citetitle>Sockets (Package "oosockets.cls")</citetitle> of
-<citetitle pubwork="book">Open Object Rexx: Rexx Extensions Library
-Reference</citetitle>.  It is independent of the package described in this
-book, which is not changed.  A new application is best written with
-<literal>oosockets.cls</literal>, unless it needs something it does not offer;
-the section <emphasis>oosockets.cls and RxSock</emphasis> of that chapter says
-what carries over and what does not.</para>
 </section>
 
 </preface>
