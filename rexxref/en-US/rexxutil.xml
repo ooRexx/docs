@@ -1886,7 +1886,7 @@ string = '64 C3A9 6A C3A0 20 76 75'x -- UTF-8 encoded
 call SysToUnicode string, "UTF8", , out.
 -- step 2: convert the UTF-16 string to the desired output codepage
 call SysFromUnicode out.!text, "CONSOLE", , , out.
-say out.!text -- d&eacute;j&agrave; vu
+say out.!text -- déjà vu
 </programlisting>
 </example>
 
