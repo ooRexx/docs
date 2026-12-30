@@ -46,6 +46,8 @@
 <chapter id="checksumcls"><title>&added53; Checksums (Package "checksum.cls")</title>
 <indexterm><primary>checksum.cls</primary></indexterm>
 <indexterm><primary>CRC-32</primary></indexterm>
+<indexterm><primary>MD5</primary></indexterm>
+<indexterm><primary>SHA-256</primary></indexterm>
 
 <para>A checksum is a short value computed from some data, used to detect
 accidental changes in it: a file that was not downloaded or copied whole, a
@@ -58,18 +60,39 @@ once or a piece at a time.</para>
 a subclass of it, which is not public and is obtained from
 <classname>Checksum</classname> by its name, as
 <literal>.Checksum["CRC32"]</literal> or <literal>.Checksum~crc32</literal>.
-This version has one algorithm:</para>
+The algorithms are:</para>
 
 <variablelist>
  <varlistentry><term><literal>CRC32</literal></term>
  <listitem><para>CRC-32/ISO-HDLC, the CRC-32 of Ethernet, ZIP, gzip, PNG and
-  zlib.  The checksum is eight upper-case hexadecimal digits; the checksum of
-  no data is <literal>00000000</literal>, and that of
-  <literal>"123456789"</literal> is <literal>CBF43926</literal>.  It detects
-  accidental changes; it is not a cryptographic hash, and does not protect
-  against deliberate ones.</para></listitem>
+  zlib.  The checksum is 8 hexadecimal digits; the checksum of no data is
+  <literal>00000000</literal>, and that of <literal>"123456789"</literal> is
+  <literal>CBF43926</literal>.  It is not a cryptographic hash: it detects
+  accidental changes, and does not protect against deliberate
+  ones.</para></listitem>
+ </varlistentry>
+ <varlistentry revisionflag="added"><term>&added54;<literal>MD5</literal></term>
+ <listitem><para>MD5, as defined in RFC 1321.  The checksum is 32 hexadecimal
+  digits; that of <literal>"abc"</literal> is
+  <literal>900150983CD24FB0D6963F7D28E17F72</literal>.  MD5 was designed as a
+  cryptographic hash, but it is broken: different data with the same MD5 can
+  be made on purpose.  Use it to detect accidental changes, when the MD5 is
+  the value that has been published.</para></listitem>
+ </varlistentry>
+ <varlistentry revisionflag="added"><term>&added54;<literal>SHA256</literal></term>
+ <listitem><para>SHA-256, as defined in FIPS 180-4.  The checksum is 64
+  hexadecimal digits; that of <literal>"abc"</literal> is
+  <literal>BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD</literal>.
+  It is a cryptographic hash, and the usual choice to check a download.  It
+  also detects deliberate changes, provided that the value to compare with
+  comes from a source that can be trusted.</para></listitem>
  </varlistentry>
 </variablelist>
+
+<para>The hexadecimal digits of a checksum are always in upper case.  The
+values published with a download are usually in lower case: compare them with
+the <methodname>caselessEquals</methodname> method of the
+<classname>String</classname> class.</para>
 
 <para><emphasis role="bold">Example:</emphasis></para>
 <programlisting language="rexx">
@@ -79,6 +102,17 @@ say .Checksum~crc32~for(.Stream~new("download.zip")) -- the whole file
 crc = .Checksum["CRC32"]~new                         -- a piece at a time
 crc~append("12345")~append("6789")
 say crc                                              -- CBF43926
+
+::requires "checksum.cls"
+</programlisting>
+
+<para><emphasis role="bold">Example:</emphasis> check a download against its
+published SHA-256.</para>
+<programlisting language="rexx">
+published = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+sha256 = .Checksum~sha256~for(.File~new("download.zip"))
+if sha256~caselessEquals(published) then say "The file is good"
+else say "The file is damaged, or is not the one published"
 
 ::requires "checksum.cls"
 </programlisting>
@@ -274,8 +308,8 @@ from a variable as well as from a literal string.</para>
 </mediaobject>
 
 <para>Returns an <classname>Array</classname> with the names of the
-algorithms, in upper case and sorted.  In this version it has one item,
-<literal>CRC32</literal>.</para>
+algorithms, in upper case and sorted: <literal>CRC32</literal>,
+<literal>MD5</literal> and <literal>SHA256</literal>.</para>
 </section>
 
 <!-- for class method -->
@@ -406,7 +440,8 @@ data again.</para>
 </mediaobject>
 
 <para>Returns the checksum of the data appended so far, such as
-<literal>CBF43926</literal> for CRC32.  An instance can therefore be used
+<literal>CBF43926</literal> for CRC32, in upper-case hexadecimal digits.
+An instance can therefore be used
 wherever a string is expected: <literal>say crc</literal>,
 <literal>if crc == expected then ...</literal>.</para>
 </section>
