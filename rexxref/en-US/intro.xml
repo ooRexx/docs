@@ -2126,7 +2126,7 @@ say week~items "days"                           -- 7 days
 
 say ("here", "we", "go")~makeString(, " ")      -- here we go
 
-iso639 = .Directory~of(("de", "Deutsch"), ("en", "English"), ("fr", "fran&ccedil;ais"))
+iso639 = .Directory~of(("de", "Deutsch"), ("en", "English"), ("fr", "français"))
 
 do list over .environment, .local
   say list~items                                -- 65

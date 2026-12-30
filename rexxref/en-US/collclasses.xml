@@ -685,9 +685,9 @@ empty MapCollection is returned.
 </para>
 <para><example>
 <title>MapCollection class &mdash; of method</title>
-<programlisting language="rexx">iso639 = .Directory~of(("de", "Deutsch"), ("en", "English"), ("fr", "fran&ccedil;ais"))
+<programlisting language="rexx">iso639 = .Directory~of(("de", "Deutsch"), ("en", "English"), ("fr", "français"))
 say iso639~allIndexes~toString(, ", ")  -- de, en, fr
-say iso639~allItems~toString(, ", ")    -- Deutsch, English, fran&ccedil;ais
+say iso639~allItems~toString(, ", ")    -- Deutsch, English, français
 </programlisting>
 </example></para>
 </section>
@@ -1367,7 +1367,7 @@ whole-number indexes to reference items in an array.</para>
   as an array of indexes.  For example, the following are equivalent:
 <example id="ex.Array-indexes">
 <title>Array class &mdash; [] method</title>
-<programlisting language="rexx">    x = myarray[1,2,3]   -- retrieves an item from a &multidimarray;
+<programlisting language="rexx">    x = myarray[1,2,3]   -- retrieves an item from a multi-dimensional Array
     index = .array~of(1,2,3)  -- create an index list
     x = myarray[index]   -- also retrieves from "1,2,3"
 </programlisting>

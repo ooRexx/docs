@@ -7533,7 +7533,7 @@ which returns a single "00"x.</para>
 "65"~d2c(2)    -->   " A"     /* the leading character is a "00"x  */
 "65"~d2c(5)    -->   "    A"  /* the leading characters are "00"x  */
 "109"~d2c      -->   "m"      /* "6D"x  is an ASCII "m"   */
-"-109"~d2c(1)  -->   "&ocirc;"      /* "93"x  is an ASCII "&ocirc;"   */
+"-109"~d2c(1)  -->   "ô"      /* "93"x  is an ASCII "ô"   */
 "76"~d2c(2)    -->   " L"     /* "4C"x  is an ASCII "L"   */
 "-180"~d2c(2)  -->   " L"     /* the leading character is a "FF"x  */
 </programlisting>

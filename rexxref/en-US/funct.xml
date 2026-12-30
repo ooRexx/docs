@@ -1799,7 +1799,7 @@ D2C(65,1)    -->   "A"
 D2C(65,2)    -->   " A"     /* the leading character is a "00"x    */
 D2C(65,5)    -->   "    A"  /* the leading characters are "00"x    */
 D2C(109)     -->   "m"      /* "6D"x  is an ASCII "m"              */
-D2C(-109,1)  -->   "&ocirc;"      /* "93"x is an ASCII "&ocirc;"   */
+D2C(-109,1)  -->   "ô"      /* "93"x is an ASCII "ô"   */
 D2C(76,2)    -->   " L"     /* "4C"x  is an ASCII "L"              */
 D2C(-180,2)  -->   " L"     /* the leading character is a "FF"x    */
 </programlisting>
