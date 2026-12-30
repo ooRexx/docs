@@ -914,6 +914,30 @@ file.</para>
 
 <para>Serialises an ooRexx object tree to a YAML string.</para>
 
+<para>&changed54;A collection can contain itself, directly or through another
+one.  It is written once, with an anchor, and with an alias where it contains
+itself.  The name of the anchor is that in <emphasis role="italic">anchorMap</emphasis>
+or, if it has none there, <literal>a1</literal>, <literal>a2</literal>, and so
+on.  Reading the string gives again a collection that contains itself.  Before
+ooRexx 5.4.0, this raised a <classname>Syntax</classname> condition (error
+11.1), or ended the program for lack of memory.</para>
+
+<para><emphasis role="bold">Example:</emphasis></para>
+<programlisting language="rexx">
+a = .Array~of("x")
+a~append(a)
+say .Yaml~toYaml(a)
+
+::requires "yaml.cls"
+</programlisting>
+
+<para>Output:</para>
+<programlisting>
+&amp;a1
+- x
+- *a1
+</programlisting>
+
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
  <varlistentry><term><emphasis role="italic">obj</emphasis></term>
@@ -1093,7 +1117,10 @@ for Markdown, Jekyll, or Hugo documents.</para>
 
 <para>Serialises an ooRexx object tree to an XML string conforming to either
 <literal>yaml.xsd</literal> (with namespace) or <literal>yaml.dtd</literal>
-(with DOCTYPE).</para>
+(with DOCTYPE).  &changed54;A collection that contains itself is written once,
+with an <literal>anchor</literal> attribute, and with an
+<literal>&lt;alias&gt;</literal> element where it contains itself, as in
+<xref linkend="mthYamlToYamlClsMth" xrefstyle="select:title"/>.</para>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
@@ -1983,7 +2010,8 @@ comparison) and by recursively comparing the wrapped values.
 (order-independent), <classname>Array</classname> objects by length and
 element-wise equality (order-dependent), and scalars by strict comparison
 (<literal>==</literal>).  If only one operand is a
-<classname>YamlTagged</classname> wrapper, the objects are not equal.</para>
+<classname>YamlTagged</classname> wrapper, the objects are not equal.
+&changed54;Collections that contain themselves can be compared.</para>
 
 <para><emphasis role="bold">Arguments:</emphasis></para>
 <variablelist>
