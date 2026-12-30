@@ -72,18 +72,17 @@
 <section><title>Software Requirements</title>
 <para>
   On Windows, the ooRexx development team is committed to supporting all active versions of Windows. That is, versions of
-  Windows that Microsoft has not declared end of life. For ooRexx version 5.3.0, the officially supported version of Window
-  are Windows 7 through Windows 11. The team will not <emphasis role="italic">purposively</emphasis> make changes to
+  Windows that Microsoft has not declared end of life. For ooRexx version 5.4.0, the officially supported versions of Windows
+  are Windows 10 and Windows 11. ooRexx 5.4.0 does not run on Windows 7 or earlier versions.
+  The team will not <emphasis role="italic">purposively</emphasis> make changes to
   prevent ooRexx from running on versions of Windows that have reached end of life. However, the team is more interested in
   supporting newer versions of Windows than they are in supporting out of date operating systems. Versions of Windows that
   are no longer supported by Microsoft, are officially not supported by ooRexx.
 </para>
 <para>
-  The following lists the versions of Windows that ooRexx 5.3.0 has been consistently tested on by the development team:
+  The following lists the versions of Windows that ooRexx 5.4.0 has been consistently tested on by the development team:
 </para>
 <itemizedlist>
-<listitem><para>Windows 7</para></listitem>
-<listitem><para>Windows 8.1</para></listitem>
 <listitem><para>Windows 10</para></listitem>
 <listitem><para>Windows 11</para></listitem>
 </itemizedlist>
