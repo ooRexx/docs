@@ -169,13 +169,13 @@
 </para>
 <orderedlist>
 <listitem><para>
-  Double-click the <computeroutput>.dmg</computeroutput> file to mount it. This window opens:
+  Double-click the <computeroutput>.dmg</computeroutput> file to mount it. The window that opens has these two icons, and some text files:
 </para>
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/ooRexx_on_macOS.png" scalefit="1" width="5in" contentdepth="100%" />
+<imagedata fileref="images/ooRexx_on_macOS.png" scalefit="1" width="3.2in" contentdepth="100%" />
 </imageobject>
-<textobject><phrase>The mounted .dmg file, with the folder oorexx5 and the Applications icon</phrase></textobject>
+<textobject><phrase>The Applications icon and the folder oorexx5, with an arrow from the folder to the icon</phrase></textobject>
 </mediaobject>
 </listitem>
 <listitem><para>
