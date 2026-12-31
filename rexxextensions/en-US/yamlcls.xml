@@ -908,7 +908,7 @@ file.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_toYaml.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_toYaml.svg" scale="46" />
 </imageobject>
 </mediaobject>
 
@@ -945,7 +945,7 @@ file.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_toYamlAll.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_toYamlAll.svg" scale="46" />
 </imageobject>
 </mediaobject>
 
@@ -976,7 +976,7 @@ string, with each document preceded by a <literal>---</literal> marker.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_toYamlArray.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_toYamlArray.svg" scale="46" />
 </imageobject>
 </mediaobject>
 
@@ -1008,7 +1008,7 @@ of strings, one per YAML output line.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_toYamlFile.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_toYamlFile.svg" scale="46" />
 </imageobject>
 </mediaobject>
 
@@ -1039,7 +1039,7 @@ platform-independent LF line endings.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_toYamlFMFile.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_toYamlFMFile.svg" scale="46" />
 </imageobject>
 </mediaobject>
 
@@ -1087,7 +1087,7 @@ for Markdown, Jekyll, or Hugo documents.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_yamlToXml.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_yamlToXml.svg" scale="47" />
 </imageobject>
 </mediaobject>
 
@@ -1127,7 +1127,7 @@ for Markdown, Jekyll, or Hugo documents.</para>
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/yaml/yaml_yamlToXmlFile.svg" scale="55" />
+<imagedata fileref="images/yaml/yaml_yamlToXmlFile.svg" scale="47" />
 </imageobject>
 </mediaobject>
 
