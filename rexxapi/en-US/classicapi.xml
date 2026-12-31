@@ -802,6 +802,12 @@ and module names (RexxRegisterSubcomExe or RexxRegisterSubcomDll); the subroutin
 environment is not registered (other Rexx subcommand functions).</entry>
 </row>
 <row>
+<entry>RXSUBCOM_BADENTRY</entry>
+<entry>1001</entry>
+<entry><emphasis role="italic">ModuleName</emphasis> or
+<emphasis role="italic">EntryPoint</emphasis> is NULL.</entry>
+</row>
+<row>
 <entry>RXSUBCOM_NOEMEM</entry>
 <entry>1002</entry>
 <entry>There is insufficient memory available to complete this
@@ -1299,6 +1305,16 @@ external function routine within <emphasis role="italic">ModuleName</emphasis>.
 <entry>RXFUNC_OK</entry>
 <entry> 0</entry>
 <entry>The call to the function completed successfully.</entry>
+</row>
+<row>
+<entry>RXFUNC_MODNOTFND</entry>
+<entry>40</entry>
+<entry><emphasis role="italic">ModuleName</emphasis> is NULL.</entry>
+</row>
+<row>
+<entry>RXFUNC_ENTNOTFND</entry>
+<entry>50</entry>
+<entry><emphasis role="italic">EntryPoint</emphasis> is NULL.</entry>
 </row>
 <row>
 <entry>RXFUNC_NOEMEM</entry>
@@ -2590,6 +2606,12 @@ the handler can deregister the handler with RexxDeregisterExit.
  There is either an executable handler with the same name registered in another
 process, or a DLL handler with the same name registered in another DLL. (To address this exit
 handler, you must specify its library name.)</entry>
+</row>
+<row>
+<entry>RXEXIT_BADENTRY</entry>
+<entry>1001</entry>
+<entry><emphasis role="italic">ModuleName</emphasis> or
+<emphasis role="italic">EntryPoint</emphasis> is NULL.</entry>
 </row>
 <row>
 <entry>RXEXIT_NOEMEM</entry>
