@@ -145,7 +145,7 @@
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/pgmmgr/pgmmgr_adddesktopicon.svg" scale="50" />
+<imagedata fileref="images/pgmmgr/pgmmgr_adddesktopicon.svg" scale="30" />
 </imageobject>
 </mediaobject>
 
@@ -211,7 +211,7 @@ default is &quot;NORMAL&quot;.
 
 <mediaobject>
 <imageobject>
-<imagedata fileref="images/pgmmgr/pgmmgr_addshortcut.svg" scale="50" />
+<imagedata fileref="images/pgmmgr/pgmmgr_addshortcut.svg" scale="36" />
 </imageobject>
 </mediaobject>
 
