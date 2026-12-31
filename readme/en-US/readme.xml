@@ -67,14 +67,14 @@
   instance, on Linux with a rpm install, you could use the command:
 <programlisting>
 <![CDATA[
-rpm -iv ooRexx
+rpm -e oorexx
 ]]>
 </programlisting>
   to uninstall ooRexx. On a Debian-based system you could use the <computeroutput>-r</computeroutput> or the
   <computeroutput>-P</computeroutput> option of <computeroutput>dpkg</computeroutput> to uninstall ooRexx:
 <programlisting>
 <![CDATA[
-dpkg -P ooRexx
+dpkg -P oorexx
 ]]>
 </programlisting>
 </para>
@@ -105,6 +105,39 @@ dpkg -P ooRexx
 
 <!-- Install/config info for Unix/Linux -->
 <xi:include href="unix.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+
+<section id="sectPortable"><title>The Portable Version</title>
+<para>
+  For almost all the platforms there is also a portable version: a zip file that is unpacked in any folder, a removable drive
+  included. It needs no installation and no special rights, and it does not change the system. Several versions of ooRexx can be
+  on the same computer in this way. The files are in the folder <computeroutput>portable</computeroutput>, beside the installation
+  packages, and their names end in <computeroutput>-portable-release.zip</computeroutput>.
+</para>
+<orderedlist>
+<listitem><para>
+  Unpack the zip file, and change to the directory that it creates.
+</para></listitem>
+<listitem><para>
+  Run <computeroutput>setupoorexx.cmd</computeroutput> on Windows, or <computeroutput>./setupoorexx.sh</computeroutput> on a
+  Unix-like system. It creates the two scripts of the next steps. If you move the directory later, run it again.
+</para></listitem>
+<listitem><para>
+  To run one program with this version, put <computeroutput>rxenv</computeroutput> (Windows) or
+  <computeroutput>./rxenv.sh</computeroutput> (Unix-like systems) before the command:
+<programlisting>
+   ./rxenv.sh rexx myprogram.rex
+</programlisting>
+</para></listitem>
+<listitem><para>
+  To use this version for everything that you run in the current command window, enter
+  <computeroutput>setenv2rxenv</computeroutput> (Windows) or <computeroutput>source ./setenv2rxenv.sh</computeroutput> (Unix-like
+  systems).
+</para></listitem>
+</orderedlist>
+<para>
+  To remove a portable version, delete its directory. The file <computeroutput>readme.txt</computeroutput> in it has more details.
+</para>
+</section>
 
 <section><title>The rxapi Daemon Process</title>
 <para>

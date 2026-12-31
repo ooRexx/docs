@@ -44,46 +44,42 @@
     #########################################################################
 -->
 
-<section><title>Unix-Like (Linux, Darwin, etc.,) Requirements, Installation and Configuration</title>
+<section><title>Unix-Like (Linux, macOS, etc.,) Requirements, Installation and Configuration</title>
 
 <section><title>Hardware Requirements</title>
 <itemizedlist>
-<listitem><para>12 MB free disk space for the program
+<listitem><para>30 MB free disk space for a complete installation
 </para></listitem>
-<listitem><para>13.5 MB free disk space for online documentation</para></listitem>
+<listitem><para>16 MB of them are the books, in PDF
+</para></listitem>
 <listitem><para>
-  IBM-compatible, Pentium or AMD processor, or higher, for an x86 32-bit or 64-bit
-  platform.
+  Any hardware capable of running the supported operating systems is sufficient.
 </para></listitem>
 </itemizedlist>
 </section>
 
 <section><title>Software Requirements</title>
+<para>
+  ooRexx &VERSION; has been regularly built and tested on these systems by the development team:
+</para>
 <itemizedlist>
-<listitem>
-<para>
-  <emphasis role="bold">Linux</emphasis>
-  <itemizedlist>
-  <listitem>
-    <para>
-      Linux ELF system (i386 or x86_64.) Linux kernel version 2.4.1 or higher, with support for System V
-      IPC.
-    </para>
-  </listitem>
-  </itemizedlist>
+<listitem><para>
+  <emphasis role="bold">Linux</emphasis>: Arch Linux, CentOS, Debian, Fedora, Linux Mint, openSUSE, Raspberry Pi OS and Ubuntu
 </para></listitem>
-<listitem>
-<para>
-  <emphasis role="bold">Solaris</emphasis>
-  <itemizedlist>
-  <listitem>
-    <para>
-      Solaris V2.8 or higher.
-    </para>
-  </listitem>
-  </itemizedlist>
+<listitem><para>
+  <emphasis role="bold">macOS</emphasis>, on Intel and on ARM (Apple silicon) processors
+</para></listitem>
+<listitem><para>
+  <emphasis role="bold">BSD</emphasis>: FreeBSD, NetBSD and OpenBSD
+</para></listitem>
+<listitem><para>
+  <emphasis role="bold">Solaris</emphasis> 11 and OpenIndiana
 </para></listitem>
 </itemizedlist>
+<para>
+  There are installation packages for most of them. For Arch Linux, NetBSD, OpenBSD, Solaris and OpenIndiana, use the portable
+  version (<xref linkend="sectPortable" />).
+</para>
 </section>
 
 <section><title>Installation and Configuration Information</title>
@@ -100,7 +96,7 @@
 </para></note>
 <para>
   To install the <computeroutput>rpm</computeroutput> package, use your rpm package manager. Refer to
-  your package manager for further information. The package manager adds orexx to your local
+  your package manager for further information. The package manager adds oorexx to your local
   rpm-database. Select the appropriate package for your system. Although the 32-bit version of ooRexx can
   be installed on some 64-bit Linux distributions it is recommended that the 64-bit version of ooRexx be
   installed on all 64-bit Linux systems.
@@ -110,14 +106,12 @@
   (i386, x86_64, etc.,) it is intended for, and the Linux distribution it was built on. In general,
   the Linux distribution the package was compiled on does not make a difference. The ooRexx rpm will
   install on any Linux system that supports rpms. However, sometimes, because of the libraries present on
-  a system, the ooRexx rpm will not install. For instance, the Fedora Core 10 rpm may not install on a
-  SuSE 9.3 system. Because of this, when resources are available, the ooRexx project will make available
-  rpm packages built for older Linux distributions.
+  a system, the ooRexx rpm will not install. In that case, use the portable version (<xref linkend="sectPortable" />).
 </para>
 <para>
   To install with the command line rpm package manager, a typical command line might be:
 <programlisting>
-   rpm -i ooRexx-5.0.0-0.centos7.x86_64.rpm
+   rpm -i oorexx-&VERSION;-&lt;revision&gt;.fedora45.x86_64.rpm
 </programlisting>
 </para>
 <para>
@@ -132,7 +126,7 @@
   command to enter is:
 </para>
 <programlisting>
-   rpm -e ooRexx
+   rpm -e oorexx
 </programlisting>
 </section>
 
@@ -152,7 +146,7 @@
 </programlisting>
   For example:
 <programlisting>
-   dpkg -i ooRexx-5.0.0-0.ubuntu1604.x86_64.deb
+   dpkg -i oorexx-&VERSION;-&lt;revision&gt;.linuxmint27.x86_64.deb
 </programlisting>
 </para>
 <para>
@@ -162,17 +156,92 @@
   The command <computeroutput>dpkg --purge</computeroutput> is used to remove ooRexx from the system. For
   example:
 <programlisting>
-   dpkg --purge ooRexx
+   dpkg --purge oorexx
 </programlisting>
   Or, use the same package manager you used to install to remove ooRexx from a debian based system.
 </para>
 </section>
 
+<section><title>Installation/Removal on macOS</title>
+<para>
+  There is a <computeroutput>.dmg</computeroutput> package, for Intel and ARM (Apple silicon) processors. No special rights are
+  needed, if you can write to the folder where you install ooRexx.
+</para>
+<orderedlist>
+<listitem><para>
+  Double-click the <computeroutput>.dmg</computeroutput> file to mount it. This window opens:
+</para>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/ooRexx_on_macOS.png" scalefit="1" width="5in" contentdepth="100%" />
+</imageobject>
+<textobject><phrase>The mounted .dmg file, with the folder oorexx5 and the Applications icon</phrase></textobject>
+</mediaobject>
+</listitem>
+<listitem><para>
+  Drag the folder <computeroutput>oorexx5</computeroutput>:
+</para>
+<itemizedlist>
+<listitem><para>
+  to the Applications icon in the same window, to install ooRexx for all the users of the computer;
+</para></listitem>
+<listitem><para>
+  to the folder <computeroutput>Applications</computeroutput> in your home folder, to install it only for you (create that
+  folder, if it does not exist);
+</para></listitem>
+<listitem><para>
+  or to any other folder where you can write.
+</para></listitem>
+</itemizedlist>
+</listitem>
+<listitem><para>
+  Add the line for the folder that you have chosen to the file <computeroutput>.zshrc</computeroutput> in your home folder
+  (<computeroutput>.bash_profile</computeroutput>, if you use bash), and open a new terminal window. For all the users (each of
+  them needs the line in their own file):
+</para>
+<programlisting>
+   export PATH=/Applications/oorexx5/bin:$PATH
+</programlisting>
+<para>
+  Only for you:
+</para>
+<programlisting>
+   export PATH=$HOME/Applications/oorexx5/bin:$PATH
+</programlisting>
+</listitem>
+<listitem><para>
+  Enter <computeroutput>rexx -v</computeroutput> to check the installation. It shows the version of ooRexx.
+</para></listitem>
+</orderedlist>
+<para>
+  If <computeroutput>rexx</computeroutput> does not start, the reason may be the quarantine attribute that macOS sets on files
+  downloaded from the Internet. Remove it from the folder where ooRexx is, for instance:
+</para>
+<programlisting>
+   xattr -dr com.apple.quarantine /Applications/oorexx5
+</programlisting>
+<para>
+  The file <computeroutput>Readme_ooRexx.txt</computeroutput>, in the <computeroutput>.dmg</computeroutput> file, says more about it.
+</para>
+<para>
+  To remove ooRexx, move the folder <computeroutput>oorexx5</computeroutput> to the Trash, and remove the
+  <computeroutput>export</computeroutput> line from <computeroutput>.zshrc</computeroutput> or
+  <computeroutput>.bash_profile</computeroutput>.
+</para>
+</section>
+
+<section><title>Installation/Removal on Other Systems</title>
+<para>
+  On FreeBSD, use <computeroutput>pkg install &lt;packageFile&gt;</computeroutput> to install the package, and
+  <computeroutput>pkg remove oorexx</computeroutput> to remove it. For Arch Linux, NetBSD, OpenBSD, Solaris and
+  OpenIndiana, use the portable version (<xref linkend="sectPortable" />).
+</para>
+</section>
 
 </section>
 
 <section><title>Configuration</title>
-<para>There is nothing to configure for a Unix/Linux installation.</para>
+<para>There is nothing to configure after installing a package on Linux or FreeBSD. On macOS, set the PATH as described above.</para>
 </section>
 
 <section><title>Open Object Rexx and Other Rexx Interpreters</title>
@@ -201,22 +270,62 @@
 </para>
 <para>
   To help you explore programming in Open Object Rexx, the following sample programs are provided in the
-  <computeroutput>/usr/local/share/ooRexx</computeroutput>:
+  <computeroutput>/usr/local/share/ooRexx/samples</computeroutput>:
 </para>
 <variablelist>
+<varlistentry>
+<term><varname>arithmeticEvaluation.rex</varname></term>
+<listitem><para>an expression evaluator that builds a parse tree
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>arrayCallback.rex</varname></term>
+<listitem><para>performs a function over all the elements of an array
+</para></listitem>
+</varlistentry>
 <varlistentry>
 <term><varname>ccreply.rex</varname></term>
 <listitem><para>concurrent program using REPLY
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>complex.cls</varname></term>
-<listitem><para>complex number class
+<term><varname>cmdhandlers.cls usecmdhandlers.rex</varname></term>
+<listitem><para>command environments written in Rexx, and a program that uses them
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>complex.cls usecomp.rex</varname></term>
+<listitem><para>a complex number class, and a program that uses it
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>concurrency.rex</varname></term>
+<listitem><para>demonstrates multi-threaded execution with synchronization
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>constrained.rex</varname></term>
+<listitem><para>shows how to use the isA method to check object types
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>delegation.rex</varname></term>
+<listitem><para>shows the concept of object method delegation
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>dynamicMethod.rex</varname></term>
+<listitem><para>methods dynamically added to an object instance
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>factor.rex</varname></term>
 <listitem><para>factorial program
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>getOoRexxDocs.rex</varname></term>
+<listitem><para>downloads the ooRexx documentation from SourceForge
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -230,23 +339,38 @@
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>interface.rex</varname></term>
+<listitem><para>defines an interface class
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>ktguard.rex</varname></term>
 <listitem><para>concurrent program using START and GUARD
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>ledit.cls ledwords.rex useledit.rex</varname></term>
+<listitem><para>a small line editor as a command environment, a macro for it, and a program that uses both
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>makestring.rex</varname></term>
-<listitem><para>demonstrated the usage of the makestring method
+<listitem><para>demonstrates the usage of the makestring method
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>month.rex</varname></term>
-<listitem><para>displays a calendar for the month of January
+<listitem><para>displays the days of the month of January
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>pipe.cls</varname></term>
-<listitem><para>a library of pipeline classes
+<term><varname>philfork.rex</varname></term>
+<listitem><para>a console version of the Philosophers' Forks, which demonstrates concurrency
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>pipe.cls usepipe.rex</varname></term>
+<listitem><para>a library of pipeline classes, and a program that uses it
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -270,18 +394,13 @@
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>rexxtry.rex</varname></term>
-<listitem><para>interactively try out Rexx statements
-</para></listitem>
-</varlistentry>
-<varlistentry>
 <term><varname>scclient.rex scserver.rex</varname></term>
 <listitem><para>a client / server demonstration using the .Socket class from socket.cls
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>semcls.cls</varname></term>
-<listitem><para>implements a semaphore class on ooRexx
+<listitem><para>semaphore class
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -290,26 +409,51 @@
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>singleLinkedList.rex</varname></term>
+<listitem><para>a linked list using objects
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>sortComposite.rex</varname></term>
+<listitem><para>sorts objects that are not strings
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>stack.rex</varname></term>
 <listitem><para>program that uses a stack class
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>usecomp.rex</varname></term>
-<listitem><para>program that uses the complex number class
+<term><varname>synchronousConcurrency.rex</varname></term>
+<listitem><para>a work queue to synchronize activity between threads
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>usepipe.rex</varname></term>
-<listitem><para>program that uses the pipeline implementation
+<term><varname>timezone.rex</varname></term>
+<listitem><para>performs time zone manipulations
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>treeDirectory.cls usetree.rex</varname></term>
+<listitem><para>a directory implemented with a balanced binary tree, and a program that uses it
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>treeTraversal.rex</varname></term>
+<listitem><para>builds a binary tree and demonstrates its traversal
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>usesingleton.rex</varname></term>
+<listitem><para>demonstrates a class that has only one instance
 </para></listitem>
 </varlistentry>
 </variablelist>
 
 <note><para>
   To run these programs, you must either add the
-  <computeroutput>/usr/local/share/ooRexx</computeroutput> directory to the PATH or execute them
-  directly from the <computeroutput>/usr/local/share/ooRexx</computeroutput> directory.
+  <computeroutput>/usr/local/share/ooRexx/samples</computeroutput> directory to the PATH or execute them
+  directly from the <computeroutput>/usr/local/share/ooRexx/samples</computeroutput> directory.
 </para></note>
 </section>
 </section>

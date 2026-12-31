@@ -49,16 +49,19 @@
 <section><title>Hardware Requirements</title>
 <itemizedlist>
 <listitem><para>
-  Approximately 52 MB free disk space is needed for a complete installation.
+  Approximately 65 MB free disk space is needed for a complete installation.
 </para></listitem>
 <listitem><para>
   12 MB free disk space for the core interpreter.
 </para></listitem>
 <listitem><para>
-  25 MB free disk space for online documentation.
+  33 MB free disk space for online documentation.
 </para></listitem>
 <listitem><para>
   15 MB free disk space for all samples.
+</para></listitem>
+<listitem><para>
+  4 MB free disk space for the Rexx Parser.
 </para></listitem>
 <listitem><para>
   0.5 MB free disk space for the API headers and libraries.
@@ -155,8 +158,8 @@
   can be installed on a 64-bit version of Windows. However, to take full advantage of both the operating
   system and ooRexx, the user should install the 64-bit version of ooRexx on a 64-bit version of Windows.
   The installation programs for the two types of ooRexx are clearly labelled:
-  <computeroutput>ooRexx-5.3.0.windows.x86_32.exe</computeroutput> and
-  <computeroutput>ooRexx-5.3.0.windows.x86_64.exe</computeroutput>.
+  <computeroutput>oorexx-&VERSION;-&lt;revision&gt;.windows.x86_32.exe</computeroutput> and
+  <computeroutput>oorexx-&VERSION;-&lt;revision&gt;.windows.x86_64.exe</computeroutput>.
 </para>
 </section>
 
@@ -168,8 +171,8 @@
 <para>
   The ooRexx installation program is a typical Windows installation program. Download the installation
   program for your operating system. From Windows Explorer double-click the appropriate installation
-  package: <computeroutput>ooRexx-5.3.0.windows.x86_32.exe</computeroutput> or
-  <computeroutput>ooRexx-5.3.0.windows.x86_64.exe</computeroutput>. Follow the prompts in the installation dialog.
+  package: <computeroutput>oorexx-&VERSION;-&lt;revision&gt;.windows.x86_32.exe</computeroutput> or
+  <computeroutput>oorexx-&VERSION;-&lt;revision&gt;.windows.x86_64.exe</computeroutput>. Follow the prompts in the installation dialog.
   Naturally, the program can also be run from a console window by typing the executable name at the
   command prompt.
 </para>
@@ -204,9 +207,7 @@
   must be the last parameter used in the command line and must not contain any quotes, even if the path
   contains spaces. For example:
 <programlisting>
-<![CDATA[
-ooRexx-5.3.0.windows.x86_64.exe /S /D=C:\Program Files\Interpreters\ooRexx
-]]>
+oorexx-&VERSION;-&lt;revision&gt;.windows.x86_64.exe /S /D=C:\Program Files\Interpreters\ooRexx
 </programlisting>
 </para>
 </listitem></varlistentry>
@@ -303,23 +304,63 @@ C:\work.ooRexx>
 </para>
 <variablelist>
 <varlistentry>
+<term><varname>arithmeticEvaluation.rex</varname></term>
+<listitem><para>an expression evaluator that builds a parse tree
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>arrayCallback.rex</varname></term>
+<listitem><para>performs a function over all the elements of an array
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>ccreply.rex</varname></term>
 <listitem><para>concurrent program using REPLY
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>complex.rex</varname></term>
-<listitem><para>complex number class
+<term><varname>cmdhandlers.cls usecmdhandlers.rex</varname></term>
+<listitem><para>command environments written in Rexx, and a program that uses them
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>complex.cls usecomp.rex</varname></term>
+<listitem><para>a complex number class, and a program that uses it
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>concurrency.rex</varname></term>
+<listitem><para>demonstrates multi-threaded execution with synchronization
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>constrained.rex</varname></term>
+<listitem><para>shows how to use the isA method to check object types
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>delegation.rex</varname></term>
+<listitem><para>shows the concept of object method delegation
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>drives.rex</varname></term>
-<listitem><para>demonstrates the usage of Sys functions
+<listitem><para>demonstrates the usage of Sys functions, on Windows only
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>dynamicMethod.rex</varname></term>
+<listitem><para>methods dynamically added to an object instance
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>factor.rex</varname></term>
 <listitem><para>factorial program
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>getOoRexxDocs.rex</varname></term>
+<listitem><para>downloads the ooRexx documentation from SourceForge
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -333,28 +374,38 @@ C:\work.ooRexx>
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>interface.rex</varname></term>
+<listitem><para>defines an interface class
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>ktguard.rex</varname></term>
 <listitem><para>concurrent program using START and GUARD
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>ledit.cls ledwords.rex useledit.rex</varname></term>
+<listitem><para>a small line editor as a command environment, a macro for it, and a program that uses both
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>makestring.rex</varname></term>
-<listitem><para>demonstrated the usage of the makestring method
+<listitem><para>demonstrates the usage of the makestring method
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>month.rex</varname></term>
-<listitem><para>displays a calendar for the month of January
+<listitem><para>displays the days of the month of January
 </para></listitem>
 </varlistentry>
 <varlistentry>
 <term><varname>philfork.rex</varname></term>
-<listitem><para>program that demonstrates Open Object Rexx concurrency
+<listitem><para>a console version of the Philosophers' Forks, which demonstrates concurrency
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>pipe.cls</varname></term>
-<listitem><para>a library of pipeline classes
+<term><varname>pipe.cls usepipe.rex</varname></term>
+<listitem><para>a library of pipeline classes, and a program that uses it
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -374,7 +425,7 @@ C:\work.ooRexx>
 </varlistentry>
 <varlistentry>
 <term><varname>rexxcps.rex</varname></term>
-<listitem><para>measures Rexx performance
+<listitem><para>measures Rexx clauses per second
 </para></listitem>
 </varlistentry>
 <varlistentry>
@@ -393,18 +444,43 @@ C:\work.ooRexx>
 </para></listitem>
 </varlistentry>
 <varlistentry>
+<term><varname>singleLinkedList.rex</varname></term>
+<listitem><para>a linked list using objects
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>sortComposite.rex</varname></term>
+<listitem><para>sorts objects that are not strings
+</para></listitem>
+</varlistentry>
+<varlistentry>
 <term><varname>stack.rex</varname></term>
 <listitem><para>program that uses a stack class
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>usecomp.cls</varname></term>
-<listitem><para>an implementation of a complex number class (see note below)
+<term><varname>synchronousConcurrency.rex</varname></term>
+<listitem><para>a work queue to synchronize activity between threads
 </para></listitem>
 </varlistentry>
 <varlistentry>
-<term><varname>usepipe.rex</varname></term>
-<listitem><para>program that uses the pipeline implementation (see note below)
+<term><varname>timezone.rex</varname></term>
+<listitem><para>performs time zone manipulations
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>treeDirectory.cls usetree.rex</varname></term>
+<listitem><para>a directory implemented with a balanced binary tree, and a program that uses it
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>treeTraversal.rex</varname></term>
+<listitem><para>builds a binary tree and demonstrates its traversal
+</para></listitem>
+</varlistentry>
+<varlistentry>
+<term><varname>usesingleton.rex</varname></term>
+<listitem><para>demonstrates a class that has only one instance
 </para></listitem>
 </varlistentry>
 </variablelist>
@@ -523,14 +599,11 @@ C:\work.ooRexx>
 <para>
   There are several examples provided to help with programming external function libraries using the
   ooRexx native API. These samples are located under the <computeroutput>samples\api</computeroutput>
-  directory, along with two read me files:
+  directory, along with several read me files:
 <itemizedlist>
-<listitem><para><computeroutput>sample\api\readme.txt</computeroutput></para></listitem>
-<listitem><para><computeroutput>sample\api\callrxnt</computeroutput></para></listitem>
-<listitem><para><computeroutput>sample\api\callrxwn</computeroutput></para></listitem>
-<listitem><para><computeroutput>sample\api\rexxexit</computeroutput></para></listitem>
-<listitem><para><computeroutput>sample\api\wpipe</computeroutput></para></listitem>
-<listitem><para><computeroutput>sample\api\wpipe\readme.txt</computeroutput></para></listitem>
+<listitem><para><computeroutput>samples\api\readme.txt</computeroutput></para></listitem>
+<listitem><para><computeroutput>samples\api\c++</computeroutput>, the C++ API</para></listitem>
+<listitem><para><computeroutput>samples\api\classic</computeroutput>, the classic API</para></listitem>
 </itemizedlist>
 </para>
 <para>
