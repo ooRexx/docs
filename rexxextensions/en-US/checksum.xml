@@ -73,7 +73,9 @@ The algorithms are:</para>
  </varlistentry>
  <varlistentry revisionflag="added"><term>&added54;<literal>MD5</literal></term>
  <listitem><para>MD5, as defined in RFC 1321.  The checksum is 32 hexadecimal
-  digits; that of <literal>"abc"</literal> is
+  digits; the checksum of no data is
+  <literal>D41D8CD98F00B204E9800998ECF8427E</literal>, and that of
+  <literal>"abc"</literal> is
   <literal>900150983CD24FB0D6963F7D28E17F72</literal>.  MD5 was designed as a
   cryptographic hash, but it is broken: different data with the same MD5 can
   be made on purpose.  Use it to detect accidental changes, when the MD5 is
@@ -81,13 +83,18 @@ The algorithms are:</para>
  </varlistentry>
  <varlistentry revisionflag="added"><term>&added54;<literal>SHA256</literal></term>
  <listitem><para>SHA-256, as defined in FIPS 180-4.  The checksum is 64
-  hexadecimal digits; that of <literal>"abc"</literal> is
+  hexadecimal digits; the checksum of no data is
+  <literal>E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855</literal>,
+  and that of <literal>"abc"</literal> is
   <literal>BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD</literal>.
   It is a cryptographic hash, and the usual choice to check a download.  It
   also detects deliberate changes, provided that the value to compare with
   comes from a source that can be trusted.</para></listitem>
  </varlistentry>
 </variablelist>
+
+<para>An empty file is not an error: its checksum is the checksum of no data.
+Only for CRC32 is that value all zeros.</para>
 
 <para>The hexadecimal digits of a checksum are always in upper case.  The
 values published with a download are usually in lower case: compare them with
