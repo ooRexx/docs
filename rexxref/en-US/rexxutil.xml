@@ -2930,7 +2930,9 @@ process or Windows thread.</para>
 </para></listitem></varlistentry>
 <varlistentry><term>PMEM</term>
 <listitem><para>Returns the maximum memory (RSS) used by the current
-process.</para></listitem></varlistentry>
+process. The number is the one that the system gives: kilobytes on Linux,
+FreeBSD and OpenBSD, bytes on macOS, and always 0 on Solaris and OpenIndiana,
+which do not keep it.</para></listitem></varlistentry>
 <varlistentry><term>PSWAPS</term>
 <listitem><para>Returns the number of times the process has been swapped out.
 </para></listitem></varlistentry>
