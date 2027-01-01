@@ -234,6 +234,39 @@ SysGetgrnam("users", "p")      --&gt;  ""
 </section>
 
 
+<section id="utlSysGetpgid"><title>SysGetpgid</title>
+<indexterm><primary>SysGetpgid</primary></indexterm>
+
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/funcs/usergrps_sysgetpgid.svg" scale="50" />
+</imageobject>
+</mediaobject>
+
+<para>Gets the numerical process group id of a process.</para>
+<para>This function uses the <filename>getpgid()</filename>
+C API to perform the action.</para>
+<para><emphasis role="bold">Parameter:</emphasis></para>
+<variablelist>
+<varlistentry><term><emphasis role="italic">pid</emphasis></term>
+<listitem><para>The process id to query, or <computeroutput>0</computeroutput>
+for the current process.
+</para></listitem></varlistentry>
+</variablelist>
+<para><emphasis role="bold">Returns</emphasis></para>
+<para>Returns the numerical process group id of the process, or -1 on an
+error; for example, if there is no process with that id.</para>
+<example id ="ex.sysGetpgid">
+<title>SysGetpgid</title>
+<programlisting language="rexx">
+/* get the process group id of the parent process */
+
+pgid = SysGetpgid(SysGetppid())
+</programlisting>
+</example>
+</section>
+
+
 <section id="utlSysGetpgrp"><title>SysGetpgrp</title>
 <indexterm><primary>SysGetpgrp</primary></indexterm>
 
@@ -554,7 +587,7 @@ call SysSetpgid 9321, 520
 </imageobject>
 </mediaobject>
 
-<para>Sets the current numerical process usr id to zero and the group id to zero.</para>
+<para>Sets the process group id of the current process to its process id.</para>
 <para>This function uses the <filename>setpgrp()</filename>
 C API to perform the action.</para>
 <para><emphasis role="bold">Parameter:</emphasis></para>

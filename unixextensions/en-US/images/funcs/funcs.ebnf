@@ -74,6 +74,8 @@ usergrps_sysgetgrgid ::= 'SysGetgrgid(' gid ',' option ')'
 
 usergrps_sysgetgrnam ::= 'SysGetgrnam(' grpname ',' option ')'
 
+usergrps_sysgetpgid ::= 'SysGetpgid(' ('0' | pid) ')'
+
 usergrps_sysgetpgrp ::= 'SysGetpgrp()'
 
 usergrps_sysgetpwnam ::= 'SysGetpwnam(' username ',' option ')'
