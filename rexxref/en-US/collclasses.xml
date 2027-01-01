@@ -376,7 +376,9 @@ index values in the receiver collection.</para>
 <para>Returns &true; if all indexes in the
 receiver collection are also contained in the
 <emphasis role="italic">argument</emphasis> collection and both collections contain the same number of items; returns
-&false; otherwise. The
+&false; otherwise. If both collections associate items with indexes, as a
+<classname>Directory</classname> or a <classname>Table</classname> does, the
+items associated with each index must also be equal. The
 <emphasis role="italic">argument</emphasis> can be
 &collection_or_makearray;.
 The <emphasis role="italic">argument</emphasis> must also allow all of the
@@ -530,7 +532,9 @@ method that must be implemented by a subclass of this class.
 <para>Returns &true; if all indexes in the
 receiver collection are also contained in the
 <emphasis role="italic">argument</emphasis> collection; returns
-&false; otherwise. The
+&false; otherwise. If both collections associate items with indexes, as a
+<classname>Directory</classname> or a <classname>Table</classname> does, the
+items associated with each index must also be equal. The
 <emphasis role="italic">argument</emphasis> can be
 &collection_or_makearray;.
 The <emphasis role="italic">argument</emphasis> must also allow all of the
@@ -1184,14 +1188,12 @@ receiver collection are also contained in the
 </mediaobject>
 
 <para>Returns a new collection of the same class as the receiver that contains
-all the items from the receiver collection and selected items from the
-<emphasis role="italic">argument</emphasis> collection. This method includes
-an item from <emphasis role="italic">argument</emphasis> in
-the new collection only if there is no equivalent item
-in the receiver collection and the method has not already included. The order in
-which this method selects items in
-<emphasis role="italic">argument</emphasis> is unspecified (the program
-should not rely on any order). The
+all the items from the receiver collection, followed by all the items from the
+<emphasis role="italic">argument</emphasis> collection. Items that are in both
+collections, or more than once in one of them, are not left out: see
+<xref linkend="setlike"/>. If <emphasis role="italic">argument</emphasis> is not an
+ordered collection, the order in which its items are added is unspecified (the
+program should not rely on any order). The
 <emphasis role="italic">argument</emphasis> can be
 &collection_or_makearray;.
 </para>
@@ -3655,14 +3657,14 @@ the capitalized letter is needed; all characters following it are ignored.)
 <variablelist>
 <varlistentry><term>Fifo</term>
 <listitem>
-<para>First-in, first-out.  This keeps the items at the front of the queue.  Item deletions occur at the end of the queue.  This is
+<para>First-in, first-out.  This removes the oldest items, those at the front of the queue, and keeps the newest ones.  This is
 the default action.
 </para>
 </listitem>
 </varlistentry>
 <varlistentry><term>Lifo</term>
 <listitem>
-<para>Last-in, first-out (stack-like).  This removes items from the front of the queue.
+<para>Last-in, first-out (stack-like).  This removes the newest items, those at the end of the queue, and keeps the oldest ones.
 </para>
 </listitem>
 </varlistentry>
@@ -3700,14 +3702,15 @@ number of items (or the number of subsequent items in the receiver, if this
 is less than <emphasis role="italic">items</emphasis>). If you do not specify
 <emphasis role="italic">items</emphasis>, the new
 queue contains all subsequent items from the receiver. The receiver queue
-remains unchanged.  The new queue item will be sized to the larger of
-the receiver queue size or <emphasis role="italic">items</emphasis>.  The selection
+remains unchanged.  The size of the new queue is the smaller of
+the receiver queue size and <emphasis role="italic">items</emphasis>, or the receiver queue size if
+you do not specify <emphasis role="italic">items</emphasis>.  The selection
 of the items will wrap from the end around to the beginning of the queue. For example,
 </para>
 <programlisting language="rexx">q1 = .circularqueue~of("Fred", "Mike", "David")
 q2 = q1~section(2)        -- effectively rotates the queue
 
-do name over a
+do name over q2
    say name  -- displays "Mike", "David", and "Fred"
 end
 </programlisting>
@@ -3837,18 +3840,16 @@ letter is needed; all characters following it are ignored.)
 </mediaobject>
 
 <para>Returns a new collection of the same class as the receiver that contains
-all the items from the receiver collection and selected items from the
+all the items from the receiver collection, followed by all the items from the
 <emphasis role="italic">argument</emphasis> collection.
 The resulting
 CircularQueue object will have a size that is the larger of the receiver's size
 or the union size of the two collections.
-This method includes
-an item from <emphasis role="italic">argument</emphasis> in
-the new collection only if there is no equivalent item
-in the receiver collection and the method has not already included. The order in
-which this method selects items in
-<emphasis role="italic">argument</emphasis> is unspecified (the program
-should not rely on any order.). The
+Items that are in both
+collections, or more than once in one of them, are not left out: see
+<xref linkend="setlike"/>. If <emphasis role="italic">argument</emphasis> is not an
+ordered collection, the order in which its items are added is unspecified (the
+program should not rely on any order). The
 <emphasis role="italic">argument</emphasis> can be
 &collection_or_makearray;.
 </para>
@@ -3903,12 +3904,12 @@ say "after resizing to 2 items in LIFO style (keeping the oldest):"
 say "content: ["u"]," "content (LIFO): ["u~string("->","L")"]"
 say
 
-u~resize(0)             -- resize lifo-style (keep oldest)
+u~resize(0)             -- remove all items
 say "after resizing to 0 items, thereby deleting all items:"
 say "content: ["u"]," "content (LIFO): ["u~string("->","L")"]"
 say
 
-u~resize(2)             -- resize lifo-style (keep oldest)
+u~resize(2)             -- make room for two items
 say "after resizing to 2, size="u~size "and items="u~items
 u~~queue(&apos;x&apos;)~~queue(&apos;y&apos;)~~queue(&apos;z&apos;)
 say "after queuing the three items &apos;x&apos;, &apos;y&apos;, &apos;z&apos;:"
@@ -9834,7 +9835,7 @@ B DIFFERENCE A = {c,c,d}
 <varlistentry><term>XOR operation</term>
 <listitem><para>The resulting collection contains all elements of the first
 bag that are not in the second bag and all elements of the second bag that
-are not in the second bag:
+are not in the first bag:
 <programlisting>
 A XOR B = {a,c,c,d}
 </programlisting>

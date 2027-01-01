@@ -224,6 +224,28 @@ necessary, to the precision specified by the NUMERIC DIGITS instruction.</para>
 <para>The values are rounded as follows: 5 through 9 are rounded up, and 0
 through 4 are rounded down.</para>
 
+<section id="addsubtract"><title>Addition and Subtraction</title>
+<para>The numbers are aligned at their decimal points and then added or
+subtracted. Only DIGITS + 1 digit positions take part in the operation,
+counting from the first digit of the larger number (ignoring the signs). The
+digits of the smaller number beyond those positions are dropped, without
+rounding. The result is then rounded to the current setting of NUMERIC DIGITS,
+counting from the same position, or from the one before it if there is a
+carry.</para>
+<para>So, if the two numbers are of very different sizes, the last digit of the
+result can differ from that of the exact result, rounded:</para>
+<programlisting language="rexx">
+numeric digits 9
+say 556123315 - 818.55     -- 556122497: 556123315.0 - 818.5 is 556122496.5
+say 1E9 - 5                -- 1.00000000E+9: 0999999995, rounded to 9 positions
+
+numeric digits 12
+say 556123315 - 818.55     -- 556122496.45, the exact result
+say 1E9 - 5                -- 999999995, the exact result
+</programlisting>
+<para>If you need those digits, use a larger NUMERIC DIGITS setting.</para>
+</section>
+
 <section id="multiplication"><title>Multiplication</title>
 <para>The numbers are multiplied together ("long multiplication") resulting
 in a number that may be as long as the sum of the lengths of the two operands.

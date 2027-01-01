@@ -10294,7 +10294,7 @@ this method will immediately return &nil; without waiting for lines to be added 
 </imageobject>
 </mediaobject>
 
-<para>Adds a line to the Rexx external queue in last-in-last-out (LIFO) order.  If
+<para>Adds a line to the Rexx external queue in last-in-first-out (LIFO) order.  If
 <emphasis role="italic">line</emphasis> is not specified, a null string ("") is added.
 </para>
 </section>
