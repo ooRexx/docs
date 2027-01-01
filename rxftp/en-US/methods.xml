@@ -1119,8 +1119,25 @@ buffer to be written to a log file.
       <term><option>REPLACE</option></term>
       <listitem><para>If this argument is given then if the log file exists
                       it will be replaced. The default is to append the trace
-                      output to the log file. Only the first letter of the
-                      argument is significant.
+                      output to the log file. It can be abbreviated, down to
+                      its first letter, in any case.
+      </para></listitem>
+   </varlistentry>
+   <varlistentry>
+      <term><option>SHAREREAD</option></term>
+      <listitem><para>If this argument is given then the log file is opened
+                      with the SHAREREAD option of the Stream class: another
+                      process can read it while it is being written. It can be
+                      abbreviated, down to its first letter, in any case.
+      </para></listitem>
+   </varlistentry>
+   <varlistentry>
+      <term><option>E</option></term>
+      <listitem><para>Extended trace. If this argument is given then each line of
+                      the log starts with the time. If debug messages are active
+                      (see <xref linkend="debug" />), they are also written to
+                      the log, with a D after the time. Only the first letter of
+                      the argument is significant, in any case.
       </para></listitem>
    </varlistentry>
 </variablelist>

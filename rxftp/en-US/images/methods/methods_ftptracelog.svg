@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="489" height="69">
+<svg xmlns="http://www.w3.org/2000/svg" width="687" height="197">
          <defs>
             <style type="text/css">
                @namespace "http://www.w3.org/2000/svg";
@@ -37,18 +37,38 @@
             <rect x="157" y="3" width="74" height="32"/>
             <rect x="155" y="1" width="74" height="32" class="nonterminal"/>
             <text class="nonterminal" x="165" y="21">filename</text></a>
-         <rect x="271" y="35" width="24" height="32" rx="10"/>
-         <rect x="269" y="33" width="24" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="279" y="53">,</text>
-         <rect x="315" y="35" width="80" height="32" rx="10"/>
-         <rect x="313" y="33" width="80" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="323" y="53">REPLACE</text>
-         <rect x="435" y="3" width="26" height="32" rx="10"/>
-         <rect x="433" y="1" width="26" height="32" class="terminal" rx="10"/>
-         <text class="terminal" x="443" y="21">)</text>
-         <polygon points="479 17 487 13 487 21"/>
-         <polygon points="479 17 471 13 471 21"/>
-         <path class="line" d="M17 17 h2 M19 17 h10 M135 17 h10 M145 17 h10 M229 17 h10 M239 17 h20
-            M259 17 h164 M239 17 q10 0 10 10 v12 q0 10 10 10 M259 49 h10 M293 49 h10 M303 49 h10
-            M393 49 h10 M403 49 q10 0 10 -10 v-12 q0 -10 10 -10 M423 17 h10 M459 17 h10 M469 17 h3"/>
+         <rect x="51" y="99" width="24" height="32" rx="10"/>
+         <rect x="49" y="97" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="59" y="117">,</text>
+         <rect x="115" y="131" width="80" height="32" rx="10"/>
+         <rect x="113" y="129" width="80" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="123" y="149">REPLACE</text>
+         <rect x="255" y="131" width="24" height="32" rx="10"/>
+         <rect x="253" y="129" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="263" y="149">,</text>
+         <rect x="319" y="163" width="102" height="32" rx="10"/>
+         <rect x="317" y="161" width="102" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="327" y="181">SHAREREAD</text>
+         <rect x="481" y="163" width="24" height="32" rx="10"/>
+         <rect x="479" y="161" width="24" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="489" y="181">,</text>
+         <rect x="525" y="163" width="28" height="32" rx="10"/>
+         <rect x="523" y="161" width="28" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="533" y="181">E</text>
+         <rect x="633" y="67" width="26" height="32" rx="10"/>
+         <rect x="631" y="65" width="26" height="32" class="terminal" rx="10"/>
+         <text class="terminal" x="641" y="85">)</text>
+         <polygon points="677 81 685 77 685 85"/>
+         <polygon points="677 81 669 77 669 85"/>
+         <path class="line" d="M17 17 h2 M19 17 h10 M135 17 h10 M145 17 h10 M229 17 h10
+            M239 17 h2 m2 0 h2 m2 0 h2 M7 81 h2 m2 0 h2 m2 0 h2 m2 0 h2 M19 81 h20 M39 81 h582
+            M19 81 q10 0 10 10 v12 q0 10 10 10 M39 113 h10 M73 113 h10 M83 113 h20 M103 113 h120
+            M83 113 q10 0 10 10 v12 q0 10 10 10 M103 145 h10 M193 145 h10
+            M203 145 q10 0 10 -10 v-12 q0 -10 10 -10 M223 113 h20 M243 113 h358
+            M223 113 q10 0 10 10 v12 q0 10 10 10 M243 145 h10 M277 145 h10 M287 145 h20 M307 145 h142
+            M287 145 q10 0 10 10 v12 q0 10 10 10 M307 177 h10 M419 177 h10
+            M429 177 q10 0 10 -10 v-12 q0 -10 10 -10 M449 145 h20 M469 145 h112
+            M449 145 q10 0 10 10 v12 q0 10 10 10 M469 177 h10 M503 177 h10 M513 177 h10 M551 177 h10
+            M561 177 q10 0 10 -10 v-12 q0 -10 10 -10 M581 145 q10 0 10 -10 v-12 q0 -10 10 -10
+            M601 113 q10 0 10 -10 v-12 q0 -10 10 -10 M621 81 h10 M657 81 h10 M667 81 h3"/>
 </svg>

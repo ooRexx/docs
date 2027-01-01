@@ -44,7 +44,7 @@ methods_ftpsys ::= 'ftpSys'
 
 methods_ftptrace ::= 'ftpTrace'
 
-methods_ftptracelog ::= 'ftpTraceLog(' filename ( ',' 'REPLACE' )? ')'
+methods_ftptracelog ::= 'ftpTraceLog(' filename ( ',' 'REPLACE'? ( ',' 'SHAREREAD'? ( ',' 'E' )? )? )? ')'
 
 methods_ftptracelogoff ::= 'ftpTraceLogoff'
 
