@@ -106,6 +106,8 @@
 /*                  Common Public License 1.0, and copyright also of the      */
 /*                  Rexx Language Association, as the rest of ooRexx          */
 /*                  (RFE #878)                                                */
+/* 20270102         The condition is USER ParserError, not USER               */
+/*                  REXX.PARSER.ERROR (bug #2377)                             */
 /*                                                                            */
 /******************************************************************************/
 
@@ -299,7 +301,7 @@
   Do
     hl = .Highlighter~new(filename, sourceLines, options.)
     Return hl~parse()
-  Catch co = User Rexx.Parser.Error
+  Catch co = User ParserError
     Return co~additional~code":" co~additional~message
   Catch co = Syntax
     Return co~code":" co~message

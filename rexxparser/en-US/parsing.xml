@@ -270,7 +270,7 @@ parsed and some details of the parsing. These are the options:</para>
 <programlisting language="rexx">source = .resources~letters
 Do
   parser = .Rexx.Parser~new("letters.rex", source)
-Catch co = User Rexx.Parser.Error
+Catch co = User ParserError
   Say co~additional
 End
 options = .Array~of( .Array~of("extraLetters", "@") )
@@ -293,7 +293,7 @@ Say "ooRexx: no error"
 Do
   options = .Array~of( .Array~of("CMS", 1) )
   parser = .Rexx.Parser~new("loop.rex", source, options)
-Catch co = User Rexx.Parser.Error
+Catch co = User ParserError
   Say "CMS:" co~additional
 End
 ::Resource loop
@@ -403,7 +403,7 @@ Say "Without early checks: no error"
 options = .Array~of( .Array~of("earlyCheck", .Array~of("BIFS")) )
 Do
   parser = .Rexx.Parser~new("early.rex", source, options)
-Catch co = User Rexx.Parser.Error
+Catch co = User ParserError
   Say "With BIFS:" co~additional
 End
 ::Resource early
@@ -429,13 +429,13 @@ With BIFS: Error 40.4 in early.rex, line 1: Too many arguments in invocation of 
 <classname>Rexx.Parser.Error</classname> object (see
 <xref linkend="clsRexxParserError"/>) and
 throws it as the <literal>USER</literal> condition
-<literal>REXX.PARSER.ERROR</literal><!--iy--><indexterm><primary>REXX.PARSER.ERROR condition</primary></indexterm><indexterm><primary>errors</primary><secondary>syntax</secondary></indexterm>, with the object as the additional
+<literal>ParserError</literal><!--iy--><indexterm><primary>ParserError condition</primary></indexterm><indexterm><primary>errors</primary><secondary>syntax</secondary></indexterm>, with the object as the additional
 information of the condition and its string value as the description. A
 <literal>SYNTAX</literal> condition is never an error of the parsed
 program: it is an error of the parser, or of its caller.</para>
 
 <para>A program catches the error with <literal>CATCH</literal>, or traps
-it with <literal>SIGNAL ON USER REXX.PARSER.ERROR</literal>, and finds the
+it with <literal>SIGNAL ON USER ParserError</literal>, and finds the
 error object with <literal>co~additional</literal> (or with
 <literal>Condition("A")</literal>). An error that is not caught is error
 4.901, and ooRexx shows its description.</para>
@@ -444,7 +444,7 @@ error object with <literal>co~additional</literal> (or with
 <programlisting language="rexx">source = .resources~bad
 Do
   parser = .Rexx.Parser~new("bad.rex", source)
-Catch co = User Rexx.Parser.Error
+Catch co = User ParserError
   error = co~additional
   Say error
   Say "code:" error~code "line:" error~line "column:" error~column
@@ -549,7 +549,7 @@ below).</para>
 <example id="ex.chParsing-hint"><title>An error with a hint</title>
 <programlisting language="rexx">Do
   parser = .Rexx.Parser~new("hint.rex", .resources~hint)
-Catch co = User Rexx.Parser.Error
+Catch co = User ParserError
   Say co~additional~message
   Say co~additional~hint
 End
